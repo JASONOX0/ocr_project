@@ -1,0 +1,27 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+
+# macOS 系统文件
+.DS_Store
+
+# 训练好的模型文件（通常体积很大，不适合传 Git）
+models/
+
+# 临时文件夹
+.pycache_tmp/
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 数据集（237M，太大不上传）
+dataset_202_fixed/
+
+# 调试生成的图片
+debug_samples.png
+debug_samples_fixed.png
