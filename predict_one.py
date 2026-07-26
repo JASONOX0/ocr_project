@@ -1,44 +1,40 @@
 import argparse
 from pathlib import Path
 
-import torch
 from PIL import Image
 
-from model import SmallOCRCNN
+from ocr_core import load_charset, load_model, predict_image
 
 
 ROOT = Path(__file__).resolve().parent
-
-
-def prepare_image(path: Path):
-    image = Image.open(path).convert("L").resize((64, 64))
-    tensor = torch.tensor(list(image.getdata()), dtype=torch.float32).view(1, 1, 64, 64) / 255.0
-    return 1.0 - tensor
 
 
 def main():
     parser = argparse.ArgumentParser(description="Predict one character image.")
     parser.add_argument("image")
     parser.add_argument("--model", default=str(ROOT / "models" / "character_cnn.pt"))
+    parser.add_argument("--chars", default=str(ROOT / "chars.json"))
+    parser.add_argument("--allowed", default=None, help="Optional literal whitelist, for example '0123456789abc=+-'.")
+    parser.add_argument("--normalize", choices=["fit", "stretch"], default="fit")
+    parser.add_argument("--verbose", "-v", action="store_true")
     args = parser.parse_args()
 
-    checkpoint = torch.load(args.model, map_location="cpu")
-    class_names = checkpoint["class_names"]
-    class_to_char = checkpoint["class_to_char"]
-    model = SmallOCRCNN(num_classes=len(class_names))
-    model.load_state_dict(checkpoint["model_state"])
-    model.eval()
+    model, class_names, class_to_char = load_model(Path(args.model))
+    allowed_chars = set(args.allowed) if args.allowed is not None else load_charset(Path(args.chars))
+    prediction = predict_image(
+        Image.open(args.image),
+        model,
+        class_names,
+        class_to_char,
+        allowed_chars=allowed_chars,
+        normalize_mode=args.normalize,
+    )
 
-    image_tensor = prepare_image(Path(args.image))
-    with torch.no_grad():
-        logits = model(image_tensor)
-        probs = torch.softmax(logits, dim=1)
-        confidence, predicted_index = probs.max(dim=1)
-
-    class_name = class_names[predicted_index.item()]
-    char = class_to_char[class_name]
-    print(f"result: {char}")
-    print(f"confidence: {confidence.item():.4f}")
+    print(f"result: {prediction.char}")
+    print(f"confidence: {prediction.confidence:.4f}")
+    if args.verbose:
+        top = ", ".join(f"{char}:{confidence:.3f}" for char, confidence in (prediction.topk or []))
+        print(f"top: {top}")
 
 
 if __name__ == "__main__":
