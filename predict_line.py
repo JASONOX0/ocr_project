@@ -17,6 +17,8 @@ def main():
     parser.add_argument("--allowed", default=None, help="Optional literal whitelist, for example '0123456789abc=+-'.")
     parser.add_argument("--min-confidence", type=float, default=0.0)
     parser.add_argument("--normalize", choices=["fit", "stretch"], default="fit")
+    parser.add_argument("--pad", type=int, default=1, help="Padding pixels around each character box. Default: 1 (tight). Use 2-3 for looser crops.")
+    parser.add_argument("--loose", action="store_true", help="Use loose merging mode (legacy). By default, tight mode is used (only merge boxes that overlap or are extremely close).")
     parser.add_argument("--debug-dir", default=None, help="Save segmented character crops here.")
     parser.add_argument("--verbose", "-v", action="store_true")
     args = parser.parse_args()
@@ -32,6 +34,8 @@ def main():
         class_to_char,
         allowed_chars=allowed_chars,
         normalize_mode=args.normalize,
+        pad=args.pad,
+        tight=not args.loose,
     )
 
     if args.debug_dir:

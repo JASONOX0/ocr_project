@@ -11,6 +11,11 @@ __pycache__/
 
 # 训练好的模型文件（通常体积很大，不适合传 Git）
 models/
+*.pt
+*.pth
+
+# 日志文件
+*.log
 
 # 临时文件夹
 .pycache_tmp/
@@ -19,9 +24,26 @@ models/
 .vscode/
 .idea/
 
-# 数据集（237M，太大不上传）
-dataset_202_fixed/
+# 环境配置文件（含敏感信息）
+.env
 
-# 调试生成的图片
+# Python 打包产物
+dist/
+build/
+*.egg-info/
+
+# pytest 缓存
+.pytest_cache/
+
+# 数据集（体积太大不上传）
+dataset_202_fixed/
+dataset_fixed_smoke/
+
+# 调试生成的图片与输出目录
 debug_samples.png
 debug_samples_fixed.png
+debug_chars/
+debug_chars2/
+
+# 测试照片
+testphoto/

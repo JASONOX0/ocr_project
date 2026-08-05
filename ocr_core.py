@@ -85,6 +85,8 @@ def segment_characters(
     min_width: int = 2,
     min_height: int = 4,
     min_ink: int = 8,
+    pad: int = 1,
+    tight: bool = True,
 ) -> List[Tuple[int, int, int, int]]:
     h, w = ink.shape
     cols = np.where(ink.any(axis=0))[0]
@@ -102,7 +104,6 @@ def segment_characters(
     runs.append((start, prev))
 
     boxes = []
-    pad = 3
     for left, right in runs:
         block = ink[:, left:right + 1]
         rows = np.where(block.any(axis=1))[0]
@@ -121,15 +122,25 @@ def segment_characters(
             min(h, bottom + pad + 1),
         ))
 
-    return _merge_related_boxes(boxes)
+    return _merge_related_boxes(boxes, tight=tight)
 
 
-def _merge_related_boxes(boxes: Sequence[Tuple[int, int, int, int]]):
+def _merge_related_boxes(boxes: Sequence[Tuple[int, int, int, int]], tight: bool = True):
     if not boxes:
         return []
     boxes = sorted(boxes, key=lambda box: box[0])
     widths = [box[2] - box[0] for box in boxes]
     median_width = float(np.median(widths)) if widths else 10.0
+
+    if tight:
+        # TIGHT MODE: Only merge boxes that actually overlap or are extremely close.
+        # Use a very small gap threshold and require ink-connected evidence.
+        gap_factor = 0.05
+        narrow_factor = 0.15
+    else:
+        # Legacy loose mode
+        gap_factor = 0.35
+        narrow_factor = 0.35
 
     merged = [boxes[0]]
     for box in boxes[1:]:
@@ -139,9 +150,19 @@ def _merge_related_boxes(boxes: Sequence[Tuple[int, int, int, int]]):
         box_width = box[2] - box[0]
         prev_height = prev[3] - prev[1]
         box_height = box[3] - box[1]
-        narrow = min(prev_width, box_width) <= max(4, median_width * 0.35)
-        short = min(prev_height, box_height) <= max(4, median_width * 0.35)
-        should_merge = (narrow or short) and gap <= max(3, median_width * 0.35)
+
+        # Only merge if gap is very small (touch-like) AND at least one box is narrow/short
+        narrow = min(prev_width, box_width) <= max(2, median_width * narrow_factor)
+        short = min(prev_height, box_height) <= max(2, median_width * narrow_factor)
+
+        if tight:
+            # In tight mode: only merge when gap is negative (overlap) or <= 1 pixel,
+            # AND one of them looks like a broken piece (very narrow or short).
+            # This avoids merging two distinct characters that just happen to be close.
+            should_merge = (narrow or short) and gap <= max(1, int(median_width * gap_factor))
+        else:
+            should_merge = (narrow or short) and gap <= max(3, median_width * gap_factor)
+
         if should_merge:
             merged[-1] = (
                 min(prev[0], box[0]),
@@ -248,10 +269,12 @@ def predict_line_image(
     allowed_chars: Optional[set] = None,
     normalize_mode: str = "fit",
     topk: int = 5,
+    pad: int = 1,
+    tight: bool = True,
 ):
     processed = preprocess(image)
     ink = binarize(processed)
-    boxes = segment_characters(ink)
+    boxes = segment_characters(ink, pad=pad, tight=tight)
     boxes.sort(key=lambda box: box[0])
     tensors = [prepare_character_image(processed.crop(box), mode=normalize_mode) for box in boxes]
     return processed, boxes, predict_tensors(
@@ -263,6 +286,70 @@ def predict_line_image(
         boxes=boxes,
         topk=topk,
     )
+
+
+def is_non_text_patch(image: Image.Image) -> bool:
+    """
+    Return True if the image patch looks like a non-text artifact
+    (solid block, line, shadow, blank area) rather than a text character.
+
+    Uses multiple heuristics:
+      - Nearly blank (too few dark pixels)
+      - Solid dark block (too many dark pixels, ink ratio > 85%)
+      - Single-pixel line (ink height or width <= 1)
+      - Horizontal/vertical line (extreme aspect ratio, very thin one dimension)
+      - Low edge density (solid blocks/lines have few edges relative to ink area)
+      - Very low contrast (histogram too concentrated, likely shadow/gradient)
+    """
+    arr = np.asarray(image.convert("L"), dtype=np.float32)
+    h, w = arr.shape
+    total_pixels = h * w
+    if total_pixels == 0:
+        return True
+
+    dark_mask = arr < 128
+    ink_pixels = int(dark_mask.sum())
+    ink_ratio = ink_pixels / total_pixels
+
+    # 1. Nearly blank
+    if ink_ratio < 0.001:
+        return True
+
+    # 2. Solid dark block or heavy shadow
+    if ink_ratio > 0.85:
+        return True
+
+    # 3. Single-pixel line
+    rows, cols = np.where(dark_mask)
+    if len(rows) == 0 or len(cols) == 0:
+        return True
+
+    ink_h = int(rows.max()) - int(rows.min()) + 1
+    ink_w = int(cols.max()) - int(cols.min()) + 1
+
+    if ink_h <= 1 or ink_w <= 1:
+        return True
+
+    # 4. Horizontal or vertical thin line
+    aspect = ink_w / max(ink_h, 1)
+    if aspect > 20 and ink_h <= 3:
+        return True
+    if aspect < 0.05 and ink_w <= 3:
+        return True
+
+    # 5. Edge-to-ink ratio -- text has many edges per ink pixel, lines/blocks don't
+    gy, gx = np.gradient(arr)
+    edge_mag = np.sqrt(gx ** 2 + gy ** 2)
+    edge_pixels = int((edge_mag > 30).sum())
+    edge_ratio = edge_pixels / max(ink_pixels, 1)
+    if edge_ratio < 0.15 and ink_ratio > 0.1:
+        return True
+
+    # 6. Very low contrast (uniform shadow / gradient patch)
+    if arr.std() < 15:
+        return True
+
+    return False
 
 
 def save_debug_crops(image: Image.Image, boxes: Iterable[Tuple[int, int, int, int]], debug_dir: Path):
