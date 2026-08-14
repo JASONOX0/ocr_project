@@ -4,6 +4,7 @@ from pathlib import Path
 from PIL import Image
 
 from ocr_core import load_charset, load_model, predict_line_image, save_debug_crops
+from symbol_postprocess import postprocess
 
 
 ROOT = Path(__file__).resolve().parent
@@ -55,7 +56,11 @@ def main():
 
     if args.verbose:
         print("---")
-    print("".join(chars))
+    # 原始逐个拼接结果（作为兜底）
+    raw_result = "".join(chars)
+    # 使用空间位置后处理，自动合并上下标
+    merged_result = postprocess(predictions)
+    print(merged_result)
 
 
 if __name__ == "__main__":
