@@ -1,56 +1,46 @@
-# ===== Python 缓存 =====
+# Python 缓存
 __pycache__/
 *.pyc
 *.pyo
-.pytest_cache/
-.pycache_tmp/
 
-# ===== 虚拟环境 =====
-.venv/
-venv/
-env/
-
-# ===== macOS 系统文件 =====
+# macOS 系统文件
 .DS_Store
 
-# ===== IDE / 编辑器配置 =====
-.vscode/
-.idea/
-
-# ===== 环境配置文件（含敏感信息） =====
-.env
-
-# ===== Python 打包产物 =====
-dist/
-build/
-*.egg-info/
-
-# ===== 训练好的模型文件（体积很大，不上传） =====
+# 训练好的模型文件（通常体积很大，不适合传 Git）
 models/
 *.pt
 *.pth
 
-# ===== 日志文件 =====
+# 日志文件
 *.log
 
-# ===== 数据集（体积太大不上传） =====
-dataset*/
+# 临时文件夹
+.pycache_tmp/
 
-# ===== 输入/测试 PDF（体积大，不上传） =====
-*.pdf
+# IDE 配置
+.vscode/
+.idea/
 
-# ===== 调试生成的图片与输出目录 =====
+# 环境配置文件（含敏感信息）
+.env
+
+# Python 打包产物
+dist/
+build/
+*.egg-info/
+
+# pytest 缓存
+.pytest_cache/
+
+# 数据集（体积太大不上传）
+dataset_202_fixed/
+dataset_fixed_smoke/
+
+# 调试生成的图片与输出目录
 debug_samples.png
 debug_samples_fixed.png
 debug_chars/
 debug_chars2/
-debug_line_test/
-debug_line_crops/
 
-# ===== 脚本输出目录与提取结果 =====
-out_test/
-output/
-*.csv
-
-# ===== 测试照片 =====
+# 测试照片
 testphoto/

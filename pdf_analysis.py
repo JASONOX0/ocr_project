@@ -48,10 +48,14 @@ def get_image_max_zoom(images_list: dict) -> int:
     return max_zoom
 
 class PdfAnalysis:
-    def __init__(self, pdf_path: str, task_id: str, out_dir: str):
+    def __init__(self, pdf_path: str, task_id: str, out_dir: str, region=None):
         self.pdf_path = pdf_path
         self.task_id = task_id
         self.out_dir = out_dir
+        self.region = region  # 可选：(x0, y0, x1, y1)，只输出该区域的字符图片
+        if self.region is not None:
+            x0, y0, x1, y1 = self.region
+            print(f"区域过滤已启用：只输出 x[{x0:.1f},{x1:.1f}] y[{y0:.1f},{y1:.1f}] 内的字符图片")
 
         if not os.path.exists(self.out_dir):
             os.makedirs(self.out_dir)
@@ -71,6 +75,15 @@ class PdfAnalysis:
             "texts": [], # 文字注记
             "legends": [],  # 识别出的图例
         }
+
+    def _in_region(self, minx, miny, maxx, maxy):
+        """判断几何图形（bbox 中心点）是否落在指定区域内。"""
+        if self.region is None:
+            return True
+        x0, y0, x1, y1 = self.region
+        cx = (minx + maxx) / 2.0
+        cy = (miny + maxy) / 2.0
+        return x0 <= cx <= x1 and y0 <= cy <= y1
 
     def reset_layers(self):
         """🌟 新增方法：用于在处理新页面前，清空上一页的旧数据"""
@@ -489,6 +502,7 @@ class PdfAnalysis:
             os.makedirs(debug_dir)
 
         to_move = {"regions": [], "lines": []}
+        char_records = []  # 记录每个字符图片在原图中的位置坐标
 
         for layer_name in ["regions", "lines"]:
             for idx, feat in enumerate(self.layers[layer_name]):
@@ -496,6 +510,8 @@ class PdfAnalysis:
                 minx, miny, maxx, maxy = geom.bounds
                 w_pts, h_pts = maxx - minx, maxy - miny
 
+                if not self._in_region(minx, miny, maxx, maxy):
+                    continue
                 if 1 < w_pts < SIZE_LIMIT and 1 < h_pts < SIZE_LIMIT:
                     hex_color = feat.get("color", "#000000")
                     h = hex_color.lstrip('#')
@@ -538,9 +554,28 @@ class PdfAnalysis:
                         else:
                             draw.line(pts, fill=rgb_color, width=draw_width, joint="round")
 
-                    debug_file_name = f"{layer_name}_{idx}_{int(w_pts)}x{int(h_pts)}.png"
+                    debug_file_name = (
+                        f"{layer_name}_{idx}_x{minx:.1f}_y{miny:.1f}"
+                        f"_{int(w_pts)}x{int(h_pts)}.png"
+                    )
                     debug_save_path = os.path.join(debug_dir, debug_file_name)
                     img.save(debug_save_path)
+
+                    # 记录该字符图片在原图中的位置（bbox 四个坐标点，PDF point 单位，y 轴向上）
+                    char_records.append({
+                        "file": debug_file_name,
+                        "layer": layer_name,
+                        "index": idx,
+                        "x0": round(minx, 3),
+                        "y0": round(miny, 3),
+                        "x1": round(maxx, 3),
+                        "y1": round(maxy, 3),
+                        "width_pt": round(w_pts, 3),
+                        "height_pt": round(h_pts, 3),
+                        "page_width": round(page.rect.width, 3),
+                        "page_height": round(page.rect.height, 3),
+                        "color": hex_color,
+                    })
 
                     # try:
                     #     with open(debug_save_path, 'rb') as f:
@@ -561,6 +596,23 @@ class PdfAnalysis:
             dest = "r_texts" if layer == "regions" else "l_texts"
             for i in indices:
                 self.layers[dest].append(self.layers[layer].pop(i))
+
+        # 写出坐标表：每个字符图片在原图中的位置（四个坐标点）
+        if char_records:
+            import csv
+            csv_path = os.path.join(debug_dir, "char_coords.csv")
+            fieldnames = [
+                "file", "layer", "index",
+                "x0", "y0", "x1", "y1",
+                "width_pt", "height_pt",
+                "page_width", "page_height",
+                "color",
+            ]
+            with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=fieldnames)
+                writer.writeheader()
+                writer.writerows(char_records)
+            print(f"字符坐标表已生成: {csv_path}（共 {len(char_records)} 个字符）")
 
     def get_background_color_under_line(self, line_geom, canvas, zoom, page_h):
         """
@@ -769,12 +821,33 @@ class PdfAnalysis:
 
 
 if __name__ == '__main__':
-    file_path = '西西伯利亚古生界分布.pdf'
-    # file_path = '保留外观.pdf'
-    # file_path = '喀拉海海域水深等值线图.PDF'
-    # file_path = '古地理图集-380.pdf'
-    file_name = file_path.split('/')[-1].split('.')[0]
-    pdf = PdfAnalysis(pdf_path=file_path, task_id=file_name, out_dir='./out_test')
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="分析矢量 PDF 地质图：提取区域/线条/文字/图例，渲染字符图片，导出 shapefile。"
+    )
+    parser.add_argument(
+        "pdf",
+        nargs="?",
+        default="西西伯利亚古生界分布.pdf",
+        help="输入 PDF 文件路径，例如：python pdf_analysis.py 1.pdf",
+    )
+    parser.add_argument("--out", default="./out_test", help="输出目录，默认 ./out_test")
+    parser.add_argument("--task-id", default=None, help="任务名（输出子目录前缀），默认取 PDF 文件名")
+    parser.add_argument("--region", default=None,
+                        help="只输出该区域的字符图片：x0,y0,x1,y1（PDF point，y 从下到上）")
+    args = parser.parse_args()
+
+    region = None
+    if args.region:
+        parts = [float(p) for p in args.region.replace(",", " ").split()]
+        if len(parts) != 4:
+            raise SystemExit("--region 格式应为 x0,y0,x1,y1，例如 --region 100,200,500,400")
+        x0, y0, x1, y1 = parts
+        region = (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+
+    file_name = args.task_id or os.path.splitext(os.path.basename(args.pdf))[0]
+    pdf = PdfAnalysis(pdf_path=args.pdf, task_id=file_name, out_dir=args.out, region=region)
     pdf.process()
 
 
