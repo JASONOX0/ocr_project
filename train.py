@@ -4,12 +4,12 @@ from pathlib import Path
 from typing import Optional
 
 import torch
-import numpy as np
 from PIL import Image
 from torch import nn
 from torch.utils.data import DataLoader, Dataset, random_split
 
 from model import SmallOCRCNN
+from ocr_core import prepare_character_image
 
 
 ROOT = Path(__file__).resolve().parent
@@ -38,10 +38,8 @@ class CharacterDataset(Dataset):
 
     def __getitem__(self, index):
         image_path, label = self.samples[index]
-        image = Image.open(image_path).convert("L").resize((64, 64))
-        array = np.asarray(image, dtype=np.float32) / 255.0
-        tensor = 1.0 - torch.from_numpy(array).unsqueeze(0)
-        return tensor, label
+        image = Image.open(image_path)
+        return prepare_character_image(image, mode="fit"), label
 
 
 def pick_device(name="auto"):

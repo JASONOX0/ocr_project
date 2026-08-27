@@ -19,6 +19,8 @@ class OCRPrediction:
     confidence: float
     box: Optional[Tuple[int, int, int, int]] = None
     topk: Optional[List[Tuple[str, float]]] = None
+    skipped: bool = False
+    skip_reason: str = ""
 
 
 def load_charset(path: Path = ROOT / "chars.json") -> set:
@@ -175,22 +177,25 @@ def _merge_related_boxes(boxes: Sequence[Tuple[int, int, int, int]], tight: bool
     return merged
 
 
-def prepare_character_image(image: Image.Image, mode: str = "fit") -> torch.Tensor:
+def prepare_character_pil(image: Image.Image, mode: str = "fit", size: int = 64) -> Image.Image:
     image = image.convert("L")
     if mode == "stretch":
-        normalized = image.resize((64, 64), Image.Resampling.LANCZOS)
+        normalized = image.resize((size, size), Image.Resampling.LANCZOS)
     else:
         arr = np.asarray(image)
         ink = arr < 220
         rows, cols = np.where(ink)
         if len(rows) and len(cols):
             image = image.crop((int(cols.min()), int(rows.min()), int(cols.max()) + 1, int(rows.max()) + 1))
-        normalized = Image.new("L", (64, 64), color=255)
-        image.thumbnail((54, 54), Image.Resampling.LANCZOS)
-        x = (64 - image.width) // 2
-        y = (64 - image.height) // 2
+        normalized = Image.new("L", (size, size), color=255)
+        image.thumbnail((size - 10, size - 10), Image.Resampling.LANCZOS)
+        x = (size - image.width) // 2
+        y = (size - image.height) // 2
         normalized.paste(image, (x, y))
+    return normalized
 
+def prepare_character_image(image: Image.Image, mode: str = "fit") -> torch.Tensor:
+    normalized = prepare_character_pil(image, mode=mode)
     arr = np.asarray(normalized, dtype=np.float32) / 255.0
     return 1.0 - torch.from_numpy(arr).unsqueeze(0)
 
@@ -288,7 +293,7 @@ def predict_line_image(
     )
 
 
-def is_non_text_patch(image: Image.Image) -> bool:
+def classify_text_patch(image: Image.Image) -> Tuple[bool, str]:
     """
     Return True if the image patch looks like a non-text artifact
     (solid block, line, shadow, blank area) rather than a text character.
@@ -305,7 +310,7 @@ def is_non_text_patch(image: Image.Image) -> bool:
     h, w = arr.shape
     total_pixels = h * w
     if total_pixels == 0:
-        return True
+        return True, "empty"
 
     dark_mask = arr < 128
     ink_pixels = int(dark_mask.sum())
@@ -313,29 +318,29 @@ def is_non_text_patch(image: Image.Image) -> bool:
 
     # 1. Nearly blank
     if ink_ratio < 0.001:
-        return True
+        return True, "blank"
 
     # 2. Solid dark block or heavy shadow
     if ink_ratio > 0.85:
-        return True
+        return True, "solid_block"
 
     # 3. Single-pixel line
     rows, cols = np.where(dark_mask)
     if len(rows) == 0 or len(cols) == 0:
-        return True
+        return True, "blank"
 
     ink_h = int(rows.max()) - int(rows.min()) + 1
     ink_w = int(cols.max()) - int(cols.min()) + 1
 
     if ink_h <= 1 or ink_w <= 1:
-        return True
+        return True, "single_pixel_line"
 
     # 4. Horizontal or vertical thin line
     aspect = ink_w / max(ink_h, 1)
     if aspect > 20 and ink_h <= 3:
-        return True
+        return True, "horizontal_line"
     if aspect < 0.05 and ink_w <= 3:
-        return True
+        return True, "vertical_line"
 
     # 5. Edge-to-ink ratio -- text has many edges per ink pixel, lines/blocks don't
     gy, gx = np.gradient(arr)
@@ -343,13 +348,30 @@ def is_non_text_patch(image: Image.Image) -> bool:
     edge_pixels = int((edge_mag > 30).sum())
     edge_ratio = edge_pixels / max(ink_pixels, 1)
     if edge_ratio < 0.15 and ink_ratio > 0.1:
-        return True
+        return True, "low_edge_density"
 
     # 6. Very low contrast (uniform shadow / gradient patch)
     if arr.std() < 15:
-        return True
+        return True, "low_contrast"
 
-    return False
+    return False, ""
+
+
+def is_non_text_patch(image: Image.Image) -> bool:
+    return classify_text_patch(image)[0]
+
+
+def accept_prediction(
+    prediction: OCRPrediction,
+    min_confidence: float = 0.5,
+    certainty_gap: float = 0.2,
+) -> Tuple[bool, str]:
+    if prediction.confidence < min_confidence:
+        return False, "low_confidence"
+    topk = prediction.topk or []
+    if len(topk) >= 2 and topk[0][1] - topk[1][1] < certainty_gap:
+        return False, "small_top_gap"
+    return True, ""
 
 
 def save_debug_crops(image: Image.Image, boxes: Iterable[Tuple[int, int, int, int]], debug_dir: Path):

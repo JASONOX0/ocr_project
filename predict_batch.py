@@ -4,7 +4,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from ocr_core import is_non_text_patch, load_charset, load_model, predict_image
+from ocr_core import accept_prediction, classify_text_patch, load_charset, load_model, predict_image
 
 
 ROOT = Path(__file__).resolve().parent
@@ -40,26 +40,16 @@ def main():
     model, class_names, class_to_char = load_model(Path(args.model))
     allowed_chars = set(args.allowed) if args.allowed is not None else load_charset(Path(args.chars))
 
-    def _is_certain(prediction) -> bool:
-        """Check whether a prediction is reliable enough to accept."""
-        if prediction.confidence < args.min_confidence:
-            return False
-        topk = prediction.topk or []
-        if len(topk) >= 2:
-            gap = topk[0][1] - topk[1][1]
-            if gap < args.certainty_gap:
-                return False
-        return True
-
     chars = []
     rows = []
     skipped_count = 0
     for image_path in image_paths:
         image = Image.open(image_path)
-        if is_non_text_patch(image):
+        is_non_text, reason = classify_text_patch(image)
+        if is_non_text:
             skipped_count += 1
             chars.append(args.skip_char)
-            rows.append((image_path.name, "<skip>", 0.0, []))
+            rows.append((image_path.name, "<skip>", 0.0, [], reason))
         else:
             prediction = predict_image(
                 image,
@@ -69,22 +59,23 @@ def main():
                 allowed_chars=allowed_chars,
                 normalize_mode=args.normalize,
             )
-            if _is_certain(prediction):
+            accepted, reason = accept_prediction(prediction, args.min_confidence, args.certainty_gap)
+            if accepted:
                 char = prediction.char
             else:
                 char = args.skip_char
                 skipped_count += 1
             chars.append(char)
-            rows.append((image_path.name, prediction.char if _is_certain(prediction) else "<skip>", prediction.confidence, prediction.topk or []))
+            rows.append((image_path.name, prediction.char if accepted else "<skip>", prediction.confidence, prediction.topk or [], reason))
 
     if args.join:
         print("".join(chars))
         return
 
-    for name, char, confidence, topk in rows:
+    for name, char, confidence, topk, reason in rows:
         if args.verbose:
             top = ", ".join(f"{top_char}:{top_confidence:.3f}" for top_char, top_confidence in topk)
-            print(f"{name}\t{char}\t{confidence:.4f}\t{top}")
+            print(f"{name}\t{char}\t{confidence:.4f}\t{reason}\t{top}")
         else:
             print(f"{name}\t{char}\t{confidence:.4f}")
 

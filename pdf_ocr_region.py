@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from ocr_core import is_non_text_patch, load_charset, load_model, predict_image
+from ocr_core import accept_prediction, classify_text_patch, load_charset, load_model, predict_image
 from symbol_postprocess import postprocess
 
 
@@ -152,11 +152,14 @@ def main():
     parser.add_argument("--chars", default=str(ROOT / "chars.json"))
     parser.add_argument("--min-confidence", type=float, default=0.5)
     parser.add_argument("--certainty-gap", type=float, default=0.2)
+    parser.add_argument("--normalize", choices=["fit", "stretch"], default="fit")
     parser.add_argument("--skip-char", default="", help="跳过字符的占位符（默认留空）")
     parser.add_argument("--join", action="store_true", help="只输出拼接后的文本")
     parser.add_argument("--out", default=None, help="结果写入文件")
     parser.add_argument("--save-line-images", default=None,
                         help="把每一行字符按原坐标拼成图片，保存到该目录")
+    parser.add_argument("--debug-csv", default=None,
+                        help="写出每个小图片的过滤/预测/top-k 调试表")
     parser.add_argument("--line-height", type=int, default=96,
                         help="拼接图片的目标行高（像素），默认 96")
     parser.add_argument("--verbose", "-v", action="store_true")
@@ -177,34 +180,42 @@ def main():
     model, class_names, class_to_char = load_model(Path(args.model))
     allowed_chars = load_charset(Path(args.chars))
 
-    def _is_certain(prediction):
-        if prediction.confidence < args.min_confidence:
-            return False
-        topk = prediction.topk or []
-        if len(topk) >= 2 and topk[0][1] - topk[1][1] < args.certainty_gap:
-            return False
-        return True
-
     line_img_dir = Path(args.save_line_images) if args.save_line_images else None
     if line_img_dir:
         line_img_dir.mkdir(parents=True, exist_ok=True)
 
     output = []
+    debug_rows = []
     for idx, line in enumerate(lines, start=1):
         preds = []
         for b in line:
             image = Image.open(chars_dir / b.file)
-            if is_non_text_patch(image):
-                preds.append({"char": args.skip_char, "bbox": (b.x0, b.y0, b.x1, b.y1)})
+            is_non_text, reason = classify_text_patch(image)
+            if is_non_text:
+                preds.append({"char": args.skip_char, "bbox": (b.x0, b.y0, b.x1, b.y1), "confidence": 0.0})
+                debug_rows.append({
+                    "line": idx, "file": b.file, "accepted": 0, "reason": reason,
+                    "char": args.skip_char, "raw_char": "", "confidence": 0.0, "topk": "",
+                    "x0": b.x0, "y0": b.y0, "x1": b.x1, "y1": b.y1,
+                })
                 continue
             prediction = predict_image(image, model, class_names, class_to_char,
-                                       allowed_chars=allowed_chars, normalize_mode="fit")
-            if _is_certain(prediction):
+                                       allowed_chars=allowed_chars, normalize_mode=args.normalize)
+            accepted, reason = accept_prediction(prediction, args.min_confidence, args.certainty_gap)
+            topk_text = " ".join(f"{c}:{v:.3f}" for c, v in (prediction.topk or []))
+            if accepted:
                 preds.append({"char": prediction.char,
                               "bbox": (b.x0, b.y0, b.x1, b.y1),
                               "confidence": prediction.confidence})
             else:
-                preds.append({"char": args.skip_char, "bbox": (b.x0, b.y0, b.x1, b.y1)})
+                preds.append({"char": args.skip_char, "bbox": (b.x0, b.y0, b.x1, b.y1), "confidence": prediction.confidence})
+            debug_rows.append({
+                "line": idx, "file": b.file, "accepted": int(accepted), "reason": reason,
+                "char": prediction.char if accepted else args.skip_char,
+                "raw_char": prediction.char, "confidence": prediction.confidence,
+                "topk": topk_text,
+                "x0": b.x0, "y0": b.y0, "x1": b.x1, "y1": b.y1,
+            })
 
         text = postprocess(preds)
         output.append((line_bbox(line), text, line, preds))
@@ -233,6 +244,18 @@ def main():
         with open(args.out, "w", encoding="utf-8") as f:
             for i, bbox, text in results:
                 f.write(f"[行{i}] bbox=({bbox[0]:.1f}, {bbox[1]:.1f}, {bbox[2]:.1f}, {bbox[3]:.1f})  {text}\n")
+
+    if args.debug_csv:
+        fieldnames = [
+            "line", "file", "accepted", "reason", "char", "raw_char",
+            "confidence", "topk", "x0", "y0", "x1", "y1",
+        ]
+        debug_path = Path(args.debug_csv)
+        debug_path.parent.mkdir(parents=True, exist_ok=True)
+        with debug_path.open("w", encoding="utf-8-sig", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames)
+            writer.writeheader()
+            writer.writerows(debug_rows)
 
 
 if __name__ == "__main__":
