@@ -1,0 +1,25 @@
+{
+  "image": "testphoto/27.png",
+  "provenance": "Assistant visually transcribed individual glyphs in the supplied map. These exemplars are development data, not independently verified ground truth. Coordinates are half-open original-image pixels. No missing suffix is inferred from another label.",
+  "glyphs": [
+    {"char":"π","bbox":[6222,4165,6285,4227]},
+    {"char":"γ","bbox":[6289,4163,6338,4249]},
+    {"char":"δ","bbox":[6363,4125,6418,4227]},
+    {"char":"P","bbox":[6451,4139,6526,4233]},
+    {"char":"t","bbox":[6530,4148,6568,4234]},
+    {"char":"2","bbox":[6568,4109,6606,4171]},
+    {"char":"3","bbox":[6573,4203,6604,4264]},
+    {"char":"1","bbox":[17382,1737,17403,1798]},
+    {"char":"l","bbox":[17422,1670,17457,1769]},
+    {"char":"β","bbox":[3580,3512,3647,3635]},
+    {"char":"μ","bbox":[3648,3551,3716,3635]},
+    {"char":"o","bbox":[14754,4095,14812,4160]},
+    {"char":"Z","bbox":[20392,13836,20475,13928]},
+    {"char":"-","bbox":[20516,13928,20568,13933]},
+    {"char":"d","bbox":[20628,13835,20699,13934]},
+    {"char":"h","bbox":[12236,657,12295,755]},
+    {"char":"1","bbox":[3952,14271,3972,14332]},
+    {"char":"r","bbox":[19888,1357,19932,1422]},
+    {"char":"n","bbox":[19931,10498,19990,10560]}
+  ]
+}

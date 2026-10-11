@@ -6,11 +6,50 @@ from typing import Iterable, List, Optional, Sequence, Tuple
 import numpy as np
 import torch
 from PIL import Image, ImageFilter
-
-from model import SmallOCRCNN
+from torch import nn
 
 
 ROOT = Path(__file__).resolve().parent
+
+
+class SmallOCRCNN(nn.Module):
+    """项目统一使用的 64×64 灰度单字符分类网络。"""
+
+    def __init__(self, num_classes: int):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(1, 32, kernel_size=3, padding=1),
+            nn.BatchNorm2d(32),
+            nn.ReLU(),
+            nn.Conv2d(32, 32, kernel_size=3, padding=1),
+            nn.BatchNorm2d(32),
+            nn.ReLU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(32, 64, kernel_size=3, padding=1),
+            nn.BatchNorm2d(64),
+            nn.ReLU(),
+            nn.Conv2d(64, 64, kernel_size=3, padding=1),
+            nn.BatchNorm2d(64),
+            nn.ReLU(),
+            nn.MaxPool2d(2),
+            nn.Conv2d(64, 128, kernel_size=3, padding=1),
+            nn.BatchNorm2d(128),
+            nn.ReLU(),
+            nn.Conv2d(128, 128, kernel_size=3, padding=1),
+            nn.BatchNorm2d(128),
+            nn.ReLU(),
+            nn.MaxPool2d(2),
+        )
+        self.classifier = nn.Sequential(
+            nn.Flatten(),
+            nn.Linear(128 * 8 * 8, 512),
+            nn.ReLU(),
+            nn.Dropout(0.2),
+            nn.Linear(512, num_classes),
+        )
+
+    def forward(self, x):
+        return self.classifier(self.features(x))
 
 
 @dataclass
@@ -226,6 +265,10 @@ def predict_tensors(
             mask = torch.zeros_like(probs, dtype=torch.bool)
             mask[:, allowed_indexes] = True
             probs = probs.masked_fill(~mask, 0.0)
+            # 白名单表示“已知答案只可能来自这些类别”。重新归一化后，
+            # confidence 和 top1-top2 gap 才是白名单条件下的有效概率。
+            totals = probs.sum(dim=1, keepdim=True).clamp_min(1e-12)
+            probs = probs / totals
 
     k = min(topk, probs.shape[1])
     top_values, top_indexes = torch.topk(probs, k=k, dim=1)

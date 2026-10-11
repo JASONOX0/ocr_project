@@ -181,6 +181,18 @@ def test_postprocess_10_3():
     print("  [PASS] test_postprocess_10_3")
 
 
+def test_pdf_y_axis_subscript_and_superscript():
+    """PDF y 轴向上时，低处是下标，高处是上标。"""
+    preds = [
+        {"char": "x", "bbox": (10, 20, 30, 50)},
+        {"char": "1", "bbox": (34, 15, 49, 35)},
+        {"char": "2", "bbox": (34, 40, 49, 60)},
+    ]
+    result = postprocess(preds, y_axis="up")
+    assert result == "x₁²", f"Expected 'x₁²', got '{result}'"
+    print("  [PASS] test_pdf_y_axis_subscript_and_superscript")
+
+
 def test_postprocess_detail_output():
     """测试 postprocess_detailed 输出结构"""
     preds = [
@@ -260,6 +272,7 @@ def run_all_tests():
         ("表达式: CO₂", test_postprocess_CO2),
         ("表达式: πr²", test_postprocess_pi_r_squared),
         ("表达式: 10³", test_postprocess_10_3),
+        ("PDF 坐标上下标", test_pdf_y_axis_subscript_and_superscript),
         ("详细输出结构", test_postprocess_detail_output),
         ("边界：空输入", test_edgecase_empty_input),
         ("边界：单字符", test_edgecase_single_char),

@@ -19,9 +19,76 @@ try:
     import pymupdf
 except ImportError:
     import fitz as pymupdf
+from PIL import Image, ImageDraw, ImageFont
 
 
 ROOT = Path(__file__).resolve().parent
+
+
+def save_grid_preview(pdf_path: Path, page_number: int, zoom: float, step: float,
+                      font_size: int | None, output: str | None):
+    """保存带 PDF 坐标网格的静态预览，作为拖拽选择器的备用方式。"""
+    document = pymupdf.open(pdf_path)
+    if page_number < 1 or page_number > len(document):
+        raise SystemExit(f"页码超出范围：当前 PDF 共 {len(document)} 页")
+    page = document[page_number - 1]
+    width = float(page.rect.width)
+    height = float(page.rect.height)
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), alpha=False)
+    image = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+    document.close()
+
+    size = font_size if font_size is not None else max(8, min(14, int(step * zoom * 0.3)))
+    try:
+        font = ImageFont.truetype(str(ROOT / "fonts" / "NotoSansMath-Regular.ttf"), size)
+    except Exception:
+        font = ImageFont.load_default()
+    top_margin = size + 10
+    left_margin = size * 4 + 6
+    canvas = Image.new("RGB", (pix.width + left_margin, pix.height + top_margin), "white")
+    canvas.paste(image, (left_margin, top_margin))
+    draw = ImageDraw.Draw(canvas)
+
+    def text_size(text):
+        box = draw.textbbox((0, 0), text, font=font)
+        return box[2] - box[0], box[3] - box[1]
+
+    coordinate = 0.0
+    while coordinate <= width + 1e-6:
+        pixel = left_margin + int(coordinate * zoom)
+        draw.line([(pixel, top_margin), (pixel, top_margin + pix.height)], fill="red")
+        coordinate += step
+    coordinate = 0.0
+    while coordinate < width + 1e-6:
+        center = left_margin + int((coordinate + step / 2) * zoom)
+        label = str(int(round(coordinate)))
+        label_width, label_height = text_size(label)
+        draw.text((center - label_width / 2, (top_margin - label_height) / 2), label,
+                  fill="red", font=font)
+        coordinate += step
+
+    coordinate = 0.0
+    while coordinate <= height + 1e-6:
+        pixel = top_margin + int((height - coordinate) * zoom)
+        draw.line([(left_margin, pixel), (left_margin + pix.width, pixel)], fill="blue")
+        coordinate += step
+    coordinate = 0.0
+    while coordinate < height + 1e-6:
+        center = top_margin + int((height - (coordinate + step / 2)) * zoom)
+        label = str(int(round(coordinate)))
+        label_width, label_height = text_size(label)
+        draw.text(((left_margin - label_width) / 2, center - label_height / 2), label,
+                  fill="blue", font=font)
+        coordinate += step
+
+    out_path = Path(output) if output else pdf_path.with_name(
+        f"{pdf_path.stem}_p{page_number}_grid.png"
+    )
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(out_path)
+    print(f"页面尺寸: {width:.1f} x {height:.1f} PDF point")
+    print(f"坐标网格已保存: {out_path}")
+    print(f"网格间隔: {step} point（红线=x，蓝线=y；y 从下向上）")
 
 
 def render_page_data_uri(pdf_path: Path, page_number: int, zoom: float) -> tuple[str, float, float, int, int]:
@@ -309,8 +376,8 @@ def build_html(
       }}
       const region = formatRegion(toPdfRegion(selection));
       regionInput.value = region;
-      analysisCmd.value = `python pdf_analysis.py "${escaped_pdf}" --out out_test --task-id "${{data.pdfName.replace(/\\.pdf$/i, "")}}" --region ${{region}}`;
-      ocrCmd.value = `python pdf_ocr_region.py out_test/${{data.pdfName.replace(/\\.pdf$/i, "")}}_${{data.page}} --region ${{region}} --min-confidence 0.7 --certainty-gap 0.2 --skip-char "□" --debug-csv analysis_debug/pdf_region_debug.csv --save-line-images analysis_debug/line_images --verbose`;
+      analysisCmd.value = `python pdf_analysis.py "{escaped_pdf}" --page ${{data.page}} --out out_test --task-id "${{data.pdfName.replace(/\\.pdf$/i, "")}}" --region ${{region}}`;
+      ocrCmd.value = `python pdf_ocr_region.py out_test/${{data.pdfName.replace(/\\.pdf$/i, "")}}_${{data.page}} --region ${{region}} --layers auto --min-confidence 0.7 --certainty-gap 0.2 --skip-char "□" --debug-csv analysis_debug/pdf_region_debug.csv --result-csv analysis_debug/pdf_strings.csv --save-string-images analysis_debug/string_images --debug-overlay analysis_debug/string_overlay.png --verbose`;
     }}
 
     canvas.addEventListener("mousedown", (event) => {{
@@ -356,16 +423,25 @@ def build_html(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="生成可拖拽选择矩形区域的 PDF HTML 预览。")
+    parser = argparse.ArgumentParser(description="生成 PDF 拖拽选区或静态坐标网格。")
     parser.add_argument("pdf", help="输入 PDF 文件路径")
     parser.add_argument("--page", type=int, default=1, help="页码，从 1 开始，默认第 1 页")
     parser.add_argument("--zoom", type=float, default=2.0, help="预览渲染缩放倍数，默认 2")
-    parser.add_argument("--out", default=None, help="输出 HTML 路径，默认 analysis_debug/<pdf>_p<page>_selector.html")
+    parser.add_argument("--out", default=None, help="自定义输出 HTML/PNG 路径")
+    parser.add_argument("--grid", action="store_true", help="生成静态坐标网格 PNG，不生成拖拽 HTML")
+    parser.add_argument("--step", type=float, default=100, help="网格间隔，默认 100 PDF point")
+    parser.add_argument("--font-size", type=int, default=None, help="网格数字字号，默认自动计算")
     args = parser.parse_args()
 
     pdf_path = Path(args.pdf).expanduser().resolve()
     if not pdf_path.exists():
         raise SystemExit(f"文件不存在: {pdf_path}")
+
+    if args.grid:
+        save_grid_preview(
+            pdf_path, args.page, args.zoom, args.step, args.font_size, args.out
+        )
+        return
 
     data_uri, page_width, page_height, image_width, image_height = render_page_data_uri(
         pdf_path,

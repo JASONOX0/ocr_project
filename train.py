@@ -8,8 +8,7 @@ from PIL import Image
 from torch import nn
 from torch.utils.data import DataLoader, Dataset, random_split
 
-from model import SmallOCRCNN
-from ocr_core import prepare_character_image
+from ocr_core import SmallOCRCNN, prepare_character_image
 
 
 ROOT = Path(__file__).resolve().parent
@@ -58,7 +57,7 @@ def pick_device(name="auto"):
 
 def main():
     parser = argparse.ArgumentParser(description="Train a single-character OCR model.")
-    parser.add_argument("--dataset", default=str(ROOT / "dataset_202"))
+    parser.add_argument("--dataset", default=str(ROOT / "dataset_greek"))
     parser.add_argument("--out", default=str(ROOT / "models" / "character_cnn.pt"))
     parser.add_argument("--epochs", type=int, default=8)
     parser.add_argument("--batch-size", type=int, default=128)
@@ -146,6 +145,8 @@ def main():
             "class_names": dataset.class_names,
             "class_to_char": dataset.class_to_char,
             "best_val_acc": best_val_acc,
+            "normalize_mode": "fit",
+            "image_size": 64,
         },
         out_path,
     )

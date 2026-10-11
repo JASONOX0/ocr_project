@@ -23,6 +23,7 @@ models/
 
 # 环境配置文件（含敏感信息）
 .env
+.venv/
 
 # Python 打包产物
 dist/
@@ -41,6 +42,16 @@ debug_samples.png
 debug_samples_fixed.png
 debug_chars/
 debug_chars2/
+debug_line_test/
+analysis_debug/
+line_preview/
+out_test/
+out_test1/
+image_layout_*/
+image_tiled_*/
+image_chars_*/
+*_grid.png
+*_selector.html
 
 # 测试照片
 testphoto/

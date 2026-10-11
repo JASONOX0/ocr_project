@@ -1,0 +1,16 @@
+{
+  "image": "testphoto/27.png",
+  "provenance": "Assistant visual transcription of 9 selected labels at native resolution; not independently human-verified. Development samples from one map, not a held-out benchmark.",
+  "coordinate_system": "original pixels; half-open; x right and y down",
+  "samples": [
+    {"id":"stacked_indices","region":[6000,3800,7400,4700],"bbox":[6222,4109,6606,4264],"text":"πγδPt₃²"},
+    {"id":"latin_italic_l","region":[17000,1600,18400,2500],"bbox":[17256,1670,17457,1798],"text":"Pt₁l"},
+    {"id":"beta_mu","region":[3460,3490,3890,3750],"bbox":[3580,3512,3716,3635],"text":"βμ"},
+    {"id":"enclosed_label","region":[14354,3892,15154,4292],"bbox":[14683,4056,14983,4189],"text":"δoPt₃"},
+    {"id":"delta_mu_near_line","region":[8080,5600,8420,5840],"bbox":[8198,5667,8322,5787],"text":"δμ"},
+    {"id":"long_descender","region":[15941,8364,16741,8764],"bbox":[16107,8491,16498,8632],"text":"δoβPt₃"},
+    {"id":"range_and_superscript","region":[20124,13701,20924,14101],"bbox":[20392,13801,20768,13959],"text":"Z₁₋₂d³"},
+    {"id":"numeric_subscript","region":[11757,548,12557,948],"bbox":[12068,657,12295,784],"text":"Pt₁h"},
+    {"id":"label_above_boundary","region":[18734,10292,19534,10692],"bbox":[19293,10352,19490,10479],"text":"Z₁d"}
+  ]
+}

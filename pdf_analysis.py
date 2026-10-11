@@ -48,11 +48,12 @@ def get_image_max_zoom(images_list: dict) -> int:
     return max_zoom
 
 class PdfAnalysis:
-    def __init__(self, pdf_path: str, task_id: str, out_dir: str, region=None):
+    def __init__(self, pdf_path: str, task_id: str, out_dir: str, region=None, page_number=None):
         self.pdf_path = pdf_path
         self.task_id = task_id
         self.out_dir = out_dir
         self.region = region  # 可选：(x0, y0, x1, y1)，只输出该区域的字符图片
+        self.page_number = page_number
         if self.region is not None:
             x0, y0, x1, y1 = self.region
             print(f"区域过滤已启用：只输出 x[{x0:.1f},{x1:.1f}] y[{y0:.1f},{y1:.1f}] 内的字符图片")
@@ -787,6 +788,8 @@ class PdfAnalysis:
         docs = pymupdf.open(self.pdf_path)
 
         for page in docs.pages():
+            if self.page_number is not None and page.number + 1 != self.page_number:
+                continue
             # 🌟 核心修改点：动态追踪页码（1-based 更加符合人类直觉）
             self.current_page_num = page.number + 1
             page_height = page.rect.height
@@ -834,6 +837,7 @@ if __name__ == '__main__':
     )
     parser.add_argument("--out", default="./out_test", help="输出目录，默认 ./out_test")
     parser.add_argument("--task-id", default=None, help="任务名（输出子目录前缀），默认取 PDF 文件名")
+    parser.add_argument("--page", type=int, default=None, help="只解析指定页，页码从 1 开始")
     parser.add_argument("--region", default=None,
                         help="只输出该区域的字符图片：x0,y0,x1,y1（PDF point，y 从下到上）")
     args = parser.parse_args()
@@ -847,8 +851,13 @@ if __name__ == '__main__':
         region = (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
 
     file_name = args.task_id or os.path.splitext(os.path.basename(args.pdf))[0]
-    pdf = PdfAnalysis(pdf_path=args.pdf, task_id=file_name, out_dir=args.out, region=region)
+    pdf = PdfAnalysis(
+        pdf_path=args.pdf,
+        task_id=file_name,
+        out_dir=args.out,
+        region=region,
+        page_number=args.page,
+    )
     pdf.process()
-
 
 

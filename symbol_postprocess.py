@@ -98,7 +98,7 @@ class CharInfo:
     def __init__(
         self,
         char: str,
-        bbox: Tuple[int, int, int, int],
+        bbox: Tuple[float, float, float, float],
         confidence: float = 1.0,
     ):
         self.char = char
@@ -141,11 +141,11 @@ def _extract_predictions(predictions: List[Any]) -> List[CharInfo]:
         if isinstance(pred, dict):
             char = pred.get("char", "")
             bbox_raw = pred.get("bbox", (0, 0, 0, 0))
-            bbox = tuple(int(v) for v in bbox_raw)
+            bbox = tuple(float(v) for v in bbox_raw)
             conf = float(pred.get("confidence", 1.0))
         elif hasattr(pred, "char") and hasattr(pred, "box"):
             char = str(pred.char)
-            bbox = tuple(int(v) for v in pred.box) if pred.box else (0, 0, 0, 0)
+            bbox = tuple(float(v) for v in pred.box) if pred.box else (0, 0, 0, 0)
             conf = float(getattr(pred, "confidence", 1.0))
         else:
             continue
@@ -196,7 +196,7 @@ def _establish_baseline(chars: List[CharInfo]) -> Tuple[float, float]:
     return baseline_center_y, baseline_height
 
 
-def _classify_positions(chars: List[CharInfo]) -> None:
+def _classify_positions(chars: List[CharInfo], y_axis: str = "down") -> None:
     """
     分析每个字符的空间位置，设置 position_type 属性。
 
@@ -214,15 +214,49 @@ def _classify_positions(chars: List[CharInfo]) -> None:
             c.position_type = "normal"
         return
 
-    baseline_cy, baseline_h = _establish_baseline(chars)
+    if y_axis not in {"down", "up"}:
+        raise ValueError("y_axis must be 'down' or 'up'")
+
+    baseline_h = max(c.height for c in chars)
+    # 用正常高度字符的底边建立基线。小号上下标不参与基线计算，
+    # 同时以底边而非中心点比较，避免把较矮的小写字母误判成下标。
+    baseline_chars = [c for c in chars if c.height >= 0.75 * baseline_h]
+    # 某些公式中只有一个异常高的字符（例如带长下伸笔画的 β）。
+    # 此时扩大参考集合，避免单个字符独自决定整行基线。
+    if len(baseline_chars) == 1 and len(chars) >= 3:
+        baseline_chars = [c for c in chars if c.height >= 0.5 * baseline_h]
+    if not baseline_chars:
+        baseline_chars = chars
+    if y_axis == "down":
+        baseline_edge = float(statistics.median(c.bbox[3] for c in baseline_chars))
+        baseline_top = float(statistics.median(c.bbox[1] for c in baseline_chars))
+    else:
+        baseline_edge = float(statistics.median(-c.bbox[1] for c in baseline_chars))
+        baseline_top = float(statistics.median(-c.bbox[3] for c in baseline_chars))
+
+    script_exempt = frozenset("=+-−–—×÷·⋅•.,:;()[]{}<>□?")
 
     for c in chars:
-        dy = c.center_y - baseline_cy  # 正值 = 在基准线下方
+        if c.char in script_exempt:
+            c.position_type = "normal"
+            continue
+        bottom_edge = c.bbox[3] if y_axis == "down" else -c.bbox[1]
+        top_edge = c.bbox[1] if y_axis == "down" else -c.bbox[3]
+        dy = bottom_edge - baseline_edge  # 正值 = 底边低于基线
+        top_shift = top_edge - baseline_top
         hr = c.height / baseline_h      # 高度比
 
-        if hr < 0.75 and dy < -0.15 * baseline_h:
+        if (
+            hr < 0.75
+            and dy < -0.15 * baseline_h
+            and top_shift < -0.10 * baseline_h
+        ):
             c.position_type = "superscript"
-        elif hr < 0.75 and dy > 0.15 * baseline_h:
+        elif (
+            hr < 0.75
+            and dy > 0.15 * baseline_h
+            and top_shift > 0.10 * baseline_h
+        ):
             c.position_type = "subscript"
         else:
             c.position_type = "normal"
@@ -267,11 +301,51 @@ def _merge_characters(chars: List[CharInfo]) -> str:
     return "".join(parts)
 
 
+def _sort_reading_order(chars: List[CharInfo]) -> None:
+    """按阅读顺序排序；同一 x 位置的下标排在上标之前。"""
+    chars.sort(key=lambda c: c.center_x)
+    if len(chars) < 2:
+        return
+
+    clusters: List[List[CharInfo]] = []
+    current = [chars[0]]
+    current_right = chars[0].bbox[2]
+    for char in chars[1:]:
+        if char.bbox[0] <= current_right:
+            current.append(char)
+            current_right = max(current_right, char.bbox[2])
+        else:
+            clusters.append(current)
+            current = [char]
+            current_right = char.bbox[2]
+    clusters.append(current)
+
+    priority = {"normal": 0, "subscript": 1, "superscript": 2}
+    ordered: List[CharInfo] = []
+    for cluster in clusters:
+        cluster.sort(key=lambda c: c.center_x)
+        start = 0
+        while start < len(cluster):
+            if cluster[start].position_type == "normal":
+                start += 1
+                continue
+            end = start + 1
+            while end < len(cluster) and cluster[end].position_type != "normal":
+                end += 1
+            cluster[start:end] = sorted(
+                cluster[start:end],
+                key=lambda c: (priority[c.position_type], c.center_x),
+            )
+            start = end
+        ordered.extend(cluster)
+    chars[:] = ordered
+
+
 # ============================================================
 # 公开 API
 # ============================================================
 
-def postprocess(predictions: List[Any]) -> str:
+def postprocess(predictions: List[Any], y_axis: str = "down") -> str:
     """
     主入口：输入 OCR 预测结果列表，输出合并后的表达式字符串。
 
@@ -317,17 +391,15 @@ def postprocess(predictions: List[Any]) -> str:
     if not chars:
         return ""
 
-    # 按 x 坐标从左到右排序
-    chars.sort(key=lambda c: c.center_x)
-
     # 分析位置关系
-    _classify_positions(chars)
+    _classify_positions(chars, y_axis=y_axis)
+    _sort_reading_order(chars)
 
     # 合并输出
     return _merge_characters(chars)
 
 
-def postprocess_detailed(predictions: List[Any]) -> Dict[str, Any]:
+def postprocess_detailed(predictions: List[Any], y_axis: str = "down") -> Dict[str, Any]:
     """
     详细版后处理，返回结构化结果，包含每个字符的空间信息和位置分类。
 
@@ -356,8 +428,8 @@ def postprocess_detailed(predictions: List[Any]) -> Dict[str, Any]:
     if not chars:
         return {"expression": "", "characters": []}
 
-    chars.sort(key=lambda c: c.center_x)
-    _classify_positions(chars)
+    _classify_positions(chars, y_axis=y_axis)
+    _sort_reading_order(chars)
 
     expression = _merge_characters(chars)
 
