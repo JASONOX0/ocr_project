@@ -1,0 +1,8222 @@
+[
+  {
+    "bbox": [
+      22599,
+      456,
+      22662,
+      504
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22599,
+          456,
+          22624,
+          504
+        ],
+        "ink_area": 364,
+        "pdf_bbox": [
+          1993.9500732421875,
+          183.3599853515625,
+          1995.4639892578125,
+          186.364990234375
+        ],
+        "pdf_path_indices": [
+          35947
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84059,
+        "shape_matches": [
+          [
+            "3",
+            0.84059
+          ],
+          [
+            "δ",
+            0.61067
+          ],
+          [
+            "8",
+            0.59648
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22631,
+          456,
+          22662,
+          504
+        ],
+        "ink_area": 574,
+        "pdf_bbox": [
+          1995.8399658203125,
+          183.3599853515625,
+          1997.6700439453125,
+          186.19998168945312
+        ],
+        "pdf_path_indices": [
+          35948
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92057,
+        "shape_matches": [
+          [
+            "0",
+            0.92057
+          ],
+          [
+            "θ",
+            0.86477
+          ],
+          [
+            "9",
+            0.79543
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_001.png"
+    }
+  },
+  {
+    "bbox": [
+      18111,
+      1373,
+      18173,
+      1421
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18111,
+          1373,
+          18135,
+          1421
+        ],
+        "ink_area": 378,
+        "pdf_bbox": [
+          1724.6300048828125,
+          238.419921875,
+          1726.5750732421875,
+          241.7549285888672
+        ],
+        "pdf_path_indices": [
+          35900
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.80954,
+        "shape_matches": [
+          [
+            "3",
+            0.80954
+          ],
+          [
+            "8",
+            0.60612
+          ],
+          [
+            "s",
+            0.56956
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          18142,
+          1373,
+          18173,
+          1421
+        ],
+        "ink_area": 580,
+        "pdf_bbox": [
+          1726.510009765625,
+          238.419921875,
+          1728.4930419921875,
+          241.2499237060547
+        ],
+        "pdf_path_indices": [
+          35901
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93195,
+        "shape_matches": [
+          [
+            "0",
+            0.93195
+          ],
+          [
+            "θ",
+            0.87078
+          ],
+          [
+            "9",
+            0.80305
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_002.png"
+    }
+  },
+  {
+    "bbox": [
+      21092,
+      1590,
+      21154,
+      1638
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21092,
+          1590,
+          21116,
+          1638
+        ],
+        "ink_area": 375,
+        "pdf_bbox": [
+          1903.4700927734375,
+          251.429931640625,
+          1905.425048828125,
+          254.74693298339844
+        ],
+        "pdf_path_indices": [
+          35955
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.78171,
+        "shape_matches": [
+          [
+            "3",
+            0.78171
+          ],
+          [
+            "8",
+            0.58391
+          ],
+          [
+            "s",
+            0.55749
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21123,
+          1590,
+          21154,
+          1638
+        ],
+        "ink_area": 577,
+        "pdf_bbox": [
+          1905.3599853515625,
+          251.429931640625,
+          1907.1900634765625,
+          254.2599334716797
+        ],
+        "pdf_path_indices": [
+          35956
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92404,
+        "shape_matches": [
+          [
+            "0",
+            0.92404
+          ],
+          [
+            "θ",
+            0.86856
+          ],
+          [
+            "9",
+            0.79613
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_003.png"
+    }
+  },
+  {
+    "bbox": [
+      12613,
+      1831,
+      12675,
+      1879
+    ],
+    "characters": [
+      {
+        "bbox": [
+          12613,
+          1831,
+          12638,
+          1879
+        ],
+        "ink_area": 369,
+        "pdf_bbox": [
+          1394.7899169921875,
+          265.8900146484375,
+          1396.7239990234375,
+          269.2350158691406
+        ],
+        "pdf_path_indices": [
+          35937
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86599,
+        "shape_matches": [
+          [
+            "3",
+            0.86599
+          ],
+          [
+            "8",
+            0.62182
+          ],
+          [
+            "δ",
+            0.58755
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          12644,
+          1831,
+          12675,
+          1878
+        ],
+        "ink_area": 498,
+        "pdf_bbox": [
+          1396.6400146484375,
+          265.8900146484375,
+          1398.510009765625,
+          268.6800231933594
+        ],
+        "pdf_path_indices": [
+          35938
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83838,
+        "shape_matches": [
+          [
+            "5",
+            0.83838
+          ],
+          [
+            "6",
+            0.72604
+          ],
+          [
+            "3",
+            0.72287
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "35",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_004.png"
+    }
+  },
+  {
+    "bbox": [
+      16963,
+      2563,
+      17026,
+      2613
+    ],
+    "characters": [
+      {
+        "bbox": [
+          16963,
+          2563,
+          16988,
+          2613
+        ],
+        "ink_area": 451,
+        "pdf_bbox": [
+          1655.048095703125,
+          309.7999267578125,
+          1658.0579833984375,
+          313.2799377441406
+        ],
+        "pdf_path_indices": [
+          35957
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84022,
+        "shape_matches": [
+          [
+            "8",
+            0.84022
+          ],
+          [
+            "3",
+            0.6827
+          ],
+          [
+            "δ",
+            0.64812
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          16995,
+          2565,
+          17026,
+          2611
+        ],
+        "ink_area": 481,
+        "pdf_bbox": [
+          1657.669921875,
+          309.9000244140625,
+          1659.5399169921875,
+          312.6800231933594
+        ],
+        "pdf_path_indices": [
+          35958
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86152,
+        "shape_matches": [
+          [
+            "5",
+            0.86152
+          ],
+          [
+            "6",
+            0.74075
+          ],
+          [
+            "3",
+            0.72823
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "85",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_005.png"
+    }
+  },
+  {
+    "bbox": [
+      3542,
+      2660,
+      3597,
+      2707
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3542,
+          2660,
+          3566,
+          2707
+        ],
+        "ink_area": 353,
+        "pdf_bbox": [
+          850.47998046875,
+          315.5999755859375,
+          852.0059814453125,
+          318.60797119140625
+        ],
+        "pdf_path_indices": [
+          35961
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8552,
+        "shape_matches": [
+          [
+            "3",
+            0.8552
+          ],
+          [
+            "8",
+            0.63855
+          ],
+          [
+            "s",
+            0.60989
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          3579,
+          2660,
+          3597,
+          2707
+        ],
+        "ink_area": 351,
+        "pdf_bbox": [
+          852.7000122070312,
+          315.5999755859375,
+          853.8300170898438,
+          318.39996337890625
+        ],
+        "pdf_path_indices": [
+          35962
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89225,
+        "shape_matches": [
+          [
+            "ι",
+            0.89225
+          ],
+          [
+            "1",
+            0.8756
+          ],
+          [
+            "l",
+            0.87228
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "3ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_006.png"
+    }
+  },
+  {
+    "bbox": [
+      18555,
+      2796,
+      18620,
+      2844
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18555,
+          2796,
+          18585,
+          2844
+        ],
+        "ink_area": 519,
+        "pdf_bbox": [
+          1751.2899169921875,
+          323.73992919921875,
+          1753.2080078125,
+          326.6499328613281
+        ],
+        "pdf_path_indices": [
+          35902
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93157,
+        "shape_matches": [
+          [
+            "6",
+            0.93157
+          ],
+          [
+            "b",
+            0.72147
+          ],
+          [
+            "5",
+            0.69141
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          18589,
+          2797,
+          18620,
+          2844
+        ],
+        "ink_area": 574,
+        "pdf_bbox": [
+          1753.3399658203125,
+          323.8099365234375,
+          1755.31396484375,
+          326.6499328613281
+        ],
+        "pdf_path_indices": [
+          35903
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89812,
+        "shape_matches": [
+          [
+            "0",
+            0.89812
+          ],
+          [
+            "θ",
+            0.82645
+          ],
+          [
+            "9",
+            0.79419
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "60",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_007.png"
+    }
+  },
+  {
+    "bbox": [
+      13817,
+      3068,
+      13883,
+      3114
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13817,
+          3068,
+          13849,
+          3114
+        ],
+        "ink_area": 457,
+        "pdf_bbox": [
+          1467.030029296875,
+          340.0799560546875,
+          1468.9000244140625,
+          342.8499450683594
+        ],
+        "pdf_path_indices": [
+          35941
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97677,
+        "shape_matches": [
+          [
+            "4",
+            0.97677
+          ],
+          [
+            "1",
+            0.65494
+          ],
+          [
+            "d",
+            0.64517
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13852,
+          3068,
+          13883,
+          3114
+        ],
+        "ink_area": 474,
+        "pdf_bbox": [
+          1469.1099853515625,
+          340.0799560546875,
+          1470.97998046875,
+          342.8599548339844
+        ],
+        "pdf_path_indices": [
+          35942
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84546,
+        "shape_matches": [
+          [
+            "5",
+            0.84546
+          ],
+          [
+            "6",
+            0.71808
+          ],
+          [
+            "δ",
+            0.71078
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "45",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_008.png"
+    }
+  },
+  {
+    "bbox": [
+      19757,
+      3152,
+      19821,
+      3200
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19757,
+          3152,
+          19786,
+          3200
+        ],
+        "ink_area": 335,
+        "pdf_bbox": [
+          1823.3800048828125,
+          345.159912109375,
+          1825.1099853515625,
+          347.9999084472656
+        ],
+        "pdf_path_indices": [
+          35951
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.80921,
+        "shape_matches": [
+          [
+            "7",
+            0.80921
+          ],
+          [
+            "γ",
+            0.68697
+          ],
+          [
+            "1",
+            0.67
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          19790,
+          3152,
+          19821,
+          3200
+        ],
+        "ink_area": 579,
+        "pdf_bbox": [
+          1825.3900146484375,
+          345.159912109375,
+          1827.3690185546875,
+          347.9999084472656
+        ],
+        "pdf_path_indices": [
+          35952
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92944,
+        "shape_matches": [
+          [
+            "0",
+            0.92944
+          ],
+          [
+            "θ",
+            0.86815
+          ],
+          [
+            "9",
+            0.80018
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "70",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_009.png"
+    }
+  },
+  {
+    "bbox": [
+      22670,
+      3263,
+      22732,
+      3311
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22670,
+          3263,
+          22695,
+          3311
+        ],
+        "ink_area": 378,
+        "pdf_bbox": [
+          1998.1900634765625,
+          351.780029296875,
+          2000.1309814453125,
+          355.113037109375
+        ],
+        "pdf_path_indices": [
+          35949
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.80833,
+        "shape_matches": [
+          [
+            "3",
+            0.80833
+          ],
+          [
+            "δ",
+            0.60198
+          ],
+          [
+            "8",
+            0.60088
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22701,
+          3263,
+          22732,
+          3310
+        ],
+        "ink_area": 565,
+        "pdf_bbox": [
+          2000.0799560546875,
+          351.780029296875,
+          2001.9100341796875,
+          354.6100158691406
+        ],
+        "pdf_path_indices": [
+          35950
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87866,
+        "shape_matches": [
+          [
+            "0",
+            0.87866
+          ],
+          [
+            "θ",
+            0.80996
+          ],
+          [
+            "6",
+            0.79944
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_010.png"
+    }
+  },
+  {
+    "bbox": [
+      15877,
+      4290,
+      15942,
+      4338
+    ],
+    "characters": [
+      {
+        "bbox": [
+          15877,
+          4291,
+          15908,
+          4338
+        ],
+        "ink_area": 488,
+        "pdf_bbox": [
+          1590.5899658203125,
+          413.5,
+          1592.4599609375,
+          416.2799987792969
+        ],
+        "pdf_path_indices": [
+          35943
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84764,
+        "shape_matches": [
+          [
+            "5",
+            0.84764
+          ],
+          [
+            "6",
+            0.75495
+          ],
+          [
+            "3",
+            0.74735
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          15913,
+          4290,
+          15942,
+          4338
+        ],
+        "ink_area": 434,
+        "pdf_bbox": [
+          1592.739990234375,
+          413.42999267578125,
+          1594.52001953125,
+          416.29998779296875
+        ],
+        "pdf_path_indices": [
+          35944
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85487,
+        "shape_matches": [
+          [
+            "2",
+            0.85487
+          ],
+          [
+            "3",
+            0.59765
+          ],
+          [
+            "9",
+            0.53706
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "52",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_011.png"
+    }
+  },
+  {
+    "bbox": [
+      22092,
+      5150,
+      22151,
+      5202
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22092,
+          5153,
+          22109,
+          5200
+        ],
+        "ink_area": 304,
+        "pdf_bbox": [
+          1963.4700927734375,
+          465.199951171875,
+          1964.60009765625,
+          467.99993896484375
+        ],
+        "pdf_path_indices": [
+          35939
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82951,
+        "shape_matches": [
+          [
+            "ι",
+            0.82951
+          ],
+          [
+            "1",
+            0.82822
+          ],
+          [
+            "l",
+            0.80249
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22121,
+          5150,
+          22151,
+          5202
+        ],
+        "ink_area": 587,
+        "pdf_bbox": [
+          1965.2301025390625,
+          465.02996826171875,
+          1967.488037109375,
+          468.1199645996094
+        ],
+        "pdf_path_indices": [
+          35940
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87499,
+        "shape_matches": [
+          [
+            "9",
+            0.87499
+          ],
+          [
+            "g",
+            0.64612
+          ],
+          [
+            "θ",
+            0.60785
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "ι9",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_012.png"
+    }
+  },
+  {
+    "bbox": [
+      19633,
+      5816,
+      19699,
+      5863
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19633,
+          5816,
+          19664,
+          5862
+        ],
+        "ink_area": 469,
+        "pdf_bbox": [
+          1815.969970703125,
+          504.949951171875,
+          1817.8399658203125,
+          507.7199401855469
+        ],
+        "pdf_path_indices": [
+          35953
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97632,
+        "shape_matches": [
+          [
+            "4",
+            0.97632
+          ],
+          [
+            "d",
+            0.65361
+          ],
+          [
+            "1",
+            0.64052
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          19668,
+          5816,
+          19699,
+          5863
+        ],
+        "ink_area": 573,
+        "pdf_bbox": [
+          1818.0899658203125,
+          504.949951171875,
+          1820.072998046875,
+          507.7899475097656
+        ],
+        "pdf_path_indices": [
+          35954
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88612,
+        "shape_matches": [
+          [
+            "0",
+            0.88612
+          ],
+          [
+            "θ",
+            0.8152
+          ],
+          [
+            "6",
+            0.79838
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "40",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_013.png"
+    }
+  },
+  {
+    "bbox": [
+      22236,
+      5954,
+      22302,
+      6002
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22236,
+          5954,
+          22266,
+          6002
+        ],
+        "ink_area": 438,
+        "pdf_bbox": [
+          1972.1300048828125,
+          513.2299194335938,
+          1973.919921875,
+          516.0999145507812
+        ],
+        "pdf_path_indices": [
+          35933
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87027,
+        "shape_matches": [
+          [
+            "2",
+            0.87027
+          ],
+          [
+            "3",
+            0.6389
+          ],
+          [
+            "9",
+            0.56915
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22271,
+          5955,
+          22302,
+          6002
+        ],
+        "ink_area": 569,
+        "pdf_bbox": [
+          1974.25,
+          513.2999267578125,
+          1976.080078125,
+          516.1299438476562
+        ],
+        "pdf_path_indices": [
+          35934
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90966,
+        "shape_matches": [
+          [
+            "0",
+            0.90966
+          ],
+          [
+            "θ",
+            0.83728
+          ],
+          [
+            "9",
+            0.79841
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "20",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_014.png"
+    }
+  },
+  {
+    "bbox": [
+      17500,
+      6515,
+      17557,
+      6562
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17500,
+          6515,
+          17529,
+          6562
+        ],
+        "ink_area": 307,
+        "pdf_bbox": [
+          1687.9599609375,
+          546.8899536132812,
+          1689.699951171875,
+          549.719970703125
+        ],
+        "pdf_path_indices": [
+          35945
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7968,
+        "shape_matches": [
+          [
+            "7",
+            0.7968
+          ],
+          [
+            "γ",
+            0.68675
+          ],
+          [
+            "1",
+            0.66932
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          17540,
+          6515,
+          17557,
+          6562
+        ],
+        "ink_area": 352,
+        "pdf_bbox": [
+          1690.31005859375,
+          546.8899536132812,
+          1691.4500732421875,
+          549.68994140625
+        ],
+        "pdf_path_indices": [
+          35946
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89904,
+        "shape_matches": [
+          [
+            "ι",
+            0.89904
+          ],
+          [
+            "l",
+            0.87743
+          ],
+          [
+            "1",
+            0.87685
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "7ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_015.png"
+    }
+  },
+  {
+    "bbox": [
+      3088,
+      6683,
+      3154,
+      6730
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3088,
+          6683,
+          3119,
+          6730
+        ],
+        "ink_area": 497,
+        "pdf_bbox": [
+          823.239990234375,
+          557.0099487304688,
+          825.1099853515625,
+          559.7999267578125
+        ],
+        "pdf_path_indices": [
+          35959
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86152,
+        "shape_matches": [
+          [
+            "5",
+            0.86152
+          ],
+          [
+            "6",
+            0.76456
+          ],
+          [
+            "3",
+            0.75018
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          3123,
+          6683,
+          3154,
+          6730
+        ],
+        "ink_area": 491,
+        "pdf_bbox": [
+          825.3599853515625,
+          557.0099487304688,
+          827.219970703125,
+          559.7999267578125
+        ],
+        "pdf_path_indices": [
+          35960
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85258,
+        "shape_matches": [
+          [
+            "5",
+            0.85258
+          ],
+          [
+            "6",
+            0.75005
+          ],
+          [
+            "3",
+            0.74184
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "55",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_016.png"
+    }
+  },
+  {
+    "bbox": [
+      11702,
+      7697,
+      11753,
+      7745
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11702,
+          7697,
+          11753,
+          7745
+        ],
+        "ink_area": 1145,
+        "pdf_bbox": [
+          1340.080078125,
+          617.7899780273438,
+          1343.1600341796875,
+          620.699951171875
+        ],
+        "pdf_path_indices": [
+          35884
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.67358,
+        "shape_matches": [
+          [
+            "4",
+            0.67358
+          ],
+          [
+            "A",
+            0.62728
+          ],
+          [
+            "+",
+            0.5798
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_017.png"
+    }
+  },
+  {
+    "bbox": [
+      11719,
+      7751,
+      11781,
+      7801
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11719,
+          7752,
+          11748,
+          7800
+        ],
+        "ink_area": 326,
+        "pdf_bbox": [
+          1341.0999755859375,
+          621.1599731445312,
+          1342.8399658203125,
+          623.989990234375
+        ],
+        "pdf_path_indices": [
+          35963
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82702,
+        "shape_matches": [
+          [
+            "7",
+            0.82702
+          ],
+          [
+            "γ",
+            0.66658
+          ],
+          [
+            "1",
+            0.6424
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          11755,
+          7751,
+          11781,
+          7801
+        ],
+        "ink_area": 446,
+        "pdf_bbox": [
+          1342.554931640625,
+          621.0599365234375,
+          1345.5989990234375,
+          624.5259399414062
+        ],
+        "pdf_path_indices": [
+          35964
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82695,
+        "shape_matches": [
+          [
+            "8",
+            0.82695
+          ],
+          [
+            "3",
+            0.68954
+          ],
+          [
+            "δ",
+            0.65331
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "78",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_018.png"
+    }
+  },
+  {
+    "bbox": [
+      22384,
+      9270,
+      22450,
+      9318
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22384,
+          9270,
+          22414,
+          9318
+        ],
+        "ink_area": 435,
+        "pdf_bbox": [
+          1981.010009765625,
+          712.1799926757812,
+          1982.7899169921875,
+          715.0499877929688
+        ],
+        "pdf_path_indices": [
+          35928
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87361,
+        "shape_matches": [
+          [
+            "2",
+            0.87361
+          ],
+          [
+            "3",
+            0.63273
+          ],
+          [
+            "7",
+            0.57351
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22419,
+          9271,
+          22450,
+          9317
+        ],
+        "ink_area": 483,
+        "pdf_bbox": [
+          1983.0899658203125,
+          712.25,
+          1984.9599609375,
+          715.0399780273438
+        ],
+        "pdf_path_indices": [
+          35929
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86702,
+        "shape_matches": [
+          [
+            "5",
+            0.86702
+          ],
+          [
+            "6",
+            0.74864
+          ],
+          [
+            "3",
+            0.74153
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "25",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_019.png"
+    }
+  },
+  {
+    "bbox": [
+      1768,
+      9411,
+      1834,
+      9459
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1768,
+          9411,
+          1798,
+          9459
+        ],
+        "ink_area": 443,
+        "pdf_bbox": [
+          744.050048828125,
+          720.6699829101562,
+          745.8400268554688,
+          723.5299682617188
+        ],
+        "pdf_path_indices": [
+          35971
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86625,
+        "shape_matches": [
+          [
+            "2",
+            0.86625
+          ],
+          [
+            "3",
+            0.64083
+          ],
+          [
+            "9",
+            0.57177
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1803,
+          9412,
+          1834,
+          9459
+        ],
+        "ink_area": 483,
+        "pdf_bbox": [
+          746.1400146484375,
+          720.72998046875,
+          748.0,
+          723.5199584960938
+        ],
+        "pdf_path_indices": [
+          35972
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85582,
+        "shape_matches": [
+          [
+            "5",
+            0.85582
+          ],
+          [
+            "6",
+            0.73859
+          ],
+          [
+            "3",
+            0.72034
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "25",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_020.png"
+    }
+  },
+  {
+    "bbox": [
+      22673,
+      10368,
+      22736,
+      10418
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22673,
+          10368,
+          22698,
+          10418
+        ],
+        "ink_area": 446,
+        "pdf_bbox": [
+          1997.6619873046875,
+          778.0799560546875,
+          2000.654052734375,
+          781.5599975585938
+        ],
+        "pdf_path_indices": [
+          35930
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82733,
+        "shape_matches": [
+          [
+            "8",
+            0.82733
+          ],
+          [
+            "3",
+            0.69104
+          ],
+          [
+            "δ",
+            0.65491
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22705,
+          10369,
+          22736,
+          10416
+        ],
+        "ink_area": 495,
+        "pdf_bbox": [
+          2000.27001953125,
+          778.1799926757812,
+          2002.1400146484375,
+          780.969970703125
+        ],
+        "pdf_path_indices": [
+          35931
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84986,
+        "shape_matches": [
+          [
+            "5",
+            0.84986
+          ],
+          [
+            "6",
+            0.75474
+          ],
+          [
+            "3",
+            0.74545
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "85",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_021.png"
+    }
+  },
+  {
+    "bbox": [
+      18718,
+      10761,
+      18743,
+      10811
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18718,
+          10761,
+          18743,
+          10811
+        ],
+        "ink_area": 439,
+        "pdf_bbox": [
+          1760.3428955078125,
+          801.6599731445312,
+          1763.3489990234375,
+          805.135986328125
+        ],
+        "pdf_path_indices": [
+          35911
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83236,
+        "shape_matches": [
+          [
+            "8",
+            0.83236
+          ],
+          [
+            "3",
+            0.6788
+          ],
+          [
+            "δ",
+            0.64984
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "8",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_022.png"
+    }
+  },
+  {
+    "bbox": [
+      1515,
+      12148,
+      1578,
+      12198
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1515,
+          12148,
+          1540,
+          12198
+        ],
+        "ink_area": 437,
+        "pdf_bbox": [
+          728.1819458007812,
+          884.8799438476562,
+          731.1739501953125,
+          888.3599853515625
+        ],
+        "pdf_path_indices": [
+          35904
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82424,
+        "shape_matches": [
+          [
+            "8",
+            0.82424
+          ],
+          [
+            "3",
+            0.68526
+          ],
+          [
+            "δ",
+            0.65408
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1547,
+          12149,
+          1578,
+          12197
+        ],
+        "ink_area": 576,
+        "pdf_bbox": [
+          730.8200073242188,
+          884.97998046875,
+          732.8040161132812,
+          887.8200073242188
+        ],
+        "pdf_path_indices": [
+          35905
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92385,
+        "shape_matches": [
+          [
+            "0",
+            0.92385
+          ],
+          [
+            "θ",
+            0.86288
+          ],
+          [
+            "9",
+            0.79575
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "80",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_023.png"
+    }
+  },
+  {
+    "bbox": [
+      21381,
+      12355,
+      21447,
+      12403
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21381,
+          12355,
+          21413,
+          12402
+        ],
+        "ink_area": 463,
+        "pdf_bbox": [
+          1920.8699951171875,
+          897.3099975585938,
+          1922.72998046875,
+          900.0800170898438
+        ],
+        "pdf_path_indices": [
+          35909
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94646,
+        "shape_matches": [
+          [
+            "4",
+            0.94646
+          ],
+          [
+            "1",
+            0.72376
+          ],
+          [
+            "d",
+            0.59238
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21416,
+          12355,
+          21447,
+          12403
+        ],
+        "ink_area": 574,
+        "pdf_bbox": [
+          1922.97998046875,
+          897.3099975585938,
+          1924.820068359375,
+          900.1500244140625
+        ],
+        "pdf_path_indices": [
+          35910
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92694,
+        "shape_matches": [
+          [
+            "0",
+            0.92694
+          ],
+          [
+            "θ",
+            0.84716
+          ],
+          [
+            "6",
+            0.79824
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "40",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_024.png"
+    }
+  },
+  {
+    "bbox": [
+      18908,
+      12388,
+      18967,
+      12435
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18908,
+          12388,
+          18925,
+          12435
+        ],
+        "ink_area": 352,
+        "pdf_bbox": [
+          1772.3900146484375,
+          899.2699584960938,
+          1773.52001953125,
+          902.0699462890625
+        ],
+        "pdf_path_indices": [
+          35926
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89919,
+        "shape_matches": [
+          [
+            "ι",
+            0.89919
+          ],
+          [
+            "l",
+            0.87812
+          ],
+          [
+            "1",
+            0.87592
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          18936,
+          12388,
+          18967,
+          12435
+        ],
+        "ink_area": 573,
+        "pdf_bbox": [
+          1774.169921875,
+          899.2699584960938,
+          1776.1529541015625,
+          902.0999755859375
+        ],
+        "pdf_path_indices": [
+          35927
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88797,
+        "shape_matches": [
+          [
+            "0",
+            0.88797
+          ],
+          [
+            "θ",
+            0.81741
+          ],
+          [
+            "6",
+            0.80003
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "ι0",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_025.png"
+    }
+  },
+  {
+    "bbox": [
+      7916,
+      12823,
+      7978,
+      12874
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7916,
+          12823,
+          7941,
+          12874
+        ],
+        "ink_area": 440,
+        "pdf_bbox": [
+          1112.1968994140625,
+          925.3999633789062,
+          1115.2078857421875,
+          928.8899536132812
+        ],
+        "pdf_path_indices": [
+          35969
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7734,
+        "shape_matches": [
+          [
+            "8",
+            0.7734
+          ],
+          [
+            "3",
+            0.66587
+          ],
+          [
+            "δ",
+            0.62931
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          7948,
+          12824,
+          7978,
+          12872
+        ],
+        "ink_area": 445,
+        "pdf_bbox": [
+          1114.8499755859375,
+          925.4400024414062,
+          1116.639892578125,
+          928.3099975585938
+        ],
+        "pdf_path_indices": [
+          35970
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87351,
+        "shape_matches": [
+          [
+            "2",
+            0.87351
+          ],
+          [
+            "3",
+            0.64293
+          ],
+          [
+            "9",
+            0.57266
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "82",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_026.png"
+    }
+  },
+  {
+    "bbox": [
+      1130,
+      13275,
+      1192,
+      13325
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1130,
+          13276,
+          1159,
+          13324
+        ],
+        "ink_area": 329,
+        "pdf_bbox": [
+          705.7999877929688,
+          952.5999755859375,
+          707.5399780273438,
+          955.4400024414062
+        ],
+        "pdf_path_indices": [
+          35967
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93201,
+        "shape_matches": [
+          [
+            "7",
+            0.93201
+          ],
+          [
+            "J",
+            0.62366
+          ],
+          [
+            "γ",
+            0.60976
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1167,
+          13275,
+          1192,
+          13325
+        ],
+        "ink_area": 436,
+        "pdf_bbox": [
+          707.27001953125,
+          952.4999389648438,
+          710.2839965820312,
+          955.948974609375
+        ],
+        "pdf_path_indices": [
+          35968
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82509,
+        "shape_matches": [
+          [
+            "8",
+            0.82509
+          ],
+          [
+            "3",
+            0.6838
+          ],
+          [
+            "δ",
+            0.66036
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "78",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_027.png"
+    }
+  },
+  {
+    "bbox": [
+      17992,
+      14207,
+      18023,
+      14254
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17992,
+          14207,
+          18023,
+          14254
+        ],
+        "ink_area": 476,
+        "pdf_bbox": [
+          1717.489990234375,
+          1008.43994140625,
+          1719.3599853515625,
+          1011.219970703125
+        ],
+        "pdf_path_indices": [
+          35925
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84578,
+        "shape_matches": [
+          [
+            "5",
+            0.84578
+          ],
+          [
+            "6",
+            0.73108
+          ],
+          [
+            "3",
+            0.71484
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "5",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_028.png"
+    }
+  },
+  {
+    "bbox": [
+      20263,
+      15155,
+      20292,
+      15207
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20263,
+          15155,
+          20292,
+          15207
+        ],
+        "ink_area": 581,
+        "pdf_bbox": [
+          1853.75,
+          1065.3099365234375,
+          1855.5,
+          1068.3900146484375
+        ],
+        "pdf_path_indices": [
+          35918
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86862,
+        "shape_matches": [
+          [
+            "9",
+            0.86862
+          ],
+          [
+            "θ",
+            0.63809
+          ],
+          [
+            "g",
+            0.63587
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "9",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_029.png"
+    }
+  },
+  {
+    "bbox": [
+      5044,
+      15698,
+      5108,
+      15746
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5044,
+          15698,
+          5073,
+          15746
+        ],
+        "ink_area": 316,
+        "pdf_bbox": [
+          940.6199951171875,
+          1097.89990234375,
+          942.3499755859375,
+          1100.7298583984375
+        ],
+        "pdf_path_indices": [
+          35973
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83074,
+        "shape_matches": [
+          [
+            "7",
+            0.83074
+          ],
+          [
+            "γ",
+            0.66543
+          ],
+          [
+            "1",
+            0.654
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          5077,
+          15698,
+          5108,
+          15745
+        ],
+        "ink_area": 477,
+        "pdf_bbox": [
+          942.5999755859375,
+          1097.89990234375,
+          944.469970703125,
+          1100.679931640625
+        ],
+        "pdf_path_indices": [
+          35974
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84128,
+        "shape_matches": [
+          [
+            "5",
+            0.84128
+          ],
+          [
+            "6",
+            0.71921
+          ],
+          [
+            "3",
+            0.70711
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "75",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_030.png"
+    }
+  },
+  {
+    "bbox": [
+      16328,
+      15806,
+      16389,
+      15853
+    ],
+    "characters": [
+      {
+        "bbox": [
+          16328,
+          15806,
+          16346,
+          15853
+        ],
+        "ink_area": 347,
+        "pdf_bbox": [
+          1617.6400146484375,
+          1104.3900146484375,
+          1618.780029296875,
+          1107.1900634765625
+        ],
+        "pdf_path_indices": [
+          35923
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89317,
+        "shape_matches": [
+          [
+            "ι",
+            0.89317
+          ],
+          [
+            "1",
+            0.88181
+          ],
+          [
+            "l",
+            0.86606
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          16357,
+          15806,
+          16389,
+          15853
+        ],
+        "ink_area": 464,
+        "pdf_bbox": [
+          1619.4300537109375,
+          1104.3900146484375,
+          1621.2900390625,
+          1107.1600341796875
+        ],
+        "pdf_path_indices": [
+          35924
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95955,
+        "shape_matches": [
+          [
+            "4",
+            0.95955
+          ],
+          [
+            "1",
+            0.71871
+          ],
+          [
+            "d",
+            0.5965
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "ι4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_031.png"
+    }
+  },
+  {
+    "bbox": [
+      15219,
+      16286,
+      15285,
+      16334
+    ],
+    "characters": [
+      {
+        "bbox": [
+          15219,
+          16286,
+          15249,
+          16334
+        ],
+        "ink_area": 445,
+        "pdf_bbox": [
+          1551.1300048828125,
+          1133.14990234375,
+          1552.919921875,
+          1136.010009765625
+        ],
+        "pdf_path_indices": [
+          35914
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8236,
+        "shape_matches": [
+          [
+            "2",
+            0.8236
+          ],
+          [
+            "3",
+            0.62449
+          ],
+          [
+            "9",
+            0.56954
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          15254,
+          16287,
+          15285,
+          16334
+        ],
+        "ink_area": 576,
+        "pdf_bbox": [
+          1553.25,
+          1133.2099609375,
+          1555.2340087890625,
+          1136.0499267578125
+        ],
+        "pdf_path_indices": [
+          35915
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88515,
+        "shape_matches": [
+          [
+            "0",
+            0.88515
+          ],
+          [
+            "θ",
+            0.81425
+          ],
+          [
+            "6",
+            0.80002
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "20",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_032.png"
+    }
+  },
+  {
+    "bbox": [
+      11684,
+      16727,
+      11714,
+      16775
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11684,
+          16727,
+          11714,
+          16775
+        ],
+        "ink_area": 440,
+        "pdf_bbox": [
+          1339.030029296875,
+          1159.6099853515625,
+          1340.8099365234375,
+          1162.47998046875
+        ],
+        "pdf_path_indices": [
+          35932
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83981,
+        "shape_matches": [
+          [
+            "2",
+            0.83981
+          ],
+          [
+            "3",
+            0.62869
+          ],
+          [
+            "9",
+            0.56571
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_033.png"
+    }
+  },
+  {
+    "bbox": [
+      17614,
+      16781,
+      17674,
+      16828
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17614,
+          16781,
+          17630,
+          16828
+        ],
+        "ink_area": 344,
+        "pdf_bbox": [
+          1694.75,
+          1162.89990234375,
+          1695.8900146484375,
+          1165.699951171875
+        ],
+        "pdf_path_indices": [
+          35921
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85139,
+        "shape_matches": [
+          [
+            "ι",
+            0.85139
+          ],
+          [
+            "1",
+            0.84314
+          ],
+          [
+            "I",
+            0.82116
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          17642,
+          16781,
+          17674,
+          16828
+        ],
+        "ink_area": 455,
+        "pdf_bbox": [
+          1696.5400390625,
+          1162.89990234375,
+          1698.4100341796875,
+          1165.659912109375
+        ],
+        "pdf_path_indices": [
+          35922
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95937,
+        "shape_matches": [
+          [
+            "4",
+            0.95937
+          ],
+          [
+            "1",
+            0.70229
+          ],
+          [
+            "d",
+            0.59464
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "ι4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_034.png"
+    }
+  },
+  {
+    "bbox": [
+      19497,
+      16988,
+      19557,
+      17036
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19497,
+          16988,
+          19515,
+          17036
+        ],
+        "ink_area": 358,
+        "pdf_bbox": [
+          1807.77001953125,
+          1175.3199462890625,
+          1808.9100341796875,
+          1178.1199951171875
+        ],
+        "pdf_path_indices": [
+          35912
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85496,
+        "shape_matches": [
+          [
+            "1",
+            0.85496
+          ],
+          [
+            "ι",
+            0.85057
+          ],
+          [
+            "l",
+            0.82886
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          19526,
+          16988,
+          19557,
+          17035
+        ],
+        "ink_area": 486,
+        "pdf_bbox": [
+          1809.530029296875,
+          1175.3199462890625,
+          1811.3900146484375,
+          1178.0999755859375
+        ],
+        "pdf_path_indices": [
+          35913
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84867,
+        "shape_matches": [
+          [
+            "5",
+            0.84867
+          ],
+          [
+            "6",
+            0.75818
+          ],
+          [
+            "3",
+            0.74564
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "15",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_035.png"
+    }
+  },
+  {
+    "bbox": [
+      10734,
+      17050,
+      10764,
+      17098
+    ],
+    "characters": [
+      {
+        "bbox": [
+          10734,
+          17050,
+          10764,
+          17098
+        ],
+        "ink_area": 524,
+        "pdf_bbox": [
+          1282.0299072265625,
+          1178.9998779296875,
+          1283.9769287109375,
+          1181.89990234375
+        ],
+        "pdf_path_indices": [
+          35906
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93384,
+        "shape_matches": [
+          [
+            "6",
+            0.93384
+          ],
+          [
+            "b",
+            0.72795
+          ],
+          [
+            "5",
+            0.68946
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "6",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_036.png"
+    }
+  },
+  {
+    "bbox": [
+      18119,
+      17124,
+      18181,
+      17172
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18119,
+          17124,
+          18143,
+          17172
+        ],
+        "ink_area": 364,
+        "pdf_bbox": [
+          1725.1099853515625,
+          1183.449951171875,
+          1727.0440673828125,
+          1186.794921875
+        ],
+        "pdf_path_indices": [
+          35919
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79289,
+        "shape_matches": [
+          [
+            "3",
+            0.79289
+          ],
+          [
+            "8",
+            0.5848
+          ],
+          [
+            "s",
+            0.56219
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          18150,
+          17124,
+          18181,
+          17171
+        ],
+        "ink_area": 482,
+        "pdf_bbox": [
+          1726.9599609375,
+          1183.449951171875,
+          1728.8299560546875,
+          1186.239990234375
+        ],
+        "pdf_path_indices": [
+          35920
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85781,
+        "shape_matches": [
+          [
+            "5",
+            0.85781
+          ],
+          [
+            "6",
+            0.73594
+          ],
+          [
+            "3",
+            0.71835
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "35",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_037.png"
+    }
+  },
+  {
+    "bbox": [
+      11721,
+      17174,
+      11779,
+      17223
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11721,
+          17174,
+          11750,
+          17223
+        ],
+        "ink_area": 440,
+        "pdf_bbox": [
+          1341.2000732421875,
+          1186.4700927734375,
+          1342.97998046875,
+          1189.340087890625
+        ],
+        "pdf_path_indices": [
+          35965
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8638,
+        "shape_matches": [
+          [
+            "2",
+            0.8638
+          ],
+          [
+            "3",
+            0.63763
+          ],
+          [
+            "λ",
+            0.56197
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          11762,
+          17175,
+          11779,
+          17223
+        ],
+        "ink_area": 316,
+        "pdf_bbox": [
+          1343.6500244140625,
+          1186.5400390625,
+          1344.780029296875,
+          1189.340087890625
+        ],
+        "pdf_path_indices": [
+          35966
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91021,
+        "shape_matches": [
+          [
+            "1",
+            0.91021
+          ],
+          [
+            "l",
+            0.88963
+          ],
+          [
+            "ι",
+            0.87687
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "21",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_038.png"
+    }
+  },
+  {
+    "bbox": [
+      15754,
+      17451,
+      15786,
+      17497
+    ],
+    "characters": [
+      {
+        "bbox": [
+          15754,
+          17451,
+          15786,
+          17497
+        ],
+        "ink_area": 464,
+        "pdf_bbox": [
+          1583.239990234375,
+          1203.0699462890625,
+          1585.1099853515625,
+          1205.8399658203125
+        ],
+        "pdf_path_indices": [
+          35916
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97977,
+        "shape_matches": [
+          [
+            "4",
+            0.97977
+          ],
+          [
+            "1",
+            0.66967
+          ],
+          [
+            "d",
+            0.6451
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_039.png"
+    }
+  },
+  {
+    "bbox": [
+      13493,
+      17522,
+      13523,
+      17571
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13493,
+          17522,
+          13523,
+          17571
+        ],
+        "ink_area": 526,
+        "pdf_bbox": [
+          1447.5899658203125,
+          1207.3299560546875,
+          1449.52099609375,
+          1210.22998046875
+        ],
+        "pdf_path_indices": [
+          35917
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92675,
+        "shape_matches": [
+          [
+            "6",
+            0.92675
+          ],
+          [
+            "b",
+            0.71329
+          ],
+          [
+            "δ",
+            0.66743
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "6",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_040.png"
+    }
+  },
+  {
+    "bbox": [
+      11005,
+      17643,
+      11071,
+      17690
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11005,
+          17643,
+          11037,
+          17690
+        ],
+        "ink_area": 447,
+        "pdf_bbox": [
+          1298.31005859375,
+          1214.5999755859375,
+          1300.1800537109375,
+          1217.3699951171875
+        ],
+        "pdf_path_indices": [
+          35907
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95627,
+        "shape_matches": [
+          [
+            "4",
+            0.95627
+          ],
+          [
+            "1",
+            0.72454
+          ],
+          [
+            "d",
+            0.5991
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          11040,
+          17643,
+          11071,
+          17690
+        ],
+        "ink_area": 480,
+        "pdf_bbox": [
+          1300.3900146484375,
+          1214.5999755859375,
+          1302.260009765625,
+          1217.3900146484375
+        ],
+        "pdf_path_indices": [
+          35908
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83893,
+        "shape_matches": [
+          [
+            "5",
+            0.83893
+          ],
+          [
+            "6",
+            0.71547
+          ],
+          [
+            "3",
+            0.70584
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "45",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_041.png"
+    }
+  },
+  {
+    "bbox": [
+      14228,
+      699,
+      14443,
+      748
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14228,
+          699,
+          14258,
+          747
+        ],
+        "ink_area": 452,
+        "pdf_bbox": [
+          1491.6500244140625,
+          197.96002197265625,
+          1493.429931640625,
+          200.8300323486328
+        ],
+        "pdf_path_indices": [
+          36034
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86834,
+        "shape_matches": [
+          [
+            "2",
+            0.86834
+          ],
+          [
+            "3",
+            0.625
+          ],
+          [
+            "9",
+            0.56056
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14274,
+          699,
+          14303,
+          748
+        ],
+        "ink_area": 534,
+        "pdf_bbox": [
+          1494.4000244140625,
+          197.96002197265625,
+          1496.318115234375,
+          200.8600311279297
+        ],
+        "pdf_path_indices": [
+          36035
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92805,
+        "shape_matches": [
+          [
+            "6",
+            0.92805
+          ],
+          [
+            "b",
+            0.71768
+          ],
+          [
+            "δ",
+            0.67597
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14317,
+          700,
+          14348,
+          747
+        ],
+        "ink_area": 448,
+        "pdf_bbox": [
+          1497.02001953125,
+          198.030029296875,
+          1498.8800048828125,
+          200.80003356933594
+        ],
+        "pdf_path_indices": [
+          36036
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94881,
+        "shape_matches": [
+          [
+            "4",
+            0.94881
+          ],
+          [
+            "d",
+            0.65666
+          ],
+          [
+            "1",
+            0.64435
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14362,
+          700,
+          14393,
+          747
+        ],
+        "ink_area": 432,
+        "pdf_bbox": [
+          1499.7000732421875,
+          198.030029296875,
+          1501.570068359375,
+          200.80003356933594
+        ],
+        "pdf_path_indices": [
+          36037
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95992,
+        "shape_matches": [
+          [
+            "4",
+            0.95992
+          ],
+          [
+            "1",
+            0.67292
+          ],
+          [
+            "d",
+            0.62885
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14407,
+          701,
+          14443,
+          745
+        ],
+        "ink_area": 306,
+        "pdf_bbox": [
+          1502.4000244140625,
+          198.0599365234375,
+          1504.5699462890625,
+          200.69993591308594
+        ],
+        "pdf_path_indices": [
+          36038
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.69937,
+        "shape_matches": [
+          [
+            "±",
+            0.69937
+          ],
+          [
+            "1",
+            0.51672
+          ],
+          [
+            "I",
+            0.49829
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2644±",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_042.png"
+    }
+  },
+  {
+    "bbox": [
+      14493,
+      699,
+      14671,
+      748
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14493,
+          700,
+          14510,
+          747
+        ],
+        "ink_area": 347,
+        "pdf_bbox": [
+          1507.5400390625,
+          198.030029296875,
+          1508.6700439453125,
+          200.8300323486328
+        ],
+        "pdf_path_indices": [
+          36039
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81477,
+        "shape_matches": [
+          [
+            "J",
+            0.81477
+          ],
+          [
+            "ι",
+            0.77478
+          ],
+          [
+            "1",
+            0.76954
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14532,
+          699,
+          14562,
+          747
+        ],
+        "ink_area": 452,
+        "pdf_bbox": [
+          1509.8900146484375,
+          197.96002197265625,
+          1511.669921875,
+          200.8300323486328
+        ],
+        "pdf_path_indices": [
+          36040
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86834,
+        "shape_matches": [
+          [
+            "2",
+            0.86834
+          ],
+          [
+            "3",
+            0.625
+          ],
+          [
+            "9",
+            0.56056
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14577,
+          700,
+          14632,
+          747
+        ],
+        "ink_area": 1001,
+        "pdf_bbox": [
+          1512.5399169921875,
+          198.01002502441406,
+          1515.919921875,
+          200.8300323486328
+        ],
+        "pdf_path_indices": [
+          36041
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84149,
+        "shape_matches": [
+          [
+            "M",
+            0.84149
+          ],
+          [
+            "H",
+            0.59389
+          ],
+          [
+            "N",
+            0.56897
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14642,
+          713,
+          14671,
+          748
+        ],
+        "ink_area": 398,
+        "pdf_bbox": [
+          1516.52001953125,
+          198.79998779296875,
+          1518.260009765625,
+          200.8599853515625
+        ],
+        "pdf_path_indices": [
+          36042
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89397,
+        "shape_matches": [
+          [
+            "a",
+            0.89397
+          ],
+          [
+            "B",
+            0.66127
+          ],
+          [
+            "d",
+            0.65795
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "J2Ma",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_043.png"
+    }
+  },
+  {
+    "bbox": [
+      13438,
+      761,
+      13653,
+      809
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13438,
+          761,
+          13468,
+          809
+        ],
+        "ink_area": 438,
+        "pdf_bbox": [
+          1444.260009765625,
+          201.64996337890625,
+          1446.0499267578125,
+          204.5199737548828
+        ],
+        "pdf_path_indices": [
+          36020
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8487,
+        "shape_matches": [
+          [
+            "2",
+            0.8487
+          ],
+          [
+            "3",
+            0.63311
+          ],
+          [
+            "9",
+            0.56604
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13484,
+          761,
+          13514,
+          809
+        ],
+        "ink_area": 522,
+        "pdf_bbox": [
+          1447.010009765625,
+          201.64996337890625,
+          1448.9410400390625,
+          204.5499725341797
+        ],
+        "pdf_path_indices": [
+          36021
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94851,
+        "shape_matches": [
+          [
+            "6",
+            0.94851
+          ],
+          [
+            "b",
+            0.71466
+          ],
+          [
+            "5",
+            0.69201
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13527,
+          762,
+          13559,
+          808
+        ],
+        "ink_area": 457,
+        "pdf_bbox": [
+          1449.6300048828125,
+          201.719970703125,
+          1451.5,
+          204.48997497558594
+        ],
+        "pdf_path_indices": [
+          36022
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97677,
+        "shape_matches": [
+          [
+            "4",
+            0.97677
+          ],
+          [
+            "1",
+            0.65494
+          ],
+          [
+            "d",
+            0.64517
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13572,
+          762,
+          13603,
+          808
+        ],
+        "ink_area": 460,
+        "pdf_bbox": [
+          1452.320068359375,
+          201.719970703125,
+          1454.1800537109375,
+          204.48997497558594
+        ],
+        "pdf_path_indices": [
+          36023
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96955,
+        "shape_matches": [
+          [
+            "4",
+            0.96955
+          ],
+          [
+            "d",
+            0.64828
+          ],
+          [
+            "1",
+            0.63722
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13617,
+          762,
+          13653,
+          807
+        ],
+        "ink_area": 278,
+        "pdf_bbox": [
+          1455.02001953125,
+          201.75,
+          1457.1800537109375,
+          204.38999938964844
+        ],
+        "pdf_path_indices": [
+          36024
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.65428,
+        "shape_matches": [
+          [
+            "±",
+            0.65428
+          ],
+          [
+            "1",
+            0.57756
+          ],
+          [
+            "l",
+            0.5587
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2644±",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_044.png"
+    }
+  },
+  {
+    "bbox": [
+      13704,
+      761,
+      13880,
+      809
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13704,
+          762,
+          13721,
+          809
+        ],
+        "ink_area": 350,
+        "pdf_bbox": [
+          1460.1500244140625,
+          201.719970703125,
+          1461.2900390625,
+          204.5199737548828
+        ],
+        "pdf_path_indices": [
+          36025
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89619,
+        "shape_matches": [
+          [
+            "ι",
+            0.89619
+          ],
+          [
+            "1",
+            0.87965
+          ],
+          [
+            "l",
+            0.87812
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13742,
+          761,
+          13772,
+          809
+        ],
+        "ink_area": 438,
+        "pdf_bbox": [
+          1462.5,
+          201.64996337890625,
+          1464.2899169921875,
+          204.5199737548828
+        ],
+        "pdf_path_indices": [
+          36026
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8487,
+        "shape_matches": [
+          [
+            "2",
+            0.8487
+          ],
+          [
+            "3",
+            0.63311
+          ],
+          [
+            "9",
+            0.56604
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13787,
+          761,
+          13842,
+          809
+        ],
+        "ink_area": 1056,
+        "pdf_bbox": [
+          1465.14990234375,
+          201.69996643066406,
+          1468.5399169921875,
+          204.5199737548828
+        ],
+        "pdf_path_indices": [
+          36027
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82154,
+        "shape_matches": [
+          [
+            "M",
+            0.82154
+          ],
+          [
+            "H",
+            0.58557
+          ],
+          [
+            "N",
+            0.57537
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13852,
+          775,
+          13880,
+          809
+        ],
+        "ink_area": 403,
+        "pdf_bbox": [
+          1469.139892578125,
+          202.48992919921875,
+          1470.8699951171875,
+          204.5499267578125
+        ],
+        "pdf_path_indices": [
+          36028
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86348,
+        "shape_matches": [
+          [
+            "a",
+            0.86348
+          ],
+          [
+            "B",
+            0.74683
+          ],
+          [
+            "8",
+            0.71119
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "ι2Ma",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_045.png"
+    }
+  },
+  {
+    "bbox": [
+      14460,
+      786,
+      14543,
+      838
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14460,
+          789,
+          14498,
+          836
+        ],
+        "ink_area": 629,
+        "pdf_bbox": [
+          1505.610107421875,
+          203.3399658203125,
+          1507.8800048828125,
+          206.14996337890625
+        ],
+        "pdf_path_indices": [
+          36045
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91136,
+        "shape_matches": [
+          [
+            "P",
+            0.91136
+          ],
+          [
+            "F",
+            0.79957
+          ],
+          [
+            "p",
+            0.78099
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14512,
+          786,
+          14543,
+          838
+        ],
+        "ink_area": 561,
+        "pdf_bbox": [
+          1508.6600341796875,
+          203.159912109375,
+          1511.424072265625,
+          207.22991943359375
+        ],
+        "pdf_path_indices": [
+          36046
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87571,
+        "shape_matches": [
+          [
+            "b",
+            0.87571
+          ],
+          [
+            "h",
+            0.74137
+          ],
+          [
+            "5",
+            0.72934
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_046.png"
+    }
+  },
+  {
+    "bbox": [
+      14355,
+      789,
+      14405,
+      837
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14355,
+          789,
+          14405,
+          837
+        ],
+        "ink_area": 611,
+        "pdf_bbox": [
+          1499.2900390625,
+          203.32997131347656,
+          1502.3099365234375,
+          206.2099609375
+        ],
+        "pdf_path_indices": [
+          36043
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85643,
+        "shape_matches": [
+          [
+            "U",
+            0.85643
+          ],
+          [
+            "υ",
+            0.75777
+          ],
+          [
+            "u",
+            0.72179
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_047.png"
+    }
+  },
+  {
+    "bbox": [
+      13671,
+      848,
+      13754,
+      899
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13671,
+          850,
+          13709,
+          897
+        ],
+        "ink_area": 632,
+        "pdf_bbox": [
+          1458.22998046875,
+          207.030029296875,
+          1460.489990234375,
+          209.84002685546875
+        ],
+        "pdf_path_indices": [
+          36031
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86957,
+        "shape_matches": [
+          [
+            "P",
+            0.86957
+          ],
+          [
+            "p",
+            0.7746
+          ],
+          [
+            "E",
+            0.75096
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          13722,
+          848,
+          13754,
+          899
+        ],
+        "ink_area": 552,
+        "pdf_bbox": [
+          1461.280029296875,
+          206.8499755859375,
+          1464.049072265625,
+          210.9159698486328
+        ],
+        "pdf_path_indices": [
+          36032
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88452,
+        "shape_matches": [
+          [
+            "b",
+            0.88452
+          ],
+          [
+            "h",
+            0.77257
+          ],
+          [
+            "5",
+            0.76805
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_048.png"
+    }
+  },
+  {
+    "bbox": [
+      13565,
+      850,
+      13616,
+      898
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13565,
+          850,
+          13616,
+          898
+        ],
+        "ink_area": 618,
+        "pdf_bbox": [
+          1451.9100341796875,
+          207.02003479003906,
+          1454.9200439453125,
+          209.9000244140625
+        ],
+        "pdf_path_indices": [
+          36029
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90083,
+        "shape_matches": [
+          [
+            "U",
+            0.90083
+          ],
+          [
+            "υ",
+            0.75201
+          ],
+          [
+            "u",
+            0.71785
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_049.png"
+    }
+  },
+  {
+    "bbox": [
+      14580,
+      888,
+      14792,
+      940
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14580,
+          891,
+          14604,
+          938
+        ],
+        "ink_area": 373,
+        "pdf_bbox": [
+          1512.780029296875,
+          209.449951171875,
+          1514.72900390625,
+          212.77894592285156
+        ],
+        "pdf_path_indices": [
+          36048
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86829,
+        "shape_matches": [
+          [
+            "3",
+            0.86829
+          ],
+          [
+            "8",
+            0.6481
+          ],
+          [
+            "s",
+            0.62735
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14621,
+          890,
+          14651,
+          938
+        ],
+        "ink_area": 441,
+        "pdf_bbox": [
+          1515.22998046875,
+          209.37994384765625,
+          1517.0198974609375,
+          212.2499542236328
+        ],
+        "pdf_path_indices": [
+          36049
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87098,
+        "shape_matches": [
+          [
+            "2",
+            0.87098
+          ],
+          [
+            "3",
+            0.63458
+          ],
+          [
+            "λ",
+            0.56976
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14665,
+          888,
+          14695,
+          940
+        ],
+        "ink_area": 584,
+        "pdf_bbox": [
+          1517.89990234375,
+          209.2799530029297,
+          1520.135986328125,
+          212.3699493408203
+        ],
+        "pdf_path_indices": [
+          36050
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87757,
+        "shape_matches": [
+          [
+            "9",
+            0.87757
+          ],
+          [
+            "g",
+            0.63487
+          ],
+          [
+            "θ",
+            0.62315
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14710,
+          888,
+          14740,
+          940
+        ],
+        "ink_area": 587,
+        "pdf_bbox": [
+          1520.580078125,
+          209.2799530029297,
+          1522.8380126953125,
+          212.3699493408203
+        ],
+        "pdf_path_indices": [
+          36051
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86789,
+        "shape_matches": [
+          [
+            "9",
+            0.86789
+          ],
+          [
+            "g",
+            0.62587
+          ],
+          [
+            "θ",
+            0.61278
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14755,
+          891,
+          14792,
+          935
+        ],
+        "ink_area": 255,
+        "pdf_bbox": [
+          1523.300048828125,
+          209.47998046875,
+          1525.4700927734375,
+          212.11997985839844
+        ],
+        "pdf_path_indices": [
+          36052
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.62678,
+        "shape_matches": [
+          [
+            "±",
+            0.62678
+          ],
+          [
+            "1",
+            0.60915
+          ],
+          [
+            "l",
+            0.59895
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "3299±",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_050.png"
+    }
+  },
+  {
+    "bbox": [
+      14836,
+      888,
+      15018,
+      940
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14836,
+          890,
+          14865,
+          938
+        ],
+        "ink_area": 443,
+        "pdf_bbox": [
+          1528.1099853515625,
+          209.37994384765625,
+          1529.889892578125,
+          212.2499542236328
+        ],
+        "pdf_path_indices": [
+          36053
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90296,
+        "shape_matches": [
+          [
+            "2",
+            0.90296
+          ],
+          [
+            "3",
+            0.64734
+          ],
+          [
+            "λ",
+            0.59831
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14880,
+          888,
+          14910,
+          940
+        ],
+        "ink_area": 597,
+        "pdf_bbox": [
+          1530.77001953125,
+          209.2799530029297,
+          1533.0079345703125,
+          212.3699493408203
+        ],
+        "pdf_path_indices": [
+          36054
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85586,
+        "shape_matches": [
+          [
+            "9",
+            0.85586
+          ],
+          [
+            "g",
+            0.62514
+          ],
+          [
+            "θ",
+            0.6057
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14925,
+          890,
+          14980,
+          938
+        ],
+        "ink_area": 1051,
+        "pdf_bbox": [
+          1533.43994140625,
+          209.42994689941406,
+          1536.8299560546875,
+          212.2499542236328
+        ],
+        "pdf_path_indices": [
+          36055
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82478,
+        "shape_matches": [
+          [
+            "M",
+            0.82478
+          ],
+          [
+            "H",
+            0.58679
+          ],
+          [
+            "N",
+            0.58222
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14991,
+          904,
+          15018,
+          938
+        ],
+        "ink_area": 393,
+        "pdf_bbox": [
+          1537.429931640625,
+          210.22003173828125,
+          1539.1600341796875,
+          212.280029296875
+        ],
+        "pdf_path_indices": [
+          36056
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90951,
+        "shape_matches": [
+          [
+            "a",
+            0.90951
+          ],
+          [
+            "B",
+            0.7258
+          ],
+          [
+            "R",
+            0.6762
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "29Ma",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_051.png"
+    }
+  },
+  {
+    "bbox": [
+      14809,
+      976,
+      14892,
+      1028
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14809,
+          979,
+          14847,
+          1026
+        ],
+        "ink_area": 624,
+        "pdf_bbox": [
+          1526.510009765625,
+          214.760009765625,
+          1528.7799072265625,
+          217.57000732421875
+        ],
+        "pdf_path_indices": [
+          36059
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86452,
+        "shape_matches": [
+          [
+            "P",
+            0.86452
+          ],
+          [
+            "p",
+            0.77465
+          ],
+          [
+            "E",
+            0.76421
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          14860,
+          976,
+          14892,
+          1028
+        ],
+        "ink_area": 551,
+        "pdf_bbox": [
+          1529.5599365234375,
+          214.5799560546875,
+          1532.326904296875,
+          218.64895629882812
+        ],
+        "pdf_path_indices": [
+          36060
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83049,
+        "shape_matches": [
+          [
+            "b",
+            0.83049
+          ],
+          [
+            "h",
+            0.7805
+          ],
+          [
+            "5",
+            0.72924
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_052.png"
+    }
+  },
+  {
+    "bbox": [
+      14703,
+      979,
+      14754,
+      1027
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14703,
+          979,
+          14754,
+          1027
+        ],
+        "ink_area": 617,
+        "pdf_bbox": [
+          1520.1900634765625,
+          214.75001525878906,
+          1523.2099609375,
+          217.6300048828125
+        ],
+        "pdf_path_indices": [
+          36057
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90179,
+        "shape_matches": [
+          [
+            "U",
+            0.90179
+          ],
+          [
+            "υ",
+            0.75428
+          ],
+          [
+            "u",
+            0.72091
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_053.png"
+    }
+  },
+  {
+    "bbox": [
+      21874,
+      1544,
+      22145,
+      1672
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21874,
+          1544,
+          21966,
+          1641
+        ],
+        "ink_area": 1999,
+        "pdf_bbox": [
+          1950.3599853515625,
+          248.6099853515625,
+          1955.9599609375,
+          254.44998168945312
+        ],
+        "pdf_path_indices": [
+          35499
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87081,
+        "shape_matches": [
+          [
+            "A",
+            0.87081
+          ],
+          [
+            "4",
+            0.52671
+          ],
+          [
+            "λ",
+            0.47071
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21969,
+          1575,
+          22015,
+          1640
+        ],
+        "ink_area": 969,
+        "pdf_bbox": [
+          1956.0999755859375,
+          250.47998046875,
+          1958.8699951171875,
+          254.40997314453125
+        ],
+        "pdf_path_indices": [
+          35500
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95403,
+        "shape_matches": [
+          [
+            "r",
+            0.95403
+          ],
+          [
+            "τ",
+            0.76577
+          ],
+          [
+            "f",
+            0.74621
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22020,
+          1610,
+          22052,
+          1672
+        ],
+        "ink_area": 605,
+        "pdf_bbox": [
+          1959.2100830078125,
+          252.5999755859375,
+          1961.7340087890625,
+          256.93096923828125
+        ],
+        "pdf_path_indices": [
+          35501
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85877,
+        "shape_matches": [
+          [
+            "3",
+            0.85877
+          ],
+          [
+            "δ",
+            0.62365
+          ],
+          [
+            "8",
+            0.61416
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22061,
+          1547,
+          22145,
+          1639
+        ],
+        "ink_area": 2454,
+        "pdf_bbox": [
+          1961.6500244140625,
+          248.8099365234375,
+          1966.6500244140625,
+          254.3499298095703
+        ],
+        "pdf_path_indices": [
+          35502
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93912,
+        "shape_matches": [
+          [
+            "z",
+            0.93912
+          ],
+          [
+            "Z",
+            0.89784
+          ],
+          [
+            "x",
+            0.68728
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Ar3z",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_054.png"
+    }
+  },
+  {
+    "bbox": [
+      21326,
+      1569,
+      21621,
+      1699
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21326,
+          1569,
+          21404,
+          1691
+        ],
+        "ink_area": 2147,
+        "pdf_bbox": [
+          1917.52001953125,
+          250.159912109375,
+          1922.22998046875,
+          257.4299011230469
+        ],
+        "pdf_path_indices": [
+          35179
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.48331,
+        "shape_matches": [
+          [
+            "φ",
+            0.48331
+          ],
+          [
+            "p",
+            0.44982
+          ],
+          [
+            "6",
+            0.44705
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21417,
+          1606,
+          21469,
+          1668
+        ],
+        "ink_area": 954,
+        "pdf_bbox": [
+          1922.989990234375,
+          252.3599853515625,
+          1926.1300048828125,
+          256.0899963378906
+        ],
+        "pdf_path_indices": [
+          35180
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84698,
+        "shape_matches": [
+          [
+            "τ",
+            0.84698
+          ],
+          [
+            "T",
+            0.70847
+          ],
+          [
+            "ι",
+            0.70179
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21473,
+          1575,
+          21549,
+          1669
+        ],
+        "ink_area": 2410,
+        "pdf_bbox": [
+          1926.3900146484375,
+          250.52001953125,
+          1930.9200439453125,
+          256.1200256347656
+        ],
+        "pdf_path_indices": [
+          35176
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90916,
+        "shape_matches": [
+          [
+            "P",
+            0.90916
+          ],
+          [
+            "p",
+            0.78362
+          ],
+          [
+            "F",
+            0.77658
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21552,
+          1583,
+          21591,
+          1670
+        ],
+        "ink_area": 862,
+        "pdf_bbox": [
+          1931.0899658203125,
+          250.97998046875,
+          1933.489990234375,
+          256.17999267578125
+        ],
+        "pdf_path_indices": [
+          35177
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89006,
+        "shape_matches": [
+          [
+            "t",
+            0.89006
+          ],
+          [
+            "ι",
+            0.74979
+          ],
+          [
+            "l",
+            0.71651
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21598,
+          1638,
+          21621,
+          1699
+        ],
+        "ink_area": 580,
+        "pdf_bbox": [
+          1933.830078125,
+          254.2999267578125,
+          1935.31005859375,
+          257.93994140625
+        ],
+        "pdf_path_indices": [
+          35178
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84087,
+        "shape_matches": [
+          [
+            "ι",
+            0.84087
+          ],
+          [
+            "1",
+            0.83311
+          ],
+          [
+            "l",
+            0.8125
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "φτPtι",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_055.png"
+    }
+  },
+  {
+    "bbox": [
+      21645,
+      1705,
+      21806,
+      1769
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21645,
+          1710,
+          21676,
+          1758
+        ],
+        "ink_area": 576,
+        "pdf_bbox": [
+          1936.669921875,
+          258.6099853515625,
+          1938.64892578125,
+          261.4499816894531
+        ],
+        "pdf_path_indices": [
+          36106
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92378,
+        "shape_matches": [
+          [
+            "0",
+            0.92378
+          ],
+          [
+            "θ",
+            0.86743
+          ],
+          [
+            "9",
+            0.79777
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21689,
+          1705,
+          21735,
+          1758
+        ],
+        "ink_area": 735,
+        "pdf_bbox": [
+          1939.3089599609375,
+          258.3099365234375,
+          1942.1400146484375,
+          261.4599304199219
+        ],
+        "pdf_path_indices": [
+          36107
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82947,
+        "shape_matches": [
+          [
+            "G",
+            0.82947
+          ],
+          [
+            "C",
+            0.77149
+          ],
+          [
+            "O",
+            0.76666
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21748,
+          1723,
+          21776,
+          1758
+        ],
+        "ink_area": 404,
+        "pdf_bbox": [
+          1942.8599853515625,
+          259.37994384765625,
+          1944.590087890625,
+          261.449951171875
+        ],
+        "pdf_path_indices": [
+          36108
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92301,
+        "shape_matches": [
+          [
+            "a",
+            0.92301
+          ],
+          [
+            "B",
+            0.69334
+          ],
+          [
+            "d",
+            0.65898
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21787,
+          1708,
+          21806,
+          1769
+        ],
+        "ink_area": 280,
+        "pdf_bbox": [
+          1945.1800537109375,
+          258.44000244140625,
+          1946.530029296875,
+          262.1100158691406
+        ],
+        "pdf_path_indices": [
+          36109
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91587,
+        "shape_matches": [
+          [
+            ")",
+            0.91587
+          ],
+          [
+            "j",
+            0.64482
+          ],
+          [
+            "J",
+            0.55652
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "0Ga)",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_056.png"
+    }
+  },
+  {
+    "bbox": [
+      22074,
+      1705,
+      22235,
+      1768
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22074,
+          1710,
+          22105,
+          1757
+        ],
+        "ink_area": 570,
+        "pdf_bbox": [
+          1962.429931640625,
+          258.5899658203125,
+          1964.408935546875,
+          261.4299621582031
+        ],
+        "pdf_path_indices": [
+          36094
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90155,
+        "shape_matches": [
+          [
+            "0",
+            0.90155
+          ],
+          [
+            "θ",
+            0.82894
+          ],
+          [
+            "9",
+            0.79542
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22118,
+          1705,
+          22165,
+          1758
+        ],
+        "ink_area": 721,
+        "pdf_bbox": [
+          1965.041015625,
+          258.2899169921875,
+          1967.9000244140625,
+          261.4399108886719
+        ],
+        "pdf_path_indices": [
+          36095
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82256,
+        "shape_matches": [
+          [
+            "G",
+            0.82256
+          ],
+          [
+            "C",
+            0.78562
+          ],
+          [
+            "O",
+            0.75761
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22177,
+          1723,
+          22205,
+          1757
+        ],
+        "ink_area": 393,
+        "pdf_bbox": [
+          1968.6199951171875,
+          259.35992431640625,
+          1970.35009765625,
+          261.429931640625
+        ],
+        "pdf_path_indices": [
+          36096
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90872,
+        "shape_matches": [
+          [
+            "a",
+            0.90872
+          ],
+          [
+            "B",
+            0.73082
+          ],
+          [
+            "R",
+            0.69087
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22217,
+          1708,
+          22235,
+          1768
+        ],
+        "ink_area": 282,
+        "pdf_bbox": [
+          1970.93994140625,
+          258.41998291015625,
+          1972.326904296875,
+          262.0899963378906
+        ],
+        "pdf_path_indices": [
+          36097
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83743,
+        "shape_matches": [
+          [
+            ")",
+            0.83743
+          ],
+          [
+            "j",
+            0.63888
+          ],
+          [
+            "J",
+            0.55869
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "0Ga)",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_057.png"
+    }
+  },
+  {
+    "bbox": [
+      21957,
+      1708,
+      22032,
+      1768
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21957,
+          1708,
+          21975,
+          1768
+        ],
+        "ink_area": 292,
+        "pdf_bbox": [
+          1955.4100341796875,
+          258.489990234375,
+          1956.510009765625,
+          262.0899963378906
+        ],
+        "pdf_path_indices": [
+          36091
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83777,
+        "shape_matches": [
+          [
+            "(",
+            0.83777
+          ],
+          [
+            "t",
+            0.58477
+          ],
+          [
+            "f",
+            0.58224
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22003,
+          1709,
+          22032,
+          1757
+        ],
+        "ink_area": 436,
+        "pdf_bbox": [
+          1958.1300048828125,
+          258.51995849609375,
+          1959.919921875,
+          261.38995361328125
+        ],
+        "pdf_path_indices": [
+          36092
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87957,
+        "shape_matches": [
+          [
+            "2",
+            0.87957
+          ],
+          [
+            "3",
+            0.63341
+          ],
+          [
+            "λ",
+            0.57456
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "(2",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_058.png"
+    }
+  },
+  {
+    "bbox": [
+      21234,
+      1709,
+      21603,
+      1771
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21234,
+          1722,
+          21263,
+          1770
+        ],
+        "ink_area": 464,
+        "pdf_bbox": [
+          1911.97998046875,
+          259.34002685546875,
+          1913.7698974609375,
+          262.20001220703125
+        ],
+        "pdf_path_indices": [
+          36062
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.9077,
+        "shape_matches": [
+          [
+            "2",
+            0.9077
+          ],
+          [
+            "3",
+            0.64263
+          ],
+          [
+            "8",
+            0.56551
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21284,
+          1723,
+          21302,
+          1770
+        ],
+        "ink_area": 349,
+        "pdf_bbox": [
+          1915.0,
+          259.4000244140625,
+          1916.1400146484375,
+          262.20001220703125
+        ],
+        "pdf_path_indices": [
+          36063
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89349,
+        "shape_matches": [
+          [
+            "ι",
+            0.89349
+          ],
+          [
+            "1",
+            0.88318
+          ],
+          [
+            "l",
+            0.86883
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21322,
+          1723,
+          21353,
+          1770
+        ],
+        "ink_area": 493,
+        "pdf_bbox": [
+          1917.3199462890625,
+          259.4000244140625,
+          1919.18994140625,
+          262.1900329589844
+        ],
+        "pdf_path_indices": [
+          36064
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83785,
+        "shape_matches": [
+          [
+            "5",
+            0.83785
+          ],
+          [
+            "6",
+            0.71956
+          ],
+          [
+            "3",
+            0.71294
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21367,
+          1723,
+          21398,
+          1771
+        ],
+        "ink_area": 574,
+        "pdf_bbox": [
+          1920.0399169921875,
+          259.4000244140625,
+          1921.8699951171875,
+          262.2400207519531
+        ],
+        "pdf_path_indices": [
+          36065
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92722,
+        "shape_matches": [
+          [
+            "0",
+            0.92722
+          ],
+          [
+            "θ",
+            0.85227
+          ],
+          [
+            "6",
+            0.79717
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21412,
+          1723,
+          21468,
+          1770
+        ],
+        "ink_area": 1004,
+        "pdf_bbox": [
+          1922.68994140625,
+          259.3900146484375,
+          1926.0699462890625,
+          262.20001220703125
+        ],
+        "pdf_path_indices": [
+          36066
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86406,
+        "shape_matches": [
+          [
+            "M",
+            0.86406
+          ],
+          [
+            "H",
+            0.58553
+          ],
+          [
+            "N",
+            0.58549
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21478,
+          1736,
+          21506,
+          1771
+        ],
+        "ink_area": 396,
+        "pdf_bbox": [
+          1926.6700439453125,
+          260.16998291015625,
+          1928.4100341796875,
+          262.239990234375
+        ],
+        "pdf_path_indices": [
+          36067
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90792,
+        "shape_matches": [
+          [
+            "a",
+            0.90792
+          ],
+          [
+            "B",
+            0.68111
+          ],
+          [
+            "R",
+            0.6639
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21528,
+          1709,
+          21546,
+          1768
+        ],
+        "ink_area": 304,
+        "pdf_bbox": [
+          1929.6500244140625,
+          258.510009765625,
+          1930.75,
+          262.1100158691406
+        ],
+        "pdf_path_indices": [
+          36103
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87016,
+        "shape_matches": [
+          [
+            "(",
+            0.87016
+          ],
+          [
+            "f",
+            0.59613
+          ],
+          [
+            "t",
+            0.59076
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21573,
+          1709,
+          21603,
+          1757
+        ],
+        "ink_area": 457,
+        "pdf_bbox": [
+          1932.3699951171875,
+          258.53997802734375,
+          1934.159912109375,
+          261.40997314453125
+        ],
+        "pdf_path_indices": [
+          36104
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82999,
+        "shape_matches": [
+          [
+            "2",
+            0.82999
+          ],
+          [
+            "3",
+            0.62798
+          ],
+          [
+            "9",
+            0.57466
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2ι50Ma(2",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_059.png"
+    }
+  },
+  {
+    "bbox": [
+      22115,
+      1795,
+      22198,
+      1847
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22115,
+          1798,
+          22153,
+          1845
+        ],
+        "ink_area": 626,
+        "pdf_bbox": [
+          1964.9000244140625,
+          263.909912109375,
+          1967.169921875,
+          266.70989990234375
+        ],
+        "pdf_path_indices": [
+          36100
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91757,
+        "shape_matches": [
+          [
+            "P",
+            0.91757
+          ],
+          [
+            "p",
+            0.78628
+          ],
+          [
+            "F",
+            0.78456
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22166,
+          1795,
+          22198,
+          1847
+        ],
+        "ink_area": 563,
+        "pdf_bbox": [
+          1967.949951171875,
+          263.719970703125,
+          1970.7139892578125,
+          267.7889709472656
+        ],
+        "pdf_path_indices": [
+          36101
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86988,
+        "shape_matches": [
+          [
+            "b",
+            0.86988
+          ],
+          [
+            "h",
+            0.76309
+          ],
+          [
+            "6",
+            0.71945
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_060.png"
+    }
+  },
+  {
+    "bbox": [
+      21686,
+      1796,
+      21769,
+      1847
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21686,
+          1799,
+          21724,
+          1846
+        ],
+        "ink_area": 632,
+        "pdf_bbox": [
+          1939.1400146484375,
+          263.929931640625,
+          1941.409912109375,
+          266.72991943359375
+        ],
+        "pdf_path_indices": [
+          36112
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86067,
+        "shape_matches": [
+          [
+            "P",
+            0.86067
+          ],
+          [
+            "E",
+            0.7764
+          ],
+          [
+            "p",
+            0.74724
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21737,
+          1796,
+          21769,
+          1847
+        ],
+        "ink_area": 549,
+        "pdf_bbox": [
+          1942.18994140625,
+          263.739990234375,
+          1944.9539794921875,
+          267.8089904785156
+        ],
+        "pdf_path_indices": [
+          36113
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90311,
+        "shape_matches": [
+          [
+            "b",
+            0.90311
+          ],
+          [
+            "5",
+            0.75918
+          ],
+          [
+            "h",
+            0.75807
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_061.png"
+    }
+  },
+  {
+    "bbox": [
+      21581,
+      1798,
+      21631,
+      1847
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21581,
+          1798,
+          21631,
+          1847
+        ],
+        "ink_area": 638,
+        "pdf_bbox": [
+          1932.820068359375,
+          263.9099426269531,
+          1935.8399658203125,
+          266.7899169921875
+        ],
+        "pdf_path_indices": [
+          36110
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8525,
+        "shape_matches": [
+          [
+            "U",
+            0.8525
+          ],
+          [
+            "υ",
+            0.76204
+          ],
+          [
+            "u",
+            0.74333
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_062.png"
+    }
+  },
+  {
+    "bbox": [
+      22010,
+      1798,
+      22060,
+      1846
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22010,
+          1798,
+          22060,
+          1846
+        ],
+        "ink_area": 604,
+        "pdf_bbox": [
+          1958.580078125,
+          263.8899230957031,
+          1961.5999755859375,
+          266.7698974609375
+        ],
+        "pdf_path_indices": [
+          36098
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85415,
+        "shape_matches": [
+          [
+            "U",
+            0.85415
+          ],
+          [
+            "υ",
+            0.76246
+          ],
+          [
+            "u",
+            0.73529
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_063.png"
+    }
+  },
+  {
+    "bbox": [
+      21381,
+      1809,
+      21463,
+      1860
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21381,
+          1812,
+          21419,
+          1859
+        ],
+        "ink_area": 624,
+        "pdf_bbox": [
+          1920.8599853515625,
+          264.719970703125,
+          1923.1199951171875,
+          267.51995849609375
+        ],
+        "pdf_path_indices": [
+          36070
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91693,
+        "shape_matches": [
+          [
+            "P",
+            0.91693
+          ],
+          [
+            "F",
+            0.80123
+          ],
+          [
+            "p",
+            0.78612
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21432,
+          1809,
+          21463,
+          1860
+        ],
+        "ink_area": 534,
+        "pdf_bbox": [
+          1923.9100341796875,
+          264.5399169921875,
+          1925.77001953125,
+          267.58990478515625
+        ],
+        "pdf_path_indices": [
+          36071
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91705,
+        "shape_matches": [
+          [
+            "b",
+            0.91705
+          ],
+          [
+            "h",
+            0.76179
+          ],
+          [
+            "5",
+            0.71745
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_064.png"
+    }
+  },
+  {
+    "bbox": [
+      21276,
+      1812,
+      21326,
+      1860
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21276,
+          1812,
+          21326,
+          1860
+        ],
+        "ink_area": 597,
+        "pdf_bbox": [
+          1914.5400390625,
+          264.6999816894531,
+          1917.550048828125,
+          267.5899658203125
+        ],
+        "pdf_path_indices": [
+          36068
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87739,
+        "shape_matches": [
+          [
+            "U",
+            0.87739
+          ],
+          [
+            "υ",
+            0.76744
+          ],
+          [
+            "u",
+            0.73937
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_065.png"
+    }
+  },
+  {
+    "bbox": [
+      21607,
+      2179,
+      21865,
+      2242
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21607,
+          2183,
+          21624,
+          2230
+        ],
+        "ink_area": 302,
+        "pdf_bbox": [
+          1934.3699951171875,
+          287.010009765625,
+          1935.5,
+          289.80999755859375
+        ],
+        "pdf_path_indices": [
+          36075
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82684,
+        "shape_matches": [
+          [
+            "1",
+            0.82684
+          ],
+          [
+            "ι",
+            0.82605
+          ],
+          [
+            "J",
+            0.80048
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21645,
+          2183,
+          21676,
+          2230
+        ],
+        "ink_area": 490,
+        "pdf_bbox": [
+          1936.68994140625,
+          287.010009765625,
+          1938.5599365234375,
+          289.7900085449219
+        ],
+        "pdf_path_indices": [
+          36076
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84604,
+        "shape_matches": [
+          [
+            "5",
+            0.84604
+          ],
+          [
+            "6",
+            0.73524
+          ],
+          [
+            "3",
+            0.72664
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21690,
+          2179,
+          21737,
+          2231
+        ],
+        "ink_area": 719,
+        "pdf_bbox": [
+          1939.3450927734375,
+          286.7099609375,
+          1942.1900634765625,
+          290.23895263671875
+        ],
+        "pdf_path_indices": [
+          36077
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82269,
+        "shape_matches": [
+          [
+            "G",
+            0.82269
+          ],
+          [
+            "O",
+            0.79193
+          ],
+          [
+            "C",
+            0.75859
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21749,
+          2196,
+          21777,
+          2231
+        ],
+        "ink_area": 400,
+        "pdf_bbox": [
+          1942.909912109375,
+          287.76995849609375,
+          1944.6400146484375,
+          289.8399658203125
+        ],
+        "pdf_path_indices": [
+          36078
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90028,
+        "shape_matches": [
+          [
+            "a",
+            0.90028
+          ],
+          [
+            "B",
+            0.67987
+          ],
+          [
+            "d",
+            0.65411
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21789,
+          2182,
+          21808,
+          2242
+        ],
+        "ink_area": 289,
+        "pdf_bbox": [
+          1945.3599853515625,
+          286.909912109375,
+          1946.4599609375,
+          290.5099182128906
+        ],
+        "pdf_path_indices": [
+          36079
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91276,
+        "shape_matches": [
+          [
+            "(",
+            0.91276
+          ],
+          [
+            "f",
+            0.56306
+          ],
+          [
+            "t",
+            0.54713
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21835,
+          2182,
+          21865,
+          2230
+        ],
+        "ink_area": 455,
+        "pdf_bbox": [
+          1948.080078125,
+          286.94000244140625,
+          1949.8599853515625,
+          289.80999755859375
+        ],
+        "pdf_path_indices": [
+          36080
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8515,
+        "shape_matches": [
+          [
+            "2",
+            0.8515
+          ],
+          [
+            "3",
+            0.62443
+          ],
+          [
+            "9",
+            0.56253
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "15Ga(2",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_066.png"
+    }
+  },
+  {
+    "bbox": [
+      21906,
+      2179,
+      22067,
+      2242
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21906,
+          2183,
+          21937,
+          2231
+        ],
+        "ink_area": 573,
+        "pdf_bbox": [
+          1952.3800048828125,
+          287.010009765625,
+          1954.2100830078125,
+          289.8399963378906
+        ],
+        "pdf_path_indices": [
+          36082
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92788,
+        "shape_matches": [
+          [
+            "0",
+            0.92788
+          ],
+          [
+            "θ",
+            0.85263
+          ],
+          [
+            "6",
+            0.79683
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21951,
+          2179,
+          21997,
+          2231
+        ],
+        "ink_area": 720,
+        "pdf_bbox": [
+          1954.992919921875,
+          286.7099609375,
+          1957.8499755859375,
+          289.8599548339844
+        ],
+        "pdf_path_indices": [
+          36083
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83538,
+        "shape_matches": [
+          [
+            "G",
+            0.83538
+          ],
+          [
+            "O",
+            0.78337
+          ],
+          [
+            "C",
+            0.78062
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22010,
+          2196,
+          22038,
+          2231
+        ],
+        "ink_area": 399,
+        "pdf_bbox": [
+          1958.5699462890625,
+          287.76995849609375,
+          1960.300048828125,
+          289.8399658203125
+        ],
+        "pdf_path_indices": [
+          36084
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90166,
+        "shape_matches": [
+          [
+            "a",
+            0.90166
+          ],
+          [
+            "B",
+            0.68271
+          ],
+          [
+            "d",
+            0.6553
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22049,
+          2181,
+          22067,
+          2242
+        ],
+        "ink_area": 282,
+        "pdf_bbox": [
+          1960.8800048828125,
+          286.83990478515625,
+          1962.237060546875,
+          290.5099182128906
+        ],
+        "pdf_path_indices": [
+          36085
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79155,
+        "shape_matches": [
+          [
+            ")",
+            0.79155
+          ],
+          [
+            "j",
+            0.64147
+          ],
+          [
+            "J",
+            0.53373
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "0Ga)",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_067.png"
+    }
+  },
+  {
+    "bbox": [
+      21530,
+      2182,
+      21559,
+      2230
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21530,
+          2182,
+          21559,
+          2230
+        ],
+        "ink_area": 456,
+        "pdf_bbox": [
+          1929.739990234375,
+          286.94000244140625,
+          1931.5198974609375,
+          289.80999755859375
+        ],
+        "pdf_path_indices": [
+          36073
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91468,
+        "shape_matches": [
+          [
+            "2",
+            0.91468
+          ],
+          [
+            "3",
+            0.63609
+          ],
+          [
+            "λ",
+            0.55983
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_068.png"
+    }
+  },
+  {
+    "bbox": [
+      21818,
+      2269,
+      21900,
+      2320
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21818,
+          2272,
+          21856,
+          2319
+        ],
+        "ink_area": 628,
+        "pdf_bbox": [
+          1947.080078125,
+          292.3199462890625,
+          1949.3499755859375,
+          295.11993408203125
+        ],
+        "pdf_path_indices": [
+          36088
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91352,
+        "shape_matches": [
+          [
+            "P",
+            0.91352
+          ],
+          [
+            "F",
+            0.79957
+          ],
+          [
+            "p",
+            0.78425
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21870,
+          2269,
+          21900,
+          2320
+        ],
+        "ink_area": 529,
+        "pdf_bbox": [
+          1950.1400146484375,
+          292.1400146484375,
+          1952.0,
+          295.19000244140625
+        ],
+        "pdf_path_indices": [
+          36089
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91739,
+        "shape_matches": [
+          [
+            "b",
+            0.91739
+          ],
+          [
+            "h",
+            0.75174
+          ],
+          [
+            "5",
+            0.72091
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_069.png"
+    }
+  },
+  {
+    "bbox": [
+      21713,
+      2272,
+      21763,
+      2320
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21713,
+          2272,
+          21763,
+          2320
+        ],
+        "ink_area": 627,
+        "pdf_bbox": [
+          1940.77001953125,
+          292.3099365234375,
+          1943.780029296875,
+          295.18994140625
+        ],
+        "pdf_path_indices": [
+          36086
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87561,
+        "shape_matches": [
+          [
+            "U",
+            0.87561
+          ],
+          [
+            "υ",
+            0.77192
+          ],
+          [
+            "u",
+            0.73645
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_070.png"
+    }
+  },
+  {
+    "bbox": [
+      20521,
+      3197,
+      20696,
+      3250
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20521,
+          3201,
+          20551,
+          3250
+        ],
+        "ink_area": 531,
+        "pdf_bbox": [
+          1869.239990234375,
+          348.05999755859375,
+          1871.156982421875,
+          350.9599914550781
+        ],
+        "pdf_path_indices": [
+          36117
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94063,
+        "shape_matches": [
+          [
+            "6",
+            0.94063
+          ],
+          [
+            "5",
+            0.68743
+          ],
+          [
+            "δ",
+            0.68235
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20566,
+          3202,
+          20595,
+          3250
+        ],
+        "ink_area": 309,
+        "pdf_bbox": [
+          1871.949951171875,
+          348.1199951171875,
+          1873.68994140625,
+          350.9599914550781
+        ],
+        "pdf_path_indices": [
+          36118
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86834,
+        "shape_matches": [
+          [
+            "7",
+            0.86834
+          ],
+          [
+            "γ",
+            0.64612
+          ],
+          [
+            "J",
+            0.63577
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20608,
+          3197,
+          20655,
+          3250
+        ],
+        "ink_area": 718,
+        "pdf_bbox": [
+          1874.4869384765625,
+          347.8199462890625,
+          1877.3199462890625,
+          350.9799499511719
+        ],
+        "pdf_path_indices": [
+          36119
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81434,
+        "shape_matches": [
+          [
+            "G",
+            0.81434
+          ],
+          [
+            "C",
+            0.7751
+          ],
+          [
+            "O",
+            0.73525
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20667,
+          3215,
+          20696,
+          3250
+        ],
+        "ink_area": 412,
+        "pdf_bbox": [
+          1878.0399169921875,
+          348.88995361328125,
+          1879.77001953125,
+          350.9599609375
+        ],
+        "pdf_path_indices": [
+          36120
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93913,
+        "shape_matches": [
+          [
+            "a",
+            0.93913
+          ],
+          [
+            "B",
+            0.70391
+          ],
+          [
+            "α",
+            0.66583
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "67Ga",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_071.png"
+    }
+  },
+  {
+    "bbox": [
+      20448,
+      3201,
+      20478,
+      3249
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20448,
+          3201,
+          20478,
+          3249
+        ],
+        "ink_area": 450,
+        "pdf_bbox": [
+          1864.8699951171875,
+          348.05999755859375,
+          1866.64990234375,
+          350.92999267578125
+        ],
+        "pdf_path_indices": [
+          36115
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84567,
+        "shape_matches": [
+          [
+            "2",
+            0.84567
+          ],
+          [
+            "3",
+            0.63381
+          ],
+          [
+            "9",
+            0.57264
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_072.png"
+    }
+  },
+  {
+    "bbox": [
+      20584,
+      3288,
+      20665,
+      3339
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20584,
+          3290,
+          20621,
+          3337
+        ],
+        "ink_area": 631,
+        "pdf_bbox": [
+          1872.9801025390625,
+          353.43994140625,
+          1875.25,
+          356.23992919921875
+        ],
+        "pdf_path_indices": [
+          36123
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87904,
+        "shape_matches": [
+          [
+            "P",
+            0.87904
+          ],
+          [
+            "p",
+            0.79029
+          ],
+          [
+            "E",
+            0.74326
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20634,
+          3288,
+          20665,
+          3339
+        ],
+        "ink_area": 532,
+        "pdf_bbox": [
+          1876.030029296875,
+          353.260009765625,
+          1877.9000244140625,
+          356.30999755859375
+        ],
+        "pdf_path_indices": [
+          36124
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91396,
+        "shape_matches": [
+          [
+            "b",
+            0.91396
+          ],
+          [
+            "h",
+            0.74941
+          ],
+          [
+            "5",
+            0.72236
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_073.png"
+    }
+  },
+  {
+    "bbox": [
+      20478,
+      3290,
+      20528,
+      3339
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20478,
+          3290,
+          20528,
+          3339
+        ],
+        "ink_area": 614,
+        "pdf_bbox": [
+          1866.6600341796875,
+          353.4199523925781,
+          1869.679931640625,
+          356.3099365234375
+        ],
+        "pdf_path_indices": [
+          36121
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84809,
+        "shape_matches": [
+          [
+            "U",
+            0.84809
+          ],
+          [
+            "υ",
+            0.77602
+          ],
+          [
+            "u",
+            0.75043
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_074.png"
+    }
+  },
+  {
+    "bbox": [
+      20051,
+      4586,
+      20228,
+      4640
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20051,
+          4588,
+          20082,
+          4640
+        ],
+        "ink_area": 591,
+        "pdf_bbox": [
+          1841.080078125,
+          431.27996826171875,
+          1843.3179931640625,
+          434.3699645996094
+        ],
+        "pdf_path_indices": [
+          36128
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88587,
+        "shape_matches": [
+          [
+            "9",
+            0.88587
+          ],
+          [
+            "θ",
+            0.64413
+          ],
+          [
+            "g",
+            0.64002
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20096,
+          4591,
+          20128,
+          4637
+        ],
+        "ink_area": 441,
+        "pdf_bbox": [
+          1843.780029296875,
+          431.449951171875,
+          1845.6500244140625,
+          434.2199401855469
+        ],
+        "pdf_path_indices": [
+          36129
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97196,
+        "shape_matches": [
+          [
+            "4",
+            0.97196
+          ],
+          [
+            "d",
+            0.64346
+          ],
+          [
+            "1",
+            0.63433
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20141,
+          4586,
+          20188,
+          4639
+        ],
+        "ink_area": 720,
+        "pdf_bbox": [
+          1846.3929443359375,
+          431.1500244140625,
+          1849.25,
+          434.3000183105469
+        ],
+        "pdf_path_indices": [
+          36130
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83216,
+        "shape_matches": [
+          [
+            "G",
+            0.83216
+          ],
+          [
+            "C",
+            0.79264
+          ],
+          [
+            "O",
+            0.7837
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20200,
+          4604,
+          20228,
+          4638
+        ],
+        "ink_area": 396,
+        "pdf_bbox": [
+          1849.969970703125,
+          432.22003173828125,
+          1851.7100830078125,
+          434.280029296875
+        ],
+        "pdf_path_indices": [
+          36131
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90873,
+        "shape_matches": [
+          [
+            "a",
+            0.90873
+          ],
+          [
+            "B",
+            0.719
+          ],
+          [
+            "R",
+            0.66707
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "94Ga",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_075.png"
+    }
+  },
+  {
+    "bbox": [
+      19981,
+      4590,
+      20010,
+      4638
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19981,
+          4590,
+          20010,
+          4638
+        ],
+        "ink_area": 447,
+        "pdf_bbox": [
+          1836.800048828125,
+          431.37994384765625,
+          1838.580078125,
+          434.24993896484375
+        ],
+        "pdf_path_indices": [
+          36126
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91362,
+        "shape_matches": [
+          [
+            "2",
+            0.91362
+          ],
+          [
+            "3",
+            0.65584
+          ],
+          [
+            "λ",
+            0.58926
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_076.png"
+    }
+  },
+  {
+    "bbox": [
+      20115,
+      4676,
+      20198,
+      4728
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20115,
+          4679,
+          20153,
+          4726
+        ],
+        "ink_area": 632,
+        "pdf_bbox": [
+          1844.9100341796875,
+          436.760009765625,
+          1847.179931640625,
+          439.55999755859375
+        ],
+        "pdf_path_indices": [
+          36134
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91696,
+        "shape_matches": [
+          [
+            "P",
+            0.91696
+          ],
+          [
+            "F",
+            0.7859
+          ],
+          [
+            "p",
+            0.7846
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          20167,
+          4676,
+          20198,
+          4728
+        ],
+        "ink_area": 555,
+        "pdf_bbox": [
+          1847.9599609375,
+          436.5799560546875,
+          1850.7259521484375,
+          440.6469421386719
+        ],
+        "pdf_path_indices": [
+          36135
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87318,
+        "shape_matches": [
+          [
+            "b",
+            0.87318
+          ],
+          [
+            "h",
+            0.74678
+          ],
+          [
+            "5",
+            0.71919
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_077.png"
+    }
+  },
+  {
+    "bbox": [
+      20010,
+      4679,
+      20061,
+      4727
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20010,
+          4679,
+          20061,
+          4727
+        ],
+        "ink_area": 615,
+        "pdf_bbox": [
+          1838.590087890625,
+          436.75,
+          1841.6099853515625,
+          439.6300048828125
+        ],
+        "pdf_path_indices": [
+          36132
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90287,
+        "shape_matches": [
+          [
+            "U",
+            0.90287
+          ],
+          [
+            "υ",
+            0.74903
+          ],
+          [
+            "u",
+            0.71994
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_078.png"
+    }
+  },
+  {
+    "bbox": [
+      21705,
+      8135,
+      21917,
+      8184
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21705,
+          8136,
+          21730,
+          8184
+        ],
+        "ink_area": 388,
+        "pdf_bbox": [
+          1940.3099365234375,
+          644.1699829101562,
+          1942.240966796875,
+          647.5029907226562
+        ],
+        "pdf_path_indices": [
+          36137
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84094,
+        "shape_matches": [
+          [
+            "3",
+            0.84094
+          ],
+          [
+            "8",
+            0.61703
+          ],
+          [
+            "δ",
+            0.61063
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21750,
+          8136,
+          21775,
+          8184
+        ],
+        "ink_area": 374,
+        "pdf_bbox": [
+          1942.989990234375,
+          644.1699829101562,
+          1944.93603515625,
+          647.5050048828125
+        ],
+        "pdf_path_indices": [
+          36138
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8163,
+        "shape_matches": [
+          [
+            "3",
+            0.8163
+          ],
+          [
+            "8",
+            0.59834
+          ],
+          [
+            "δ",
+            0.58596
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21791,
+          8136,
+          21822,
+          8184
+        ],
+        "ink_area": 579,
+        "pdf_bbox": [
+          1945.43994140625,
+          644.1699829101562,
+          1947.427978515625,
+          647.0
+        ],
+        "pdf_path_indices": [
+          36139
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92681,
+        "shape_matches": [
+          [
+            "0",
+            0.92681
+          ],
+          [
+            "θ",
+            0.86899
+          ],
+          [
+            "9",
+            0.8014
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21836,
+          8135,
+          21866,
+          8183
+        ],
+        "ink_area": 444,
+        "pdf_bbox": [
+          1948.1300048828125,
+          644.0999755859375,
+          1949.909912109375,
+          646.969970703125
+        ],
+        "pdf_path_indices": [
+          36140
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87738,
+        "shape_matches": [
+          [
+            "2",
+            0.87738
+          ],
+          [
+            "3",
+            0.64681
+          ],
+          [
+            "8",
+            0.57334
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21881,
+          8136,
+          21917,
+          8181
+        ],
+        "ink_area": 317,
+        "pdf_bbox": [
+          1950.830078125,
+          644.199951171875,
+          1952.9901123046875,
+          646.8399658203125
+        ],
+        "pdf_path_indices": [
+          36141
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.70819,
+        "shape_matches": [
+          [
+            "±",
+            0.70819
+          ],
+          [
+            "1",
+            0.56361
+          ],
+          [
+            "l",
+            0.54759
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "3302±",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_079.png"
+    }
+  },
+  {
+    "bbox": [
+      21967,
+      8135,
+      22144,
+      8184
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21967,
+          8136,
+          21984,
+          8183
+        ],
+        "ink_area": 306,
+        "pdf_bbox": [
+          1955.9600830078125,
+          644.1699829101562,
+          1957.10009765625,
+          646.969970703125
+        ],
+        "pdf_path_indices": [
+          36142
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82709,
+        "shape_matches": [
+          [
+            "ι",
+            0.82709
+          ],
+          [
+            "1",
+            0.82455
+          ],
+          [
+            "J",
+            0.80272
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22006,
+          8135,
+          22035,
+          8183
+        ],
+        "ink_area": 441,
+        "pdf_bbox": [
+          1958.31005859375,
+          644.0999755859375,
+          1960.0999755859375,
+          646.969970703125
+        ],
+        "pdf_path_indices": [
+          36143
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88895,
+        "shape_matches": [
+          [
+            "2",
+            0.88895
+          ],
+          [
+            "3",
+            0.64344
+          ],
+          [
+            "9",
+            0.57022
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22050,
+          8136,
+          22106,
+          8183
+        ],
+        "ink_area": 1017,
+        "pdf_bbox": [
+          1960.9599609375,
+          644.1499633789062,
+          1964.3499755859375,
+          646.969970703125
+        ],
+        "pdf_path_indices": [
+          36144
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86261,
+        "shape_matches": [
+          [
+            "M",
+            0.86261
+          ],
+          [
+            "H",
+            0.59114
+          ],
+          [
+            "N",
+            0.58965
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          22116,
+          8149,
+          22144,
+          8184
+        ],
+        "ink_area": 397,
+        "pdf_bbox": [
+          1964.949951171875,
+          644.9400024414062,
+          1966.6800537109375,
+          647.0
+        ],
+        "pdf_path_indices": [
+          36145
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92307,
+        "shape_matches": [
+          [
+            "a",
+            0.92307
+          ],
+          [
+            "B",
+            0.68326
+          ],
+          [
+            "d",
+            0.66545
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "ι2Ma",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_080.png"
+    }
+  },
+  {
+    "bbox": [
+      21935,
+      8222,
+      22016,
+      8273
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21935,
+          8224,
+          21972,
+          8272
+        ],
+        "ink_area": 648,
+        "pdf_bbox": [
+          1954.0399169921875,
+          649.47998046875,
+          1956.2999267578125,
+          652.2799682617188
+        ],
+        "pdf_path_indices": [
+          36148
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92475,
+        "shape_matches": [
+          [
+            "P",
+            0.92475
+          ],
+          [
+            "p",
+            0.80732
+          ],
+          [
+            "F",
+            0.75952
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          21985,
+          8222,
+          22016,
+          8273
+        ],
+        "ink_area": 528,
+        "pdf_bbox": [
+          1957.0899658203125,
+          649.2999877929688,
+          1958.9599609375,
+          652.3499755859375
+        ],
+        "pdf_path_indices": [
+          36149
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91527,
+        "shape_matches": [
+          [
+            "b",
+            0.91527
+          ],
+          [
+            "h",
+            0.7513
+          ],
+          [
+            "5",
+            0.72309
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_081.png"
+    }
+  },
+  {
+    "bbox": [
+      21829,
+      8224,
+      21879,
+      8273
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21829,
+          8224,
+          21879,
+          8273
+        ],
+        "ink_area": 630,
+        "pdf_bbox": [
+          1947.7200927734375,
+          649.469970703125,
+          1950.7301025390625,
+          652.3499755859375
+        ],
+        "pdf_path_indices": [
+          36146
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85752,
+        "shape_matches": [
+          [
+            "U",
+            0.85752
+          ],
+          [
+            "υ",
+            0.77484
+          ],
+          [
+            "u",
+            0.74977
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_082.png"
+    }
+  },
+  {
+    "bbox": [
+      1608,
+      11856,
+      1776,
+      11906
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1608,
+          11856,
+          1634,
+          11906
+        ],
+        "ink_area": 440,
+        "pdf_bbox": [
+          733.7479858398438,
+          867.3699340820312,
+          736.7999877929688,
+          870.8539428710938
+        ],
+        "pdf_path_indices": [
+          36151
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81717,
+        "shape_matches": [
+          [
+            "8",
+            0.81717
+          ],
+          [
+            "3",
+            0.68856
+          ],
+          [
+            "δ",
+            0.63605
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1650,
+          11858,
+          1681,
+          11904
+        ],
+        "ink_area": 483,
+        "pdf_bbox": [
+          736.969970703125,
+          867.469970703125,
+          738.8299560546875,
+          870.2599487304688
+        ],
+        "pdf_path_indices": [
+          36152
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86253,
+        "shape_matches": [
+          [
+            "5",
+            0.86253
+          ],
+          [
+            "6",
+            0.73987
+          ],
+          [
+            "3",
+            0.73476
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1695,
+          11858,
+          1726,
+          11904
+        ],
+        "ink_area": 453,
+        "pdf_bbox": [
+          739.6800537109375,
+          867.469970703125,
+          741.550048828125,
+          870.239990234375
+        ],
+        "pdf_path_indices": [
+          36153
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97702,
+        "shape_matches": [
+          [
+            "4",
+            0.97702
+          ],
+          [
+            "1",
+            0.66051
+          ],
+          [
+            "d",
+            0.62473
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1740,
+          11858,
+          1776,
+          11902
+        ],
+        "ink_area": 244,
+        "pdf_bbox": [
+          742.3800048828125,
+          867.5099487304688,
+          744.5499877929688,
+          870.1399536132812
+        ],
+        "pdf_path_indices": [
+          36154
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.60271,
+        "shape_matches": [
+          [
+            "±",
+            0.60271
+          ],
+          [
+            "1",
+            0.55403
+          ],
+          [
+            "l",
+            0.52939
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "854±",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_083.png"
+    }
+  },
+  {
+    "bbox": [
+      1820,
+      11857,
+      1959,
+      11905
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1820,
+          11858,
+          1851,
+          11904
+        ],
+        "ink_area": 468,
+        "pdf_bbox": [
+          747.1900024414062,
+          867.469970703125,
+          749.050048828125,
+          870.239990234375
+        ],
+        "pdf_path_indices": [
+          36155
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97599,
+        "shape_matches": [
+          [
+            "4",
+            0.97599
+          ],
+          [
+            "d",
+            0.65282
+          ],
+          [
+            "1",
+            0.64381
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1865,
+          11857,
+          1920,
+          11905
+        ],
+        "ink_area": 1056,
+        "pdf_bbox": [
+          749.8400268554688,
+          867.4599609375,
+          753.2200317382812,
+          870.2799682617188
+        ],
+        "pdf_path_indices": [
+          36156
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82252,
+        "shape_matches": [
+          [
+            "M",
+            0.82252
+          ],
+          [
+            "H",
+            0.58308
+          ],
+          [
+            "N",
+            0.57849
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1930,
+          11871,
+          1959,
+          11905
+        ],
+        "ink_area": 406,
+        "pdf_bbox": [
+          753.8200073242188,
+          868.239990234375,
+          755.5599975585938,
+          870.3099975585938
+        ],
+        "pdf_path_indices": [
+          36157
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90018,
+        "shape_matches": [
+          [
+            "a",
+            0.90018
+          ],
+          [
+            "B",
+            0.73952
+          ],
+          [
+            "8",
+            0.67513
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "4Ma",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_084.png"
+    }
+  },
+  {
+    "bbox": [
+      1794,
+      11944,
+      1876,
+      11994
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1794,
+          11946,
+          1831,
+          11993
+        ],
+        "ink_area": 626,
+        "pdf_bbox": [
+          745.5899658203125,
+          872.7899780273438,
+          747.8599853515625,
+          875.5899658203125
+        ],
+        "pdf_path_indices": [
+          36160
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87866,
+        "shape_matches": [
+          [
+            "P",
+            0.87866
+          ],
+          [
+            "p",
+            0.78297
+          ],
+          [
+            "E",
+            0.75588
+          ]
+        ]
+      },
+      {
+        "bbox": [
+          1845,
+          11944,
+          1876,
+          11994
+        ],
+        "ink_area": 536,
+        "pdf_bbox": [
+          748.6500244140625,
+          872.6099853515625,
+          750.510009765625,
+          875.6599731445312
+        ],
+        "pdf_path_indices": [
+          36161
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87195,
+        "shape_matches": [
+          [
+            "b",
+            0.87195
+          ],
+          [
+            "h",
+            0.80493
+          ],
+          [
+            "5",
+            0.74322
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Pb",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_085.png"
+    }
+  },
+  {
+    "bbox": [
+      1688,
+      11946,
+      1738,
+      11994
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1688,
+          11946,
+          1738,
+          11994
+        ],
+        "ink_area": 612,
+        "pdf_bbox": [
+          739.2699584960938,
+          872.7699584960938,
+          742.2899780273438,
+          875.6599731445312
+        ],
+        "pdf_path_indices": [
+          36158
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84648,
+        "shape_matches": [
+          [
+            "U",
+            0.84648
+          ],
+          [
+            "υ",
+            0.75269
+          ],
+          [
+            "u",
+            0.71825
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "U",
+    "reason": "dating_fraction_context",
+    "files": {
+      "original": "other/aux_086.png"
+    }
+  }
+]

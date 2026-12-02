@@ -1,0 +1,53 @@
+ 
+引用格式：李亚林，曹宏，李大军，等，2026. 塔里木盆地台盆区超深油气地震技术及应用[J]. 地质力学学报，32（5）：1101−1128. DOI：
+10.12090/j.issn.1006-6616.2026093
+Citation: LI Y L，CAO H，LI D J，et al.，2026. Seismic technology and its application to ultra-deep oil and gas in the platform area of the Tarim Basin[J].
+Journal of Geomechanics，32（5）：1101−1128. DOI：10.12090/j.issn.1006-6616.2026093
+塔里木盆地台盆区超深油气地震技术及应用
+李亚林1， 曹　宏1， 李大军2,3， 张银涛2,3， 段文胜2,3， 孙　冲2,3
+LI Yalin1，CAO Hong1，LI Dajun2,3，ZHANG Yintao2,3，DUAN Wensheng2,3，SUN Chong2,3
+1.　中国石油集团东方地球物理公司，河北 涿州 072751；
+2.　中国石油塔里木油田公司，新疆 库尔勒 841000；
+3.　中国石油天然气集团有限公司超深层复杂油气藏勘探开发技术研发中心，新疆 库尔勒 841000
+1.　BGP Inc., CNPC, Zhuozhou 072751, Hebei, China;
+2.　PetroChina Tarim Oilfield Company, Korla 841000, Xinjiang, China;
+3.　R&D Center for Ultra-Deep Complex Reservoir Exploration and Development, CNPC, Korla 841000, Xinjiang, China
+Seismic technology and its application to ultra-deep oil and gas in the platform area of the Tarim
+Basin
+Abstract:   [Objective] The platform area of the Tarim Basin has enormous potential for ultra-deep (>6,000 m) carbonate
+hydrocarbon resources. Efficient exploration and development of these resources require breakthroughs in four key areas:
+prediction of the thickness of major source rocks, characterization of the distribution of strike-slip faults, prediction of high-
+quality ultra-deep reservoirs, and detection of ultra-deep hydrocarbon accumulations. However, the great burial depths and
+strong  heterogeneity  of  the  reservoirs,  poor  seismic  source  and  receiver  conditions  in  extensive  desert  terrain,  severe
+seismic attenuation, and complex distributions of subsurface igneous intrusions result in low signal-to-noise ratios, poor
+resolution, and limited imaging accuracy of ultra-deep seismic data, hindering reliable reservoir prediction. This study aims
+to establish a systematic seismic technology framework for exploring ultra-deep carbonate hydrocarbons in the platform
+area and overcoming these key technical challenges. [Methods] Four core seismic technologies were developed to address
+these  challenges.  (1)  Energy  enhancement  and  noise  attenuation  technology,  comprising  source  excitation  using  ghost-
+reflection  focusing,  combined  reception  using  small-aperture  square  arrays,  weak-signal  enhancement  in  the  curvelet
+domain, and interbed-multiple suppression using the inverse scattering series method. (2) Fidelity-preserving bandwidth
+extension technology, comprising high-velocity layer excitation, low-frequency geophone acquisition, and wavelet-based
+consistency correction using the recorded wavelet; (3) Energy focusing and accurate positioning technology, comprising
+3D  wide-azimuth,  high-density,  small-bin,  long-offset  seismic  acquisition,  refined  migration-velocity  modeling
+incorporating  igneous  intrusions  such  as  volcanic  rocks,  detailed  Q-field  modeling,  and  Q-compensated  reverse-time
+migration.  (4)  Seismic  decoupling  mapping  technology,  comprising  seismic  decoupling  mapping  of  strike-slip  fault
+systems, source-rock thickness, ultra-deep reservoir properties, and ultra-deep fluid properties. [Results] Application of
+this technology framework in the Tabei Depression yielded significant results. The ultra-deep strike-slip faults transformed
+from weak and indistinct reflections into clearly identifiable seismic features, substantially improving fault interpretation.
+The  prediction  error  for  the  thickness  of  the  major  source  rock,  the  Lower  Cambrian  Yu'ertusi  Formation,  has  been
+constrained to within ±10 m. The coincidence rate of predicted high-quality ultra-deep carbonate reservoirs exceeds 85%;
+ 
+ 
+基金项目：中国石油天然气集团有限公司科技项目（2023ZZ16YJ04）
+This research was financially supported by the Science and Technology Project of China National Petroleum Corporation (Grant No. 2023ZZ16YJ04).
+第一作者及通信作者：李亚林（1965—），男，博士，教授级高级工程师，主要从事油气地震技术方法研究与技术管理工作。
+Email：liyal_sc@cnpc.com.cn
+收稿日期：2026−07−10；修回日期：2026−09−06；录用日期：2026−09−30；网络出版日期：2026−10−10；责任编辑：范二平
+Received：2026−07−10；Revised：2026−09−06；Accepted：2026−09−30；Available Online：2026−10−10；Handling Editor：FAN Erping
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

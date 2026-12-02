@@ -1,0 +1,30 @@
+{
+  "scope": "Step 1: vector-label detection, manual review and downstream handoff",
+  "unit_and_regression_tests_passed": 36,
+  "browser_verified": [
+    "hover-independent box selection",
+    "add/delete/restore",
+    "move/resize/numeric coordinates",
+    "Unicode text corrections",
+    "separate box and text confirmation",
+    "undo/redo",
+    "batch confirmation",
+    "disk persistence after reload",
+    "export/import",
+    "wrong-PDF import rejection",
+    "optimistic save conflicts",
+    "save failure and local draft recovery",
+    "grid coverage",
+    "bounded PDF rendering and fractional-coordinate alignment",
+    "new PDF upload and detection",
+    "drawn-range redetection preserving prior project",
+    "responsive layout"
+  ],
+  "production_review_revision": 0,
+  "production_human_confirmations": 0,
+  "limitations": [
+    "Automatic accuracy is not independently measured.",
+    "Outlined vector text is the primary supported input; scan/native-text routes are not implemented here.",
+    "Leader-line and region association stages are not implemented."
+  ]
+}

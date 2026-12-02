@@ -1,0 +1,55 @@
+[
+  {
+    "bbox": [
+      20.0,
+      19.25,
+      30.560001373291016,
+      32.9900016784668
+    ],
+    "text": "J2",
+    "suggestion": "J2",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          20.0,
+          19.25,
+          25.0,
+          32.9900016784668
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "Helvetica",
+        "font_size": 10.0,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          25.0,
+          19.25,
+          30.560001373291016,
+          32.9900016784668
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "Helvetica",
+        "font_size": 10.0,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0001"
+  }
+]

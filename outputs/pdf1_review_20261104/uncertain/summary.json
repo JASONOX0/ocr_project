@@ -1,0 +1,45 @@
+{
+  "image": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+  "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+  "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+  "pdf_clip": [
+    667.1,
+    182.0,
+    2020.4,
+    1230.4
+  ],
+  "native_to_pdf": [
+    [
+      0.1,
+      0.0,
+      667.1
+    ],
+    [
+      0.0,
+      0.1,
+      182.0
+    ]
+  ],
+  "scale": 10,
+  "algorithm": "PDF filled paths + generic font-shape matching + spatial grouping; SmallOCRCNN + font verification + positional scripts",
+  "scope": "Main geological map only; legend, tables and sections excluded",
+  "external_images_used": false,
+  "reference_annotations_used": false,
+  "image_size": [
+    13533,
+    10484
+  ],
+  "strings": 3,
+  "characters": 4,
+  "auxiliary_groups": 0,
+  "uncertain_groups": 0,
+  "mode": "vector_path_detection",
+  "recognition_enabled": false,
+  "accuracy": null,
+  "native_pixel_crops": true,
+  "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes.",
+  "source_preview_size": [
+    2350,
+    1821
+  ]
+}

@@ -1,0 +1,12 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/agw64v","index":2,"layout":{"id":"ly/8jedsjyx","name":"Blank"},"backgroundColor":"rgba(255,255,255,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/8z2xk7at","kind":"textbox","name":"按颜色提取区域块","position":{"left":52,"top":38,"width":1176,"height":65},"text":"按颜色提取区域块","style":{"fontSize":44,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/90bedcry","kind":"textbox","name":"3","position":{"left":1190,"top":672,"width":38,"height":25},"text":"3","style":{"fontSize":18,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"im/sji9g32h","kind":"image","position":{"left":52,"top":145,"width":625,"height":467},"fit":"contain","alt":"局部彩色填充区域，去除黑色文字和描边"},
+{"id":"sh/87axk7et","kind":"textbox","name":"单独查看某个色块","position":{"left":738,"top":143,"width":490,"height":40},"text":"单独查看某个色块","style":{"fontSize":27,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"im/6x0retkb","kind":"image","position":{"left":738,"top":215,"width":490,"height":170},"fit":"contain","alt":"原图绿色区域 F00144-001 的完整轮廓"},
+{"id":"sh/65sfixwn","kind":"textbox","name":"保存轮廓、颜色与页面坐标","position":{"left":738,"top":419,"width":490,"height":48},"text":"保存轮廓、颜色与页面坐标","style":{"fontSize":26,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/l4jepsf2","kind":"textbox","name":"支持悬停高亮与独立显示","position":{"left":738,"top":483,"width":490,"height":48},"text":"支持悬停高亮与独立显示","style":{"fontSize":26,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/k3axgnex","kind":"textbox","name":"相同颜色可以对应多个独立图形","position":{"left":738,"top":547,"width":490,"height":74},"text":"相同颜色可以对应多个独立图形","style":{"fontSize":26,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/j21wnixc","kind":"textbox","name":"彩色数字与符号仍需和地质区域进一步区分。","position":{"left":52,"top":637,"width":1176,"height":37},"text":"彩色数字与符号仍需和地质区域进一步区分。","style":{"fontSize":23,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

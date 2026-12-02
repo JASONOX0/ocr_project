@@ -1,0 +1,68 @@
+{
+  "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/28.JPG",
+  "pdf": "/Users/shiqichen/Desktop/ocr_project/2.pdf",
+  "config": {
+    "min_height": 28,
+    "max_height": 220,
+    "max_width": 300,
+    "max_fill_channel": 0.3,
+    "min_shape_score": 0.48,
+    "string_gap": 0.75
+  },
+  "registration": {
+    "source_size": [
+      11363,
+      6163
+    ],
+    "native_to_pdf": [
+      [
+        0.2400021829268589,
+        4.163461227337398e-06,
+        0.23743904355241113
+      ],
+      [
+        -4.163461227337398e-06,
+        0.2400021829268589,
+        0.8233152614918074
+      ]
+    ],
+    "raster_sha256": "e140743f53f833eb5071ddcd749d335a8735ed9d6f465d3215e5200a2ef3461b",
+    "pdf_sha256": "0e9acd680dea4ff1cc1f4d255c4e343d4df7a076f5cbbfddfaf71ed906e826d1",
+    "registration_method": "SIFT + RANSAC using the 300-dpi rasterization of 2.pdf and testphoto/28.JPG; affine refined from 3,782 inlier matches",
+    "matches": 4570,
+    "inliers": 3782,
+    "median_error_native_pixels": 1.1922,
+    "p95_error_native_pixels": 2.5553,
+    "note": "Registration error measures PDF-to-JPG feature alignment, not character detection accuracy. Valid only for these SHA-256-identified files. PDF/JPG page geometry verified as a full-page match; detection bounds are inferred from the largest colored map area."
+  },
+  "map_bounds": [
+    2654,
+    570,
+    8404,
+    5058
+  ],
+  "font_templates": [
+    "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+    "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+    "/System/Library/Fonts/Supplemental/Arial.ttf",
+    "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+  ],
+  "image_size": [
+    11363,
+    6163
+  ],
+  "strings": 0,
+  "characters": 0,
+  "auxiliary_groups": 3,
+  "uncertain_groups": 30,
+  "mode": "vector_path_detection",
+  "recognition_enabled": false,
+  "accuracy": null,
+  "native_pixel_crops": true,
+  "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes.",
+  "source_preview_size": [
+    2350,
+    1275
+  ],
+  "seconds_total": 4.22
+}

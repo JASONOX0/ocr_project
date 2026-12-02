@@ -1,0 +1,2196 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>地质图检测与切字</title>
+<style>body{font:17px system-ui,sans-serif;color:#222;background:#f5f6f8;max-width:1380px;margin:auto;padding:24px}h1{font-size:28px}p{line-height:1.7;color:#555}a{color:#115ac0}nav{position:sticky;top:0;background:#fff;padding:12px;z-index:3;border-bottom:1px solid #ddd}nav a{margin-right:18px}svg{width:100%;max-height:85vh;background:white}rect{fill:transparent;stroke:#115ac0;stroke-width:2}svg text{font:18px sans-serif;fill:#004db5;paint-order:stroke;stroke:white;stroke-width:3px}article{background:white;margin:22px 0;padding:22px;border:1px solid #ddd;scroll-margin-top:65px}h2{font-size:23px;margin-top:0}h2 span{font-size:15px;font-weight:normal;color:#935a00}.string{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:24px}.string label{display:block;margin-bottom:8px}.string img{height:130px;max-width:100%;object-fit:contain;object-position:left}.chars{display:flex;gap:12px;flex-wrap:wrap}.char{border:1px solid #ccc;padding:10px;width:125px;background:white;text-align:center}.char img{height:90px;max-width:115px;object-fit:contain;display:block;margin:10px auto}.char small,.other small{display:block;font-size:11px;color:#777}.other img{max-height:110px;max-width:200px}pre{white-space:pre-wrap;font-size:12px}details{margin-top:16px;padding:10px;background:white}button{font:inherit;padding:6px 12px}.notice{background:#fff7dd;padding:12px}.ocr-result{background:#eef6ff;padding:10px}body.hide-mask .char a:nth-of-type(2){display:none}</style>
+<h1>地质图：字符串定位与逐字切图</h1><p>28.JPG · 11363 × 6163 像素 · 30 个字符串候选 · 30 张单字切图</p><p class="notice">本页自动提取 PDF 原始字形轮廓，再按空间关系组成字符串。不是仅靠 PNG 像素检测，也没有运行 CNN 识别。编号和字形提示不是识别真值。每字上图保留彩色原图，下图只渲染该字对应的 PDF 轮廓，排除独立地图线条；被地图线遮住的原始笔画也可能保留。请检查漏字、误框、粘连和笔画损伤；自动检测不等于人工核对。</p>
+<nav><a href="#map">字符串总览</a><a href="characters_overview.png">所有单字框</a><a href="detections.json">坐标与文件清单</a><button onclick="document.body.classList.toggle('hide-mask')">显示／隐藏单字去线图</button></nav>
+<p class="notice">整图仅显示缩小导航预览；字符串和单字符原图切片保持 1:1 原始像素，没有缩小。预览中相邻编号可能拥挤，请点击单个字符串查看。</p><p class="notice">本页只收录待复核的额外候选，不计入主结果的字符串数量。可能包含图框标记、非目标文字或误框；仍保留逐字切图供检查。</p><section id="map"><p>点击框跳到对应字符串；点击切图可以打开原尺寸图片。</p><svg viewBox="0 0 11363 6163"><image href="source.png" width="11363" height="6163"/><a href="#S0001"><rect x="3063" y="741" width="23" height="31"/><text x="3063" y="737">S0001</text></a><a href="#S0002"><rect x="7550" y="879" width="24" height="31"/><text x="7550" y="875">S0002</text></a><a href="#S0003"><rect x="5222" y="1068" width="24" height="31"/><text x="5222" y="1064">S0003</text></a><a href="#S0004"><rect x="3763" y="1080" width="23" height="31"/><text x="3763" y="1076">S0004</text></a><a href="#S0005"><rect x="4244" y="1203" width="24" height="31"/><text x="4244" y="1199">S0005</text></a><a href="#S0006"><rect x="6428" y="1423" width="24" height="31"/><text x="6428" y="1419">S0006</text></a><a href="#S0007"><rect x="3547" y="1542" width="24" height="30"/><text x="3547" y="1538">S0007</text></a><a href="#S0008"><rect x="7313" y="1643" width="24" height="31"/><text x="7313" y="1639">S0008</text></a><a href="#S0009"><rect x="7869" y="1678" width="24" height="30"/><text x="7869" y="1674">S0009</text></a><a href="#S0010"><rect x="3632" y="2114" width="24" height="31"/><text x="3632" y="2110">S0010</text></a><a href="#S0011"><rect x="8158" y="2187" width="24" height="30"/><text x="8158" y="2183">S0011</text></a><a href="#S0012"><rect x="5648" y="2341" width="24" height="31"/><text x="5648" y="2337">S0012</text></a><a href="#S0013"><rect x="4959" y="2351" width="24" height="30"/><text x="4959" y="2347">S0013</text></a><a href="#S0014"><rect x="7656" y="2538" width="24" height="30"/><text x="7656" y="2534">S0014</text></a><a href="#S0015"><rect x="5672" y="2805" width="24" height="30"/><text x="5672" y="2801">S0015</text></a><a href="#S0016"><rect x="7227" y="2915" width="23" height="30"/><text x="7227" y="2911">S0016</text></a><a href="#S0017"><rect x="3838" y="3019" width="24" height="30"/><text x="3838" y="3015">S0017</text></a><a href="#S0018"><rect x="3056" y="3085" width="24" height="31"/><text x="3056" y="3081">S0018</text></a><a href="#S0019"><rect x="3899" y="3207" width="24" height="31"/><text x="3899" y="3203">S0019</text></a><a href="#S0020"><rect x="5545" y="3358" width="24" height="30"/><text x="5545" y="3354">S0020</text></a><a href="#S0021"><rect x="3864" y="3771" width="24" height="31"/><text x="3864" y="3767">S0021</text></a><a href="#S0022"><rect x="5623" y="3860" width="24" height="31"/><text x="5623" y="3856">S0022</text></a><a href="#S0023"><rect x="5269" y="3866" width="24" height="31"/><text x="5269" y="3862">S0023</text></a><a href="#S0024"><rect x="7074" y="3952" width="24" height="30"/><text x="7074" y="3948">S0024</text></a><a href="#S0025"><rect x="3665" y="3991" width="23" height="30"/><text x="3665" y="3987">S0025</text></a><a href="#S0026"><rect x="2969" y="4414" width="24" height="31"/><text x="2969" y="4410">S0026</text></a><a href="#S0027"><rect x="7948" y="4456" width="24" height="31"/><text x="7948" y="4452">S0027</text></a><a href="#S0028"><rect x="4991" y="4478" width="24" height="30"/><text x="4991" y="4474">S0028</text></a><a href="#S0029"><rect x="6165" y="4529" width="23" height="31"/><text x="6165" y="4525">S0029</text></a><a href="#S0030"><rect x="4000" y="4893" width="24" height="31"/><text x="4000" y="4889">S0030</text></a></svg></section><article id="S0001"><h2>S0001 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3063, 741, 3086, 772]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0001/raw.png"></div><div><label>单字框</label><img src="strings/S0001/boxes.png"></div><div><label>去线结果</label><img src="strings/S0001/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0001/chars/001_raw.png"><img src="strings/S0001/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0001/chars/001_mask.png"><img src="strings/S0001/chars/001_mask.png" alt="单字去线图"></a><small>[3063, 741, 3086, 772]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3063,
+    741,
+    3086,
+    772
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3063,
+        741,
+        3086,
+        772
+      ],
+      &quot;ink_area&quot;: 224,
+      &quot;pdf_bbox&quot;: [
+        735.3500366210938,
+        178.71990966796875,
+        740.9500122070312,
+        185.9499053955078
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27558
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.86339,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.86339
+        ],
+        [
+          &quot;c&quot;,
+          0.62865
+        ],
+        [
+          &quot;0&quot;,
+          0.61017
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3059,
+        737,
+        3090,
+        776
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0001/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0001/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0001/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0001/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0001/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0001/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0001&quot;,
+  &quot;crop_bbox&quot;: [
+    3056,
+    734,
+    3093,
+    779
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0002"><h2>S0002 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7550, 879, 7574, 910]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0002/raw.png"></div><div><label>单字框</label><img src="strings/S0002/boxes.png"></div><div><label>去线结果</label><img src="strings/S0002/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0002/chars/001_raw.png"><img src="strings/S0002/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/001_mask.png"><img src="strings/S0002/chars/001_mask.png" alt="单字去线图"></a><small>[7550, 879, 7574, 910]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7550,
+    879,
+    7574,
+    910
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7550,
+        879,
+        7574,
+        910
+      ],
+      &quot;ink_area&quot;: 230,
+      &quot;pdf_bbox&quot;: [
+        1812.31005859375,
+        211.79998779296875,
+        1817.9100341796875,
+        219.0399932861328
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27695
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.87123,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.87123
+        ],
+        [
+          &quot;c&quot;,
+          0.65089
+        ],
+        [
+          &quot;e&quot;,
+          0.63769
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7546,
+        875,
+        7578,
+        914
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0002/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0002/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0002/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0002&quot;,
+  &quot;crop_bbox&quot;: [
+    7543,
+    872,
+    7581,
+    917
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0003"><h2>S0003 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [5222, 1068, 5246, 1099]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0003/raw.png"></div><div><label>单字框</label><img src="strings/S0003/boxes.png"></div><div><label>去线结果</label><img src="strings/S0003/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0003/chars/001_raw.png"><img src="strings/S0003/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0003/chars/001_mask.png"><img src="strings/S0003/chars/001_mask.png" alt="单字去线图"></a><small>[5222, 1068, 5246, 1099]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    5222,
+    1068,
+    5246,
+    1099
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        5222,
+        1068,
+        5246,
+        1099
+      ],
+      &quot;ink_area&quot;: 231,
+      &quot;pdf_bbox&quot;: [
+        1253.6199951171875,
+        257.20001220703125,
+        1259.219970703125,
+        264.4400329589844
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27548
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.84996,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.84996
+        ],
+        [
+          &quot;c&quot;,
+          0.64806
+        ],
+        [
+          &quot;e&quot;,
+          0.63287
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        5218,
+        1064,
+        5250,
+        1103
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0003/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0003/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0003/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0003/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0003/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0003/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0003&quot;,
+  &quot;crop_bbox&quot;: [
+    5215,
+    1061,
+    5253,
+    1106
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0004"><h2>S0004 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3763, 1080, 3786, 1111]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0004/raw.png"></div><div><label>单字框</label><img src="strings/S0004/boxes.png"></div><div><label>去线结果</label><img src="strings/S0004/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0004/chars/001_raw.png"><img src="strings/S0004/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0004/chars/001_mask.png"><img src="strings/S0004/chars/001_mask.png" alt="单字去线图"></a><small>[3763, 1080, 3786, 1111]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3763,
+    1080,
+    3786,
+    1111
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3763,
+        1080,
+        3786,
+        1111
+      ],
+      &quot;ink_area&quot;: 224,
+      &quot;pdf_bbox&quot;: [
+        903.3099975585938,
+        260.08001708984375,
+        908.9099731445312,
+        267.3100280761719
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27661
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.86808,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.86808
+        ],
+        [
+          &quot;c&quot;,
+          0.63139
+        ],
+        [
+          &quot;e&quot;,
+          0.61943
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3759,
+        1076,
+        3790,
+        1115
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0004/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0004/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0004/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0004/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0004/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0004/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0004&quot;,
+  &quot;crop_bbox&quot;: [
+    3756,
+    1073,
+    3793,
+    1118
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0005"><h2>S0005 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [4244, 1203, 4268, 1234]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0005/raw.png"></div><div><label>单字框</label><img src="strings/S0005/boxes.png"></div><div><label>去线结果</label><img src="strings/S0005/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0005/chars/001_raw.png"><img src="strings/S0005/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0005/chars/001_mask.png"><img src="strings/S0005/chars/001_mask.png" alt="单字去线图"></a><small>[4244, 1203, 4268, 1234]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    4244,
+    1203,
+    4268,
+    1234
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        4244,
+        1203,
+        4268,
+        1234
+      ],
+      &quot;ink_area&quot;: 224,
+      &quot;pdf_bbox&quot;: [
+        1018.9700317382812,
+        289.61993408203125,
+        1024.580078125,
+        296.8499450683594
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27656
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.8159,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.8159
+        ],
+        [
+          &quot;c&quot;,
+          0.61736
+        ],
+        [
+          &quot;0&quot;,
+          0.60192
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        4240,
+        1199,
+        4272,
+        1238
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0005/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0005/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0005/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0005/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0005/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0005/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0005&quot;,
+  &quot;crop_bbox&quot;: [
+    4237,
+    1196,
+    4275,
+    1241
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0006"><h2>S0006 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [6428, 1423, 6452, 1454]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0006/raw.png"></div><div><label>单字框</label><img src="strings/S0006/boxes.png"></div><div><label>去线结果</label><img src="strings/S0006/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0006/chars/001_raw.png"><img src="strings/S0006/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0006/chars/001_mask.png"><img src="strings/S0006/chars/001_mask.png" alt="单字去线图"></a><small>[6428, 1423, 6452, 1454]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    6428,
+    1423,
+    6452,
+    1454
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        6428,
+        1423,
+        6452,
+        1454
+      ],
+      &quot;ink_area&quot;: 233,
+      &quot;pdf_bbox&quot;: [
+        1543.0400390625,
+        342.36993408203125,
+        1548.6400146484375,
+        349.6099548339844
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27530
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.8672,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.8672
+        ],
+        [
+          &quot;c&quot;,
+          0.65346
+        ],
+        [
+          &quot;e&quot;,
+          0.63899
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        6424,
+        1419,
+        6456,
+        1458
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0006/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0006/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0006/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0006/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0006/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0006/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0006&quot;,
+  &quot;crop_bbox&quot;: [
+    6421,
+    1416,
+    6459,
+    1461
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0007"><h2>S0007 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3547, 1542, 3571, 1572]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0007/raw.png"></div><div><label>单字框</label><img src="strings/S0007/boxes.png"></div><div><label>去线结果</label><img src="strings/S0007/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0007/chars/001_raw.png"><img src="strings/S0007/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0007/chars/001_mask.png"><img src="strings/S0007/chars/001_mask.png" alt="单字去线图"></a><small>[3547, 1542, 3571, 1572]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3547,
+    1542,
+    3571,
+    1572
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3547,
+        1542,
+        3571,
+        1572
+      ],
+      &quot;ink_area&quot;: 225,
+      &quot;pdf_bbox&quot;: [
+        851.5900268554688,
+        370.82000732421875,
+        857.1900024414062,
+        378.0600280761719
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27585
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.83536,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.83536
+        ],
+        [
+          &quot;c&quot;,
+          0.65805
+        ],
+        [
+          &quot;e&quot;,
+          0.65211
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3543,
+        1538,
+        3575,
+        1576
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0007/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0007/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0007/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0007/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0007/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0007/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0007&quot;,
+  &quot;crop_bbox&quot;: [
+    3540,
+    1535,
+    3578,
+    1579
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0008"><h2>S0008 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7313, 1643, 7337, 1674]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0008/raw.png"></div><div><label>单字框</label><img src="strings/S0008/boxes.png"></div><div><label>去线结果</label><img src="strings/S0008/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0008/chars/001_raw.png"><img src="strings/S0008/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0008/chars/001_mask.png"><img src="strings/S0008/chars/001_mask.png" alt="单字去线图"></a><small>[7313, 1643, 7337, 1674]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7313,
+    1643,
+    7337,
+    1674
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7313,
+        1643,
+        7337,
+        1674
+      ],
+      &quot;ink_area&quot;: 231,
+      &quot;pdf_bbox&quot;: [
+        1755.4300537109375,
+        395.23992919921875,
+        1761.030029296875,
+        402.4799499511719
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27538
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.82183,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.82183
+        ],
+        [
+          &quot;c&quot;,
+          0.63897
+        ],
+        [
+          &quot;0&quot;,
+          0.62556
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7309,
+        1639,
+        7341,
+        1678
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0008/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0008/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0008/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0008/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0008/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0008/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0008&quot;,
+  &quot;crop_bbox&quot;: [
+    7306,
+    1636,
+    7344,
+    1681
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0009"><h2>S0009 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7869, 1678, 7893, 1708]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0009/raw.png"></div><div><label>单字框</label><img src="strings/S0009/boxes.png"></div><div><label>去线结果</label><img src="strings/S0009/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0009/chars/001_raw.png"><img src="strings/S0009/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0009/chars/001_mask.png"><img src="strings/S0009/chars/001_mask.png" alt="单字去线图"></a><small>[7869, 1678, 7893, 1708]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7869,
+    1678,
+    7893,
+    1708
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7869,
+        1678,
+        7893,
+        1708
+      ],
+      &quot;ink_area&quot;: 225,
+      &quot;pdf_bbox&quot;: [
+        1888.989990234375,
+        403.50994873046875,
+        1894.5999755859375,
+        410.7399597167969
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27543
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.79599,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.79599
+        ],
+        [
+          &quot;c&quot;,
+          0.672
+        ],
+        [
+          &quot;e&quot;,
+          0.65831
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7865,
+        1674,
+        7897,
+        1712
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0009/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0009/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0009/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0009/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0009/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0009/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0009&quot;,
+  &quot;crop_bbox&quot;: [
+    7862,
+    1671,
+    7900,
+    1715
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0010"><h2>S0010 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3632, 2114, 3656, 2145]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0010/raw.png"></div><div><label>单字框</label><img src="strings/S0010/boxes.png"></div><div><label>去线结果</label><img src="strings/S0010/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0010/chars/001_raw.png"><img src="strings/S0010/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0010/chars/001_mask.png"><img src="strings/S0010/chars/001_mask.png" alt="单字去线图"></a><small>[3632, 2114, 3656, 2145]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3632,
+    2114,
+    3656,
+    2145
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3632,
+        2114,
+        3656,
+        2145
+      ],
+      &quot;ink_area&quot;: 227,
+      &quot;pdf_bbox&quot;: [
+        871.9700317382812,
+        508.26995849609375,
+        877.5800170898438,
+        515.5099487304688
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27651
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.84169,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.84169
+        ],
+        [
+          &quot;c&quot;,
+          0.64345
+        ],
+        [
+          &quot;e&quot;,
+          0.62825
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3628,
+        2110,
+        3660,
+        2149
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0010/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0010/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0010/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0010/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0010/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0010/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0010&quot;,
+  &quot;crop_bbox&quot;: [
+    3625,
+    2107,
+    3663,
+    2152
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0011"><h2>S0011 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [8158, 2187, 8182, 2217]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0011/raw.png"></div><div><label>单字框</label><img src="strings/S0011/boxes.png"></div><div><label>去线结果</label><img src="strings/S0011/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0011/chars/001_raw.png"><img src="strings/S0011/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0011/chars/001_mask.png"><img src="strings/S0011/chars/001_mask.png" alt="单字去线图"></a><small>[8158, 2187, 8182, 2217]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    8158,
+    2187,
+    8182,
+    2217
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        8158,
+        2187,
+        8182,
+        2217
+      ],
+      &quot;ink_area&quot;: 230,
+      &quot;pdf_bbox&quot;: [
+        1958.260009765625,
+        525.7099609375,
+        1963.8599853515625,
+        532.949951171875
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27581
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.78631,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.78631
+        ],
+        [
+          &quot;c&quot;,
+          0.68911
+        ],
+        [
+          &quot;e&quot;,
+          0.67522
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        8154,
+        2183,
+        8186,
+        2221
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0011/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0011/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0011/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0011/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0011/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0011/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0011&quot;,
+  &quot;crop_bbox&quot;: [
+    8151,
+    2180,
+    8189,
+    2224
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0012"><h2>S0012 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [5648, 2341, 5672, 2372]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0012/raw.png"></div><div><label>单字框</label><img src="strings/S0012/boxes.png"></div><div><label>去线结果</label><img src="strings/S0012/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0012/chars/001_raw.png"><img src="strings/S0012/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0012/chars/001_mask.png"><img src="strings/S0012/chars/001_mask.png" alt="单字去线图"></a><small>[5648, 2341, 5672, 2372]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    5648,
+    2341,
+    5672,
+    2372
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        5648,
+        2341,
+        5672,
+        2372
+      ],
+      &quot;ink_area&quot;: 231,
+      &quot;pdf_bbox&quot;: [
+        1355.8499755859375,
+        562.68994140625,
+        1361.449951171875,
+        569.929931640625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27577
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.86879,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.86879
+        ],
+        [
+          &quot;c&quot;,
+          0.64989
+        ],
+        [
+          &quot;e&quot;,
+          0.63551
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        5644,
+        2337,
+        5676,
+        2376
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0012/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0012/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0012/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0012/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0012/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0012/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0012&quot;,
+  &quot;crop_bbox&quot;: [
+    5641,
+    2334,
+    5679,
+    2379
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0013"><h2>S0013 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [4959, 2351, 4983, 2381]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0013/raw.png"></div><div><label>单字框</label><img src="strings/S0013/boxes.png"></div><div><label>去线结果</label><img src="strings/S0013/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0013/chars/001_raw.png"><img src="strings/S0013/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0013/chars/001_mask.png"><img src="strings/S0013/chars/001_mask.png" alt="单字去线图"></a><small>[4959, 2351, 4983, 2381]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    4959,
+    2351,
+    4983,
+    2381
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        4959,
+        2351,
+        4983,
+        2381
+      ],
+      &quot;ink_area&quot;: 232,
+      &quot;pdf_bbox&quot;: [
+        1190.4599609375,
+        565.0899658203125,
+        1196.0699462890625,
+        572.3199462890625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27553
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.7859,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.7859
+        ],
+        [
+          &quot;c&quot;,
+          0.69341
+        ],
+        [
+          &quot;e&quot;,
+          0.67932
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        4955,
+        2347,
+        4987,
+        2385
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0013/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0013/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0013/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0013/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0013/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0013/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0013&quot;,
+  &quot;crop_bbox&quot;: [
+    4952,
+    2344,
+    4990,
+    2388
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0014"><h2>S0014 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7656, 2538, 7680, 2568]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0014/raw.png"></div><div><label>单字框</label><img src="strings/S0014/boxes.png"></div><div><label>去线结果</label><img src="strings/S0014/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0014/chars/001_raw.png"><img src="strings/S0014/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0014/chars/001_mask.png"><img src="strings/S0014/chars/001_mask.png" alt="单字去线图"></a><small>[7656, 2538, 7680, 2568]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7656,
+    2538,
+    7680,
+    2568
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7656,
+        2538,
+        7680,
+        2568
+      ],
+      &quot;ink_area&quot;: 229,
+      &quot;pdf_bbox&quot;: [
+        1837.8699951171875,
+        609.8399658203125,
+        1843.469970703125,
+        617.0699462890625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27620
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.84217,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.84217
+        ],
+        [
+          &quot;c&quot;,
+          0.65519
+        ],
+        [
+          &quot;e&quot;,
+          0.64749
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7652,
+        2534,
+        7684,
+        2572
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0014/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0014/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0014/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0014/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0014/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0014/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0014&quot;,
+  &quot;crop_bbox&quot;: [
+    7649,
+    2531,
+    7687,
+    2575
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0015"><h2>S0015 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [5672, 2805, 5696, 2835]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0015/raw.png"></div><div><label>单字框</label><img src="strings/S0015/boxes.png"></div><div><label>去线结果</label><img src="strings/S0015/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0015/chars/001_raw.png"><img src="strings/S0015/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0015/chars/001_mask.png"><img src="strings/S0015/chars/001_mask.png" alt="单字去线图"></a><small>[5672, 2805, 5696, 2835]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    5672,
+    2805,
+    5696,
+    2835
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        5672,
+        2805,
+        5696,
+        2835
+      ],
+      &quot;ink_area&quot;: 224,
+      &quot;pdf_bbox&quot;: [
+        1361.6700439453125,
+        674.0599975585938,
+        1367.27001953125,
+        681.2899780273438
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27615
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.77859,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.77859
+        ],
+        [
+          &quot;c&quot;,
+          0.6783
+        ],
+        [
+          &quot;e&quot;,
+          0.66316
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        5668,
+        2801,
+        5700,
+        2839
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0015/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0015/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0015/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0015/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0015/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0015/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0015&quot;,
+  &quot;crop_bbox&quot;: [
+    5665,
+    2798,
+    5703,
+    2842
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0016"><h2>S0016 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7227, 2915, 7250, 2945]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0016/raw.png"></div><div><label>单字框</label><img src="strings/S0016/boxes.png"></div><div><label>去线结果</label><img src="strings/S0016/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0016/chars/001_raw.png"><img src="strings/S0016/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0016/chars/001_mask.png"><img src="strings/S0016/chars/001_mask.png" alt="单字去线图"></a><small>[7227, 2915, 7250, 2945]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7227,
+    2915,
+    7250,
+    2945
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7227,
+        2915,
+        7250,
+        2945
+      ],
+      &quot;ink_area&quot;: 220,
+      &quot;pdf_bbox&quot;: [
+        1734.6800537109375,
+        700.3899536132812,
+        1740.280029296875,
+        707.6299438476562
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27573
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.8149,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.8149
+        ],
+        [
+          &quot;c&quot;,
+          0.66058
+        ],
+        [
+          &quot;e&quot;,
+          0.65716
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7223,
+        2911,
+        7254,
+        2949
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0016/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0016/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0016/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0016/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0016/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0016/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0016&quot;,
+  &quot;crop_bbox&quot;: [
+    7220,
+    2908,
+    7257,
+    2952
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0017"><h2>S0017 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3838, 3019, 3862, 3049]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0017/raw.png"></div><div><label>单字框</label><img src="strings/S0017/boxes.png"></div><div><label>去线结果</label><img src="strings/S0017/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0017/chars/001_raw.png"><img src="strings/S0017/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0017/chars/001_mask.png"><img src="strings/S0017/chars/001_mask.png" alt="单字去线图"></a><small>[3838, 3019, 3862, 3049]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3838,
+    3019,
+    3862,
+    3049
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3838,
+        3019,
+        3862,
+        3049
+      ],
+      &quot;ink_area&quot;: 229,
+      &quot;pdf_bbox&quot;: [
+        921.510009765625,
+        725.2999877929688,
+        927.1099853515625,
+        732.5399780273438
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27666
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.84063,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.84063
+        ],
+        [
+          &quot;c&quot;,
+          0.65441
+        ],
+        [
+          &quot;e&quot;,
+          0.6485
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3834,
+        3015,
+        3866,
+        3053
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0017/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0017/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0017/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0017/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0017/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0017/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0017&quot;,
+  &quot;crop_bbox&quot;: [
+    3831,
+    3012,
+    3869,
+    3056
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0018"><h2>S0018 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3056, 3085, 3080, 3116]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0018/raw.png"></div><div><label>单字框</label><img src="strings/S0018/boxes.png"></div><div><label>去线结果</label><img src="strings/S0018/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0018/chars/001_raw.png"><img src="strings/S0018/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0018/chars/001_mask.png"><img src="strings/S0018/chars/001_mask.png" alt="单字去线图"></a><small>[3056, 3085, 3080, 3116]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3056,
+    3085,
+    3080,
+    3116
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3056,
+        3085,
+        3080,
+        3116
+      ],
+      &quot;ink_area&quot;: 234,
+      &quot;pdf_bbox&quot;: [
+        733.8200073242188,
+        741.3199462890625,
+        739.4199829101562,
+        748.5599365234375
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27646
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.82089,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.82089
+        ],
+        [
+          &quot;c&quot;,
+          0.63138
+        ],
+        [
+          &quot;e&quot;,
+          0.61778
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3052,
+        3081,
+        3084,
+        3120
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0018/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0018/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0018/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0018/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0018/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0018/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0018&quot;,
+  &quot;crop_bbox&quot;: [
+    3049,
+    3078,
+    3087,
+    3123
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0019"><h2>S0019 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3899, 3207, 3923, 3238]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0019/raw.png"></div><div><label>单字框</label><img src="strings/S0019/boxes.png"></div><div><label>去线结果</label><img src="strings/S0019/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0019/chars/001_raw.png"><img src="strings/S0019/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0019/chars/001_mask.png"><img src="strings/S0019/chars/001_mask.png" alt="单字去线图"></a><small>[3899, 3207, 3923, 3238]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3899,
+    3207,
+    3923,
+    3238
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3899,
+        3207,
+        3923,
+        3238
+      ],
+      &quot;ink_area&quot;: 230,
+      &quot;pdf_bbox&quot;: [
+        936.1000366210938,
+        770.5499877929688,
+        941.7000122070312,
+        777.7899780273438
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27690
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.86187,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.86187
+        ],
+        [
+          &quot;c&quot;,
+          0.65017
+        ],
+        [
+          &quot;e&quot;,
+          0.63414
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3895,
+        3203,
+        3927,
+        3242
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0019/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0019/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0019/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0019/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0019/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0019/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0019&quot;,
+  &quot;crop_bbox&quot;: [
+    3892,
+    3200,
+    3930,
+    3245
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0020"><h2>S0020 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [5545, 3358, 5569, 3388]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0020/raw.png"></div><div><label>单字框</label><img src="strings/S0020/boxes.png"></div><div><label>去线结果</label><img src="strings/S0020/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0020/chars/001_raw.png"><img src="strings/S0020/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0020/chars/001_mask.png"><img src="strings/S0020/chars/001_mask.png" alt="单字去线图"></a><small>[5545, 3358, 5569, 3388]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    5545,
+    3358,
+    5569,
+    3388
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        5545,
+        3358,
+        5569,
+        3388
+      ],
+      &quot;ink_area&quot;: 225,
+      &quot;pdf_bbox&quot;: [
+        1331.1700439453125,
+        806.72998046875,
+        1336.77001953125,
+        813.969970703125
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27610
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.79537,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.79537
+        ],
+        [
+          &quot;c&quot;,
+          0.67801
+        ],
+        [
+          &quot;e&quot;,
+          0.66698
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        5541,
+        3354,
+        5573,
+        3392
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0020/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0020/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0020/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0020/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0020/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0020/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0020&quot;,
+  &quot;crop_bbox&quot;: [
+    5538,
+    3351,
+    5576,
+    3395
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0021"><h2>S0021 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3864, 3771, 3888, 3802]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0021/raw.png"></div><div><label>单字框</label><img src="strings/S0021/boxes.png"></div><div><label>去线结果</label><img src="strings/S0021/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0021/chars/001_raw.png"><img src="strings/S0021/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0021/chars/001_mask.png"><img src="strings/S0021/chars/001_mask.png" alt="单字去线图"></a><small>[3864, 3771, 3888, 3802]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3864,
+    3771,
+    3888,
+    3802
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3864,
+        3771,
+        3888,
+        3802
+      ],
+      &quot;ink_area&quot;: 232,
+      &quot;pdf_bbox&quot;: [
+        927.7900390625,
+        905.9899291992188,
+        933.4000244140625,
+        913.2299194335938
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27641
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.79006,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.79006
+        ],
+        [
+          &quot;c&quot;,
+          0.62533
+        ],
+        [
+          &quot;0&quot;,
+          0.6215
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3860,
+        3767,
+        3892,
+        3806
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0021/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0021/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0021/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0021/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0021/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0021/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0021&quot;,
+  &quot;crop_bbox&quot;: [
+    3857,
+    3764,
+    3895,
+    3809
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0022"><h2>S0022 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [5623, 3860, 5647, 3891]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0022/raw.png"></div><div><label>单字框</label><img src="strings/S0022/boxes.png"></div><div><label>去线结果</label><img src="strings/S0022/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0022/chars/001_raw.png"><img src="strings/S0022/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0022/chars/001_mask.png"><img src="strings/S0022/chars/001_mask.png" alt="单字去线图"></a><small>[5623, 3860, 5647, 3891]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    5623,
+    3860,
+    5647,
+    3891
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        5623,
+        3860,
+        5647,
+        3891
+      ],
+      &quot;ink_area&quot;: 223,
+      &quot;pdf_bbox&quot;: [
+        1349.949951171875,
+        927.2699584960938,
+        1355.5499267578125,
+        934.4999389648438
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27595
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.81659,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.81659
+        ],
+        [
+          &quot;c&quot;,
+          0.61235
+        ],
+        [
+          &quot;e&quot;,
+          0.59513
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        5619,
+        3856,
+        5651,
+        3895
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0022/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0022/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0022/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0022/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0022/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0022/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0022&quot;,
+  &quot;crop_bbox&quot;: [
+    5616,
+    3853,
+    5654,
+    3898
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0023"><h2>S0023 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [5269, 3866, 5293, 3897]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0023/raw.png"></div><div><label>单字框</label><img src="strings/S0023/boxes.png"></div><div><label>去线结果</label><img src="strings/S0023/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0023/chars/001_raw.png"><img src="strings/S0023/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0023/chars/001_mask.png"><img src="strings/S0023/chars/001_mask.png" alt="单字去线图"></a><small>[5269, 3866, 5293, 3897]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    5269,
+    3866,
+    5293,
+    3897
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        5269,
+        3866,
+        5293,
+        3897
+      ],
+      &quot;ink_area&quot;: 232,
+      &quot;pdf_bbox&quot;: [
+        1264.8699951171875,
+        928.7599487304688,
+        1270.469970703125,
+        935.9999389648438
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27568
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.83289,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.83289
+        ],
+        [
+          &quot;c&quot;,
+          0.64546
+        ],
+        [
+          &quot;e&quot;,
+          0.62766
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        5265,
+        3862,
+        5297,
+        3901
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0023/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0023/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0023/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0023/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0023/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0023/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0023&quot;,
+  &quot;crop_bbox&quot;: [
+    5262,
+    3859,
+    5300,
+    3904
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0024"><h2>S0024 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7074, 3952, 7098, 3982]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0024/raw.png"></div><div><label>单字框</label><img src="strings/S0024/boxes.png"></div><div><label>去线结果</label><img src="strings/S0024/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0024/chars/001_raw.png"><img src="strings/S0024/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0024/chars/001_mask.png"><img src="strings/S0024/chars/001_mask.png" alt="单字去线图"></a><small>[7074, 3952, 7098, 3982]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7074,
+    3952,
+    7098,
+    3982
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7074,
+        3952,
+        7098,
+        3982
+      ],
+      &quot;ink_area&quot;: 228,
+      &quot;pdf_bbox&quot;: [
+        1698.1099853515625,
+        949.2499389648438,
+        1703.7099609375,
+        956.4899291992188
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27590
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.81835,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.81835
+        ],
+        [
+          &quot;c&quot;,
+          0.66844
+        ],
+        [
+          &quot;e&quot;,
+          0.65806
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7070,
+        3948,
+        7102,
+        3986
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0024/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0024/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0024/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0024/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0024/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0024/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0024&quot;,
+  &quot;crop_bbox&quot;: [
+    7067,
+    3945,
+    7105,
+    3989
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0025"><h2>S0025 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [3665, 3991, 3688, 4021]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0025/raw.png"></div><div><label>单字框</label><img src="strings/S0025/boxes.png"></div><div><label>去线结果</label><img src="strings/S0025/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0025/chars/001_raw.png"><img src="strings/S0025/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0025/chars/001_mask.png"><img src="strings/S0025/chars/001_mask.png" alt="单字去线图"></a><small>[3665, 3991, 3688, 4021]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    3665,
+    3991,
+    3688,
+    4021
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        3665,
+        3991,
+        3688,
+        4021
+      ],
+      &quot;ink_area&quot;: 221,
+      &quot;pdf_bbox&quot;: [
+        879.8500366210938,
+        958.68994140625,
+        885.4600219726562,
+        965.919921875
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27671
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.80004,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.80004
+        ],
+        [
+          &quot;c&quot;,
+          0.68117
+        ],
+        [
+          &quot;e&quot;,
+          0.65916
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3661,
+        3987,
+        3692,
+        4025
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0025/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0025/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0025/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0025/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0025/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0025/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0025&quot;,
+  &quot;crop_bbox&quot;: [
+    3658,
+    3984,
+    3695,
+    4028
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0026"><h2>S0026 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [2969, 4414, 2993, 4445]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0026/raw.png"></div><div><label>单字框</label><img src="strings/S0026/boxes.png"></div><div><label>去线结果</label><img src="strings/S0026/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0026/chars/001_raw.png"><img src="strings/S0026/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0026/chars/001_mask.png"><img src="strings/S0026/chars/001_mask.png" alt="单字去线图"></a><small>[2969, 4414, 2993, 4445]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    2969,
+    4414,
+    2993,
+    4445
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        2969,
+        4414,
+        2993,
+        4445
+      ],
+      &quot;ink_area&quot;: 229,
+      &quot;pdf_bbox&quot;: [
+        712.9000244140625,
+        1060.2398681640625,
+        718.510009765625,
+        1067.469970703125
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27676
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.85948,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.85948
+        ],
+        [
+          &quot;c&quot;,
+          0.65153
+        ],
+        [
+          &quot;e&quot;,
+          0.63538
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        2965,
+        4410,
+        2997,
+        4449
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0026/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0026/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0026/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0026/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0026/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0026/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0026&quot;,
+  &quot;crop_bbox&quot;: [
+    2962,
+    4407,
+    3000,
+    4452
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0027"><h2>S0027 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [7948, 4456, 7972, 4487]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0027/raw.png"></div><div><label>单字框</label><img src="strings/S0027/boxes.png"></div><div><label>去线结果</label><img src="strings/S0027/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0027/chars/001_raw.png"><img src="strings/S0027/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0027/chars/001_mask.png"><img src="strings/S0027/chars/001_mask.png" alt="单字去线图"></a><small>[7948, 4456, 7972, 4487]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    7948,
+    4456,
+    7972,
+    4487
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        7948,
+        4456,
+        7972,
+        4487
+      ],
+      &quot;ink_area&quot;: 227,
+      &quot;pdf_bbox&quot;: [
+        1907.9500732421875,
+        1070.3099365234375,
+        1913.550048828125,
+        1077.5400390625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27605
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.82565,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.82565
+        ],
+        [
+          &quot;c&quot;,
+          0.6196
+        ],
+        [
+          &quot;e&quot;,
+          0.60379
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        7944,
+        4452,
+        7976,
+        4491
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0027/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0027/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0027/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0027/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0027/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0027/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0027&quot;,
+  &quot;crop_bbox&quot;: [
+    7941,
+    4449,
+    7979,
+    4494
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0028"><h2>S0028 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [4991, 4478, 5015, 4508]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0028/raw.png"></div><div><label>单字框</label><img src="strings/S0028/boxes.png"></div><div><label>去线结果</label><img src="strings/S0028/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0028/chars/001_raw.png"><img src="strings/S0028/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0028/chars/001_mask.png"><img src="strings/S0028/chars/001_mask.png" alt="单字去线图"></a><small>[4991, 4478, 5015, 4508]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    4991,
+    4478,
+    5015,
+    4508
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        4991,
+        4478,
+        5015,
+        4508
+      ],
+      &quot;ink_area&quot;: 234,
+      &quot;pdf_bbox&quot;: [
+        1198.1400146484375,
+        1075.550048828125,
+        1203.75,
+        1082.7900390625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27563
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.79702,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.79702
+        ],
+        [
+          &quot;c&quot;,
+          0.6857
+        ],
+        [
+          &quot;e&quot;,
+          0.67409
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        4987,
+        4474,
+        5019,
+        4512
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0028/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0028/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0028/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0028/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0028/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0028/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0028&quot;,
+  &quot;crop_bbox&quot;: [
+    4984,
+    4471,
+    5022,
+    4515
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0029"><h2>S0029 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [6165, 4529, 6188, 4560]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0029/raw.png"></div><div><label>单字框</label><img src="strings/S0029/boxes.png"></div><div><label>去线结果</label><img src="strings/S0029/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0029/chars/001_raw.png"><img src="strings/S0029/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0029/chars/001_mask.png"><img src="strings/S0029/chars/001_mask.png" alt="单字去线图"></a><small>[6165, 4529, 6188, 4560]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    6165,
+    4529,
+    6188,
+    4560
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        6165,
+        4529,
+        6188,
+        4560
+      ],
+      &quot;ink_area&quot;: 229,
+      &quot;pdf_bbox&quot;: [
+        1479.8499755859375,
+        1087.8900146484375,
+        1485.449951171875,
+        1095.1300048828125
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27600
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.81792,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.81792
+        ],
+        [
+          &quot;c&quot;,
+          0.63065
+        ],
+        [
+          &quot;0&quot;,
+          0.62986
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        6161,
+        4525,
+        6192,
+        4564
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0029/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0029/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0029/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0029/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0029/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0029/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0029&quot;,
+  &quot;crop_bbox&quot;: [
+    6158,
+    4522,
+    6195,
+    4567
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article><article id="S0030"><h2>S0030 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [4000, 4893, 4024, 4924]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0030/raw.png"></div><div><label>单字框</label><img src="strings/S0030/boxes.png"></div><div><label>去线结果</label><img src="strings/S0030/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0030/chars/001_raw.png"><img src="strings/S0030/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0030/chars/001_mask.png"><img src="strings/S0030/chars/001_mask.png" alt="单字去线图"></a><small>[4000, 4893, 4024, 4924]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    4000,
+    4893,
+    4024,
+    4924
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        4000,
+        4893,
+        4024,
+        4924
+      ],
+      &quot;ink_area&quot;: 229,
+      &quot;pdf_bbox&quot;: [
+        960.280029296875,
+        1175.260009765625,
+        965.8900146484375,
+        1182.5
+      ],
+      &quot;pdf_path_indices&quot;: [
+        27685
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.83136,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;Q&quot;,
+          0.83136
+        ],
+        [
+          &quot;c&quot;,
+          0.64202
+        ],
+        [
+          &quot;0&quot;,
+          0.62697
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        3996,
+        4889,
+        4028,
+        4928
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0030/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0030/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0030/chars/001_64.png&quot;
+      }
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;Q&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;reason&quot;: &quot;ambiguous_latin_singleton&quot;,
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0030/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0030/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0030/mask.png&quot;
+  },
+  &quot;id&quot;: &quot;S0030&quot;,
+  &quot;crop_bbox&quot;: [
+    3993,
+    4886,
+    4031,
+    4931
+  ],
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false
+}</pre></details></article>
+<section><h2>保留的其他候选</h2><p>没有静默丢弃：这里可以检查数字标注，以及被保守筛选的可疑小块。</p><details><summary>不确定的额外候选 · 0 组</summary><div class="chars"></div></details><details><summary>数字／细线辅助候选 · 0 组</summary><div class="chars"></div></details></section></html>

@@ -1,0 +1,3479 @@
+{
+  "metadata": {
+    "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/28.JPG",
+    "config": {
+      "min_height": 18,
+      "max_height": 220,
+      "max_gray": 145,
+      "max_color_spread": 120,
+      "min_area": 24,
+      "direct_shape": 0.6,
+      "direct_prototype": 0.86,
+      "recovery_score": 0.81,
+      "template_snap_min_score": 0.9,
+      "template_snap_min_margin": 0.08,
+      "template_snap_min_support": 8,
+      "string_gap": 0.75,
+      "tile_size": 2048,
+      "overlap": 512
+    },
+    "fit_tiles": 32,
+    "fit_components": 2683,
+    "prototypes": 230,
+    "fit_exclusions": [],
+    "seconds": 11.59
+  },
+  "prototypes": [
+    {
+      "id": 0,
+      "hint": "l",
+      "count": 5,
+      "font_score": 0.74355,
+      "source_bbox": [
+        9779,
+        337,
+        9801,
+        388
+      ],
+      "height": 51,
+      "width": 22,
+      "file": "000.png"
+    },
+    {
+      "id": 1,
+      "hint": "d",
+      "count": 5,
+      "font_score": 0.6378,
+      "source_bbox": [
+        1199,
+        356,
+        1241,
+        412
+      ],
+      "height": 56,
+      "width": 42,
+      "file": "001.png"
+    },
+    {
+      "id": 2,
+      "hint": "x",
+      "count": 3,
+      "font_score": 0.5714,
+      "source_bbox": [
+        9660,
+        746,
+        9695,
+        782
+      ],
+      "height": 36,
+      "width": 35,
+      "file": "002.png"
+    },
+    {
+      "id": 3,
+      "hint": "φ",
+      "count": 4,
+      "font_score": 0.59475,
+      "source_bbox": [
+        201,
+        1879,
+        236,
+        1915
+      ],
+      "height": 36,
+      "width": 35,
+      "file": "003.png"
+    },
+    {
+      "id": 4,
+      "hint": "u",
+      "count": 4,
+      "font_score": 0.59351,
+      "source_bbox": [
+        215,
+        5800,
+        250,
+        5835
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "004.png"
+    },
+    {
+      "id": 5,
+      "hint": "N",
+      "count": 3,
+      "font_score": 0.59318,
+      "source_bbox": [
+        894,
+        437,
+        929,
+        470
+      ],
+      "height": 33,
+      "width": 35,
+      "file": "005.png"
+    },
+    {
+      "id": 6,
+      "hint": "ψ",
+      "count": 12,
+      "font_score": 0.62524,
+      "source_bbox": [
+        2336,
+        2205,
+        2367,
+        2241
+      ],
+      "height": 36,
+      "width": 31,
+      "file": "006.png"
+    },
+    {
+      "id": 7,
+      "hint": "M",
+      "count": 9,
+      "font_score": 0.60406,
+      "source_bbox": [
+        1090,
+        2099,
+        1120,
+        2130
+      ],
+      "height": 31,
+      "width": 30,
+      "file": "007.png"
+    },
+    {
+      "id": 8,
+      "hint": "d",
+      "count": 4,
+      "font_score": 0.68221,
+      "source_bbox": [
+        2179,
+        2099,
+        2200,
+        2130
+      ],
+      "height": 31,
+      "width": 21,
+      "file": "008.png"
+    },
+    {
+      "id": 9,
+      "hint": "v",
+      "count": 8,
+      "font_score": 0.67074,
+      "source_bbox": [
+        10313,
+        889,
+        10328,
+        918
+      ],
+      "height": 29,
+      "width": 15,
+      "file": "009.png"
+    },
+    {
+      "id": 10,
+      "hint": "J",
+      "count": 10,
+      "font_score": 0.63571,
+      "source_bbox": [
+        583,
+        2152,
+        607,
+        2184
+      ],
+      "height": 32,
+      "width": 24,
+      "file": "010.png"
+    },
+    {
+      "id": 11,
+      "hint": "1",
+      "count": 3,
+      "font_score": 0.74273,
+      "source_bbox": [
+        665,
+        439,
+        678,
+        470
+      ],
+      "height": 31,
+      "width": 13,
+      "file": "011.png"
+    },
+    {
+      "id": 12,
+      "hint": "1",
+      "count": 12,
+      "font_score": 0.71054,
+      "source_bbox": [
+        10935,
+        958,
+        10953,
+        991
+      ],
+      "height": 33,
+      "width": 18,
+      "file": "012.png"
+    },
+    {
+      "id": 13,
+      "hint": "β",
+      "count": 18,
+      "font_score": 0.76885,
+      "source_bbox": [
+        2066,
+        498,
+        2080,
+        525
+      ],
+      "height": 27,
+      "width": 14,
+      "file": "013.png"
+    },
+    {
+      "id": 14,
+      "hint": "1",
+      "count": 7,
+      "font_score": 0.75094,
+      "source_bbox": [
+        10342,
+        557,
+        10358,
+        591
+      ],
+      "height": 34,
+      "width": 16,
+      "file": "014.png"
+    },
+    {
+      "id": 15,
+      "hint": "n",
+      "count": 9,
+      "font_score": 0.88071,
+      "source_bbox": [
+        575,
+        495,
+        592,
+        514
+      ],
+      "height": 19,
+      "width": 17,
+      "file": "015.png"
+    },
+    {
+      "id": 16,
+      "hint": "ι",
+      "count": 20,
+      "font_score": 0.89495,
+      "source_bbox": [
+        11041,
+        746,
+        11045,
+        767
+      ],
+      "height": 21,
+      "width": 4,
+      "file": "016.png"
+    },
+    {
+      "id": 17,
+      "hint": "I",
+      "count": 3,
+      "font_score": 0.70874,
+      "source_bbox": [
+        1166,
+        5917,
+        1181,
+        5953
+      ],
+      "height": 36,
+      "width": 15,
+      "file": "017.png"
+    },
+    {
+      "id": 18,
+      "hint": "M",
+      "count": 13,
+      "font_score": 0.59008,
+      "source_bbox": [
+        738,
+        493,
+        770,
+        528
+      ],
+      "height": 35,
+      "width": 32,
+      "file": "018.png"
+    },
+    {
+      "id": 19,
+      "hint": "l",
+      "count": 14,
+      "font_score": 0.98364,
+      "source_bbox": [
+        1678,
+        3736,
+        1685,
+        3759
+      ],
+      "height": 23,
+      "width": 7,
+      "file": "019.png"
+    },
+    {
+      "id": 20,
+      "hint": "ψ",
+      "count": 7,
+      "font_score": 0.62533,
+      "source_bbox": [
+        10089,
+        1055,
+        10120,
+        1090
+      ],
+      "height": 35,
+      "width": 31,
+      "file": "020.png"
+    },
+    {
+      "id": 21,
+      "hint": "φ",
+      "count": 7,
+      "font_score": 0.57887,
+      "source_bbox": [
+        2329,
+        5800,
+        2364,
+        5834
+      ],
+      "height": 34,
+      "width": 35,
+      "file": "021.png"
+    },
+    {
+      "id": 22,
+      "hint": "n",
+      "count": 3,
+      "font_score": 0.57595,
+      "source_bbox": [
+        8841,
+        1264,
+        8870,
+        1294
+      ],
+      "height": 30,
+      "width": 29,
+      "file": "022.png"
+    },
+    {
+      "id": 23,
+      "hint": "j",
+      "count": 4,
+      "font_score": 0.75697,
+      "source_bbox": [
+        1176,
+        493,
+        1197,
+        528
+      ],
+      "height": 35,
+      "width": 21,
+      "file": "023.png"
+    },
+    {
+      "id": 24,
+      "hint": "d",
+      "count": 3,
+      "font_score": 0.61342,
+      "source_bbox": [
+        6728,
+        1845,
+        6745,
+        1875
+      ],
+      "height": 30,
+      "width": 17,
+      "file": "024.png"
+    },
+    {
+      "id": 25,
+      "hint": "λ",
+      "count": 5,
+      "font_score": 0.61839,
+      "source_bbox": [
+        1870,
+        493,
+        1905,
+        528
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "025.png"
+    },
+    {
+      "id": 26,
+      "hint": "η",
+      "count": 3,
+      "font_score": 0.60499,
+      "source_bbox": [
+        733,
+        1826,
+        752,
+        1859
+      ],
+      "height": 33,
+      "width": 19,
+      "file": "026.png"
+    },
+    {
+      "id": 27,
+      "hint": "1",
+      "count": 7,
+      "font_score": 0.72052,
+      "source_bbox": [
+        9807,
+        4853,
+        9823,
+        4887
+      ],
+      "height": 34,
+      "width": 16,
+      "file": "027.png"
+    },
+    {
+      "id": 28,
+      "hint": "T",
+      "count": 8,
+      "font_score": 0.73713,
+      "source_bbox": [
+        1038,
+        2152,
+        1068,
+        2186
+      ],
+      "height": 34,
+      "width": 30,
+      "file": "028.png"
+    },
+    {
+      "id": 29,
+      "hint": "A",
+      "count": 3,
+      "font_score": 0.6291,
+      "source_bbox": [
+        1054,
+        544,
+        1086,
+        578
+      ],
+      "height": 34,
+      "width": 32,
+      "file": "029.png"
+    },
+    {
+      "id": 30,
+      "hint": "π",
+      "count": 3,
+      "font_score": 0.61045,
+      "source_bbox": [
+        9995,
+        1297,
+        10030,
+        1331
+      ],
+      "height": 34,
+      "width": 35,
+      "file": "030.png"
+    },
+    {
+      "id": 31,
+      "hint": "p",
+      "count": 16,
+      "font_score": 0.64052,
+      "source_bbox": [
+        10508,
+        4285,
+        10530,
+        4314
+      ],
+      "height": 29,
+      "width": 22,
+      "file": "031.png"
+    },
+    {
+      "id": 32,
+      "hint": "u",
+      "count": 9,
+      "font_score": 0.59375,
+      "source_bbox": [
+        950,
+        494,
+        983,
+        527
+      ],
+      "height": 33,
+      "width": 33,
+      "file": "032.png"
+    },
+    {
+      "id": 33,
+      "hint": "N",
+      "count": 3,
+      "font_score": 0.61375,
+      "source_bbox": [
+        1764,
+        494,
+        1799,
+        527
+      ],
+      "height": 33,
+      "width": 35,
+      "file": "033.png"
+    },
+    {
+      "id": 34,
+      "hint": "n",
+      "count": 5,
+      "font_score": 0.81952,
+      "source_bbox": [
+        9570,
+        556,
+        9586,
+        575
+      ],
+      "height": 19,
+      "width": 16,
+      "file": "034.png"
+    },
+    {
+      "id": 35,
+      "hint": "I",
+      "count": 5,
+      "font_score": 0.69938,
+      "source_bbox": [
+        631,
+        500,
+        642,
+        527
+      ],
+      "height": 27,
+      "width": 11,
+      "file": "035.png"
+    },
+    {
+      "id": 36,
+      "hint": "7",
+      "count": 3,
+      "font_score": 0.6082,
+      "source_bbox": [
+        1016,
+        552,
+        1031,
+        575
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "036.png"
+    },
+    {
+      "id": 37,
+      "hint": "π",
+      "count": 3,
+      "font_score": 0.61467,
+      "source_bbox": [
+        10314,
+        1354,
+        10343,
+        1378
+      ],
+      "height": 24,
+      "width": 29,
+      "file": "037.png"
+    },
+    {
+      "id": 38,
+      "hint": "±",
+      "count": 8,
+      "font_score": 0.72438,
+      "source_bbox": [
+        10016,
+        1152,
+        10051,
+        1185
+      ],
+      "height": 33,
+      "width": 35,
+      "file": "038.png"
+    },
+    {
+      "id": 39,
+      "hint": "χ",
+      "count": 5,
+      "font_score": 0.59191,
+      "source_bbox": [
+        1244,
+        2205,
+        1270,
+        2240
+      ],
+      "height": 35,
+      "width": 26,
+      "file": "039.png"
+    },
+    {
+      "id": 40,
+      "hint": "u",
+      "count": 3,
+      "font_score": 0.58275,
+      "source_bbox": [
+        1866,
+        543,
+        1901,
+        578
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "040.png"
+    },
+    {
+      "id": 41,
+      "hint": "f",
+      "count": 3,
+      "font_score": 0.69168,
+      "source_bbox": [
+        201,
+        544,
+        220,
+        578
+      ],
+      "height": 34,
+      "width": 19,
+      "file": "041.png"
+    },
+    {
+      "id": 42,
+      "hint": "f",
+      "count": 4,
+      "font_score": 0.71156,
+      "source_bbox": [
+        9520,
+        1056,
+        9555,
+        1090
+      ],
+      "height": 34,
+      "width": 35,
+      "file": "042.png"
+    },
+    {
+      "id": 43,
+      "hint": "a",
+      "count": 4,
+      "font_score": 0.57953,
+      "source_bbox": [
+        11006,
+        957,
+        11040,
+        991
+      ],
+      "height": 34,
+      "width": 34,
+      "file": "043.png"
+    },
+    {
+      "id": 44,
+      "hint": "v",
+      "count": 3,
+      "font_score": 0.64411,
+      "source_bbox": [
+        9580,
+        956,
+        9600,
+        976
+      ],
+      "height": 20,
+      "width": 20,
+      "file": "044.png"
+    },
+    {
+      "id": 45,
+      "hint": "μ",
+      "count": 3,
+      "font_score": 0.60145,
+      "source_bbox": [
+        2228,
+        1880,
+        2263,
+        1914
+      ],
+      "height": 34,
+      "width": 35,
+      "file": "045.png"
+    },
+    {
+      "id": 46,
+      "hint": "n",
+      "count": 5,
+      "font_score": 0.6099,
+      "source_bbox": [
+        2400,
+        5799,
+        2435,
+        5834
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "046.png"
+    },
+    {
+      "id": 47,
+      "hint": "a",
+      "count": 6,
+      "font_score": 0.60821,
+      "source_bbox": [
+        10922,
+        4420,
+        10943,
+        4446
+      ],
+      "height": 26,
+      "width": 21,
+      "file": "047.png"
+    },
+    {
+      "id": 48,
+      "hint": "1",
+      "count": 5,
+      "font_score": 0.72762,
+      "source_bbox": [
+        9522,
+        611,
+        9531,
+        633
+      ],
+      "height": 22,
+      "width": 9,
+      "file": "048.png"
+    },
+    {
+      "id": 49,
+      "hint": "ψ",
+      "count": 3,
+      "font_score": 0.70456,
+      "source_bbox": [
+        9374,
+        4849,
+        9398,
+        4885
+      ],
+      "height": 36,
+      "width": 24,
+      "file": "049.png"
+    },
+    {
+      "id": 50,
+      "hint": "7",
+      "count": 3,
+      "font_score": 0.64408,
+      "source_bbox": [
+        1591,
+        2106,
+        1606,
+        2129
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "050.png"
+    },
+    {
+      "id": 51,
+      "hint": "ι",
+      "count": 6,
+      "font_score": 0.92064,
+      "source_bbox": [
+        910,
+        2935,
+        915,
+        2963
+      ],
+      "height": 28,
+      "width": 5,
+      "file": "051.png"
+    },
+    {
+      "id": 52,
+      "hint": "ι",
+      "count": 3,
+      "font_score": 0.79795,
+      "source_bbox": [
+        999,
+        1782,
+        1012,
+        1806
+      ],
+      "height": 24,
+      "width": 13,
+      "file": "052.png"
+    },
+    {
+      "id": 53,
+      "hint": "t",
+      "count": 8,
+      "font_score": 0.67116,
+      "source_bbox": [
+        9675,
+        1103,
+        9710,
+        1135
+      ],
+      "height": 32,
+      "width": 35,
+      "file": "053.png"
+    },
+    {
+      "id": 54,
+      "hint": "φ",
+      "count": 5,
+      "font_score": 0.60973,
+      "source_bbox": [
+        2002,
+        1825,
+        2037,
+        1861
+      ],
+      "height": 36,
+      "width": 35,
+      "file": "054.png"
+    },
+    {
+      "id": 55,
+      "hint": "η",
+      "count": 3,
+      "font_score": 0.80429,
+      "source_bbox": [
+        762,
+        2153,
+        776,
+        2176
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "055.png"
+    },
+    {
+      "id": 56,
+      "hint": "±",
+      "count": 5,
+      "font_score": 0.59043,
+      "source_bbox": [
+        1513,
+        1880,
+        1529,
+        1903
+      ],
+      "height": 23,
+      "width": 16,
+      "file": "056.png"
+    },
+    {
+      "id": 57,
+      "hint": "π",
+      "count": 4,
+      "font_score": 0.60979,
+      "source_bbox": [
+        9536,
+        655,
+        9571,
+        688
+      ],
+      "height": 33,
+      "width": 35,
+      "file": "057.png"
+    },
+    {
+      "id": 58,
+      "hint": "l",
+      "count": 9,
+      "font_score": 0.94395,
+      "source_bbox": [
+        10755,
+        1066,
+        10760,
+        1088
+      ],
+      "height": 22,
+      "width": 5,
+      "file": "058.png"
+    },
+    {
+      "id": 59,
+      "hint": "ι",
+      "count": 33,
+      "font_score": 0.93635,
+      "source_bbox": [
+        8514,
+        2366,
+        8523,
+        2389
+      ],
+      "height": 23,
+      "width": 9,
+      "file": "059.png"
+    },
+    {
+      "id": 60,
+      "hint": "6",
+      "count": 11,
+      "font_score": 0.88579,
+      "source_bbox": [
+        8867,
+        3285,
+        8882,
+        3308
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "060.png"
+    },
+    {
+      "id": 61,
+      "hint": "2",
+      "count": 35,
+      "font_score": 0.88386,
+      "source_bbox": [
+        8493,
+        2428,
+        8508,
+        2451
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "061.png"
+    },
+    {
+      "id": 62,
+      "hint": "κ",
+      "count": 5,
+      "font_score": 0.67963,
+      "source_bbox": [
+        1693,
+        1833,
+        1717,
+        1860
+      ],
+      "height": 27,
+      "width": 24,
+      "file": "062.png"
+    },
+    {
+      "id": 63,
+      "hint": "θ",
+      "count": 7,
+      "font_score": 0.59031,
+      "source_bbox": [
+        10661,
+        493,
+        10696,
+        529
+      ],
+      "height": 36,
+      "width": 35,
+      "file": "063.png"
+    },
+    {
+      "id": 64,
+      "hint": "π",
+      "count": 8,
+      "font_score": 0.60736,
+      "source_bbox": [
+        875,
+        1879,
+        909,
+        1914
+      ],
+      "height": 35,
+      "width": 34,
+      "file": "064.png"
+    },
+    {
+      "id": 65,
+      "hint": "t",
+      "count": 3,
+      "font_score": 0.65097,
+      "source_bbox": [
+        1984,
+        1879,
+        2014,
+        1915
+      ],
+      "height": 36,
+      "width": 30,
+      "file": "065.png"
+    },
+    {
+      "id": 66,
+      "hint": "a",
+      "count": 6,
+      "font_score": 0.6044,
+      "source_bbox": [
+        251,
+        5976,
+        286,
+        6012
+      ],
+      "height": 36,
+      "width": 35,
+      "file": "066.png"
+    },
+    {
+      "id": 67,
+      "hint": "μ",
+      "count": 3,
+      "font_score": 0.71255,
+      "source_bbox": [
+        2459,
+        2044,
+        2478,
+        2075
+      ],
+      "height": 31,
+      "width": 19,
+      "file": "067.png"
+    },
+    {
+      "id": 68,
+      "hint": "j",
+      "count": 3,
+      "font_score": 0.69837,
+      "source_bbox": [
+        258,
+        1881,
+        270,
+        1912
+      ],
+      "height": 31,
+      "width": 12,
+      "file": "068.png"
+    },
+    {
+      "id": 69,
+      "hint": "+",
+      "count": 3,
+      "font_score": 0.57299,
+      "source_bbox": [
+        10944,
+        1297,
+        10972,
+        1331
+      ],
+      "height": 34,
+      "width": 28,
+      "file": "069.png"
+    },
+    {
+      "id": 70,
+      "hint": "a",
+      "count": 5,
+      "font_score": 0.63319,
+      "source_bbox": [
+        632,
+        1987,
+        668,
+        2020
+      ],
+      "height": 33,
+      "width": 36,
+      "file": "070.png"
+    },
+    {
+      "id": 71,
+      "hint": "f",
+      "count": 4,
+      "font_score": 0.60503,
+      "source_bbox": [
+        1285,
+        5741,
+        1319,
+        5776
+      ],
+      "height": 35,
+      "width": 34,
+      "file": "071.png"
+    },
+    {
+      "id": 72,
+      "hint": "u",
+      "count": 3,
+      "font_score": 0.614,
+      "source_bbox": [
+        8857,
+        4279,
+        8893,
+        4314
+      ],
+      "height": 35,
+      "width": 36,
+      "file": "072.png"
+    },
+    {
+      "id": 73,
+      "hint": "p",
+      "count": 6,
+      "font_score": 0.6176,
+      "source_bbox": [
+        8881,
+        4562,
+        8903,
+        4591
+      ],
+      "height": 29,
+      "width": 22,
+      "file": "073.png"
+    },
+    {
+      "id": 74,
+      "hint": "η",
+      "count": 3,
+      "font_score": 0.58103,
+      "source_bbox": [
+        1555,
+        1934,
+        1573,
+        1968
+      ],
+      "height": 34,
+      "width": 18,
+      "file": "074.png"
+    },
+    {
+      "id": 75,
+      "hint": "τ",
+      "count": 3,
+      "font_score": 0.68982,
+      "source_bbox": [
+        1974,
+        1937,
+        1988,
+        1963
+      ],
+      "height": 26,
+      "width": 14,
+      "file": "075.png"
+    },
+    {
+      "id": 76,
+      "hint": "n",
+      "count": 3,
+      "font_score": 0.82968,
+      "source_bbox": [
+        880,
+        1935,
+        898,
+        1957
+      ],
+      "height": 22,
+      "width": 18,
+      "file": "076.png"
+    },
+    {
+      "id": 77,
+      "hint": "5",
+      "count": 10,
+      "font_score": 0.84359,
+      "source_bbox": [
+        10304,
+        3285,
+        10319,
+        3308
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "077.png"
+    },
+    {
+      "id": 78,
+      "hint": "β",
+      "count": 4,
+      "font_score": 0.72225,
+      "source_bbox": [
+        3420,
+        1461,
+        3430,
+        1481
+      ],
+      "height": 20,
+      "width": 10,
+      "file": "078.png"
+    },
+    {
+      "id": 79,
+      "hint": "a",
+      "count": 6,
+      "font_score": 0.63017,
+      "source_bbox": [
+        10126,
+        899,
+        10147,
+        921
+      ],
+      "height": 22,
+      "width": 21,
+      "file": "079.png"
+    },
+    {
+      "id": 80,
+      "hint": "u",
+      "count": 12,
+      "font_score": 0.59383,
+      "source_bbox": [
+        10052,
+        424,
+        10086,
+        458
+      ],
+      "height": 34,
+      "width": 34,
+      "file": "080.png"
+    },
+    {
+      "id": 81,
+      "hint": "r",
+      "count": 3,
+      "font_score": 0.73208,
+      "source_bbox": [
+        9588,
+        1208,
+        9605,
+        1240
+      ],
+      "height": 32,
+      "width": 17,
+      "file": "081.png"
+    },
+    {
+      "id": 82,
+      "hint": "5",
+      "count": 15,
+      "font_score": 0.87138,
+      "source_bbox": [
+        1647,
+        1939,
+        1663,
+        1963
+      ],
+      "height": 24,
+      "width": 16,
+      "file": "082.png"
+    },
+    {
+      "id": 83,
+      "hint": "0",
+      "count": 19,
+      "font_score": 0.91777,
+      "source_bbox": [
+        3262,
+        1786,
+        3278,
+        1811
+      ],
+      "height": 25,
+      "width": 16,
+      "file": "083.png"
+    },
+    {
+      "id": 84,
+      "hint": "μ",
+      "count": 3,
+      "font_score": 0.58219,
+      "source_bbox": [
+        2364,
+        1830,
+        2392,
+        1861
+      ],
+      "height": 31,
+      "width": 28,
+      "file": "084.png"
+    },
+    {
+      "id": 85,
+      "hint": "3",
+      "count": 17,
+      "font_score": 0.82122,
+      "source_bbox": [
+        5965,
+        2750,
+        5978,
+        2774
+      ],
+      "height": 24,
+      "width": 13,
+      "file": "085.png"
+    },
+    {
+      "id": 86,
+      "hint": "f",
+      "count": 3,
+      "font_score": 0.66167,
+      "source_bbox": [
+        8833,
+        1081,
+        8867,
+        1115
+      ],
+      "height": 34,
+      "width": 34,
+      "file": "086.png"
+    },
+    {
+      "id": 87,
+      "hint": "1",
+      "count": 3,
+      "font_score": 0.72534,
+      "source_bbox": [
+        1290,
+        1986,
+        1304,
+        2021
+      ],
+      "height": 35,
+      "width": 14,
+      "file": "087.png"
+    },
+    {
+      "id": 88,
+      "hint": "ι",
+      "count": 3,
+      "font_score": 0.58132,
+      "source_bbox": [
+        9737,
+        4852,
+        9750,
+        4876
+      ],
+      "height": 24,
+      "width": 13,
+      "file": "088.png"
+    },
+    {
+      "id": 89,
+      "hint": "(",
+      "count": 8,
+      "font_score": 0.87796,
+      "source_bbox": [
+        1427,
+        5745,
+        1437,
+        5776
+      ],
+      "height": 31,
+      "width": 10,
+      "file": "089.png"
+    },
+    {
+      "id": 90,
+      "hint": ")",
+      "count": 9,
+      "font_score": 0.89924,
+      "source_bbox": [
+        1463,
+        5744,
+        1473,
+        5776
+      ],
+      "height": 32,
+      "width": 10,
+      "file": "090.png"
+    },
+    {
+      "id": 91,
+      "hint": "r",
+      "count": 3,
+      "font_score": 0.75137,
+      "source_bbox": [
+        305,
+        5684,
+        324,
+        5712
+      ],
+      "height": 28,
+      "width": 19,
+      "file": "091.png"
+    },
+    {
+      "id": 92,
+      "hint": "1",
+      "count": 6,
+      "font_score": 0.75729,
+      "source_bbox": [
+        2584,
+        4975,
+        2590,
+        4996
+      ],
+      "height": 21,
+      "width": 6,
+      "file": "092.png"
+    },
+    {
+      "id": 93,
+      "hint": "3",
+      "count": 3,
+      "font_score": 0.76668,
+      "source_bbox": [
+        2602,
+        4909,
+        2613,
+        4931
+      ],
+      "height": 22,
+      "width": 11,
+      "file": "093.png"
+    },
+    {
+      "id": 94,
+      "hint": "θ",
+      "count": 8,
+      "font_score": 0.85292,
+      "source_bbox": [
+        2715,
+        576,
+        2727,
+        598
+      ],
+      "height": 22,
+      "width": 12,
+      "file": "094.png"
+    },
+    {
+      "id": 95,
+      "hint": "4",
+      "count": 3,
+      "font_score": 0.85179,
+      "source_bbox": [
+        2718,
+        506,
+        2730,
+        527
+      ],
+      "height": 21,
+      "width": 12,
+      "file": "095.png"
+    },
+    {
+      "id": 96,
+      "hint": "b",
+      "count": 3,
+      "font_score": 0.64794,
+      "source_bbox": [
+        2169,
+        543,
+        2185,
+        576
+      ],
+      "height": 33,
+      "width": 16,
+      "file": "096.png"
+    },
+    {
+      "id": 97,
+      "hint": "d",
+      "count": 4,
+      "font_score": 0.61899,
+      "source_bbox": [
+        2436,
+        5623,
+        2452,
+        5656
+      ],
+      "height": 33,
+      "width": 16,
+      "file": "097.png"
+    },
+    {
+      "id": 98,
+      "hint": "a",
+      "count": 4,
+      "font_score": 0.56934,
+      "source_bbox": [
+        1000,
+        5740,
+        1034,
+        5776
+      ],
+      "height": 36,
+      "width": 34,
+      "file": "098.png"
+    },
+    {
+      "id": 99,
+      "hint": "η",
+      "count": 4,
+      "font_score": 0.70597,
+      "source_bbox": [
+        6238,
+        3627,
+        6260,
+        3653
+      ],
+      "height": 26,
+      "width": 22,
+      "file": "099.png"
+    },
+    {
+      "id": 100,
+      "hint": "8",
+      "count": 11,
+      "font_score": 0.82587,
+      "source_bbox": [
+        9414,
+        2369,
+        9426,
+        2393
+      ],
+      "height": 24,
+      "width": 12,
+      "file": "100.png"
+    },
+    {
+      "id": 101,
+      "hint": "9",
+      "count": 10,
+      "font_score": 0.84743,
+      "source_bbox": [
+        8734,
+        3284,
+        8749,
+        3309
+      ],
+      "height": 25,
+      "width": 15,
+      "file": "101.png"
+    },
+    {
+      "id": 102,
+      "hint": "e",
+      "count": 3,
+      "font_score": 0.59081,
+      "source_bbox": [
+        2989,
+        1200,
+        3042,
+        1248
+      ],
+      "height": 48,
+      "width": 53,
+      "file": "102.png"
+    },
+    {
+      "id": 103,
+      "hint": "+",
+      "count": 3,
+      "font_score": 0.70132,
+      "source_bbox": [
+        9749,
+        1341,
+        9785,
+        1376
+      ],
+      "height": 35,
+      "width": 36,
+      "file": "103.png"
+    },
+    {
+      "id": 104,
+      "hint": "±",
+      "count": 7,
+      "font_score": 0.73272,
+      "source_bbox": [
+        9467,
+        4562,
+        9502,
+        4594
+      ],
+      "height": 32,
+      "width": 35,
+      "file": "104.png"
+    },
+    {
+      "id": 105,
+      "hint": "q",
+      "count": 3,
+      "font_score": 0.65144,
+      "source_bbox": [
+        4270,
+        1199,
+        4292,
+        1231
+      ],
+      "height": 32,
+      "width": 22,
+      "file": "105.png"
+    },
+    {
+      "id": 106,
+      "hint": "Q",
+      "count": 17,
+      "font_score": 0.83758,
+      "source_bbox": [
+        9183,
+        560,
+        9208,
+        592
+      ],
+      "height": 32,
+      "width": 25,
+      "file": "106.png"
+    },
+    {
+      "id": 107,
+      "hint": "H",
+      "count": 6,
+      "font_score": 0.66056,
+      "source_bbox": [
+        7316,
+        957,
+        7346,
+        986
+      ],
+      "height": 29,
+      "width": 30,
+      "file": "107.png"
+    },
+    {
+      "id": 108,
+      "hint": "θ",
+      "count": 5,
+      "font_score": 0.82142,
+      "source_bbox": [
+        5578,
+        422,
+        5610,
+        471
+      ],
+      "height": 49,
+      "width": 32,
+      "file": "108.png"
+    },
+    {
+      "id": 109,
+      "hint": "ι",
+      "count": 3,
+      "font_score": 0.66389,
+      "source_bbox": [
+        5818,
+        417,
+        5847,
+        487
+      ],
+      "height": 70,
+      "width": 29,
+      "file": "109.png"
+    },
+    {
+      "id": 110,
+      "hint": "0",
+      "count": 4,
+      "font_score": 0.91063,
+      "source_bbox": [
+        5468,
+        5076,
+        5480,
+        5094
+      ],
+      "height": 18,
+      "width": 12,
+      "file": "110.png"
+    },
+    {
+      "id": 111,
+      "hint": "β",
+      "count": 5,
+      "font_score": 0.76613,
+      "source_bbox": [
+        5342,
+        3333,
+        5351,
+        3352
+      ],
+      "height": 19,
+      "width": 9,
+      "file": "111.png"
+    },
+    {
+      "id": 112,
+      "hint": "l",
+      "count": 7,
+      "font_score": 0.81561,
+      "source_bbox": [
+        3108,
+        3167,
+        3122,
+        3197
+      ],
+      "height": 30,
+      "width": 14,
+      "file": "112.png"
+    },
+    {
+      "id": 113,
+      "hint": "l",
+      "count": 6,
+      "font_score": 0.85521,
+      "source_bbox": [
+        5591,
+        857,
+        5606,
+        886
+      ],
+      "height": 29,
+      "width": 15,
+      "file": "113.png"
+    },
+    {
+      "id": 114,
+      "hint": "β",
+      "count": 4,
+      "font_score": 0.72764,
+      "source_bbox": [
+        3952,
+        2188,
+        3962,
+        2208
+      ],
+      "height": 20,
+      "width": 10,
+      "file": "114.png"
+    },
+    {
+      "id": 115,
+      "hint": "2",
+      "count": 14,
+      "font_score": 0.84293,
+      "source_bbox": [
+        630,
+        2047,
+        646,
+        2072
+      ],
+      "height": 25,
+      "width": 16,
+      "file": "115.png"
+    },
+    {
+      "id": 116,
+      "hint": "t",
+      "count": 3,
+      "font_score": 0.79272,
+      "source_bbox": [
+        3408,
+        3820,
+        3422,
+        3850
+      ],
+      "height": 30,
+      "width": 14,
+      "file": "116.png"
+    },
+    {
+      "id": 117,
+      "hint": "h",
+      "count": 5,
+      "font_score": 0.70088,
+      "source_bbox": [
+        6938,
+        2745,
+        6968,
+        2775
+      ],
+      "height": 30,
+      "width": 30,
+      "file": "117.png"
+    },
+    {
+      "id": 118,
+      "hint": "4",
+      "count": 5,
+      "font_score": 0.82077,
+      "source_bbox": [
+        8408,
+        625,
+        8420,
+        646
+      ],
+      "height": 21,
+      "width": 12,
+      "file": "118.png"
+    },
+    {
+      "id": 119,
+      "hint": "7",
+      "count": 17,
+      "font_score": 0.92789,
+      "source_bbox": [
+        2277,
+        3870,
+        2291,
+        3893
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "119.png"
+    },
+    {
+      "id": 120,
+      "hint": "φ",
+      "count": 4,
+      "font_score": 0.62083,
+      "source_bbox": [
+        8950,
+        1150,
+        8984,
+        1183
+      ],
+      "height": 33,
+      "width": 34,
+      "file": "120.png"
+    },
+    {
+      "id": 121,
+      "hint": "β",
+      "count": 3,
+      "font_score": 0.59587,
+      "source_bbox": [
+        9785,
+        950,
+        9820,
+        984
+      ],
+      "height": 34,
+      "width": 35,
+      "file": "121.png"
+    },
+    {
+      "id": 122,
+      "hint": "4",
+      "count": 18,
+      "font_score": 0.94041,
+      "source_bbox": [
+        9612,
+        3226,
+        9627,
+        3249
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "122.png"
+    },
+    {
+      "id": 123,
+      "hint": "0",
+      "count": 19,
+      "font_score": 0.91991,
+      "source_bbox": [
+        8675,
+        6061,
+        8691,
+        6086
+      ],
+      "height": 25,
+      "width": 16,
+      "file": "123.png"
+    },
+    {
+      "id": 124,
+      "hint": "h",
+      "count": 5,
+      "font_score": 0.93216,
+      "source_bbox": [
+        10205,
+        3224,
+        10221,
+        3248
+      ],
+      "height": 24,
+      "width": 16,
+      "file": "124.png"
+    },
+    {
+      "id": 125,
+      "hint": "u",
+      "count": 9,
+      "font_score": 0.59268,
+      "source_bbox": [
+        10052,
+        1153,
+        10086,
+        1187
+      ],
+      "height": 34,
+      "width": 34,
+      "file": "125.png"
+    },
+    {
+      "id": 126,
+      "hint": "n",
+      "count": 9,
+      "font_score": 0.61476,
+      "source_bbox": [
+        9374,
+        4412,
+        9409,
+        4447
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "126.png"
+    },
+    {
+      "id": 127,
+      "hint": "-",
+      "count": 3,
+      "font_score": 0.60656,
+      "source_bbox": [
+        8917,
+        4559,
+        8986,
+        4595
+      ],
+      "height": 36,
+      "width": 69,
+      "file": "127.png"
+    },
+    {
+      "id": 128,
+      "hint": "±",
+      "count": 3,
+      "font_score": 0.57856,
+      "source_bbox": [
+        9731,
+        746,
+        9765,
+        780
+      ],
+      "height": 34,
+      "width": 34,
+      "file": "128.png"
+    },
+    {
+      "id": 129,
+      "hint": "±",
+      "count": 5,
+      "font_score": 0.60577,
+      "source_bbox": [
+        10191,
+        887,
+        10206,
+        911
+      ],
+      "height": 24,
+      "width": 15,
+      "file": "129.png"
+    },
+    {
+      "id": 130,
+      "hint": "P",
+      "count": 3,
+      "font_score": 0.59911,
+      "source_bbox": [
+        10069,
+        950,
+        10103,
+        984
+      ],
+      "height": 34,
+      "width": 34,
+      "file": "130.png"
+    },
+    {
+      "id": 131,
+      "hint": "π",
+      "count": 9,
+      "font_score": 0.62489,
+      "source_bbox": [
+        9431,
+        4563,
+        9465,
+        4596
+      ],
+      "height": 33,
+      "width": 34,
+      "file": "131.png"
+    },
+    {
+      "id": 132,
+      "hint": "p",
+      "count": 5,
+      "font_score": 0.85865,
+      "source_bbox": [
+        9234,
+        1110,
+        9253,
+        1137
+      ],
+      "height": 27,
+      "width": 19,
+      "file": "132.png"
+    },
+    {
+      "id": 133,
+      "hint": "m",
+      "count": 4,
+      "font_score": 0.86109,
+      "source_bbox": [
+        9114,
+        956,
+        9142,
+        974
+      ],
+      "height": 18,
+      "width": 28,
+      "file": "133.png"
+    },
+    {
+      "id": 134,
+      "hint": "±",
+      "count": 9,
+      "font_score": 0.72478,
+      "source_bbox": [
+        9303,
+        4412,
+        9338,
+        4444
+      ],
+      "height": 32,
+      "width": 35,
+      "file": "134.png"
+    },
+    {
+      "id": 135,
+      "hint": "+",
+      "count": 5,
+      "font_score": 0.57677,
+      "source_bbox": [
+        8837,
+        826,
+        8850,
+        849
+      ],
+      "height": 23,
+      "width": 13,
+      "file": "135.png"
+    },
+    {
+      "id": 136,
+      "hint": "φ",
+      "count": 3,
+      "font_score": 0.59064,
+      "source_bbox": [
+        2088,
+        2150,
+        2123,
+        2187
+      ],
+      "height": 37,
+      "width": 35,
+      "file": "136.png"
+    },
+    {
+      "id": 137,
+      "hint": "E",
+      "count": 3,
+      "font_score": 0.83842,
+      "source_bbox": [
+        10124,
+        6013,
+        10143,
+        6037
+      ],
+      "height": 24,
+      "width": 19,
+      "file": "137.png"
+    },
+    {
+      "id": 138,
+      "hint": "ι",
+      "count": 3,
+      "font_score": 0.90103,
+      "source_bbox": [
+        9243,
+        1330,
+        9251,
+        1349
+      ],
+      "height": 19,
+      "width": 8,
+      "file": "138.png"
+    },
+    {
+      "id": 139,
+      "hint": "M",
+      "count": 5,
+      "font_score": 0.64428,
+      "source_bbox": [
+        10091,
+        1549,
+        10144,
+        1603
+      ],
+      "height": 54,
+      "width": 53,
+      "file": "139.png"
+    },
+    {
+      "id": 140,
+      "hint": "±",
+      "count": 3,
+      "font_score": 0.61472,
+      "source_bbox": [
+        10142,
+        1153,
+        10157,
+        1177
+      ],
+      "height": 24,
+      "width": 15,
+      "file": "140.png"
+    },
+    {
+      "id": 141,
+      "hint": "j",
+      "count": 4,
+      "font_score": 0.72952,
+      "source_bbox": [
+        2120,
+        5682,
+        2133,
+        5716
+      ],
+      "height": 34,
+      "width": 13,
+      "file": "141.png"
+    },
+    {
+      "id": 142,
+      "hint": "1",
+      "count": 3,
+      "font_score": 0.76903,
+      "source_bbox": [
+        343,
+        5918,
+        359,
+        5953
+      ],
+      "height": 35,
+      "width": 16,
+      "file": "142.png"
+    },
+    {
+      "id": 143,
+      "hint": "J",
+      "count": 4,
+      "font_score": 0.74124,
+      "source_bbox": [
+        10452,
+        897,
+        10464,
+        919
+      ],
+      "height": 22,
+      "width": 12,
+      "file": "143.png"
+    },
+    {
+      "id": 144,
+      "hint": "ι",
+      "count": 3,
+      "font_score": 0.82049,
+      "source_bbox": [
+        10700,
+        897,
+        10716,
+        919
+      ],
+      "height": 22,
+      "width": 16,
+      "file": "144.png"
+    },
+    {
+      "id": 145,
+      "hint": "l",
+      "count": 4,
+      "font_score": 0.65661,
+      "source_bbox": [
+        10758,
+        958,
+        10792,
+        991
+      ],
+      "height": 33,
+      "width": 34,
+      "file": "145.png"
+    },
+    {
+      "id": 146,
+      "hint": "h",
+      "count": 6,
+      "font_score": 0.70422,
+      "source_bbox": [
+        1157,
+        5623,
+        1172,
+        5655
+      ],
+      "height": 32,
+      "width": 15,
+      "file": "146.png"
+    },
+    {
+      "id": 147,
+      "hint": "J",
+      "count": 3,
+      "font_score": 0.6737,
+      "source_bbox": [
+        1178,
+        2207,
+        1198,
+        2240
+      ],
+      "height": 33,
+      "width": 20,
+      "file": "147.png"
+    },
+    {
+      "id": 148,
+      "hint": "l",
+      "count": 5,
+      "font_score": 0.91166,
+      "source_bbox": [
+        915,
+        3798,
+        921,
+        3826
+      ],
+      "height": 28,
+      "width": 6,
+      "file": "148.png"
+    },
+    {
+      "id": 149,
+      "hint": "M",
+      "count": 3,
+      "font_score": 0.63061,
+      "source_bbox": [
+        165,
+        5565,
+        195,
+        5597
+      ],
+      "height": 32,
+      "width": 30,
+      "file": "149.png"
+    },
+    {
+      "id": 150,
+      "hint": "M",
+      "count": 4,
+      "font_score": 0.60634,
+      "source_bbox": [
+        10908,
+        1298,
+        10938,
+        1329
+      ],
+      "height": 31,
+      "width": 30,
+      "file": "150.png"
+    },
+    {
+      "id": 151,
+      "hint": "l",
+      "count": 4,
+      "font_score": 0.7777,
+      "source_bbox": [
+        358,
+        5800,
+        371,
+        5834
+      ],
+      "height": 34,
+      "width": 13,
+      "file": "151.png"
+    },
+    {
+      "id": 152,
+      "hint": "M",
+      "count": 5,
+      "font_score": 0.57142,
+      "source_bbox": [
+        1662,
+        2097,
+        1697,
+        2132
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "152.png"
+    },
+    {
+      "id": 153,
+      "hint": "t",
+      "count": 5,
+      "font_score": 0.71862,
+      "source_bbox": [
+        641,
+        5800,
+        676,
+        5832
+      ],
+      "height": 32,
+      "width": 35,
+      "file": "153.png"
+    },
+    {
+      "id": 154,
+      "hint": "E",
+      "count": 11,
+      "font_score": 0.82766,
+      "source_bbox": [
+        515,
+        2210,
+        536,
+        2235
+      ],
+      "height": 25,
+      "width": 21,
+      "file": "154.png"
+    },
+    {
+      "id": 155,
+      "hint": "φ",
+      "count": 6,
+      "font_score": 0.58306,
+      "source_bbox": [
+        1052,
+        2096,
+        1087,
+        2132
+      ],
+      "height": 36,
+      "width": 35,
+      "file": "155.png"
+    },
+    {
+      "id": 156,
+      "hint": "6",
+      "count": 8,
+      "font_score": 0.87565,
+      "source_bbox": [
+        9506,
+        2427,
+        9520,
+        2450
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "156.png"
+    },
+    {
+      "id": 157,
+      "hint": "3",
+      "count": 23,
+      "font_score": 0.83381,
+      "source_bbox": [
+        10133,
+        2424,
+        10145,
+        2447
+      ],
+      "height": 23,
+      "width": 12,
+      "file": "157.png"
+    },
+    {
+      "id": 158,
+      "hint": "1",
+      "count": 4,
+      "font_score": 0.77534,
+      "source_bbox": [
+        8867,
+        5726,
+        8878,
+        5750
+      ],
+      "height": 24,
+      "width": 11,
+      "file": "158.png"
+    },
+    {
+      "id": 159,
+      "hint": "u",
+      "count": 4,
+      "font_score": 0.83123,
+      "source_bbox": [
+        8923,
+        6024,
+        8938,
+        6042
+      ],
+      "height": 18,
+      "width": 15,
+      "file": "159.png"
+    },
+    {
+      "id": 160,
+      "hint": "k",
+      "count": 4,
+      "font_score": 0.95212,
+      "source_bbox": [
+        411,
+        2309,
+        427,
+        2333
+      ],
+      "height": 24,
+      "width": 16,
+      "file": "160.png"
+    },
+    {
+      "id": 161,
+      "hint": "Z",
+      "count": 4,
+      "font_score": 0.96774,
+      "source_bbox": [
+        2340,
+        2312,
+        2359,
+        2334
+      ],
+      "height": 22,
+      "width": 19,
+      "file": "161.png"
+    },
+    {
+      "id": 162,
+      "hint": "5",
+      "count": 11,
+      "font_score": 0.95065,
+      "source_bbox": [
+        200,
+        2884,
+        212,
+        2907
+      ],
+      "height": 23,
+      "width": 12,
+      "file": "162.png"
+    },
+    {
+      "id": 163,
+      "hint": "l",
+      "count": 4,
+      "font_score": 0.93584,
+      "source_bbox": [
+        115,
+        3118,
+        123,
+        3140
+      ],
+      "height": 22,
+      "width": 8,
+      "file": "163.png"
+    },
+    {
+      "id": 164,
+      "hint": "0",
+      "count": 45,
+      "font_score": 0.95547,
+      "source_bbox": [
+        105,
+        2703,
+        120,
+        2726
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "164.png"
+    },
+    {
+      "id": 165,
+      "hint": "2",
+      "count": 4,
+      "font_score": 0.94929,
+      "source_bbox": [
+        1184,
+        3736,
+        1199,
+        3759
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "165.png"
+    },
+    {
+      "id": 166,
+      "hint": "3",
+      "count": 10,
+      "font_score": 0.94778,
+      "source_bbox": [
+        2258,
+        3870,
+        2271,
+        3893
+      ],
+      "height": 23,
+      "width": 13,
+      "file": "166.png"
+    },
+    {
+      "id": 167,
+      "hint": "4",
+      "count": 6,
+      "font_score": 0.95227,
+      "source_bbox": [
+        457,
+        3735,
+        472,
+        3758
+      ],
+      "height": 23,
+      "width": 15,
+      "file": "167.png"
+    },
+    {
+      "id": 168,
+      "hint": "5",
+      "count": 5,
+      "font_score": 0.83739,
+      "source_bbox": [
+        1683,
+        2885,
+        1695,
+        2907
+      ],
+      "height": 22,
+      "width": 12,
+      "file": "168.png"
+    },
+    {
+      "id": 169,
+      "hint": "0",
+      "count": 11,
+      "font_score": 0.93865,
+      "source_bbox": [
+        1733,
+        4436,
+        1747,
+        4459
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "169.png"
+    },
+    {
+      "id": 170,
+      "hint": "0",
+      "count": 3,
+      "font_score": 0.91041,
+      "source_bbox": [
+        2378,
+        3044,
+        2392,
+        3067
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "170.png"
+    },
+    {
+      "id": 171,
+      "hint": "α",
+      "count": 4,
+      "font_score": 0.61613,
+      "source_bbox": [
+        925,
+        2928,
+        972,
+        2975
+      ],
+      "height": 47,
+      "width": 47,
+      "file": "171.png"
+    },
+    {
+      "id": 172,
+      "hint": "a",
+      "count": 3,
+      "font_score": 0.61026,
+      "source_bbox": [
+        1200,
+        2928,
+        1247,
+        2974
+      ],
+      "height": 46,
+      "width": 47,
+      "file": "172.png"
+    },
+    {
+      "id": 173,
+      "hint": "a",
+      "count": 4,
+      "font_score": 0.58795,
+      "source_bbox": [
+        1247,
+        2928,
+        1294,
+        2975
+      ],
+      "height": 47,
+      "width": 47,
+      "file": "173.png"
+    },
+    {
+      "id": 174,
+      "hint": "ι",
+      "count": 4,
+      "font_score": 0.75847,
+      "source_bbox": [
+        1368,
+        4504,
+        1385,
+        4550
+      ],
+      "height": 46,
+      "width": 17,
+      "file": "174.png"
+    },
+    {
+      "id": 175,
+      "hint": "9",
+      "count": 4,
+      "font_score": 0.65669,
+      "source_bbox": [
+        1359,
+        5350,
+        1394,
+        5397
+      ],
+      "height": 47,
+      "width": 35,
+      "file": "175.png"
+    },
+    {
+      "id": 176,
+      "hint": "-",
+      "count": 3,
+      "font_score": 0.73702,
+      "source_bbox": [
+        1394,
+        5350,
+        1489,
+        5396
+      ],
+      "height": 46,
+      "width": 95,
+      "file": "176.png"
+    },
+    {
+      "id": 177,
+      "hint": "±",
+      "count": 4,
+      "font_score": 0.67985,
+      "source_bbox": [
+        1512,
+        4504,
+        1539,
+        4530
+      ],
+      "height": 26,
+      "width": 27,
+      "file": "177.png"
+    },
+    {
+      "id": 178,
+      "hint": "η",
+      "count": 3,
+      "font_score": 0.84711,
+      "source_bbox": [
+        964,
+        4506,
+        982,
+        4535
+      ],
+      "height": 29,
+      "width": 18,
+      "file": "178.png"
+    },
+    {
+      "id": 179,
+      "hint": "F",
+      "count": 4,
+      "font_score": 0.67505,
+      "source_bbox": [
+        1089,
+        3794,
+        1110,
+        3833
+      ],
+      "height": 39,
+      "width": 21,
+      "file": "179.png"
+    },
+    {
+      "id": 180,
+      "hint": "J",
+      "count": 4,
+      "font_score": 0.67736,
+      "source_bbox": [
+        1075,
+        2930,
+        1104,
+        2973
+      ],
+      "height": 43,
+      "width": 29,
+      "file": "180.png"
+    },
+    {
+      "id": 181,
+      "hint": "M",
+      "count": 4,
+      "font_score": 0.63234,
+      "source_bbox": [
+        1514,
+        3793,
+        1558,
+        3837
+      ],
+      "height": 44,
+      "width": 44,
+      "file": "181.png"
+    },
+    {
+      "id": 182,
+      "hint": "L",
+      "count": 4,
+      "font_score": 0.77158,
+      "source_bbox": [
+        852,
+        5357,
+        878,
+        5389
+      ],
+      "height": 32,
+      "width": 26,
+      "file": "182.png"
+    },
+    {
+      "id": 183,
+      "hint": "ι",
+      "count": 4,
+      "font_score": 0.77263,
+      "source_bbox": [
+        862,
+        3798,
+        879,
+        3831
+      ],
+      "height": 33,
+      "width": 17,
+      "file": "183.png"
+    },
+    {
+      "id": 184,
+      "hint": "θ",
+      "count": 6,
+      "font_score": 0.80858,
+      "source_bbox": [
+        1003,
+        3798,
+        1025,
+        3831
+      ],
+      "height": 33,
+      "width": 22,
+      "file": "184.png"
+    },
+    {
+      "id": 185,
+      "hint": "ι",
+      "count": 3,
+      "font_score": 0.6856,
+      "source_bbox": [
+        887,
+        2940,
+        909,
+        2973
+      ],
+      "height": 33,
+      "width": 22,
+      "file": "185.png"
+    },
+    {
+      "id": 186,
+      "hint": "m",
+      "count": 4,
+      "font_score": 0.77186,
+      "source_bbox": [
+        1051,
+        3809,
+        1085,
+        3830
+      ],
+      "height": 21,
+      "width": 34,
+      "file": "186.png"
+    },
+    {
+      "id": 187,
+      "hint": "±",
+      "count": 4,
+      "font_score": 0.56757,
+      "source_bbox": [
+        2166,
+        2098,
+        2181,
+        2122
+      ],
+      "height": 24,
+      "width": 15,
+      "file": "187.png"
+    },
+    {
+      "id": 188,
+      "hint": "e",
+      "count": 3,
+      "font_score": 0.59065,
+      "source_bbox": [
+        2299,
+        2207,
+        2333,
+        2240
+      ],
+      "height": 33,
+      "width": 34,
+      "file": "188.png"
+    },
+    {
+      "id": 189,
+      "hint": "Q",
+      "count": 3,
+      "font_score": 0.83139,
+      "source_bbox": [
+        5547,
+        3359,
+        5571,
+        3391
+      ],
+      "height": 32,
+      "width": 24,
+      "file": "189.png"
+    },
+    {
+      "id": 190,
+      "hint": "8",
+      "count": 4,
+      "font_score": 0.83082,
+      "source_bbox": [
+        10581,
+        3226,
+        10593,
+        3250
+      ],
+      "height": 24,
+      "width": 12,
+      "file": "190.png"
+    },
+    {
+      "id": 191,
+      "hint": "1",
+      "count": 25,
+      "font_score": 0.94827,
+      "source_bbox": [
+        10629,
+        2424,
+        10637,
+        2447
+      ],
+      "height": 23,
+      "width": 8,
+      "file": "191.png"
+    },
+    {
+      "id": 192,
+      "hint": "1",
+      "count": 12,
+      "font_score": 0.92977,
+      "source_bbox": [
+        10857,
+        4706,
+        10869,
+        4731
+      ],
+      "height": 25,
+      "width": 12,
+      "file": "192.png"
+    },
+    {
+      "id": 193,
+      "hint": "e",
+      "count": 3,
+      "font_score": 0.60579,
+      "source_bbox": [
+        11081,
+        3288,
+        11102,
+        3308
+      ],
+      "height": 20,
+      "width": 21,
+      "file": "193.png"
+    },
+    {
+      "id": 194,
+      "hint": "ρ",
+      "count": 3,
+      "font_score": 0.83085,
+      "source_bbox": [
+        10564,
+        2377,
+        10583,
+        2398
+      ],
+      "height": 21,
+      "width": 19,
+      "file": "194.png"
+    },
+    {
+      "id": 195,
+      "hint": "a",
+      "count": 3,
+      "font_score": 0.81737,
+      "source_bbox": [
+        8836,
+        3235,
+        8850,
+        3251
+      ],
+      "height": 16,
+      "width": 14,
+      "file": "195.png"
+    },
+    {
+      "id": 196,
+      "hint": "P",
+      "count": 4,
+      "font_score": 0.90041,
+      "source_bbox": [
+        10596,
+        2425,
+        10615,
+        2447
+      ],
+      "height": 22,
+      "width": 19,
+      "file": "196.png"
+    },
+    {
+      "id": 197,
+      "hint": "6",
+      "count": 11,
+      "font_score": 0.73267,
+      "source_bbox": [
+        10935,
+        2431,
+        10948,
+        2449
+      ],
+      "height": 18,
+      "width": 13,
+      "file": "197.png"
+    },
+    {
+      "id": 198,
+      "hint": "a",
+      "count": 5,
+      "font_score": 0.8102,
+      "source_bbox": [
+        11083,
+        2431,
+        11096,
+        2449
+      ],
+      "height": 18,
+      "width": 13,
+      "file": "198.png"
+    },
+    {
+      "id": 199,
+      "hint": "c",
+      "count": 3,
+      "font_score": 0.7933,
+      "source_bbox": [
+        11052,
+        2432,
+        11066,
+        2449
+      ],
+      "height": 17,
+      "width": 14,
+      "file": "199.png"
+    },
+    {
+      "id": 200,
+      "hint": "y",
+      "count": 3,
+      "font_score": 0.82164,
+      "source_bbox": [
+        10182,
+        4123,
+        10198,
+        4144
+      ],
+      "height": 21,
+      "width": 16,
+      "file": "200.png"
+    },
+    {
+      "id": 201,
+      "hint": "I",
+      "count": 3,
+      "font_score": 0.90218,
+      "source_bbox": [
+        10208,
+        3284,
+        10218,
+        3307
+      ],
+      "height": 23,
+      "width": 10,
+      "file": "201.png"
+    },
+    {
+      "id": 202,
+      "hint": "1",
+      "count": 11,
+      "font_score": 0.95694,
+      "source_bbox": [
+        98,
+        3695,
+        106,
+        3718
+      ],
+      "height": 23,
+      "width": 8,
+      "file": "202.png"
+    },
+    {
+      "id": 203,
+      "hint": "o",
+      "count": 4,
+      "font_score": 0.88309,
+      "source_bbox": [
+        10351,
+        3291,
+        10367,
+        3309
+      ],
+      "height": 18,
+      "width": 16,
+      "file": "203.png"
+    },
+    {
+      "id": 204,
+      "hint": "0",
+      "count": 3,
+      "font_score": 0.90574,
+      "source_bbox": [
+        1955,
+        3736,
+        1969,
+        3759
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "204.png"
+    },
+    {
+      "id": 205,
+      "hint": "l",
+      "count": 3,
+      "font_score": 0.86997,
+      "source_bbox": [
+        2973,
+        5479,
+        2978,
+        5499
+      ],
+      "height": 20,
+      "width": 5,
+      "file": "205.png"
+    },
+    {
+      "id": 206,
+      "hint": "ι",
+      "count": 4,
+      "font_score": 0.82046,
+      "source_bbox": [
+        884,
+        3816,
+        894,
+        3836
+      ],
+      "height": 20,
+      "width": 10,
+      "file": "206.png"
+    },
+    {
+      "id": 207,
+      "hint": "2",
+      "count": 3,
+      "font_score": 0.93293,
+      "source_bbox": [
+        1006,
+        4437,
+        1020,
+        4460
+      ],
+      "height": 23,
+      "width": 14,
+      "file": "207.png"
+    },
+    {
+      "id": 208,
+      "hint": "8",
+      "count": 3,
+      "font_score": 0.77376,
+      "source_bbox": [
+        10287,
+        4121,
+        10300,
+        4139
+      ],
+      "height": 18,
+      "width": 13,
+      "file": "208.png"
+    },
+    {
+      "id": 209,
+      "hint": "±",
+      "count": 3,
+      "font_score": 0.71412,
+      "source_bbox": [
+        9625,
+        4392,
+        9642,
+        4411
+      ],
+      "height": 19,
+      "width": 17,
+      "file": "209.png"
+    },
+    {
+      "id": 210,
+      "hint": "±",
+      "count": 4,
+      "font_score": 0.59008,
+      "source_bbox": [
+        8700,
+        4748,
+        8718,
+        4766
+      ],
+      "height": 18,
+      "width": 18,
+      "file": "210.png"
+    },
+    {
+      "id": 211,
+      "hint": "0",
+      "count": 4,
+      "font_score": 0.8546,
+      "source_bbox": [
+        144,
+        5070,
+        158,
+        5090
+      ],
+      "height": 20,
+      "width": 14,
+      "file": "211.png"
+    },
+    {
+      "id": 212,
+      "hint": "0",
+      "count": 5,
+      "font_score": 0.89442,
+      "source_bbox": [
+        5514,
+        5077,
+        5526,
+        5095
+      ],
+      "height": 18,
+      "width": 12,
+      "file": "212.png"
+    },
+    {
+      "id": 213,
+      "hint": "t",
+      "count": 3,
+      "font_score": 0.66145,
+      "source_bbox": [
+        10010,
+        6007,
+        10023,
+        6043
+      ],
+      "height": 36,
+      "width": 13,
+      "file": "213.png"
+    },
+    {
+      "id": 214,
+      "hint": "p",
+      "count": 3,
+      "font_score": 0.69275,
+      "source_bbox": [
+        10023,
+        6014,
+        10041,
+        6042
+      ],
+      "height": 28,
+      "width": 18,
+      "file": "214.png"
+    },
+    {
+      "id": 215,
+      "hint": "±",
+      "count": 4,
+      "font_score": 0.60425,
+      "source_bbox": [
+        1518,
+        5740,
+        1553,
+        5775
+      ],
+      "height": 35,
+      "width": 35,
+      "file": "215.png"
+    },
+    {
+      "id": 216,
+      "hint": "T",
+      "count": 3,
+      "font_score": 0.69172,
+      "source_bbox": [
+        1215,
+        5741,
+        1245,
+        5775
+      ],
+      "height": 34,
+      "width": 30,
+      "file": "216.png"
+    },
+    {
+      "id": 217,
+      "hint": "X",
+      "count": 3,
+      "font_score": 0.68196,
+      "source_bbox": [
+        2193,
+        5688,
+        2213,
+        5710
+      ],
+      "height": 22,
+      "width": 20,
+      "file": "217.png"
+    },
+    {
+      "id": 218,
+      "hint": "0",
+      "count": 3,
+      "font_score": 0.834,
+      "source_bbox": [
+        8751,
+        5161,
+        8764,
+        5180
+      ],
+      "height": 19,
+      "width": 13,
+      "file": "218.png"
+    },
+    {
+      "id": 219,
+      "hint": "0",
+      "count": 4,
+      "font_score": 0.92179,
+      "source_bbox": [
+        5474,
+        5165,
+        5495,
+        5198
+      ],
+      "height": 33,
+      "width": 21,
+      "file": "219.png"
+    },
+    {
+      "id": 220,
+      "hint": "-",
+      "count": 7,
+      "font_score": 0.60379,
+      "source_bbox": [
+        8917,
+        5871,
+        8954,
+        5893
+      ],
+      "height": 22,
+      "width": 37,
+      "file": "220.png"
+    },
+    {
+      "id": 221,
+      "hint": "u",
+      "count": 4,
+      "font_score": 0.83726,
+      "source_bbox": [
+        8690,
+        5160,
+        8711,
+        5179
+      ],
+      "height": 19,
+      "width": 21,
+      "file": "221.png"
+    },
+    {
+      "id": 222,
+      "hint": "0",
+      "count": 23,
+      "font_score": 0.89694,
+      "source_bbox": [
+        8946,
+        5513,
+        8958,
+        5532
+      ],
+      "height": 19,
+      "width": 12,
+      "file": "222.png"
+    },
+    {
+      "id": 223,
+      "hint": "E",
+      "count": 5,
+      "font_score": 0.78958,
+      "source_bbox": [
+        9176,
+        5354,
+        9191,
+        5372
+      ],
+      "height": 18,
+      "width": 15,
+      "file": "223.png"
+    },
+    {
+      "id": 224,
+      "hint": "7",
+      "count": 3,
+      "font_score": 0.85434,
+      "source_bbox": [
+        8998,
+        5162,
+        9010,
+        5181
+      ],
+      "height": 19,
+      "width": 12,
+      "file": "224.png"
+    },
+    {
+      "id": 225,
+      "hint": "ω",
+      "count": 3,
+      "font_score": 0.74955,
+      "source_bbox": [
+        9233,
+        5162,
+        9259,
+        5181
+      ],
+      "height": 19,
+      "width": 26,
+      "file": "225.png"
+    },
+    {
+      "id": 226,
+      "hint": "4",
+      "count": 3,
+      "font_score": 0.9288,
+      "source_bbox": [
+        9260,
+        5163,
+        9272,
+        5181
+      ],
+      "height": 18,
+      "width": 12,
+      "file": "226.png"
+    },
+    {
+      "id": 227,
+      "hint": "5",
+      "count": 4,
+      "font_score": 0.83138,
+      "source_bbox": [
+        8697,
+        5513,
+        8710,
+        5531
+      ],
+      "height": 18,
+      "width": 13,
+      "file": "227.png"
+    },
+    {
+      "id": 228,
+      "hint": "M",
+      "count": 4,
+      "font_score": 0.62623,
+      "source_bbox": [
+        9219,
+        5553,
+        9244,
+        5579
+      ],
+      "height": 26,
+      "width": 25,
+      "file": "228.png"
+    },
+    {
+      "id": 229,
+      "hint": "9",
+      "count": 3,
+      "font_score": 0.78337,
+      "source_bbox": [
+        8766,
+        5513,
+        8779,
+        5534
+      ],
+      "height": 21,
+      "width": 13,
+      "file": "229.png"
+    }
+  ],
+  "note": "Actual unlabelled PNG components, not PDF paths or font-rendered replacement glyphs. Hints are not recognition ground truth."
+}

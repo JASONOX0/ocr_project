@@ -1,0 +1,73 @@
+引文格式：杨骄，郎兴海，董维财，等. 北祁连松树南沟金矿区地面磁异常特征及找矿方向[J]. 西北地质，2026，59（5）：
+329−342. DOI：10.12401/j.nwg.2026049
+Citation：YANG Jiao，LANG Xinghai，DONG Weicai，et al. Characteristics of Ground Magnetic Anomalies and Prospecting
+Direction in the Songshunangou Gold Deposit, North Qilian Orogenic Belt[J]. Northwestern Geology，2026，59（5）：329−342.
+DOI：10.12401/j.nwg.2026049
+北祁连松树南沟金矿区地面磁异常特征及找矿方向
+杨骄
+1 ，郎兴海
+1，* ，董维财
+2，* ，罗超
+2 ，王旭辉
+1 ，叶紫枫
+1 ，
+高焕丽
+1 ，李善财
+3 ，王兆帅
+1 ，王登科
+2
+（1.  成都理工大学地球与行星科学学院，四川 成都　610059；2.  四川鑫顺矿业股份有限公司，四川 成都　610041；
+3.  青海省有色第二地质勘查院，青海 西宁　810007）
+摘　要：松树南沟金矿区位于北祁连造山带中段南缘，成矿地质条件优越，已发现东矿床和西矿
+床，达到大型规模。矿区找矿潜力巨大，但找矿方向需要进一步厘定，为下一步找矿工作部署提
+供科学依据。基于此，笔者系统总结了松树南沟金矿区岩矿石物性特征，认为区内正磁异常与
+成矿斑岩（晚奥陶世石英闪长斑岩）和赋矿火山岩（上奥陶统扣门子组玄武安山岩）密切相关；在
+此基础上，采用化极、延拓等方法对矿区地面磁测数据进行处理，圈定出7 处正磁异常区（T1、T2、
+T3、T4、T5、T6 和T7），其中T1 异常区与西矿床位置吻合。对T2 和T3 两处磁异常区开展野外查
+证，采集地面露头样品分析结果显示，其Au 品位分别为0.07×10
+−6 ～ 1.65 ×10
+−6 和0.10×10
+−6 ～0.29
+×10
+−6；在T2 异常区的探槽工程，揭露最高Au 品位达0.54×10
+−6。研究结果表明，区内正磁异常区
+具有良好的成矿地质条件和找矿前景，可作为下一步找矿勘查的重点靶区。
+关键词：松树南沟；北祁连；斑岩型矿床；地面磁测；找矿方向
+中图分类号：P631
+文献标志码：A
+文章编号：1009-6248（2026）05-0329-14
+Characteristics of Ground Magnetic Anomalies and Prospecting Direction in the Songshunangou
+Gold Deposit, North Qilian Orogenic Belt
+YANG Jiao
+1，LANG Xinghai
+1，*，DONG Weicai
+2，*，LUO Chao
+2，WANG Xuhui
+1，YE Zifeng
+1，
+GAO Huanli
+1，LI Shancai
+3，WANG Zhaoshuai
+1，WANG Dengke
+2
+（1.  College of Earth and Planetary Sciences, Chengdu University of Technology, Chengdu 610059, Sichuan, China；
+2.  Sichuan Xinshun Mining Co., LTD, Chengdu 610041, Sichuan, China；3.  Qinghai Second Nonferrous Geological
+ 
+ 
+收稿日期：2026-01-08；修回日期：2026-06-17；责任编辑：吕鹏瑞
+基金项目：深地国家科技重大专项（2025ZD1006208-02），国家自然科学基金（42572103），威海市能源资源调查评价重点实验室
+开放课题（LDKF-2023WH-04），新一轮找矿突破战略行动科技支撑项目（ZKKJ202405、ZKKJ202427），四川省自然科
+学基金（2024NSFSC1954、2025ZNSFSC1196），物化探所中央级公益性科研院所基本科研业务费专项资金资助项目
+（AS2022P03），成都理工大学珠峰科学研究计划（2020ZF11407），青海省北祁连成矿带金–铜–铅–锌–萤石矿成矿规律
+研究（scxy-zb2026-004）联合资助。
+作者简介：杨骄（2003–），男，硕士研究生，地质学专业。E–mail：wangyiyj2021@163.com。
+* 通讯作者：郎兴海（1982–），男，教授，主要从事矿床学、矿产普查与勘探教学和研究工作。E–mail：langxinghai@126.com。
+董维财（1980–），男，高级工程师，主要从事地质学、矿业工程研究工作。E–mail：232454889@qq.com。
+© Editorial Office of Northwestern Geology. OA under CC BY-NC-ND
+ 
+第 59 卷 第 5 期
+西   北   地   质
+Vol. 59　No. 5
+2026 年 （总249 期）
+NORTHWESTERN  GEOLOGY
+2026（Sum249）

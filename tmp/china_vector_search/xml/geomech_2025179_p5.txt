@@ -1,0 +1,62 @@
+ 
+ 
+图1 长江三角洲地区ZKA5 孔（红色，加粗）和文中引用部分钻孔的分布位置及第四纪地貌图。插图展示ZKA5 和ZKA2 孔的
+具体位置（底图据Xu et al., 2020 修改） 
+Figure 1 Topographic map and location (red Square, bold) of the core ZKA5 and other core cited in this study in the Yangtze River Delta. 
+Panel presents the locations of core ZKA5 and ZKA2 (modified from Xu et al., 2020) 
+表1 长江三角洲ZKA5 孔AMS14C 年代结果 
+Table.1 The AMS14C dating results of core ZKA5 in the Yangtze River Delta 
+样品编号 
+样品类型 
+深度（m） 
+年代（1950 年前） 
+误差（年） 
+BA140058 
+贝壳 
+23.60 
+2560 
+25 
+BA140059 
+炭屑 
+25.60 
+5655 
+25 
+BA140060 
+炭屑 
+27.08 
+4865 
+30 
+BA140061 
+炭屑 
+27.60 
+样品无法满足实验需要 
+ 
+BA140062 
+炭屑 
+27.80 
+样品无法满足实验需要 
+ 
+BA140063 
+炭屑 
+28.10 
+样品无法满足实验需要 
+ 
+BA140064 
+炭屑 
+29.15 
+6300 
+25 
+重砂样品主要采集于细砂-含砾粗砂沉积层，共采集样品122 个（图2）。样品采集后经自然风干，筛选500-
+32 μm 碎屑进行重矿物挑选和鉴定统计。分析测试采用实体显微镜观察和偏光显微镜油浸法，在华东师范大学
+河口海岸学国家重点实验室完成。该文采用王中波等（2012）的重矿物分类标准，将重矿物分为稳定矿物、闪
+石类、辉石类、帘石类、铁质金属矿物、变质矿物以及其它类等7 类。 
+ 
+表2 长江三角洲ZKA5 孔岩性描述 
+Table.2 Lithological description of core ZKA5 in the Yangtze River Delta 
+岩石地层与时代 
+单元 
+深度
+（m）
+岩性特征 
+岩石地层鉴定依据 
+《地质力学学报》预出版

@@ -1,0 +1,98 @@
+俞浩然等：宾川苦橄岩的水含量：对峨眉山大火成岩省成因的启示
+1 期
+蚀变。个别样品中有少量新鲜橄榄石残留，并包
+裹有少量的尖晶石，无扭折带。
+3
+分析方法
+苦橄岩的主微量元素分析在澳实分析检测（广
+州）有限公司完成。去除风化表面后，将样品粉碎
+成小碎片（直径＜0.5 cm)。然后用去离子水清洗并
+研磨成200目粉末，在做完烧失量（LOI）分析之后
+再进行X射线荧光光谱分析仪。通过熔融玻璃盘上
+的X 射线荧光光谱法（XRF）测量主要元素组成。
+元素浓度> 1wt％的元素分析精度为1％~3％，元素
+浓度<1wt％的分析精度为约10％。对于微量元素，
+采用了两种方法来检查分析结果的准确性。在第一
+种方法中，将偏硼酸锂加入到样品粉末中，将混合
+物在1000 ℃下熔化并溶解在100 mL 4％的硝酸中。
+然后使用Perkin Elmer 电感耦合等离子体质谱仪
+（ICP-MS）分析粉末；在第二种方法中，使用
+HNO3-HF-HClO4混合液将样品粉末溶解在特氟隆
+炸弹中，在热板上干燥后用稀硝酸稀释，然后通过
+ICP-MS 分析。大多数微量元素的精密度通常优于
+5％。这两种方法的结果相当一致，95％的置信度。
+傅立叶红外光谱（FTIR）分析：非偏振光
+FTIR 测量是在中国科学技术大学（USTC）中国科
+大理苦橄岩
+UU22
+U3
+U4
+洱海
+大理
+宾川
+U1
+UU22
+U3
+U4
+U5
+U6
+U1
+UU22
+U3
+U4
+U5
+U3
+U4
+U5
+U1
+U3
+U4
+U5
+大理机场
+U4
+U4
+U5
+U5
+U6
+U4
+U3
+U1
+龙潭组
+茅口组
+宾川苦橄岩
+5 km
+0
+25°40'
+U U22
+宾川苦橄岩
+25°50'
+26°00'
+100°30'
+100°15'
+UU22
+UU22
+大理苦橄岩
+峨眉山大陆溢流玄武岩
+二叠纪苦橄岩
+三叠纪沉积岩
+石炭纪和二叠纪灰岩
+奥陶纪和泥盆纪沉积岩
+新生代富橄榄石钾质岩墙
+新生代石英二长岩
+新元古代花岗岩
+第四纪
+断层
+图1
+峨眉山大火成岩省宾川玄武岩地质简图（图中蓝色星号显
+示宾川苦橄岩采样位置，红色星号显示了大理苦橄岩位置，
+底图修改自Tang et al., 2015)
+Fig. 1
+Schematic geological map of ELIP in Binchuan region
+(the blue star shows the location of Binchuan picrites in this study, and the red star
+shows that of the Dali picrites. This map was modified after Tang et al., 2015)
+图2
+宾川苦橄岩镜下照片（正交偏光下，样品厚度0.12~0.15 mm，cpx，ol，sp分别对应着单斜辉石、橄榄石和尖晶石）
+Fig. 2
+Microscope photos of Binchuan picrite (Orthogonal polarized light; the thickness of these sections are 0.12-0.15 mm，which were used for FTIR
+measurements. cpx, ol, sp represents clinopyroxene, olivine, and spinel respectively)
+26

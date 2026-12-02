@@ -1,0 +1,674 @@
+[
+  {
+    "bbox": [
+      729,
+      85,
+      777,
+      149
+    ],
+    "characters": [
+      {
+        "bbox": [
+          729,
+          85,
+          777,
+          149
+        ],
+        "ink_area": 806,
+        "pdf_bbox": [
+          1041.6400146484375,
+          581.0999755859375,
+          1044.5799560546875,
+          584.969970703125
+        ],
+        "pdf_path_indices": [
+          35588
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.74571,
+        "shape_matches": [
+          [
+            "v",
+            0.74571
+          ],
+          [
+            "ν",
+            0.74571
+          ],
+          [
+            "r",
+            0.71863
+          ]
+        ],
+        "id": 1,
+        "crop_bbox": [
+          725,
+          81,
+          781,
+          153
+        ],
+        "files": {
+          "original": "strings/S0001/chars/001_raw.png",
+          "mask": "strings/S0001/chars/001_mask.png",
+          "normalized": "strings/S0001/chars/001_64.png"
+        },
+        "source_bbox": [
+          6729,
+          7085,
+          6777,
+          7149
+        ],
+        "clipped_by_crop": false
+      }
+    ],
+    "shape_hint": "v",
+    "needs_review": false,
+    "id": "S0001",
+    "crop_bbox": [
+      722,
+      78,
+      784,
+      156
+    ],
+    "files": {
+      "original": "strings/S0001/raw.png",
+      "boxes": "strings/S0001/boxes.png",
+      "mask": "strings/S0001/mask.png"
+    },
+    "character_count": 1,
+    "clipped": false,
+    "source_bbox": [
+      6729,
+      7085,
+      6777,
+      7149
+    ],
+    "string_clipped_by_crop": false
+  },
+  {
+    "bbox": [
+      885,
+      261,
+      1274,
+      415
+    ],
+    "characters": [
+      {
+        "bbox": [
+          885,
+          316,
+          948,
+          378
+        ],
+        "ink_area": 1471,
+        "pdf_bbox": [
+          1051.0299072265625,
+          594.9599609375,
+          1054.8299560546875,
+          598.699951171875
+        ],
+        "pdf_path_indices": [
+          35605
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83671,
+        "shape_matches": [
+          [
+            "π",
+            0.83671
+          ],
+          [
+            "z",
+            0.62054
+          ],
+          [
+            "a",
+            0.61796
+          ]
+        ],
+        "id": 1,
+        "crop_bbox": [
+          881,
+          312,
+          952,
+          382
+        ],
+        "files": {
+          "original": "strings/S0002/chars/001_raw.png",
+          "mask": "strings/S0002/chars/001_mask.png",
+          "normalized": "strings/S0002/chars/001_64.png"
+        },
+        "source_bbox": [
+          6885,
+          7316,
+          6948,
+          7378
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          952,
+          315,
+          1001,
+          401
+        ],
+        "ink_area": 914,
+        "pdf_bbox": [
+          1055.080078125,
+          594.8999633789062,
+          1058.010009765625,
+          600.0299682617188
+        ],
+        "pdf_path_indices": [
+          35606
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.64152,
+        "shape_matches": [
+          [
+            "γ",
+            0.64152
+          ],
+          [
+            "τ",
+            0.52353
+          ],
+          [
+            "7",
+            0.51518
+          ]
+        ],
+        "id": 2,
+        "crop_bbox": [
+          948,
+          311,
+          1005,
+          405
+        ],
+        "files": {
+          "original": "strings/S0002/chars/002_raw.png",
+          "mask": "strings/S0002/chars/002_mask.png",
+          "normalized": "strings/S0002/chars/002_64.png"
+        },
+        "source_bbox": [
+          6952,
+          7315,
+          7001,
+          7401
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          1026,
+          276,
+          1080,
+          378
+        ],
+        "ink_area": 1702,
+        "pdf_bbox": [
+          1059.5299072265625,
+          592.5599975585938,
+          1062.7999267578125,
+          598.699951171875
+        ],
+        "pdf_path_indices": [
+          35607
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8203,
+        "shape_matches": [
+          [
+            "δ",
+            0.8203
+          ],
+          [
+            "b",
+            0.64921
+          ],
+          [
+            "5",
+            0.60782
+          ]
+        ],
+        "id": 3,
+        "crop_bbox": [
+          1022,
+          272,
+          1084,
+          382
+        ],
+        "files": {
+          "original": "strings/S0002/chars/003_raw.png",
+          "mask": "strings/S0002/chars/003_mask.png",
+          "normalized": "strings/S0002/chars/003_64.png"
+        },
+        "source_bbox": [
+          7026,
+          7276,
+          7080,
+          7378
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          1120,
+          290,
+          1196,
+          384
+        ],
+        "ink_area": 2489,
+        "pdf_bbox": [
+          1065.18994140625,
+          593.4299926757812,
+          1069.72998046875,
+          599.0399780273438
+        ],
+        "pdf_path_indices": [
+          35608
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90181,
+        "shape_matches": [
+          [
+            "P",
+            0.90181
+          ],
+          [
+            "p",
+            0.78331
+          ],
+          [
+            "F",
+            0.75955
+          ]
+        ],
+        "id": 4,
+        "crop_bbox": [
+          1116,
+          286,
+          1200,
+          388
+        ],
+        "files": {
+          "original": "strings/S0002/chars/004_raw.png",
+          "mask": "strings/S0002/chars/004_mask.png",
+          "normalized": "strings/S0002/chars/004_64.png"
+        },
+        "source_bbox": [
+          7120,
+          7290,
+          7196,
+          7384
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          1199,
+          298,
+          1238,
+          385
+        ],
+        "ink_area": 847,
+        "pdf_bbox": [
+          1069.8900146484375,
+          593.8999633789062,
+          1072.300048828125,
+          599.0999755859375
+        ],
+        "pdf_path_indices": [
+          35609
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8793,
+        "shape_matches": [
+          [
+            "t",
+            0.8793
+          ],
+          [
+            "ι",
+            0.73968
+          ],
+          [
+            "l",
+            0.70807
+          ]
+        ],
+        "id": 5,
+        "crop_bbox": [
+          1195,
+          294,
+          1242,
+          389
+        ],
+        "files": {
+          "original": "strings/S0002/chars/005_raw.png",
+          "mask": "strings/S0002/chars/005_mask.png",
+          "normalized": "strings/S0002/chars/005_64.png"
+        },
+        "source_bbox": [
+          7199,
+          7298,
+          7238,
+          7385
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          1242,
+          353,
+          1274,
+          415
+        ],
+        "ink_area": 629,
+        "pdf_bbox": [
+          1072.510009765625,
+          597.219970703125,
+          1075.0460205078125,
+          601.54296875
+        ],
+        "pdf_path_indices": [
+          35610
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85982,
+        "shape_matches": [
+          [
+            "3",
+            0.85982
+          ],
+          [
+            "8",
+            0.63113
+          ],
+          [
+            "s",
+            0.59336
+          ]
+        ],
+        "id": 6,
+        "crop_bbox": [
+          1238,
+          349,
+          1278,
+          419
+        ],
+        "files": {
+          "original": "strings/S0002/chars/006_raw.png",
+          "mask": "strings/S0002/chars/006_mask.png",
+          "normalized": "strings/S0002/chars/006_64.png"
+        },
+        "source_bbox": [
+          7242,
+          7353,
+          7274,
+          7415
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          1245,
+          261,
+          1268,
+          322
+        ],
+        "ink_area": 521,
+        "pdf_bbox": [
+          1072.6400146484375,
+          591.68994140625,
+          1074.1099853515625,
+          595.3299560546875
+        ],
+        "pdf_path_indices": [
+          35611
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87977,
+        "shape_matches": [
+          [
+            "1",
+            0.87977
+          ],
+          [
+            "ι",
+            0.87094
+          ],
+          [
+            "l",
+            0.85908
+          ]
+        ],
+        "id": 7,
+        "crop_bbox": [
+          1241,
+          257,
+          1272,
+          326
+        ],
+        "files": {
+          "original": "strings/S0002/chars/007_raw.png",
+          "mask": "strings/S0002/chars/007_mask.png",
+          "normalized": "strings/S0002/chars/007_64.png"
+        },
+        "source_bbox": [
+          7245,
+          7261,
+          7268,
+          7322
+        ],
+        "clipped_by_crop": false
+      }
+    ],
+    "shape_hint": "πγδPt31",
+    "needs_review": true,
+    "id": "S0002",
+    "crop_bbox": [
+      878,
+      254,
+      1281,
+      422
+    ],
+    "files": {
+      "original": "strings/S0002/raw.png",
+      "boxes": "strings/S0002/boxes.png",
+      "mask": "strings/S0002/mask.png"
+    },
+    "character_count": 7,
+    "clipped": false,
+    "source_bbox": [
+      6885,
+      7261,
+      7274,
+      7415
+    ],
+    "string_clipped_by_crop": false
+  },
+  {
+    "bbox": [
+      1701,
+      908,
+      1800,
+      1003
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1701,
+          908,
+          1800,
+          1003
+        ],
+        "ink_area": 2594,
+        "pdf_bbox": [
+          1100.050048828125,
+          630.5199584960938,
+          1106.4500732421875,
+          636.18994140625
+        ],
+        "pdf_path_indices": [
+          35587
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83068,
+        "shape_matches": [
+          [
+            "N",
+            0.83068
+          ],
+          [
+            "S",
+            0.54318
+          ],
+          [
+            "X",
+            0.54205
+          ]
+        ],
+        "id": 1,
+        "crop_bbox": [
+          1697,
+          904,
+          1800,
+          1007
+        ],
+        "files": {
+          "original": "strings/S0003/chars/001_raw.png",
+          "mask": "strings/S0003/chars/001_mask.png",
+          "normalized": "strings/S0003/chars/001_64.png"
+        },
+        "source_bbox": [
+          7701,
+          7908,
+          7808,
+          8003
+        ],
+        "clipped_by_crop": true
+      }
+    ],
+    "shape_hint": "N",
+    "needs_review": true,
+    "id": "S0003",
+    "crop_bbox": [
+      1694,
+      901,
+      1800,
+      1010
+    ],
+    "files": {
+      "original": "strings/S0003/raw.png",
+      "boxes": "strings/S0003/boxes.png",
+      "mask": "strings/S0003/mask.png"
+    },
+    "character_count": 1,
+    "clipped": true,
+    "source_bbox": [
+      7701,
+      7908,
+      7808,
+      8003
+    ],
+    "string_clipped_by_crop": true
+  },
+  {
+    "bbox": [
+      1189,
+      1192,
+      1297,
+      1286
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1189,
+          1192,
+          1297,
+          1286
+        ],
+        "ink_area": 2595,
+        "pdf_bbox": [
+          1069.3599853515625,
+          647.5099487304688,
+          1075.77001953125,
+          653.179931640625
+        ],
+        "pdf_path_indices": [
+          35589
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83943,
+        "shape_matches": [
+          [
+            "N",
+            0.83943
+          ],
+          [
+            "H",
+            0.52332
+          ],
+          [
+            "s",
+            0.51421
+          ]
+        ],
+        "id": 1,
+        "crop_bbox": [
+          1185,
+          1188,
+          1301,
+          1290
+        ],
+        "files": {
+          "original": "strings/S0004/chars/001_raw.png",
+          "mask": "strings/S0004/chars/001_mask.png",
+          "normalized": "strings/S0004/chars/001_64.png"
+        },
+        "source_bbox": [
+          7189,
+          8192,
+          7297,
+          8286
+        ],
+        "clipped_by_crop": false
+      }
+    ],
+    "shape_hint": "N",
+    "needs_review": false,
+    "id": "S0004",
+    "crop_bbox": [
+      1182,
+      1185,
+      1304,
+      1293
+    ],
+    "files": {
+      "original": "strings/S0004/raw.png",
+      "boxes": "strings/S0004/boxes.png",
+      "mask": "strings/S0004/mask.png"
+    },
+    "character_count": 1,
+    "clipped": false,
+    "source_bbox": [
+      7189,
+      8192,
+      7297,
+      8286
+    ],
+    "string_clipped_by_crop": false
+  }
+]

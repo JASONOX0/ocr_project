@@ -1,0 +1,674 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>地质图检测与切字</title>
+<style>body{font:17px system-ui,sans-serif;color:#222;background:#f5f6f8;max-width:1380px;margin:auto;padding:24px}h1{font-size:28px}p{line-height:1.7;color:#555}a{color:#115ac0}nav{position:sticky;top:0;background:#fff;padding:12px;z-index:3;border-bottom:1px solid #ddd}nav a{margin-right:18px}svg{width:100%;max-height:85vh;background:white}rect{fill:transparent;stroke:#115ac0;stroke-width:2}svg text{font:18px sans-serif;fill:#004db5;paint-order:stroke;stroke:white;stroke-width:3px}article{background:white;margin:22px 0;padding:22px;border:1px solid #ddd;scroll-margin-top:65px}h2{font-size:23px;margin-top:0}h2 span{font-size:15px;font-weight:normal;color:#935a00}.string{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:24px}.string label{display:block;margin-bottom:8px}.string img{height:130px;max-width:100%;object-fit:contain;object-position:left}.chars{display:flex;gap:12px;flex-wrap:wrap}.char{border:1px solid #ccc;padding:10px;width:125px;background:white;text-align:center}.char img{height:90px;max-width:115px;object-fit:contain;display:block;margin:10px auto}.char small,.other small{display:block;font-size:11px;color:#777}.other img{max-height:110px;max-width:200px}pre{white-space:pre-wrap;font-size:12px}details{margin-top:16px;padding:10px;background:white}button{font:inherit;padding:6px 12px}.notice{background:#fff7dd;padding:12px}.ocr-result{background:#eef6ff;padding:10px}body.hide-mask .char a:nth-of-type(2){display:none}</style>
+<h1>地质图：字符串定位与逐字切图</h1><p>27.png · 1800 × 1600 像素 · 4 个字符串候选 · 10 张单字切图</p><p class="notice">本页自动提取 PDF 原始字形轮廓，再按空间关系组成字符串。不是仅靠 PNG 像素检测，也没有运行 CNN 识别。编号和字形提示不是识别真值。每字上图保留彩色原图，下图只渲染该字对应的 PDF 轮廓，排除独立地图线条；被地图线遮住的原始笔画也可能保留。请检查漏字、误框、粘连和笔画损伤；自动检测不等于人工核对。</p>
+<nav><a href="#map">字符串总览</a><a href="characters_overview.png">所有单字框</a><a href="detections.json">坐标与文件清单</a><button onclick="document.body.classList.toggle('hide-mask')">显示／隐藏单字去线图</button></nav>
+<section id="map"><p>点击框跳到对应字符串；点击切图可以打开原尺寸图片。</p><svg viewBox="0 0 1800 1600"><image href="source.png" width="1800" height="1600"/><a href="#S0001"><rect x="729" y="85" width="48" height="64"/><text x="729" y="81">S0001</text></a><a href="#S0002"><rect x="885" y="261" width="389" height="154"/><text x="885" y="257">S0002</text></a><a href="#S0003"><rect x="1701" y="908" width="99" height="95"/><text x="1701" y="904">S0003</text></a><a href="#S0004"><rect x="1189" y="1192" width="108" height="94"/><text x="1189" y="1188">S0004</text></a></svg></section><article id="S0001"><h2>S0001 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [729, 85, 777, 149]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0001/raw.png"></div><div><label>单字框</label><img src="strings/S0001/boxes.png"></div><div><label>去线结果</label><img src="strings/S0001/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0001/chars/001_raw.png"><img src="strings/S0001/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0001/chars/001_mask.png"><img src="strings/S0001/chars/001_mask.png" alt="单字去线图"></a><small>[729, 85, 777, 149]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    729,
+    85,
+    777,
+    149
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        729,
+        85,
+        777,
+        149
+      ],
+      &quot;ink_area&quot;: 806,
+      &quot;pdf_bbox&quot;: [
+        1041.6400146484375,
+        581.0999755859375,
+        1044.5799560546875,
+        584.969970703125
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35588
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.74571,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;v&quot;,
+          0.74571
+        ],
+        [
+          &quot;ν&quot;,
+          0.74571
+        ],
+        [
+          &quot;r&quot;,
+          0.71863
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        725,
+        81,
+        781,
+        153
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0001/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0001/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0001/chars/001_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        6729,
+        7085,
+        6777,
+        7149
+      ],
+      &quot;clipped_by_crop&quot;: false
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;v&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;id&quot;: &quot;S0001&quot;,
+  &quot;crop_bbox&quot;: [
+    722,
+    78,
+    784,
+    156
+  ],
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0001/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0001/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0001/mask.png&quot;
+  },
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false,
+  &quot;source_bbox&quot;: [
+    6729,
+    7085,
+    6777,
+    7149
+  ],
+  &quot;string_clipped_by_crop&quot;: false
+}</pre></details></article><article id="S0002"><h2>S0002 · 7 个切图 <span>需核对</span></h2><p>原图坐标 [885, 261, 1274, 415]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0002/raw.png"></div><div><label>单字框</label><img src="strings/S0002/boxes.png"></div><div><label>去线结果</label><img src="strings/S0002/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0002/chars/001_raw.png"><img src="strings/S0002/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/001_mask.png"><img src="strings/S0002/chars/001_mask.png" alt="单字去线图"></a><small>[885, 316, 948, 378]</small></div><div class="char"><b>02</b><a href="strings/S0002/chars/002_raw.png"><img src="strings/S0002/chars/002_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/002_mask.png"><img src="strings/S0002/chars/002_mask.png" alt="单字去线图"></a><small>[952, 315, 1001, 401]</small></div><div class="char"><b>03</b><a href="strings/S0002/chars/003_raw.png"><img src="strings/S0002/chars/003_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/003_mask.png"><img src="strings/S0002/chars/003_mask.png" alt="单字去线图"></a><small>[1026, 276, 1080, 378]</small></div><div class="char"><b>04</b><a href="strings/S0002/chars/004_raw.png"><img src="strings/S0002/chars/004_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/004_mask.png"><img src="strings/S0002/chars/004_mask.png" alt="单字去线图"></a><small>[1120, 290, 1196, 384]</small></div><div class="char"><b>05</b><a href="strings/S0002/chars/005_raw.png"><img src="strings/S0002/chars/005_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/005_mask.png"><img src="strings/S0002/chars/005_mask.png" alt="单字去线图"></a><small>[1199, 298, 1238, 385]</small></div><div class="char"><b>06</b><a href="strings/S0002/chars/006_raw.png"><img src="strings/S0002/chars/006_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/006_mask.png"><img src="strings/S0002/chars/006_mask.png" alt="单字去线图"></a><small>[1242, 353, 1274, 415]</small></div><div class="char"><b>07</b><a href="strings/S0002/chars/007_raw.png"><img src="strings/S0002/chars/007_raw.png" alt="单字原图"></a><a href="strings/S0002/chars/007_mask.png"><img src="strings/S0002/chars/007_mask.png" alt="单字去线图"></a><small>[1245, 261, 1268, 322]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    885,
+    261,
+    1274,
+    415
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        885,
+        316,
+        948,
+        378
+      ],
+      &quot;ink_area&quot;: 1471,
+      &quot;pdf_bbox&quot;: [
+        1051.0299072265625,
+        594.9599609375,
+        1054.8299560546875,
+        598.699951171875
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35605
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.83671,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;π&quot;,
+          0.83671
+        ],
+        [
+          &quot;z&quot;,
+          0.62054
+        ],
+        [
+          &quot;a&quot;,
+          0.61796
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        881,
+        312,
+        952,
+        382
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/001_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        6885,
+        7316,
+        6948,
+        7378
+      ],
+      &quot;clipped_by_crop&quot;: false
+    },
+    {
+      &quot;bbox&quot;: [
+        952,
+        315,
+        1001,
+        401
+      ],
+      &quot;ink_area&quot;: 914,
+      &quot;pdf_bbox&quot;: [
+        1055.080078125,
+        594.8999633789062,
+        1058.010009765625,
+        600.0299682617188
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35606
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.64152,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;γ&quot;,
+          0.64152
+        ],
+        [
+          &quot;τ&quot;,
+          0.52353
+        ],
+        [
+          &quot;7&quot;,
+          0.51518
+        ]
+      ],
+      &quot;id&quot;: 2,
+      &quot;crop_bbox&quot;: [
+        948,
+        311,
+        1005,
+        405
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/002_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/002_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/002_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        6952,
+        7315,
+        7001,
+        7401
+      ],
+      &quot;clipped_by_crop&quot;: false
+    },
+    {
+      &quot;bbox&quot;: [
+        1026,
+        276,
+        1080,
+        378
+      ],
+      &quot;ink_area&quot;: 1702,
+      &quot;pdf_bbox&quot;: [
+        1059.5299072265625,
+        592.5599975585938,
+        1062.7999267578125,
+        598.699951171875
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35607
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.8203,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;δ&quot;,
+          0.8203
+        ],
+        [
+          &quot;b&quot;,
+          0.64921
+        ],
+        [
+          &quot;5&quot;,
+          0.60782
+        ]
+      ],
+      &quot;id&quot;: 3,
+      &quot;crop_bbox&quot;: [
+        1022,
+        272,
+        1084,
+        382
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/003_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/003_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/003_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7026,
+        7276,
+        7080,
+        7378
+      ],
+      &quot;clipped_by_crop&quot;: false
+    },
+    {
+      &quot;bbox&quot;: [
+        1120,
+        290,
+        1196,
+        384
+      ],
+      &quot;ink_area&quot;: 2489,
+      &quot;pdf_bbox&quot;: [
+        1065.18994140625,
+        593.4299926757812,
+        1069.72998046875,
+        599.0399780273438
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35608
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.90181,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;P&quot;,
+          0.90181
+        ],
+        [
+          &quot;p&quot;,
+          0.78331
+        ],
+        [
+          &quot;F&quot;,
+          0.75955
+        ]
+      ],
+      &quot;id&quot;: 4,
+      &quot;crop_bbox&quot;: [
+        1116,
+        286,
+        1200,
+        388
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/004_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/004_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/004_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7120,
+        7290,
+        7196,
+        7384
+      ],
+      &quot;clipped_by_crop&quot;: false
+    },
+    {
+      &quot;bbox&quot;: [
+        1199,
+        298,
+        1238,
+        385
+      ],
+      &quot;ink_area&quot;: 847,
+      &quot;pdf_bbox&quot;: [
+        1069.8900146484375,
+        593.8999633789062,
+        1072.300048828125,
+        599.0999755859375
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35609
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.8793,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;t&quot;,
+          0.8793
+        ],
+        [
+          &quot;ι&quot;,
+          0.73968
+        ],
+        [
+          &quot;l&quot;,
+          0.70807
+        ]
+      ],
+      &quot;id&quot;: 5,
+      &quot;crop_bbox&quot;: [
+        1195,
+        294,
+        1242,
+        389
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/005_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/005_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/005_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7199,
+        7298,
+        7238,
+        7385
+      ],
+      &quot;clipped_by_crop&quot;: false
+    },
+    {
+      &quot;bbox&quot;: [
+        1242,
+        353,
+        1274,
+        415
+      ],
+      &quot;ink_area&quot;: 629,
+      &quot;pdf_bbox&quot;: [
+        1072.510009765625,
+        597.219970703125,
+        1075.0460205078125,
+        601.54296875
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35610
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.85982,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;3&quot;,
+          0.85982
+        ],
+        [
+          &quot;8&quot;,
+          0.63113
+        ],
+        [
+          &quot;s&quot;,
+          0.59336
+        ]
+      ],
+      &quot;id&quot;: 6,
+      &quot;crop_bbox&quot;: [
+        1238,
+        349,
+        1278,
+        419
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/006_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/006_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/006_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7242,
+        7353,
+        7274,
+        7415
+      ],
+      &quot;clipped_by_crop&quot;: false
+    },
+    {
+      &quot;bbox&quot;: [
+        1245,
+        261,
+        1268,
+        322
+      ],
+      &quot;ink_area&quot;: 521,
+      &quot;pdf_bbox&quot;: [
+        1072.6400146484375,
+        591.68994140625,
+        1074.1099853515625,
+        595.3299560546875
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35611
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.87977,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;1&quot;,
+          0.87977
+        ],
+        [
+          &quot;ι&quot;,
+          0.87094
+        ],
+        [
+          &quot;l&quot;,
+          0.85908
+        ]
+      ],
+      &quot;id&quot;: 7,
+      &quot;crop_bbox&quot;: [
+        1241,
+        257,
+        1272,
+        326
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0002/chars/007_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0002/chars/007_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0002/chars/007_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7245,
+        7261,
+        7268,
+        7322
+      ],
+      &quot;clipped_by_crop&quot;: false
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;πγδPt31&quot;,
+  &quot;needs_review&quot;: true,
+  &quot;id&quot;: &quot;S0002&quot;,
+  &quot;crop_bbox&quot;: [
+    878,
+    254,
+    1281,
+    422
+  ],
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0002/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0002/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0002/mask.png&quot;
+  },
+  &quot;character_count&quot;: 7,
+  &quot;clipped&quot;: false,
+  &quot;source_bbox&quot;: [
+    6885,
+    7261,
+    7274,
+    7415
+  ],
+  &quot;string_clipped_by_crop&quot;: false
+}</pre></details></article><article id="S0003"><h2>S0003 · 1 个切图 <span>需核对</span></h2><p>原图坐标 [1701, 908, 1800, 1003]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0003/raw.png"></div><div><label>单字框</label><img src="strings/S0003/boxes.png"></div><div><label>去线结果</label><img src="strings/S0003/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0003/chars/001_raw.png"><img src="strings/S0003/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0003/chars/001_mask.png"><img src="strings/S0003/chars/001_mask.png" alt="单字去线图"></a><small>[1701, 908, 1800, 1003]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    1701,
+    908,
+    1800,
+    1003
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        1701,
+        908,
+        1800,
+        1003
+      ],
+      &quot;ink_area&quot;: 2594,
+      &quot;pdf_bbox&quot;: [
+        1100.050048828125,
+        630.5199584960938,
+        1106.4500732421875,
+        636.18994140625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35587
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.83068,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;N&quot;,
+          0.83068
+        ],
+        [
+          &quot;S&quot;,
+          0.54318
+        ],
+        [
+          &quot;X&quot;,
+          0.54205
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        1697,
+        904,
+        1800,
+        1007
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0003/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0003/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0003/chars/001_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7701,
+        7908,
+        7808,
+        8003
+      ],
+      &quot;clipped_by_crop&quot;: true
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;N&quot;,
+  &quot;needs_review&quot;: true,
+  &quot;id&quot;: &quot;S0003&quot;,
+  &quot;crop_bbox&quot;: [
+    1694,
+    901,
+    1800,
+    1010
+  ],
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0003/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0003/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0003/mask.png&quot;
+  },
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: true,
+  &quot;source_bbox&quot;: [
+    7701,
+    7908,
+    7808,
+    8003
+  ],
+  &quot;string_clipped_by_crop&quot;: true
+}</pre></details></article><article id="S0004"><h2>S0004 · 1 个切图 <span>PDF 轮廓检测</span></h2><p>原图坐标 [1189, 1192, 1297, 1286]　<a href="#map">返回总览</a></p><div class="string"><div><label>原图</label><img src="strings/S0004/raw.png"></div><div><label>单字框</label><img src="strings/S0004/boxes.png"></div><div><label>去线结果</label><img src="strings/S0004/mask.png"></div></div><div class="chars"><div class="char"><b>01</b><a href="strings/S0004/chars/001_raw.png"><img src="strings/S0004/chars/001_raw.png" alt="单字原图"></a><a href="strings/S0004/chars/001_mask.png"><img src="strings/S0004/chars/001_mask.png" alt="单字去线图"></a><small>[1189, 1192, 1297, 1286]</small></div></div><details><summary>检测依据（不是识别结果）</summary><pre>{
+  &quot;bbox&quot;: [
+    1189,
+    1192,
+    1297,
+    1286
+  ],
+  &quot;characters&quot;: [
+    {
+      &quot;bbox&quot;: [
+        1189,
+        1192,
+        1297,
+        1286
+      ],
+      &quot;ink_area&quot;: 2595,
+      &quot;pdf_bbox&quot;: [
+        1069.3599853515625,
+        647.5099487304688,
+        1075.77001953125,
+        653.179931640625
+      ],
+      &quot;pdf_path_indices&quot;: [
+        35589
+      ],
+      &quot;source&quot;: &quot;vector_path&quot;,
+      &quot;component_id&quot;: null,
+      &quot;shape_score&quot;: 0.83943,
+      &quot;shape_matches&quot;: [
+        [
+          &quot;N&quot;,
+          0.83943
+        ],
+        [
+          &quot;H&quot;,
+          0.52332
+        ],
+        [
+          &quot;s&quot;,
+          0.51421
+        ]
+      ],
+      &quot;id&quot;: 1,
+      &quot;crop_bbox&quot;: [
+        1185,
+        1188,
+        1301,
+        1290
+      ],
+      &quot;files&quot;: {
+        &quot;original&quot;: &quot;strings/S0004/chars/001_raw.png&quot;,
+        &quot;mask&quot;: &quot;strings/S0004/chars/001_mask.png&quot;,
+        &quot;normalized&quot;: &quot;strings/S0004/chars/001_64.png&quot;
+      },
+      &quot;source_bbox&quot;: [
+        7189,
+        8192,
+        7297,
+        8286
+      ],
+      &quot;clipped_by_crop&quot;: false
+    }
+  ],
+  &quot;shape_hint&quot;: &quot;N&quot;,
+  &quot;needs_review&quot;: false,
+  &quot;id&quot;: &quot;S0004&quot;,
+  &quot;crop_bbox&quot;: [
+    1182,
+    1185,
+    1304,
+    1293
+  ],
+  &quot;files&quot;: {
+    &quot;original&quot;: &quot;strings/S0004/raw.png&quot;,
+    &quot;boxes&quot;: &quot;strings/S0004/boxes.png&quot;,
+    &quot;mask&quot;: &quot;strings/S0004/mask.png&quot;
+  },
+  &quot;character_count&quot;: 1,
+  &quot;clipped&quot;: false,
+  &quot;source_bbox&quot;: [
+    7189,
+    8192,
+    7297,
+    8286
+  ],
+  &quot;string_clipped_by_crop&quot;: false
+}</pre></details></article>
+<section><h2>保留的其他候选</h2><p>没有静默丢弃：这里可以检查数字标注，以及被保守筛选的可疑小块。</p><details><summary>不确定的额外候选 · 0 组</summary><div class="chars"></div></details><details><summary>数字／细线辅助候选 · 0 组</summary><div class="chars"></div></details></section></html>

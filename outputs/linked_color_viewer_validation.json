@@ -1,0 +1,11 @@
+{
+  "unit_and_regression_tests_passed": 57,
+  "browser_linked_color_viewer": "passed",
+  "browser_original_associations": "passed",
+  "canonical_regions": 585,
+  "matched_labels": 364,
+  "offline_matches_online": true,
+  "offline_network_requests": 0,
+  "source_review_revision": 56,
+  "association_revision": 1
+}

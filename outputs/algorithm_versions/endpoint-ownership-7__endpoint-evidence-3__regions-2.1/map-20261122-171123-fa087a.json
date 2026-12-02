@@ -1,0 +1,192 @@
+{
+  "project": "map-20261122-171123-fa087a",
+  "name": "29_内蒙古乌拉山_矿区局部地质图.pdf",
+  "sha256": "71d3751a902830122688841fcdd6a9253d8a86b53e4d2497709d46bfa51d7a7d",
+  "created_at": "2026-11-28T07:14:37.982+00:00",
+  "versions": "endpoint-ownership-7__endpoint-evidence-3__regions-2.1",
+  "region_diagnostics": {
+    "version": "regions-2.1",
+    "raw_fill_objects": 35,
+    "visible_fill_regions": 39,
+    "unsupported_translucent_fills": 0,
+    "coloured_glyph_fills_excluded": 0,
+    "fill_source": "regions-2 fill extraction",
+    "stroke_lines": 54,
+    "faces_total": 101,
+    "faces_kept": 5,
+    "fill_regions": 39,
+    "face_regions": 5,
+    "fill_cover": 0.6329,
+    "face_cover": 0.3674,
+    "uncovered": 0,
+    "image_fraction": 0.0,
+    "structure_type": "colored_fill",
+    "notes": [
+      "主要由彩色/灰色填充面组成，区域按可见填充提取。"
+    ]
+  },
+  "leader_diagnostics": {
+    "short_strokes": 17,
+    "labels": 21,
+    "overprinted_paths_merged": 0,
+    "without_candidates": 19,
+    "labels_with_primary_candidates": 2
+  },
+  "rows": {
+    "S0001": {
+      "primary_lines": [
+        [
+          155
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "B04643d2b9f"
+      ]
+    },
+    "S0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00004-001"
+      ]
+    },
+    "S0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00000-001"
+      ]
+    },
+    "S0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00000-005"
+      ]
+    },
+    "S0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00002-001"
+      ]
+    },
+    "S0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00002-001"
+      ]
+    },
+    "S0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00101-001"
+      ]
+    },
+    "S0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00101-001"
+      ]
+    },
+    "S0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00000-005"
+      ]
+    },
+    "S0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00006-001"
+      ]
+    },
+    "S0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00006-001"
+      ]
+    },
+    "S0013": {
+      "primary_lines": [
+        [
+          107
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00000-003"
+      ]
+    },
+    "S0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00014-001"
+      ]
+    },
+    "S0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00028-001"
+      ]
+    },
+    "S0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00020-001"
+      ]
+    },
+    "S0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00028-001"
+      ]
+    },
+    "S0018": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00020-001"
+      ]
+    },
+    "S0019": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00000-005"
+      ]
+    },
+    "S0020": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00022-001"
+      ]
+    },
+    "U0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00038-001"
+      ]
+    }
+  }
+}

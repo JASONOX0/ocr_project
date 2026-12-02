@@ -1,0 +1,64 @@
+DOI：10.12401/j.nwg.2023007
+新疆北部可可托海地区伟晶岩脉LA–ICP–MS 锆石
+U–Pb 年龄、地球化学、Lu–Hf 同位素特征
+及其地质意义
+蔺新望
+1,2 ，王星
+1,2 ，张亚峰
+1,2 ，赵端昌
+1,2 ，赵江林
+1,2 ，刘坤
+2
+（1.  陕西省矿产地质调查中心，陕西 西安　710068；2.  陕西省地质调查院，陕西 西安　710054）
+摘　要：为了全面研究阿拉尔岩体与可可托海地区伟晶岩脉群在成因上的关系，笔者系统分析阿
+拉尔岩体西部阿热散一带含绿柱石伟晶岩脉中锆石U–Pb 同位素年龄、地球化学、Hf 同位素特征。
+结果显示：伟晶岩脉锆石
+206Pb/
+238U 加权平均年龄为（203.9±2.2）Ma，地球化学特征表现为高Si、低
+Ti、富Al、富碱，富集大离子亲石元素Rb、Th、U 和稀土元素La、Ce、Nd、Sm，亏损Ba、Nb、Ta、Zr、Hf、
+Sr、P、Ti，属于典型的低Ba、Sr 岩石，锆石同位素
+176Hf/
+177Hf 值为0.282 714～0.282 749，εHf(t) 值为
++2.56～+3.65，tDM
+C 模式年龄为852～912 Ma，与阿拉尔岩体具有形成时代的一致性，地球化学特征
+的相关性，
+176Hf/
+177Hf 值与εHf(t) 值的相似性，表明两者具有密切的成因关系。结合区域资料认为，
+中生代稀有金属矿化伟晶岩脉与阿拉尔岩体所代表的岩浆活动可能均起源于前寒武纪变质砂岩
+及变质泥岩等地壳物质部分熔融，并发生了显著地结晶分异作用。
+关键词：伟晶岩脉；Be 矿化；锆石U–Pb 年龄；地球化学；Lu–Hf 同位素；可可托海地区；新疆北部
+中图分类号：P597.3
+文献标志码：A
+文章编号：1009-6248（2023）04-0075-16
+LA–ICP–MS Zircon U–Pb Isotopic Age, Geochemistry, Lu–Hf Isotopic Characteristics and
+Geological Significance of Pegmatite Vein, in Koktokay Area, Northern Xinjiang
+LIN Xinwang
+1,2，WANG Xing
+1,2，ZHANG Yafeng
+1,2，ZHAO Duanchang
+1,2，ZHAO Jianglin
+1,2，LIU Kun
+2
+（1.  Shaanxi Mineral Resources and Geological Survey, Xi’an 710068, Shaanxi , China；2.  Shaanxi Institute of Geological Survey,
+Xi’an 710054, Shaanxi , China）
+Abstract：In order to comprehensively study the genetic relationship between Aral Rock Mass and the Peg-
+matite Vein group in Koktokay area, this work systematically analyzed the Zircon U–Pb isotopic age, geochem-
+istry and Hf isotopic characteristics of the Be bearing pegmatite vein in the Ahersan area of the western Aral
+Rock Mass. The results show that the Zircon
+ 206Pb
+/238U weighted average age of the pegmatite vein is (203.9 ±
+2.2) Ma. Its geochemical characteristics are high silicon, low titanium, rich aluminum, rich alkali, rich in large
+ 
+ 
+收稿日期：2022-04-07；修回日期：2022-10-27；责任编辑：曹佰迪
+基金项目：陕西省公益性地质调查项目“陕西省南秦岭成矿带佛坪隆起南缘茅坪地区基础地质调查”（202102），新疆地勘基金
+中心项目“新疆富蕴县阿拉一带1∶5 万L45E003023 等五幅区域地质调查”（A16-1-LQ01），中国地质调查局项目
+“阿尔泰成矿带喀纳斯和东准地区地质矿产调查”（DD20160006）联合资助。
+作者简介：蔺新望（1972–），男，高级工程师，长期从事区域地质调查研究工作。E–mail：starcug@126.com。
+ 
+第 56 卷 第 4 期
+西   北   地   质
+Vol. 56　No. 4
+2023 年 （总230 期）
+NORTHWESTERN  GEOLOGY
+2023（Sum230）

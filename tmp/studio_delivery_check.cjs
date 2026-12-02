@@ -1,0 +1,20 @@
+const fs=require('fs');
+const {chromium}=require('/Users/shiqichen/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+(async()=>{
+ const root='/Users/shiqichen/Desktop/ocr_project',demo=JSON.parse(fs.readFileSync(root+'/outputs/studio_validation/demo.json'));
+ const browser=await chromium.launch({channel:'chrome',headless:true});const page=await browser.newPage({viewport:{width:1510,height:1050}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(30000);
+ await page.goto(demo.url);await page.waitForFunction(()=>document.querySelectorAll('#label-list .row').length>0);
+ await page.locator('#label-list .row[data-row=S0005]').click();
+ await page.waitForFunction(()=>document.getElementById('selection-crop').complete&&document.getElementById('selection-crop').naturalWidth>0);
+ await page.waitForTimeout(500);
+ await page.waitForFunction(()=>document.getElementById('detail-image').getAttribute('href')&&document.getElementById('render-status').textContent==='');
+ await page.screenshot({path:root+'/outputs/studio_validation/workbench-ready.png'});
+ await page.locator('#stages [data-stage=leaders]').click();await page.waitForFunction(()=>!document.querySelector('#leader-summary').textContent.includes('正在'));
+ await page.locator('#stages [data-stage=regions]').click();await page.waitForFunction(()=>document.querySelectorAll('#region-hit path').length>0);
+ if(await page.locator('#confirm-region').isEnabled())throw Error('Unreviewed regions must not be confirmable');
+ await page.locator('#stages [data-stage=structure]').click();await page.waitForFunction(()=>document.querySelector('#vector-page svg'));
+ if(errors.length)throw Error(errors.join('\n'));
+ const result={pass:true,checks:['final-service strings and clear crop','final-service leaders','final-service regions','region confirmation prerequisite','final-service vector structure'],errors};
+ fs.writeFileSync(root+'/outputs/studio_validation/delivery-results.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

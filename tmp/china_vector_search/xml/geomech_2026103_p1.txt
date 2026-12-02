@@ -1,0 +1,56 @@
+ 
+引用格式：蒋少涌，熊索菲，章伟，等，2026. 江南造山带东段赣北—皖南成矿带钨−锡成矿作用研究[J]. 地质力学学报，32（5）：
+1162−1191. DOI：10.12090/j.issn.1006-6616.2026103
+Citation: JIANG S Y，XIONG S F，ZHANG W，et al.，2026. Tungsten and tin mineralization in the northern Jiangxi–southern Anhui metallogenic belt, eastern
+Jiangnan Orogen, China[J]. Journal of Geomechanics，32（5）：1162−1191. DOI：10.12090/j.issn.1006-6616.2026103
+江南造山带东段赣北—皖南成矿带钨−锡成矿作用研究
+蒋少涌1,2,3， 熊索菲1,2,3， 章　伟1,2,3， 苏慧敏1,2,3， 董加祥2,3， 陈　威4， 尹　近4，
+胡大龙2,3， 彭宁俊2,3
+JIANG Shaoyong1,2,3，
+XIONG Suofei1,2,3，
+ZHANG Wei1,2,3，
+SU Huimin1,2,3，
+DONG Jiaxiang2,3，
+CHEN Wei4，
+YIN Jin4，HU Dalong2,3，PENG Ningjun2,3
+1.　中国地质大学地质过程与成矿预测全国重点实验室，湖北 武汉 430074；
+2.　中国地质大学紧缺战略矿产资源协同创新中心，湖北 武汉 430074；
+3.　中国地质大学资源学院，湖北 武汉 430074；
+4.　湖北省地质局第四地质大队，湖北 咸宁 437000
+1.　State Key Laboratory of Geological Processes and Mineral Resources, China University of Geosciences, Wuhan 430074, Hubei, China;
+2.　Collaborative Innovation Center for Strategic Critical Mineral Resources, China University of Geosciences, Wuhan 430074, Hubei, China;
+3.　School of Earth Resources, China University of Geosciences, Wuhan 430074, Hubei, China;
+4.　No.4 Geological Brigade, Hubei Geological Bureau, Xianning 437000, Hubei, China
+Tungsten and tin mineralization in the northern Jiangxi–southern Anhui metallogenic belt, eastern
+Jiangnan Orogen, China
+Abstract:    [Objective]  Tungsten  and  tin  are  strategic  critical  metals  in  China.  The  Northern  Jiangxi–Southern  Anhui
+metallogenic belt in the eastern Jiangnan Orogen is a newly recognized world-class tungsten-rich province. This study aims
+to supplement the traditional understanding that tungsten mineralization is solely controlled by S-type granites, clarify the
+differences in W-Sn mineralization related to S-, I-, and A-type granites, reveal geodynamic metallogenic mechanisms,
+establish  regional  metallogenic  models,  and  support  deep  mineral  exploration.  [Methods]  Based  on  field  geological
+investigations,  petrographic  observations,  U–Pb  dating  of  zircon  and  other  hydrothermal  minerals,  molybdenite  Re–Os
+geochronology, Sr–Nd–Hf isotopes, in-situ trace-element analysis of minerals, and fluid-inclusion data, typical deposits
+including  Zhuxi,  Dahutang,  Xianglushan,  Yangchuling,  Dongyuan  and  Xiwukou  were  systematically  compared.
+Metallogenic processes were analyzed under the classification of S-, I- and A-type granites, and the migration-enrichment
+of ore-forming materials was summarized. [Results] (1) The total W resources in this belt exceed those in the Nanling
+metallogenic belt, with major Yanshanian metallogenic ages of 150–130 Ma. (2) S-type granites host the giant Zhuxi and
+Dahutang  W-Cu  polymetal  deposits,  characterized  by  strongly  peraluminous,  reduced  magmas  and  skarn-superimposed
+mineralization. (3) I-type granites host medium-to-large W-Mo polymetal deposits, such as Xianglushan, Yangchuling, and
+Dongyuan, which formed under medium-to-high temperature conditions in weakly-peraluminous systems with porphyry-
+skarn  mineralization;  calcium  for  scheelite  formation  derives  either  from  carbonate  wall  rocks  or  silicate-mineral  (e.g,
+plagioclase)  alteration  within  plutons.  (4)  The  A-type-granite-related  Xiwukou  Sn-W-Rb  deposit  records  highly
+ 
+ 
+基金项目：国家自然科学基金项目（92562303）；湖北省科技厅战略科技人才项目（2024DJA031）；湖北省地质局科研项目（KJ2026-4）
+This  research  was  financially  supported  by  the  National  Natural  Science  Foundation  (Grant  No.  92562303),  the  Huibei  Provincial  Department  of  Science  and
+Technology Fund (Grant No. 2024DJA031), and the Scientific Research Project of the Hubei Geological Bureau (Grant No. KJ2026-4).
+第一作者及通信作者：蒋少涌（1964—），男，教授，从事战略性矿产资源成矿理论与找矿勘查研究工作。Email：shyjiang@cug.edu.cn
+收稿日期：2026−06−25；修回日期：2026−09−06；录用日期：2026−09−21；网络出版日期：2026−09−24；责任编辑：范二平
+Received：2026−06−25；Revised：2026−09−06；Accepted：2026−09−21；Available Online：2026−09−24；Handling Editor：FAN Erping
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

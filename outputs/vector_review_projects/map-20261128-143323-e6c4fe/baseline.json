@@ -1,0 +1,6790 @@
+[
+  {
+    "bbox": [
+      76.5,
+      40.7,
+      78.8,
+      43.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          76.5,
+          40.7,
+          78.8,
+          43.1
+        ],
+        "ink_area": 233,
+        "pdf_bbox": [
+          76.47252655029297,
+          40.664947509765625,
+          78.80652618408203,
+          43.07196044921875
+        ],
+        "pdf_path_indices": [
+          56
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.62509,
+        "shape_matches": [
+          [
+            "N",
+            0.62509
+          ],
+          [
+            "x",
+            0.58444
+          ],
+          [
+            "κ",
+            0.57803
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9977905750274658,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.99779
+          ],
+          [
+            "‘",
+            0.00162
+          ],
+          [
+            "^",
+            0.00026
+          ],
+          [
+            "°",
+            0.0002
+          ],
+          [
+            "×",
+            0.00012
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "-",
+            0.5357
+          ],
+          [
+            "S",
+            0.4555
+          ],
+          [
+            "8",
+            0.4364
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          765,
+          407,
+          788,
+          431
+        ]
+      }
+    ],
+    "shape_hint": "N",
+    "needs_review": true,
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "S0001",
+    "category": "target",
+    "bbox_native": [
+      765,
+      407,
+      788,
+      431
+    ],
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "检测与字符检查未触发警示；仍未人工确认"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      126.2,
+      96.8,
+      129.3,
+      99.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          126.2,
+          97.1,
+          127.8,
+          99.1
+        ],
+        "ink_area": 169,
+        "pdf_bbox": [
+          126.23954010009766,
+          97.11996459960938,
+          127.83953094482422,
+          99.04095458984375
+        ],
+        "pdf_path_indices": [
+          116
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.60583,
+        "shape_matches": [
+          [
+            "x",
+            0.60583
+          ],
+          [
+            "ι",
+            0.60195
+          ],
+          [
+            "τ",
+            0.58971
+          ]
+        ],
+        "char": "‘",
+        "suggestion": "‘",
+        "confidence": 0.7671229839324951,
+        "accepted": true,
+        "topk": [
+          [
+            "‘",
+            0.76712
+          ],
+          [
+            "'",
+            0.10287
+          ],
+          [
+            "“",
+            0.09547
+          ],
+          [
+            "•",
+            0.01858
+          ],
+          [
+            "\"",
+            0.00893
+          ]
+        ],
+        "raw_char": "‘",
+        "font_matches": [
+          [
+            "-",
+            0.5048
+          ],
+          [
+            "i",
+            0.4527
+          ],
+          [
+            "j",
+            0.4376
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1262,
+          971,
+          1278,
+          991
+        ]
+      },
+      {
+        "bbox": [
+          126.8,
+          96.8,
+          128.0,
+          98.3
+        ],
+        "ink_area": 92,
+        "pdf_bbox": [
+          126.8415298461914,
+          96.83494567871094,
+          128.03652954101562,
+          98.32296752929688
+        ],
+        "pdf_path_indices": [
+          121
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.62765,
+        "shape_matches": [
+          [
+            "+",
+            0.62765
+          ],
+          [
+            "s",
+            0.60025
+          ],
+          [
+            "4",
+            0.58878
+          ]
+        ],
+        "char": "□",
+        "suggestion": "‘",
+        "confidence": 0.9921190738677979,
+        "accepted": false,
+        "topk": [
+          [
+            "‘",
+            0.99212
+          ],
+          [
+            "^",
+            0.00444
+          ],
+          [
+            ".",
+            0.0015
+          ],
+          [
+            "“",
+            0.00085
+          ],
+          [
+            "•",
+            0.00034
+          ]
+        ],
+        "raw_char": "‘",
+        "font_matches": [
+          [
+            "-",
+            0.4915
+          ],
+          [
+            "i",
+            0.4422
+          ],
+          [
+            "ι",
+            0.3843
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1268,
+          968,
+          1280,
+          983
+        ]
+      },
+      {
+        "bbox": [
+          127.5,
+          97.6,
+          129.3,
+          99.1
+        ],
+        "ink_area": 180,
+        "pdf_bbox": [
+          127.5135269165039,
+          97.59696960449219,
+          129.3585205078125,
+          99.04196166992188
+        ],
+        "pdf_path_indices": [
+          122
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.61089,
+        "shape_matches": [
+          [
+            "+",
+            0.61089
+          ],
+          [
+            "A",
+            0.59143
+          ],
+          [
+            "-",
+            0.58613
+          ]
+        ],
+        "char": "□",
+        "suggestion": ".",
+        "confidence": 0.5108744725584984,
+        "accepted": false,
+        "topk": [
+          [
+            ".",
+            0.51087
+          ],
+          [
+            "^",
+            0.23976
+          ],
+          [
+            "“",
+            0.09757
+          ],
+          [
+            "•",
+            0.09472
+          ],
+          [
+            "‘",
+            0.02485
+          ]
+        ],
+        "raw_char": ".",
+        "font_matches": [
+          [
+            "-",
+            0.6034
+          ],
+          [
+            "i",
+            0.411
+          ],
+          [
+            "λ",
+            0.4108
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1275,
+          976,
+          1293,
+          991
+        ]
+      }
+    ],
+    "shape_hint": "x++",
+    "needs_review": true,
+    "text": "‘□□",
+    "suggestion": "‘‘.",
+    "latex": "‘□□",
+    "ocr_needs_review": true,
+    "id": "S0002",
+    "category": "target",
+    "bbox_native": [
+      1262,
+      968,
+      1293,
+      991
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      127.0,
+      99.0,
+      130.5,
+      102.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          127.0,
+          99.0,
+          128.9,
+          102.2
+        ],
+        "ink_area": 220,
+        "pdf_bbox": [
+          126.99552154541016,
+          99.04196166992188,
+          128.8585205078125,
+          102.17095947265625
+        ],
+        "pdf_path_indices": [
+          115
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.67845,
+        "shape_matches": [
+          [
+            "x",
+            0.67845
+          ],
+          [
+            "λ",
+            0.66579
+          ],
+          [
+            "s",
+            0.63939
+          ]
+        ],
+        "char": "□",
+        "suggestion": "I",
+        "confidence": 0.5331788808107376,
+        "accepted": false,
+        "topk": [
+          [
+            "I",
+            0.53318
+          ],
+          [
+            "l",
+            0.14029
+          ],
+          [
+            "⌉",
+            0.13236
+          ],
+          [
+            "ι",
+            0.07728
+          ],
+          [
+            "τ",
+            0.06876
+          ]
+        ],
+        "raw_char": "I",
+        "font_matches": [
+          [
+            "1",
+            0.5751
+          ],
+          [
+            "J",
+            0.523
+          ],
+          [
+            "x",
+            0.5018
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1270,
+          990,
+          1289,
+          1022
+        ]
+      },
+      {
+        "bbox": [
+          127.8,
+          99.0,
+          130.5,
+          102.2
+        ],
+        "ink_area": 541,
+        "pdf_bbox": [
+          127.83853912353516,
+          99.04095458984375,
+          130.49154663085938,
+          102.17095947265625
+        ],
+        "pdf_path_indices": [
+          117
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.62406,
+        "shape_matches": [
+          [
+            "s",
+            0.62406
+          ],
+          [
+            "x",
+            0.62276
+          ],
+          [
+            "τ",
+            0.5957
+          ]
+        ],
+        "char": "□",
+        "suggestion": "L",
+        "confidence": 0.47741514444351196,
+        "accepted": false,
+        "topk": [
+          [
+            "L",
+            0.47742
+          ],
+          [
+            "⊥",
+            0.36687
+          ],
+          [
+            "I",
+            0.10811
+          ],
+          [
+            "ι",
+            0.01219
+          ],
+          [
+            "‘",
+            0.00816
+          ]
+        ],
+        "raw_char": "L",
+        "font_matches": [
+          [
+            "λ",
+            0.5808
+          ],
+          [
+            "x",
+            0.5523
+          ],
+          [
+            "χ",
+            0.5261
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1278,
+          990,
+          1305,
+          1022
+        ]
+      }
+    ],
+    "shape_hint": "xs",
+    "needs_review": true,
+    "text": "□□",
+    "suggestion": "IL",
+    "latex": "□□",
+    "ocr_needs_review": true,
+    "id": "S0003",
+    "category": "target",
+    "bbox_native": [
+      1270,
+      990,
+      1305,
+      1022
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      194.0,
+      210.7,
+      196.7,
+      213.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          194.0,
+          210.7,
+          196.1,
+          212.6
+        ],
+        "ink_area": 107,
+        "pdf_bbox": [
+          193.967529296875,
+          210.6529541015625,
+          196.14553833007812,
+          212.58795166015625
+        ],
+        "pdf_path_indices": [
+          42
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.61761,
+        "shape_matches": [
+          [
+            "X",
+            0.61761
+          ],
+          [
+            "x",
+            0.59132
+          ],
+          [
+            "z",
+            0.57458
+          ]
+        ],
+        "char": "‘",
+        "suggestion": "‘",
+        "confidence": 0.9552334547042847,
+        "accepted": true,
+        "topk": [
+          [
+            "‘",
+            0.95523
+          ],
+          [
+            "^",
+            0.03171
+          ],
+          [
+            "∠",
+            0.00987
+          ],
+          [
+            ".",
+            0.00178
+          ],
+          [
+            "“",
+            0.00109
+          ]
+        ],
+        "raw_char": "‘",
+        "font_matches": [
+          [
+            "-",
+            0.544
+          ],
+          [
+            "γ",
+            0.4204
+          ],
+          [
+            "y",
+            0.3938
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1940,
+          2107,
+          1961,
+          2126
+        ]
+      },
+      {
+        "bbox": [
+          194.3,
+          210.9,
+          196.7,
+          213.1
+        ],
+        "ink_area": 203,
+        "pdf_bbox": [
+          194.24655151367188,
+          210.92294311523438,
+          196.70953369140625,
+          213.1009521484375
+        ],
+        "pdf_path_indices": [
+          45
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.59005,
+        "shape_matches": [
+          [
+            "x",
+            0.59005
+          ],
+          [
+            "4",
+            0.58002
+          ],
+          [
+            "v",
+            0.56968
+          ]
+        ],
+        "char": "•",
+        "suggestion": "•",
+        "confidence": 0.9720374941825867,
+        "accepted": true,
+        "topk": [
+          [
+            "•",
+            0.97204
+          ],
+          [
+            "‘",
+            0.01555
+          ],
+          [
+            ".",
+            0.00662
+          ],
+          [
+            "“",
+            0.00321
+          ],
+          [
+            "'",
+            0.00099
+          ]
+        ],
+        "raw_char": "•",
+        "font_matches": [
+          [
+            "-",
+            0.582
+          ],
+          [
+            "λ",
+            0.4396
+          ],
+          [
+            "Y",
+            0.4377
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1943,
+          2109,
+          1967,
+          2131
+        ]
+      }
+    ],
+    "shape_hint": "Xx",
+    "needs_review": true,
+    "text": "‘•",
+    "suggestion": "‘•",
+    "latex": "‘•",
+    "ocr_needs_review": false,
+    "id": "S0004",
+    "category": "target",
+    "bbox_native": [
+      1940,
+      2107,
+      1967,
+      2131
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字形与通用字体匹配较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      69.9,
+      49.9,
+      72.4,
+      52.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          69.9,
+          49.9,
+          72.4,
+          52.4
+        ],
+        "ink_area": 486,
+        "pdf_bbox": [
+          69.90852355957031,
+          49.908935546875,
+          72.35053253173828,
+          52.3499755859375
+        ],
+        "pdf_path_indices": [
+          85
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.73691,
+        "shape_matches": [
+          [
+            "e",
+            0.73691
+          ],
+          [
+            "a",
+            0.69485
+          ],
+          [
+            "o",
+            0.68696
+          ]
+        ],
+        "char": "•",
+        "suggestion": "•",
+        "confidence": 0.997103750705719,
+        "accepted": true,
+        "topk": [
+          [
+            "•",
+            0.9971
+          ],
+          [
+            "°",
+            0.00204
+          ],
+          [
+            "‘",
+            0.00044
+          ],
+          [
+            "“",
+            0.00011
+          ],
+          [
+            "c",
+            8e-05
+          ]
+        ],
+        "raw_char": "•",
+        "font_matches": [
+          [
+            "-",
+            0.6235
+          ],
+          [
+            "γ",
+            0.4973
+          ],
+          [
+            "λ",
+            0.4954
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          699,
+          499,
+          724,
+          524
+        ]
+      }
+    ],
+    "shape_hint": "e",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "•",
+    "suggestion": "•",
+    "latex": "•",
+    "ocr_needs_review": false,
+    "id": "U0001",
+    "category": "uncertain",
+    "bbox_native": [
+      699,
+      499,
+      724,
+      524
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      242.7,
+      165.3,
+      244.7,
+      167.6
+    ],
+    "characters": [
+      {
+        "bbox": [
+          242.7,
+          165.3,
+          244.7,
+          167.6
+        ],
+        "ink_area": 255,
+        "pdf_bbox": [
+          242.63754272460938,
+          165.28395080566406,
+          244.74154663085938,
+          167.62095642089844
+        ],
+        "pdf_path_indices": [
+          48
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.71946,
+        "shape_matches": [
+          [
+            "+",
+            0.71946
+          ],
+          [
+            "-",
+            0.64153
+          ],
+          [
+            "ψ",
+            0.59107
+          ]
+        ],
+        "char": "□",
+        "suggestion": "•",
+        "confidence": 0.5450249910354614,
+        "accepted": false,
+        "topk": [
+          [
+            "•",
+            0.54502
+          ],
+          [
+            "‘",
+            0.41204
+          ],
+          [
+            "“",
+            0.0171
+          ],
+          [
+            "°",
+            0.01516
+          ],
+          [
+            "`",
+            0.00524
+          ]
+        ],
+        "raw_char": "•",
+        "font_matches": [
+          [
+            "-",
+            0.6185
+          ],
+          [
+            "i",
+            0.4835
+          ],
+          [
+            "ι",
+            0.4658
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2427,
+          1653,
+          2447,
+          1676
+        ]
+      }
+    ],
+    "shape_hint": "+",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "□",
+    "suggestion": "•",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "U0002",
+    "category": "uncertain",
+    "bbox_native": [
+      2427,
+      1653,
+      2447,
+      1676
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      239.8,
+      202.4,
+      242.7,
+      204.8
+    ],
+    "characters": [
+      {
+        "bbox": [
+          239.8,
+          202.4,
+          242.7,
+          204.8
+        ],
+        "ink_area": 259,
+        "pdf_bbox": [
+          239.79556274414062,
+          202.44395446777344,
+          242.75552368164062,
+          204.82595825195312
+        ],
+        "pdf_path_indices": [
+          40
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.58567,
+        "shape_matches": [
+          [
+            "N",
+            0.58567
+          ],
+          [
+            "s",
+            0.57744
+          ],
+          [
+            "S",
+            0.54722
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9996271133422852,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.99963
+          ],
+          [
+            "^",
+            0.00019
+          ],
+          [
+            "×",
+            7e-05
+          ],
+          [
+            "‘",
+            6e-05
+          ],
+          [
+            "°",
+            4e-05
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "S",
+            0.5477
+          ],
+          [
+            "-",
+            0.5284
+          ],
+          [
+            "s",
+            0.5022
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2398,
+          2024,
+          2427,
+          2048
+        ]
+      }
+    ],
+    "shape_hint": "N",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "U0003",
+    "category": "uncertain",
+    "bbox_native": [
+      2398,
+      2024,
+      2427,
+      2048
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字形与通用字体匹配较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      238.4,
+      203.5,
+      241.9,
+      206.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          238.4,
+          204.1,
+          241.4,
+          206.5
+        ],
+        "ink_area": 282,
+        "pdf_bbox": [
+          238.383544921875,
+          204.10595703125,
+          241.40853881835938,
+          206.52896118164062
+        ],
+        "pdf_path_indices": [
+          38
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.57632,
+        "shape_matches": [
+          [
+            "N",
+            0.57632
+          ],
+          [
+            "s",
+            0.57273
+          ],
+          [
+            "-",
+            0.56593
+          ]
+        ],
+        "char": "□",
+        "suggestion": "`",
+        "confidence": 0.49599289894104004,
+        "accepted": false,
+        "topk": [
+          [
+            "`",
+            0.49599
+          ],
+          [
+            "°",
+            0.48555
+          ],
+          [
+            "×",
+            0.0123
+          ],
+          [
+            "“",
+            0.0051
+          ],
+          [
+            "↔",
+            0.00048
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "-",
+            0.6074
+          ],
+          [
+            "s",
+            0.48
+          ],
+          [
+            "S",
+            0.4751
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2384,
+          2041,
+          2414,
+          2065
+        ]
+      },
+      {
+        "bbox": [
+          239.0,
+          203.5,
+          241.9,
+          205.7
+        ],
+        "ink_area": 228,
+        "pdf_bbox": [
+          238.96255493164062,
+          203.4529571533203,
+          241.87353515625,
+          205.73394775390625
+        ],
+        "pdf_path_indices": [
+          37
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.59578,
+        "shape_matches": [
+          [
+            "s",
+            0.59578
+          ],
+          [
+            "S",
+            0.56996
+          ],
+          [
+            "N",
+            0.55107
+          ]
+        ],
+        "char": "□",
+        "suggestion": "°",
+        "confidence": 0.3187548816204071,
+        "accepted": false,
+        "topk": [
+          [
+            "°",
+            0.31875
+          ],
+          [
+            "^",
+            0.21862
+          ],
+          [
+            "•",
+            0.2047
+          ],
+          [
+            "‘",
+            0.18309
+          ],
+          [
+            "ь",
+            0.04674
+          ]
+        ],
+        "raw_char": "°",
+        "font_matches": [
+          [
+            "-",
+            0.5705
+          ],
+          [
+            "k",
+            0.4559
+          ],
+          [
+            "8",
+            0.4455
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2390,
+          2035,
+          2419,
+          2057
+        ]
+      }
+    ],
+    "shape_hint": "Ns",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "□□",
+    "suggestion": "`°",
+    "latex": "□□",
+    "ocr_needs_review": true,
+    "id": "U0004",
+    "category": "uncertain",
+    "bbox_native": [
+      2384,
+      2035,
+      2419,
+      2065
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对",
+        "部分字形与通用字体匹配较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      196.2,
+      209.7,
+      198.0,
+      211.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          196.2,
+          209.7,
+          198.0,
+          211.5
+        ],
+        "ink_area": 155,
+        "pdf_bbox": [
+          196.14453125,
+          209.68594360351562,
+          198.03152465820312,
+          211.48196411132812
+        ],
+        "pdf_path_indices": [
+          44
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.59811,
+        "shape_matches": [
+          [
+            "v",
+            0.59811
+          ],
+          [
+            "ν",
+            0.59811
+          ],
+          [
+            "ψ",
+            0.57122
+          ]
+        ],
+        "char": "‘",
+        "suggestion": "‘",
+        "confidence": 0.9865052103996277,
+        "accepted": true,
+        "topk": [
+          [
+            "‘",
+            0.98651
+          ],
+          [
+            "'",
+            0.00614
+          ],
+          [
+            "′",
+            0.00274
+          ],
+          [
+            "•",
+            0.00221
+          ],
+          [
+            "’",
+            0.00116
+          ]
+        ],
+        "raw_char": "‘",
+        "font_matches": [
+          [
+            "-",
+            0.5284
+          ],
+          [
+            "i",
+            0.362
+          ],
+          [
+            "y",
+            0.3514
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1962,
+          2097,
+          1980,
+          2115
+        ]
+      }
+    ],
+    "shape_hint": "v",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "‘",
+    "suggestion": "‘",
+    "latex": "‘",
+    "ocr_needs_review": false,
+    "id": "U0005",
+    "category": "uncertain",
+    "bbox_native": [
+      1962,
+      2097,
+      1980,
+      2115
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字形与通用字体匹配较弱",
+        "与 X0002 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      235.9,
+      210.0,
+      238.4,
+      212.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          235.9,
+          210.0,
+          238.4,
+          212.5
+        ],
+        "ink_area": 481,
+        "pdf_bbox": [
+          235.96755981445312,
+          210.02496337890625,
+          238.40853881835938,
+          212.46595764160156
+        ],
+        "pdf_path_indices": [
+          87
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.74132,
+        "shape_matches": [
+          [
+            "e",
+            0.74132
+          ],
+          [
+            "a",
+            0.68916
+          ],
+          [
+            "o",
+            0.68585
+          ]
+        ],
+        "char": "•",
+        "suggestion": "•",
+        "confidence": 0.9984939098358154,
+        "accepted": true,
+        "topk": [
+          [
+            "•",
+            0.99849
+          ],
+          [
+            "°",
+            0.00116
+          ],
+          [
+            "‘",
+            0.0001
+          ],
+          [
+            "o",
+            0.0001
+          ],
+          [
+            ".",
+            6e-05
+          ]
+        ],
+        "raw_char": "•",
+        "font_matches": [
+          [
+            "-",
+            0.6172
+          ],
+          [
+            "γ",
+            0.5004
+          ],
+          [
+            "λ",
+            0.4978
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2359,
+          2100,
+          2384,
+          2125
+        ]
+      }
+    ],
+    "shape_hint": "e",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "•",
+    "suggestion": "•",
+    "latex": "•",
+    "ocr_needs_review": false,
+    "id": "U0006",
+    "category": "uncertain",
+    "bbox_native": [
+      2359,
+      2100,
+      2384,
+      2125
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      188.8,
+      212.6,
+      194.7,
+      217.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          188.8,
+          212.6,
+          194.7,
+          217.5
+        ],
+        "ink_area": 510,
+        "pdf_bbox": [
+          188.82452392578125,
+          212.58795166015625,
+          194.76654052734375,
+          217.53195190429688
+        ],
+        "pdf_path_indices": [
+          46
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.54048,
+        "shape_matches": [
+          [
+            "X",
+            0.54048
+          ],
+          [
+            "z",
+            0.44595
+          ],
+          [
+            "k",
+            0.44569
+          ]
+        ],
+        "char": "□",
+        "suggestion": "z",
+        "confidence": 0.44454109482467175,
+        "accepted": false,
+        "topk": [
+          [
+            "z",
+            0.44454
+          ],
+          [
+            ";",
+            0.15479
+          ],
+          [
+            "3",
+            0.12053
+          ],
+          [
+            "X",
+            0.1155
+          ],
+          [
+            "×",
+            0.07728
+          ]
+        ],
+        "raw_char": "z",
+        "font_matches": [
+          [
+            "X",
+            0.5447
+          ],
+          [
+            "k",
+            0.4518
+          ],
+          [
+            "z",
+            0.4503
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1888,
+          2126,
+          1947,
+          2175
+        ]
+      }
+    ],
+    "shape_hint": "X",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "□",
+    "suggestion": "z",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "U0007",
+    "category": "uncertain",
+    "bbox_native": [
+      1888,
+      2126,
+      1947,
+      2175
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对",
+        "部分字形与通用字体匹配较弱",
+        "与 X0003 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      245.9,
+      219.7,
+      250.2,
+      223.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          245.9,
+          219.7,
+          250.2,
+          223.5
+        ],
+        "ink_area": 539,
+        "pdf_bbox": [
+          245.91854858398438,
+          219.66696166992188,
+          250.21954345703125,
+          223.4549560546875
+        ],
+        "pdf_path_indices": [
+          28
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.59405,
+        "shape_matches": [
+          [
+            "s",
+            0.59405
+          ],
+          [
+            "N",
+            0.59269
+          ],
+          [
+            "S",
+            0.56567
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9970158338546753,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.99702
+          ],
+          [
+            "‘",
+            0.00214
+          ],
+          [
+            "^",
+            0.00073
+          ],
+          [
+            "×",
+            0.0001
+          ],
+          [
+            "“",
+            1e-05
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "S",
+            0.6637
+          ],
+          [
+            "s",
+            0.647
+          ],
+          [
+            "8",
+            0.5332
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2459,
+          2197,
+          2502,
+          2235
+        ]
+      }
+    ],
+    "shape_hint": "s",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "U0008",
+    "category": "uncertain",
+    "bbox_native": [
+      2459,
+      2197,
+      2502,
+      2235
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字形与通用字体匹配较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      249.5,
+      222.6,
+      252.4,
+      225.3
+    ],
+    "characters": [
+      {
+        "bbox": [
+          249.5,
+          222.6,
+          252.4,
+          225.3
+        ],
+        "ink_area": 338,
+        "pdf_bbox": [
+          249.45852661132812,
+          222.615966796875,
+          252.42953491210938,
+          225.27294921875
+        ],
+        "pdf_path_indices": [
+          29
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.59288,
+        "shape_matches": [
+          [
+            "N",
+            0.59288
+          ],
+          [
+            "-",
+            0.57867
+          ],
+          [
+            "s",
+            0.56029
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9722481966018677,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.97225
+          ],
+          [
+            "‘",
+            0.01351
+          ],
+          [
+            "°",
+            0.00625
+          ],
+          [
+            "×",
+            0.0054
+          ],
+          [
+            "^",
+            0.00205
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "-",
+            0.5761
+          ],
+          [
+            "S",
+            0.5223
+          ],
+          [
+            "s",
+            0.511
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2495,
+          2226,
+          2524,
+          2253
+        ]
+      }
+    ],
+    "shape_hint": "N",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "U0009",
+    "category": "uncertain",
+    "bbox_native": [
+      2495,
+      2226,
+      2524,
+      2253
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字形与通用字体匹配较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      251.7,
+      224.4,
+      258.9,
+      230.6
+    ],
+    "characters": [
+      {
+        "bbox": [
+          251.7,
+          224.4,
+          258.9,
+          230.6
+        ],
+        "ink_area": 985,
+        "pdf_bbox": [
+          251.66754150390625,
+          224.4339599609375,
+          258.91253662109375,
+          230.64495849609375
+        ],
+        "pdf_path_indices": [
+          30
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.59906,
+        "shape_matches": [
+          [
+            "S",
+            0.59906
+          ],
+          [
+            "s",
+            0.56863
+          ],
+          [
+            "8",
+            0.48336
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9815779328346252,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.98158
+          ],
+          [
+            "^",
+            0.01393
+          ],
+          [
+            "‘",
+            0.00297
+          ],
+          [
+            "×",
+            0.00142
+          ],
+          [
+            "<",
+            4e-05
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "S",
+            0.5938
+          ],
+          [
+            "s",
+            0.5563
+          ],
+          [
+            "N",
+            0.4917
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2517,
+          2244,
+          2589,
+          2306
+        ]
+      }
+    ],
+    "shape_hint": "S",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "U0010",
+    "category": "uncertain",
+    "bbox_native": [
+      2517,
+      2244,
+      2589,
+      2306
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字形与通用字体匹配较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      266.5,
+      225.0,
+      270.9,
+      229.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          266.5,
+          225.0,
+          270.9,
+          229.1
+        ],
+        "ink_area": 946,
+        "pdf_bbox": [
+          266.45452880859375,
+          225.0169677734375,
+          270.8685607910156,
+          229.12796020507812
+        ],
+        "pdf_path_indices": [
+          33
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.70513,
+        "shape_matches": [
+          [
+            "+",
+            0.70513
+          ],
+          [
+            "-",
+            0.67713
+          ],
+          [
+            "w",
+            0.58766
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9581753611564636,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.95818
+          ],
+          [
+            "°",
+            0.03406
+          ],
+          [
+            "×",
+            0.00652
+          ],
+          [
+            "*",
+            0.00057
+          ],
+          [
+            "“",
+            0.00035
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "w",
+            0.5606
+          ],
+          [
+            "φ",
+            0.5572
+          ],
+          [
+            "4",
+            0.5399
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2665,
+          2250,
+          2709,
+          2291
+        ]
+      }
+    ],
+    "shape_hint": "+",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "U0011",
+    "category": "uncertain",
+    "bbox_native": [
+      2665,
+      2250,
+      2709,
+      2291
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      218.0,
+      316.6,
+      220.3,
+      319.0
+    ],
+    "characters": [
+      {
+        "bbox": [
+          218.0,
+          316.6,
+          220.3,
+          319.0
+        ],
+        "ink_area": 437,
+        "pdf_bbox": [
+          218.00253295898438,
+          316.6149597167969,
+          220.32952880859375,
+          318.941162109375
+        ],
+        "pdf_path_indices": [
+          71
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.73722,
+        "shape_matches": [
+          [
+            "e",
+            0.73722
+          ],
+          [
+            "a",
+            0.69014
+          ],
+          [
+            "o",
+            0.68416
+          ]
+        ],
+        "char": "•",
+        "suggestion": "•",
+        "confidence": 0.9984875917434692,
+        "accepted": true,
+        "topk": [
+          [
+            "•",
+            0.99849
+          ],
+          [
+            "°",
+            0.00091
+          ],
+          [
+            "‘",
+            0.00036
+          ],
+          [
+            "“",
+            7e-05
+          ],
+          [
+            ".",
+            7e-05
+          ]
+        ],
+        "raw_char": "•",
+        "font_matches": [
+          [
+            "-",
+            0.6215
+          ],
+          [
+            "λ",
+            0.4969
+          ],
+          [
+            "γ",
+            0.4965
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2180,
+          3166,
+          2203,
+          3190
+        ]
+      }
+    ],
+    "shape_hint": "e",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "•",
+    "suggestion": "•",
+    "latex": "•",
+    "ocr_needs_review": false,
+    "id": "U0012",
+    "category": "uncertain",
+    "bbox_native": [
+      2180,
+      3166,
+      2203,
+      3190
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      75.9,
+      41.5,
+      78.3,
+      44.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          75.9,
+          41.5,
+          78.3,
+          44.1
+        ],
+        "ink_area": 307,
+        "pdf_bbox": [
+          75.86952209472656,
+          41.448974609375,
+          78.34352111816406,
+          44.1329345703125
+        ],
+        "pdf_path_indices": [
+          52
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.60127,
+        "shape_matches": [
+          [
+            "-",
+            0.60127
+          ],
+          [
+            "N",
+            0.59381
+          ],
+          [
+            "κ",
+            0.58463
+          ]
+        ],
+        "char": "`",
+        "suggestion": "`",
+        "confidence": 0.9847598671913147,
+        "accepted": true,
+        "topk": [
+          [
+            "`",
+            0.98476
+          ],
+          [
+            "°",
+            0.00547
+          ],
+          [
+            "‘",
+            0.00456
+          ],
+          [
+            "^",
+            0.00419
+          ],
+          [
+            "×",
+            0.00066
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "-",
+            0.5962
+          ],
+          [
+            "s",
+            0.4879
+          ],
+          [
+            "S",
+            0.4527
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          759,
+          415,
+          783,
+          441
+        ]
+      }
+    ],
+    "shape_hint": "-",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "`",
+    "suggestion": "`",
+    "latex": "`",
+    "ocr_needs_review": false,
+    "id": "A0001",
+    "category": "auxiliary",
+    "bbox_native": [
+      759,
+      415,
+      783,
+      441
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      128.5,
+      102.1,
+      130.5,
+      107.3
+    ],
+    "characters": [
+      {
+        "bbox": [
+          128.5,
+          102.1,
+          130.5,
+          107.3
+        ],
+        "ink_area": 846,
+        "pdf_bbox": [
+          128.52151489257812,
+          102.17095947265625,
+          130.5245361328125,
+          107.31394958496094
+        ],
+        "pdf_path_indices": [
+          118
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.72302,
+        "shape_matches": [
+          [
+            "ι",
+            0.72302
+          ],
+          [
+            "τ",
+            0.69555
+          ],
+          [
+            "f",
+            0.66944
+          ]
+        ],
+        "char": "□",
+        "suggestion": "I",
+        "confidence": 0.534358412027359,
+        "accepted": false,
+        "topk": [
+          [
+            "I",
+            0.53436
+          ],
+          [
+            "l",
+            0.34314
+          ],
+          [
+            "[",
+            0.07331
+          ],
+          [
+            "|",
+            0.03314
+          ],
+          [
+            "1",
+            0.00829
+          ]
+        ],
+        "raw_char": "I",
+        "font_matches": [
+          [
+            "ι",
+            0.7133
+          ],
+          [
+            "τ",
+            0.6832
+          ],
+          [
+            "f",
+            0.6647
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1285,
+          1021,
+          1305,
+          1073
+        ]
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "□",
+    "suggestion": "I",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "A0002",
+    "category": "auxiliary",
+    "bbox_native": [
+      1285,
+      1021,
+      1305,
+      1073
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串",
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      127.9,
+      105.4,
+      129.0,
+      109.7
+    ],
+    "characters": [
+      {
+        "bbox": [
+          127.9,
+          105.4,
+          129.0,
+          109.7
+        ],
+        "ink_area": 315,
+        "pdf_bbox": [
+          127.88953399658203,
+          105.23495483398438,
+          129.03152465820312,
+          109.68495178222656
+        ],
+        "pdf_path_indices": [
+          119
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7999,
+        "shape_matches": [
+          [
+            "ι",
+            0.7999
+          ],
+          [
+            "I",
+            0.76498
+          ],
+          [
+            "l",
+            0.75422
+          ]
+        ],
+        "char": "/",
+        "suggestion": "/",
+        "confidence": 0.9073583483695984,
+        "accepted": true,
+        "topk": [
+          [
+            "/",
+            0.90736
+          ],
+          [
+            "|",
+            0.02108
+          ],
+          [
+            "l",
+            0.0162
+          ],
+          [
+            "f",
+            0.015
+          ],
+          [
+            "∫",
+            0.00671
+          ]
+        ],
+        "raw_char": "/",
+        "font_matches": [
+          [
+            "ι",
+            0.7142
+          ],
+          [
+            "I",
+            0.7119
+          ],
+          [
+            "l",
+            0.6925
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1279,
+          1054,
+          1290,
+          1097
+        ]
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "/",
+    "suggestion": "/",
+    "latex": "/",
+    "ocr_needs_review": false,
+    "id": "A0003",
+    "category": "auxiliary",
+    "bbox_native": [
+      1279,
+      1054,
+      1290,
+      1097
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      191.4,
+      227.5,
+      201.5,
+      230.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          191.4,
+          227.5,
+          198.3,
+          229.8
+        ],
+        "ink_area": 648,
+        "pdf_bbox": [
+          191.4205322265625,
+          227.51295471191406,
+          198.3065185546875,
+          229.76495361328125
+        ],
+        "pdf_path_indices": [
+          23
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.65084,
+        "shape_matches": [
+          [
+            "-",
+            0.65084
+          ],
+          [
+            "+",
+            0.49495
+          ],
+          [
+            "H",
+            0.38184
+          ]
+        ],
+        "char": "—",
+        "suggestion": "—",
+        "confidence": 0.9485275745391846,
+        "accepted": true,
+        "topk": [
+          [
+            "—",
+            0.94853
+          ],
+          [
+            "–",
+            0.03951
+          ],
+          [
+            "_",
+            0.0109
+          ],
+          [
+            "…",
+            0.00103
+          ],
+          [
+            "=",
+            2e-05
+          ]
+        ],
+        "raw_char": "—",
+        "font_matches": [
+          [
+            "-",
+            0.6097
+          ],
+          [
+            "H",
+            0.3876
+          ],
+          [
+            "F",
+            0.3492
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1914,
+          2275,
+          1983,
+          2298
+        ]
+      },
+      {
+        "bbox": [
+          198.3,
+          228.4,
+          201.5,
+          229.6
+        ],
+        "ink_area": 176,
+        "pdf_bbox": [
+          198.30551147460938,
+          228.42196655273438,
+          201.44851684570312,
+          229.57696533203125
+        ],
+        "pdf_path_indices": [
+          25
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7235,
+        "shape_matches": [
+          [
+            "-",
+            0.7235
+          ],
+          [
+            "+",
+            0.53979
+          ],
+          [
+            "H",
+            0.41258
+          ]
+        ],
+        "char": "□",
+        "suggestion": "–",
+        "confidence": 0.7993119359016418,
+        "accepted": false,
+        "topk": [
+          [
+            "–",
+            0.79931
+          ],
+          [
+            "-",
+            0.14303
+          ],
+          [
+            "_",
+            0.05077
+          ],
+          [
+            "—",
+            0.0066
+          ],
+          [
+            "…",
+            0.00013
+          ]
+        ],
+        "raw_char": "–",
+        "font_matches": [
+          [
+            "-",
+            0.7865
+          ],
+          [
+            "9",
+            0.3892
+          ],
+          [
+            "F",
+            0.3673
+          ]
+        ],
+        "reason": "font_cnn_disagreement",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1983,
+          2284,
+          2015,
+          2296
+        ]
+      },
+      {
+        "bbox": [
+          198.3,
+          228.9,
+          201.5,
+          230.4
+        ],
+        "ink_area": 278,
+        "pdf_bbox": [
+          198.30551147460938,
+          228.92996215820312,
+          201.44851684570312,
+          230.39996337890625
+        ],
+        "pdf_path_indices": [
+          22
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82813,
+        "shape_matches": [
+          [
+            "-",
+            0.82813
+          ],
+          [
+            "+",
+            0.63261
+          ],
+          [
+            "H",
+            0.45853
+          ]
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "confidence": 0.3308590054512024,
+        "accepted": true,
+        "topk": [
+          [
+            "–",
+            0.66444
+          ],
+          [
+            "-",
+            0.33086
+          ],
+          [
+            "_",
+            0.0032
+          ],
+          [
+            "~",
+            0.00074
+          ],
+          [
+            "…",
+            0.00031
+          ]
+        ],
+        "raw_char": "–",
+        "font_matches": [
+          [
+            "-",
+            0.7628
+          ],
+          [
+            "b",
+            0.4513
+          ],
+          [
+            "6",
+            0.4335
+          ]
+        ],
+        "reason": "font_and_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1983,
+          2289,
+          2015,
+          2304
+        ]
+      }
+    ],
+    "shape_hint": "---",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "—□-",
+    "suggestion": "—–-",
+    "latex": "—□-",
+    "ocr_needs_review": true,
+    "id": "A0004",
+    "category": "auxiliary",
+    "bbox_native": [
+      1914,
+      2275,
+      2015,
+      2304
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串",
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆",
+        "与 X0004 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      201.4,
+      229.6,
+      210.4,
+      232.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          201.4,
+          229.6,
+          210.4,
+          232.2
+        ],
+        "ink_area": 797,
+        "pdf_bbox": [
+          201.44851684570312,
+          229.57696533203125,
+          210.37350463867188,
+          232.19976806640625
+        ],
+        "pdf_path_indices": [
+          24
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.54216,
+        "shape_matches": [
+          [
+            "-",
+            0.54216
+          ],
+          [
+            "+",
+            0.41497
+          ],
+          [
+            "H",
+            0.32926
+          ]
+        ],
+        "char": "—",
+        "suggestion": "—",
+        "confidence": 0.986546516418457,
+        "accepted": true,
+        "topk": [
+          [
+            "—",
+            0.98655
+          ],
+          [
+            "–",
+            0.0074
+          ],
+          [
+            "_",
+            0.00602
+          ],
+          [
+            "…",
+            2e-05
+          ],
+          [
+            "=",
+            0.0
+          ]
+        ],
+        "raw_char": "—",
+        "font_matches": [
+          [
+            "-",
+            0.5805
+          ],
+          [
+            "H",
+            0.3345
+          ],
+          [
+            "F",
+            0.3103
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2014,
+          2296,
+          2104,
+          2322
+        ]
+      }
+    ],
+    "shape_hint": "-",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "—",
+    "suggestion": "—",
+    "latex": "—",
+    "ocr_needs_review": false,
+    "id": "A0005",
+    "category": "auxiliary",
+    "bbox_native": [
+      2014,
+      2296,
+      2104,
+      2322
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串",
+        "部分字形与通用字体匹配较弱",
+        "与 X0005 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      68.5,
+      315.6,
+      79.6,
+      321.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          68.5,
+          315.6,
+          79.6,
+          321.5
+        ],
+        "ink_area": 2894,
+        "pdf_bbox": [
+          68.46353149414062,
+          315.5090637207031,
+          79.81352996826172,
+          321.4552001953125
+        ],
+        "pdf_path_indices": [
+          65
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.62666,
+        "shape_matches": [
+          [
+            "-",
+            0.62666
+          ],
+          [
+            "w",
+            0.47136
+          ],
+          [
+            "+",
+            0.45301
+          ]
+        ],
+        "char": "□",
+        "suggestion": "^",
+        "confidence": 0.4695749580860138,
+        "accepted": false,
+        "topk": [
+          [
+            "^",
+            0.46957
+          ],
+          [
+            "~",
+            0.29029
+          ],
+          [
+            "-",
+            0.09763
+          ],
+          [
+            "≃",
+            0.05602
+          ],
+          [
+            "“",
+            0.03551
+          ]
+        ],
+        "raw_char": "^",
+        "font_matches": [
+          [
+            "-",
+            0.515
+          ],
+          [
+            "w",
+            0.4764
+          ],
+          [
+            "W",
+            0.4402
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          685,
+          3156,
+          796,
+          3215
+        ]
+      }
+    ],
+    "shape_hint": "-",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "□",
+    "suggestion": "^",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "A0006",
+    "category": "auxiliary",
+    "bbox_native": [
+      685,
+      3156,
+      796,
+      3215
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串",
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      230.9,
+      198.6,
+      238.9,
+      204.7
+    ],
+    "characters": [
+      {
+        "bbox": [
+          230.9,
+          198.6,
+          238.9,
+          204.7
+        ],
+        "ink_area": 471,
+        "pdf_bbox": [
+          230.8365478515625,
+          198.5489501953125,
+          238.89456176757812,
+          204.69195556640625
+        ],
+        "pdf_path_indices": [
+          36
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.35223,
+        "shape_matches": [
+          [
+            "S",
+            0.35223
+          ],
+          [
+            "s",
+            0.3203
+          ],
+          [
+            "8",
+            0.29227
+          ]
+        ],
+        "char": "□",
+        "suggestion": "`",
+        "confidence": 0.9067236185073853,
+        "accepted": false,
+        "topk": [
+          [
+            "`",
+            0.90672
+          ],
+          [
+            "×",
+            0.08054
+          ],
+          [
+            "~",
+            0.00557
+          ],
+          [
+            "“",
+            0.00361
+          ],
+          [
+            "^",
+            0.00169
+          ]
+        ],
+        "raw_char": "`",
+        "font_matches": [
+          [
+            "S",
+            0.3498
+          ],
+          [
+            "s",
+            0.3187
+          ],
+          [
+            "8",
+            0.2978
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2309,
+          1986,
+          2389,
+          2047
+        ]
+      }
+    ],
+    "supplement": true,
+    "reason": "rejected_shape_review",
+    "needs_review": true,
+    "text": "□",
+    "suggestion": "`",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "X0001",
+    "category": "uncertain",
+    "bbox_native": [
+      2309,
+      1986,
+      2389,
+      2047
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对",
+        "部分字形与通用字体匹配较弱",
+        "字符可能与线条或符号混淆",
+        "宽松补充候选，未自动当作字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      195.9,
+      209.4,
+      198.0,
+      210.9
+    ],
+    "characters": [
+      {
+        "bbox": [
+          195.9,
+          209.4,
+          198.0,
+          210.9
+        ],
+        "ink_area": 96,
+        "pdf_bbox": [
+          195.87054443359375,
+          209.36996459960938,
+          197.95651245117188,
+          210.9239501953125
+        ],
+        "pdf_path_indices": [
+          43
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.47824,
+        "shape_matches": [
+          [
+            "κ",
+            0.47824
+          ],
+          [
+            "X",
+            0.47708
+          ],
+          [
+            "r",
+            0.46226
+          ]
+        ],
+        "char": "□",
+        "suggestion": "^",
+        "confidence": 0.7280016541481018,
+        "accepted": false,
+        "topk": [
+          [
+            "^",
+            0.728
+          ],
+          [
+            "‘",
+            0.22085
+          ],
+          [
+            "~",
+            0.01877
+          ],
+          [
+            "×",
+            0.01672
+          ],
+          [
+            ".",
+            0.00531
+          ]
+        ],
+        "raw_char": "^",
+        "font_matches": [
+          [
+            "-",
+            0.3623
+          ],
+          [
+            "Y",
+            0.2396
+          ],
+          [
+            "k",
+            0.2381
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1959,
+          2094,
+          1980,
+          2109
+        ]
+      }
+    ],
+    "supplement": true,
+    "reason": "rejected_shape_review",
+    "needs_review": true,
+    "text": "□",
+    "suggestion": "^",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "X0002",
+    "category": "uncertain",
+    "bbox_native": [
+      1959,
+      2094,
+      1980,
+      2109
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对",
+        "部分字形与通用字体匹配较弱",
+        "字符可能与线条或符号混淆",
+        "宽松补充候选，未自动当作字符串",
+        "与 U0005 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      188.8,
+      212.3,
+      194.2,
+      217.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          188.8,
+          212.3,
+          194.2,
+          217.2
+        ],
+        "ink_area": 309,
+        "pdf_bbox": [
+          188.78854370117188,
+          212.31195068359375,
+          194.24655151367188,
+          217.16595458984375
+        ],
+        "pdf_path_indices": [
+          41
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.42301,
+        "shape_matches": [
+          [
+            "X",
+            0.42301
+          ],
+          [
+            "z",
+            0.3598
+          ],
+          [
+            "k",
+            0.34299
+          ]
+        ],
+        "char": "□",
+        "suggestion": "/",
+        "confidence": 0.26844263076782227,
+        "accepted": false,
+        "topk": [
+          [
+            "/",
+            0.26844
+          ],
+          [
+            "×",
+            0.23211
+          ],
+          [
+            "z",
+            0.21731
+          ],
+          [
+            "’",
+            0.20444
+          ],
+          [
+            "X",
+            0.02197
+          ]
+        ],
+        "raw_char": "/",
+        "font_matches": [
+          [
+            "X",
+            0.4468
+          ],
+          [
+            "z",
+            0.3609
+          ],
+          [
+            "k",
+            0.3397
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1888,
+          2123,
+          1942,
+          2172
+        ]
+      }
+    ],
+    "supplement": true,
+    "reason": "rejected_shape_review",
+    "needs_review": true,
+    "text": "□",
+    "suggestion": "/",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "X0003",
+    "category": "uncertain",
+    "bbox_native": [
+      1888,
+      2123,
+      1942,
+      2172
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对",
+        "部分字形与通用字体匹配较弱",
+        "字符可能与线条或符号混淆",
+        "宽松补充候选，未自动当作字符串",
+        "与 U0007 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      191.5,
+      227.1,
+      198.3,
+      228.9
+    ],
+    "characters": [
+      {
+        "bbox": [
+          191.5,
+          227.1,
+          198.3,
+          228.9
+        ],
+        "ink_area": 370,
+        "pdf_bbox": [
+          191.4625244140625,
+          227.0899658203125,
+          198.30551147460938,
+          228.92996215820312
+        ],
+        "pdf_path_indices": [
+          27
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.45188,
+        "shape_matches": [
+          [
+            "-",
+            0.45188
+          ],
+          [
+            "+",
+            0.35674
+          ],
+          [
+            "H",
+            0.2823
+          ]
+        ],
+        "char": "—",
+        "suggestion": "—",
+        "confidence": 0.9939793348312378,
+        "accepted": true,
+        "topk": [
+          [
+            "—",
+            0.99398
+          ],
+          [
+            "_",
+            0.00329
+          ],
+          [
+            "–",
+            0.00267
+          ],
+          [
+            "…",
+            5e-05
+          ],
+          [
+            "=",
+            0.0
+          ]
+        ],
+        "raw_char": "—",
+        "font_matches": [
+          [
+            "-",
+            0.5263
+          ],
+          [
+            "H",
+            0.2853
+          ],
+          [
+            "F",
+            0.271
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1915,
+          2271,
+          1983,
+          2289
+        ]
+      }
+    ],
+    "supplement": true,
+    "reason": "rejected_shape_review",
+    "needs_review": true,
+    "text": "—",
+    "suggestion": "—",
+    "latex": "—",
+    "ocr_needs_review": false,
+    "id": "X0004",
+    "category": "uncertain",
+    "bbox_native": [
+      1915,
+      2271,
+      1983,
+      2289
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字形与通用字体匹配较弱",
+        "宽松补充候选，未自动当作字符串",
+        "与 A0004 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      201.4,
+      229.1,
+      210.3,
+      231.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          201.4,
+          229.1,
+          210.3,
+          231.4
+        ],
+        "ink_area": 452,
+        "pdf_bbox": [
+          201.44851684570312,
+          229.07595825195312,
+          210.31552124023438,
+          231.42315673828125
+        ],
+        "pdf_path_indices": [
+          26
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.35277,
+        "shape_matches": [
+          [
+            "-",
+            0.35277
+          ],
+          [
+            "+",
+            0.27828
+          ],
+          [
+            "H",
+            0.22349
+          ]
+        ],
+        "char": "□",
+        "suggestion": "—",
+        "confidence": 0.9985450506210327,
+        "accepted": false,
+        "topk": [
+          [
+            "—",
+            0.99855
+          ],
+          [
+            "_",
+            0.00135
+          ],
+          [
+            "–",
+            0.0001
+          ],
+          [
+            "=",
+            0.0
+          ],
+          [
+            "←",
+            0.0
+          ]
+        ],
+        "raw_char": "—",
+        "font_matches": [
+          [
+            "-",
+            0.4446
+          ],
+          [
+            "H",
+            0.2276
+          ],
+          [
+            "F",
+            0.2204
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2014,
+          2291,
+          2103,
+          2314
+        ]
+      }
+    ],
+    "supplement": true,
+    "reason": "rejected_shape_review",
+    "needs_review": true,
+    "text": "□",
+    "suggestion": "—",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "X0005",
+    "category": "uncertain",
+    "bbox_native": [
+      2014,
+      2291,
+      2103,
+      2314
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱",
+        "部分字符识别待核对",
+        "部分字形与通用字体匹配较弱",
+        "字符可能与线条或符号混淆",
+        "宽松补充候选，未自动当作字符串",
+        "与 A0005 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      73.62452697753906,
+      318.3417663574219,
+      82.671142578125,
+      326.458984375
+    ],
+    "text": "ⅠⅠ-1",
+    "suggestion": "ⅠⅠ-1",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          73.62452697753906,
+          318.3417663574219,
+          75.63421630859375,
+          326.458984375
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          75.63421630859375,
+          318.3417663574219,
+          77.64390563964844,
+          326.458984375
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          77.64390563964844,
+          318.3417663574219,
+          79.65359497070312,
+          326.458984375
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          79.65359497070312,
+          318.3417663574219,
+          82.671142578125,
+          326.458984375
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0001"
+  },
+  {
+    "bbox": [
+      211.41854858398438,
+      319.6785583496094,
+      226.96067810058594,
+      327.057373046875
+    ],
+    "text": "ZK001",
+    "suggestion": "ZK001",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          211.41854858398438,
+          319.6785583496094,
+          214.7705535888672,
+          327.057373046875
+        ],
+        "char": "Z",
+        "suggestion": "Z",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 5.486100196838379,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          214.77056884765625,
+          319.6785583496094,
+          218.73153686523438,
+          327.057373046875
+        ],
+        "char": "K",
+        "suggestion": "K",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 5.486100196838379,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          218.73153686523438,
+          319.6785583496094,
+          221.47459411621094,
+          327.057373046875
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 5.486100196838379,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          221.47457885742188,
+          319.6785583496094,
+          224.21763610839844,
+          327.057373046875
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 5.486100196838379,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          224.21762084960938,
+          319.6785583496094,
+          226.96067810058594,
+          327.057373046875
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 5.486100196838379,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0002"
+  },
+  {
+    "bbox": [
+      289.1075439453125,
+      320.2580261230469,
+      293.5300598144531,
+      326.2283020019531
+    ],
+    "text": "F2",
+    "suggestion": "F2",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          289.1075439453125,
+          320.2580261230469,
+          292.1578063964844,
+          325.744140625
+        ],
+        "char": "F",
+        "suggestion": "F",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 5.486100196838379,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          292.1587219238281,
+          323.485595703125,
+          293.5300598144531,
+          326.2283020019531
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 2.7427000999450684,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0003"
+  },
+  {
+    "bbox": [
+      348.39111328125,
+      314.5071716308594,
+      351.4047546386719,
+      318.6811828613281
+    ],
+    "text": "A",
+    "suggestion": "A",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          348.39111328125,
+          314.5071716308594,
+          351.4047546386719,
+          318.6811828613281
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.173999786376953,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0004"
+  },
+  {
+    "bbox": [
+      333.7821044921875,
+      322.4837341308594,
+      336.7957458496094,
+      326.6577453613281
+    ],
+    "text": "A",
+    "suggestion": "A",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          333.7821044921875,
+          322.4837341308594,
+          336.7957458496094,
+          326.6577453613281
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.173999786376953,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0005"
+  },
+  {
+    "bbox": [
+      20.339027404785156,
+      297.245849609375,
+      26.205827713012695,
+      303.8131103515625
+    ],
+    "text": "Q4",
+    "suggestion": "Q4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          20.339027404785156,
+          297.245849609375,
+          24.696369171142578,
+          303.28094482421875
+        ],
+        "char": "Q",
+        "suggestion": "Q",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          24.697227478027344,
+          300.7959289550781,
+          26.205827713012695,
+          303.8131103515625
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.017199993133545,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0006"
+  },
+  {
+    "bbox": [
+      71.93273162841797,
+      296.6274719238281,
+      78.97571563720703,
+      303.88446044921875
+    ],
+    "text": "Jxl",
+    "suggestion": "Jxl",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          71.93273162841797,
+          297.849365234375,
+          74.28038787841797,
+          303.88446044921875
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          74.28038787841797,
+          297.849365234375,
+          77.29793548583984,
+          303.88446044921875
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          77.29795837402344,
+          296.6274719238281,
+          78.97571563720703,
+          302.6625671386719
+        ],
+        "char": "l",
+        "suggestion": "l",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0007"
+  },
+  {
+    "bbox": [
+      78.9756851196289,
+      297.1740417480469,
+      80.48428344726562,
+      300.19122314453125
+    ],
+    "text": "2",
+    "suggestion": "2",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          78.9756851196289,
+          297.1740417480469,
+          80.48428344726562,
+          300.19122314453125
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.017199993133545,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0008"
+  },
+  {
+    "bbox": [
+      134.96517944335938,
+      297.3481750488281,
+      142.0081787109375,
+      304.60516357421875
+    ],
+    "text": "Jxl",
+    "suggestion": "Jxl",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          134.96517944335938,
+          298.570068359375,
+          137.31283569335938,
+          304.60516357421875
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          137.31283569335938,
+          298.570068359375,
+          140.33038330078125,
+          304.60516357421875
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          140.33041381835938,
+          297.3481750488281,
+          142.0081787109375,
+          303.3832702636719
+        ],
+        "char": "l",
+        "suggestion": "l",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0009"
+  },
+  {
+    "bbox": [
+      142.00814819335938,
+      297.1031494140625,
+      143.51675415039062,
+      301.1612548828125
+    ],
+    "text": "1",
+    "suggestion": "1",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          142.00814819335938,
+          297.1031494140625,
+          143.51675415039062,
+          301.1612548828125
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.017199993133545,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0010"
+  },
+  {
+    "bbox": [
+      213.057373046875,
+      295.91259765625,
+      224.9553985595703,
+      303.9491271972656
+    ],
+    "text": "Pt1Jx",
+    "suggestion": "Pt1Jx",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          213.057373046875,
+          297.1344909667969,
+          216.4128875732422,
+          303.1695861816406
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          216.41290283203125,
+          297.1344909667969,
+          218.09066772460938,
+          303.1695861816406
+        ],
+        "char": "t",
+        "suggestion": "t",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          218.090576171875,
+          299.8910217285156,
+          219.59918212890625,
+          303.9491271972656
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.017199993133545,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          219.59622192382812,
+          295.91259765625,
+          222.2758026123047,
+          301.94769287109375
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          222.27581787109375,
+          295.91259765625,
+          224.9553985595703,
+          301.94769287109375
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0011"
+  },
+  {
+    "bbox": [
+      283.022216796875,
+      295.5675048828125,
+      288.5322570800781,
+      303.6847229003906
+    ],
+    "text": "γδ",
+    "suggestion": "γδ",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          283.022216796875,
+          295.5675048828125,
+          285.6897277832031,
+          303.6847229003906
+        ],
+        "char": "γ",
+        "suggestion": "γ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          285.6897277832031,
+          295.5675048828125,
+          288.5322570800781,
+          303.6847229003906
+        ],
+        "char": "δ",
+        "suggestion": "δ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0012"
+  },
+  {
+    "bbox": [
+      340.16241455078125,
+      296.0503234863281,
+      344.5167236328125,
+      304.2005920410156
+    ],
+    "text": "δ4",
+    "suggestion": "δ4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          340.16241455078125,
+          296.0503234863281,
+          343.00494384765625,
+          304.16754150390625
+        ],
+        "char": "δ",
+        "suggestion": "δ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          343.00811767578125,
+          301.18341064453125,
+          344.5167236328125,
+          304.2005920410156
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.017199993133545,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0013"
+  },
+  {
+    "bbox": [
+      19.79412078857422,
+      315.6257019042969,
+      26.10080337524414,
+      323.742919921875
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          19.79412078857422,
+          315.6257019042969,
+          22.865985870361328,
+          323.742919921875
+        ],
+        "char": "β",
+        "suggestion": "β",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          22.865989685058594,
+          315.6257019042969,
+          26.10080337524414,
+          323.742919921875
+        ],
+        "char": "μ",
+        "suggestion": "μ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.035099983215332,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0014"
+  },
+  {
+    "bbox": [
+      214.21780395507812,
+      160.03033447265625,
+      235.5817108154297,
+      170.17311096191406
+    ],
+    "text": "ZK001",
+    "suggestion": "ZK001",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          214.21780395507812,
+          160.03033447265625,
+          218.82540893554688,
+          170.17311096191406
+        ],
+        "char": "Z",
+        "suggestion": "Z",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          218.82540893554688,
+          160.03033447265625,
+          224.27008056640625,
+          170.17311096191406
+        ],
+        "char": "K",
+        "suggestion": "K",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          224.27008056640625,
+          160.03033447265625,
+          228.04063415527344,
+          170.17311096191406
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          228.04061889648438,
+          160.03033447265625,
+          231.81117248535156,
+          170.17311096191406
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          231.8111572265625,
+          160.03033447265625,
+          235.5817108154297,
+          170.17311096191406
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0015"
+  },
+  {
+    "bbox": [
+      62.332801818847656,
+      0.0,
+      87.46730041503906,
+      9.163137435913086
+    ],
+    "text": "ZK6401",
+    "suggestion": "ZK6401",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          62.332801818847656,
+          0.0,
+          66.94041442871094,
+          9.163137435913086
+        ],
+        "char": "Z",
+        "suggestion": "Z",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          66.94041442871094,
+          0.0,
+          72.38508605957031,
+          9.163137435913086
+        ],
+        "char": "K",
+        "suggestion": "K",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          72.38508605957031,
+          0.0,
+          76.1556396484375,
+          9.163137435913086
+        ],
+        "char": "6",
+        "suggestion": "6",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          76.1556396484375,
+          0.0,
+          79.92619323730469,
+          9.163137435913086
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          79.92619323730469,
+          0.0,
+          83.69674682617188,
+          9.163137435913086
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          83.69674682617188,
+          0.0,
+          87.46730041503906,
+          9.163137435913086
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0016"
+  },
+  {
+    "bbox": [
+      181.33880615234375,
+      108.64535522460938,
+      188.2238311767578,
+      118.78813934326172
+    ],
+    "text": "γδ",
+    "suggestion": "γδ",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          181.33880615234375,
+          108.64535522460938,
+          184.67196655273438,
+          118.78813934326172
+        ],
+        "char": "γ",
+        "suggestion": "γ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          184.67196655273438,
+          108.64535522460938,
+          188.2238311767578,
+          118.78813934326172
+        ],
+        "char": "δ",
+        "suggestion": "δ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0017"
+  },
+  {
+    "bbox": [
+      53.819908142089844,
+      172.0777587890625,
+      61.884727478027344,
+      181.1044464111328
+    ],
+    "text": "Q4",
+    "suggestion": "Q4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          53.819908142089844,
+          172.0777587890625,
+          59.809043884277344,
+          180.3729705810547
+        ],
+        "char": "Q",
+        "suggestion": "Q",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          59.81092834472656,
+          176.95684814453125,
+          61.884727478027344,
+          181.1044464111328
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0018"
+  },
+  {
+    "bbox": [
+      126.0941390991211,
+      64.20073699951172,
+      134.15855407714844,
+      73.22782897949219
+    ],
+    "text": "Q4",
+    "suggestion": "Q4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          126.0941390991211,
+          64.20073699951172,
+          132.08326721191406,
+          72.49593353271484
+        ],
+        "char": "Q",
+        "suggestion": "Q",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          132.08474731445312,
+          69.0802230834961,
+          134.15855407714844,
+          73.22782897949219
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0019"
+  },
+  {
+    "bbox": [
+      380.3686828613281,
+      153.1105194091797,
+      388.4327087402344,
+      162.13760375976562
+    ],
+    "text": "Q4",
+    "suggestion": "Q4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          380.3686828613281,
+          153.1105194091797,
+          386.3578186035156,
+          161.40573120117188
+        ],
+        "char": "Q",
+        "suggestion": "Q",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          386.3589172363281,
+          157.99000549316406,
+          388.4327087402344,
+          162.13760375976562
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0020"
+  },
+  {
+    "bbox": [
+      284.33489990234375,
+      38.74788284301758,
+      292.39892578125,
+      47.77497482299805
+    ],
+    "text": "Q4",
+    "suggestion": "Q4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          284.33489990234375,
+          38.74788284301758,
+          290.32403564453125,
+          47.04308319091797
+        ],
+        "char": "Q",
+        "suggestion": "Q",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          290.32513427734375,
+          43.627376556396484,
+          292.39892578125,
+          47.77497482299805
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0021"
+  },
+  {
+    "bbox": [
+      132.46713256835938,
+      20.183074951171875,
+      138.4499053955078,
+      31.388256072998047
+    ],
+    "text": "δ4",
+    "suggestion": "δ4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          132.46713256835938,
+          20.183074951171875,
+          136.37417602539062,
+          31.340120315551758
+        ],
+        "char": "δ",
+        "suggestion": "δ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          136.3760986328125,
+          27.24065589904785,
+          138.4499053955078,
+          31.388256072998047
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0022"
+  },
+  {
+    "bbox": [
+      215.92959594726562,
+      58.216339111328125,
+      223.50311279296875,
+      69.37338256835938
+    ],
+    "text": "γδ",
+    "suggestion": "γδ",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          215.92959594726562,
+          58.216339111328125,
+          219.5960693359375,
+          69.37338256835938
+        ],
+        "char": "γ",
+        "suggestion": "γ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          219.5960693359375,
+          58.216339111328125,
+          223.50311279296875,
+          69.37338256835938
+        ],
+        "char": "δ",
+        "suggestion": "δ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0023"
+  },
+  {
+    "bbox": [
+      262.00311279296875,
+      188.94512939453125,
+      275.4573974609375,
+      201.78094482421875
+    ],
+    "text": "γδ",
+    "suggestion": "γδ",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          262.00311279296875,
+          188.94512939453125,
+          273.0526123046875,
+          198.7018280029297
+        ],
+        "char": "γ",
+        "suggestion": "γ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.294916152954102,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          264.25982666015625,
+          191.83465576171875,
+          275.4573974609375,
+          201.78094482421875
+        ],
+        "char": "δ",
+        "suggestion": "δ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.294916152954102,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0024"
+  },
+  {
+    "bbox": [
+      173.624755859375,
+      132.78829956054688,
+      187.43551635742188,
+      146.59548950195312
+    ],
+    "text": "Jxl2",
+    "suggestion": "Jxl2",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          173.624755859375,
+          132.78829956054688,
+          182.16380310058594,
+          140.4099884033203
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.295256614685059,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          175.595703125,
+          135.34329223632812,
+          184.6971435546875,
+          143.69403076171875
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.295256614685059,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          179.45887756347656,
+          137.60150146484375,
+          187.43551635742188,
+          144.49412536621094
+        ],
+        "char": "l",
+        "suggestion": "l",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 8.295256614685059,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          180.2721405029297,
+          142.4201202392578,
+          184.82290649414062,
+          146.59548950195312
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147641658782959,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0025"
+  },
+  {
+    "bbox": [
+      307.6825256347656,
+      235.3487548828125,
+      317.3631896972656,
+      245.32347106933594
+    ],
+    "text": "Jxl",
+    "suggestion": "Jxl",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          307.6825256347656,
+          237.02825927734375,
+          310.90936279296875,
+          245.32347106933594
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          310.90936279296875,
+          237.02825927734375,
+          315.0569763183594,
+          245.32347106933594
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          315.05712890625,
+          235.3487548828125,
+          317.3631896972656,
+          243.64395141601562
+        ],
+        "char": "l",
+        "suggestion": "l",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0026"
+  },
+  {
+    "bbox": [
+      317.36297607421875,
+      236.10110473632812,
+      319.436767578125,
+      240.2487030029297
+    ],
+    "text": "2",
+    "suggestion": "2",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          317.36297607421875,
+          236.10110473632812,
+          319.436767578125,
+          240.2487030029297
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0027"
+  },
+  {
+    "bbox": [
+      143.6209716796875,
+      171.78118896484375,
+      153.3016357421875,
+      181.7559051513672
+    ],
+    "text": "Jxl",
+    "suggestion": "Jxl",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          143.6209716796875,
+          173.460693359375,
+          146.84780883789062,
+          181.7559051513672
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          146.84780883789062,
+          173.460693359375,
+          150.9954071044922,
+          181.7559051513672
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          150.99557495117188,
+          171.78118896484375,
+          153.3016357421875,
+          180.07638549804688
+        ],
+        "char": "l",
+        "suggestion": "l",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0028"
+  },
+  {
+    "bbox": [
+      153.30181884765625,
+      171.44427490234375,
+      155.37562561035156,
+      177.02279663085938
+    ],
+    "text": "1",
+    "suggestion": "1",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          153.30181884765625,
+          171.44427490234375,
+          155.37562561035156,
+          177.02279663085938
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0029"
+  },
+  {
+    "bbox": [
+      318.6688232421875,
+      47.81391906738281,
+      331.34002685546875,
+      58.860992431640625
+    ],
+    "text": "Pt1J",
+    "suggestion": "Pt1J",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          318.6688232421875,
+          49.49342727661133,
+          323.28094482421875,
+          57.78862762451172
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          323.28094482421875,
+          49.49342727661133,
+          325.5870056152344,
+          57.78862762451172
+        ],
+        "char": "t",
+        "suggestion": "t",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          325.5867919921875,
+          53.282470703125,
+          327.66058349609375,
+          58.860992431640625
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 4.147600173950195,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          327.6569519042969,
+          47.81391906738281,
+          331.34002685546875,
+          56.10912322998047
+        ],
+        "char": "J",
+        "suggestion": "J",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPS-ItalicMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0030"
+  },
+  {
+    "bbox": [
+      165.08294677734375,
+      55.958648681640625,
+      173.75143432617188,
+      67.11569213867188
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          165.08294677734375,
+          55.958648681640625,
+          169.30520629882812,
+          67.11569213867188
+        ],
+        "char": "β",
+        "suggestion": "β",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          169.30520629882812,
+          55.958648681640625,
+          173.75143432617188,
+          67.11569213867188
+        ],
+        "char": "μ",
+        "suggestion": "μ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 8.29520034790039,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0031"
+  },
+  {
+    "bbox": [
+      73.94973754882812,
+      99.37677764892578,
+      82.87239837646484,
+      107.49102783203125
+    ],
+    "text": "Ⅱ-1",
+    "suggestion": "Ⅱ-1",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          73.94973754882812,
+          99.37677764892578,
+          77.84699249267578,
+          107.49102783203125
+        ],
+        "char": "Ⅱ",
+        "suggestion": "Ⅱ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          77.84699249267578,
+          99.37677764892578,
+          79.85594940185547,
+          107.49102783203125
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          79.85594940185547,
+          99.37677764892578,
+          82.87239837646484,
+          107.49102783203125
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0032"
+  },
+  {
+    "bbox": [
+      286.23638916015625,
+      205.53509521484375,
+      296.1078796386719,
+      215.906494140625
+    ],
+    "text": "Ⅰ-1",
+    "suggestion": "Ⅰ-1",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          286.23638916015625,
+          205.53509521484375,
+          291.5870361328125,
+          213.7119598388672
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032829284667969,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          288.04364013671875,
+          206.41238403320312,
+          293.394287109375,
+          214.58924865722656
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032829284667969,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          289.85089111328125,
+          207.2896728515625,
+          296.1078796386719,
+          215.906494140625
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032829284667969,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0033"
+  },
+  {
+    "bbox": [
+      255.61752319335938,
+      156.62477111816406,
+      262.65185546875,
+      164.73902893066406
+    ],
+    "text": "Ⅰ-2",
+    "suggestion": "Ⅰ-2",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          255.61752319335938,
+          156.62477111816406,
+          257.62646484375,
+          164.73902893066406
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          257.62646484375,
+          156.62477111816406,
+          259.6354064941406,
+          164.73902893066406
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          259.6354064941406,
+          156.62477111816406,
+          262.65185546875,
+          164.73902893066406
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0034"
+  },
+  {
+    "bbox": [
+      194.61871337890625,
+      230.44937133789062,
+      201.653076171875,
+      238.56362915039062
+    ],
+    "text": "Ⅰ-5",
+    "suggestion": "Ⅰ-5",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          194.61871337890625,
+          230.44937133789062,
+          196.62767028808594,
+          238.56362915039062
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          196.627685546875,
+          230.44937133789062,
+          198.6366424560547,
+          238.56362915039062
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          198.63662719726562,
+          230.44937133789062,
+          201.653076171875,
+          238.56362915039062
+        ],
+        "char": "5",
+        "suggestion": "5",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0035"
+  },
+  {
+    "bbox": [
+      181.71441650390625,
+      209.97987365722656,
+      188.748779296875,
+      218.09413146972656
+    ],
+    "text": "Ⅰ-6",
+    "suggestion": "Ⅰ-6",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          181.71441650390625,
+          209.97987365722656,
+          183.72337341308594,
+          218.09413146972656
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          183.723388671875,
+          209.97987365722656,
+          185.7323455810547,
+          218.09413146972656
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          185.73233032226562,
+          209.97987365722656,
+          188.748779296875,
+          218.09413146972656
+        ],
+        "char": "6",
+        "suggestion": "6",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0036"
+  },
+  {
+    "bbox": [
+      263.3695373535156,
+      231.54747009277344,
+      270.40386962890625,
+      239.66172790527344
+    ],
+    "text": "Ⅰ-8",
+    "suggestion": "Ⅰ-8",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          263.3695373535156,
+          231.54747009277344,
+          265.37847900390625,
+          239.66172790527344
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          265.37847900390625,
+          231.54747009277344,
+          267.3874206542969,
+          239.66172790527344
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          267.3874206542969,
+          231.54747009277344,
+          270.40386962890625,
+          239.66172790527344
+        ],
+        "char": "8",
+        "suggestion": "8",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0037"
+  },
+  {
+    "bbox": [
+      252.78793334960938,
+      201.7630615234375,
+      259.822265625,
+      209.8773193359375
+    ],
+    "text": "Ⅰ-3",
+    "suggestion": "Ⅰ-3",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          252.78793334960938,
+          201.7630615234375,
+          254.79689025878906,
+          209.8773193359375
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          254.796875,
+          201.7630615234375,
+          256.8058166503906,
+          209.8773193359375
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          256.8058166503906,
+          201.7630615234375,
+          259.822265625,
+          209.8773193359375
+        ],
+        "char": "3",
+        "suggestion": "3",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0038"
+  },
+  {
+    "bbox": [
+      193.01992797851562,
+      213.78646850585938,
+      200.05429077148438,
+      221.90072631835938
+    ],
+    "text": "Ⅰ-7",
+    "suggestion": "Ⅰ-7",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          193.01992797851562,
+          213.78646850585938,
+          195.0288848876953,
+          221.90072631835938
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          195.02886962890625,
+          213.78646850585938,
+          197.03782653808594,
+          221.90072631835938
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          197.037841796875,
+          213.78646850585938,
+          200.05429077148438,
+          221.90072631835938
+        ],
+        "char": "7",
+        "suggestion": "7",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0039"
+  },
+  {
+    "bbox": [
+      201.64102172851562,
+      220.95989990234375,
+      208.67538452148438,
+      229.07415771484375
+    ],
+    "text": "Ⅰ-4",
+    "suggestion": "Ⅰ-4",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          201.64102172851562,
+          220.95989990234375,
+          203.6499786376953,
+          229.07415771484375
+        ],
+        "char": "Ⅰ",
+        "suggestion": "Ⅰ",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          203.64996337890625,
+          220.95989990234375,
+          205.65892028808594,
+          229.07415771484375
+        ],
+        "char": "-",
+        "suggestion": "-",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          205.658935546875,
+          220.95989990234375,
+          208.67538452148438,
+          229.07415771484375
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 6.032899856567383,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0040"
+  },
+  {
+    "bbox": [
+      126.49352264404297,
+      9.203222274780273,
+      132.5725860595703,
+      17.7203311920166
+    ],
+    "text": "F1",
+    "suggestion": "F1",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          126.49352264404297,
+          9.203222274780273,
+          130.68637084960938,
+          16.74432373046875
+        ],
+        "char": "F",
+        "suggestion": "F",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          130.68728637695312,
+          12.648874282836914,
+          132.5725860595703,
+          17.7203311920166
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.7706000804901123,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0041"
+  },
+  {
+    "bbox": [
+      26.507278442382812,
+      153.1387939453125,
+      32.586326599121094,
+      161.34532165527344
+    ],
+    "text": "F2",
+    "suggestion": "F2",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          26.507278442382812,
+          153.1387939453125,
+          30.700130462646484,
+          160.67990112304688
+        ],
+        "char": "F",
+        "suggestion": "F",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          30.701026916503906,
+          157.57472229003906,
+          32.586326599121094,
+          161.34532165527344
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.7706000804901123,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0042"
+  },
+  {
+    "bbox": [
+      234.50503540039062,
+      263.81939697265625,
+      240.58409118652344,
+      272.0251159667969
+    ],
+    "text": "F2",
+    "suggestion": "F2",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          234.50503540039062,
+          263.81939697265625,
+          238.69789123535156,
+          271.3605041503906
+        ],
+        "char": "F",
+        "suggestion": "F",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          238.69879150390625,
+          268.2545166015625,
+          240.58409118652344,
+          272.0251159667969
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.7706000804901123,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0043"
+  },
+  {
+    "bbox": [
+      352.40380859375,
+      160.86419677734375,
+      358.4832763671875,
+      169.38133239746094
+    ],
+    "text": "F1",
+    "suggestion": "F1",
+    "category": "target",
+    "characters": [
+      {
+        "bbox": [
+          352.40380859375,
+          160.86419677734375,
+          356.5966491699219,
+          168.40530395507812
+        ],
+        "char": "F",
+        "suggestion": "F",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          356.59796142578125,
+          164.30987548828125,
+          358.4832763671875,
+          169.38133239746094
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 3.7706000804901123,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0044"
+  },
+  {
+    "bbox": [
+      228.25494384765625,
+      176.3524932861328,
+      232.4477996826172,
+      183.8936004638672
+    ],
+    "text": "F",
+    "suggestion": "F",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          228.25494384765625,
+          176.3524932861328,
+          232.4477996826172,
+          183.8936004638672
+        ],
+        "char": "F",
+        "suggestion": "F",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.541100025177002,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0045"
+  },
+  {
+    "bbox": [
+      98.29642486572266,
+      116.12123107910156,
+      109.42740631103516,
+      126.9468002319336
+    ],
+    "text": "A",
+    "suggestion": "A",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          98.29642486572266,
+          116.12123107910156,
+          109.42740631103516,
+          126.9468002319336
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 9.049444198608398,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0046"
+  },
+  {
+    "bbox": [
+      139.35659790039062,
+      84.36883544921875,
+      150.48757934570312,
+      95.19440460205078
+    ],
+    "text": "A",
+    "suggestion": "A",
+    "category": "uncertain",
+    "characters": [
+      {
+        "bbox": [
+          139.35659790039062,
+          84.36883544921875,
+          150.48757934570312,
+          95.19440460205078
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 9.049444198608398,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0047"
+  },
+  {
+    "bbox": [
+      366.2445373535156,
+      261.8826599121094,
+      377.4945373535156,
+      271.9701843261719
+    ],
+    "text": "100",
+    "suggestion": "100",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          366.2445373535156,
+          261.8826599121094,
+          369.9945373535156,
+          271.9701843261719
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.5,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          369.9945373535156,
+          261.8826599121094,
+          373.7445373535156,
+          271.9701843261719
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.5,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      },
+      {
+        "bbox": [
+          373.7445373535156,
+          261.8826599121094,
+          377.4945373535156,
+          271.9701843261719
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.5,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0048"
+  },
+  {
+    "bbox": [
+      341.2093505859375,
+      263.85235595703125,
+      344.9593505859375,
+      271.35235595703125
+    ],
+    "text": "0",
+    "suggestion": "0",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          341.2093505859375,
+          263.85235595703125,
+          344.9593505859375,
+          271.35235595703125
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.5,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0049"
+  },
+  {
+    "bbox": [
+      379.3843688964844,
+      263.85235595703125,
+      385.2193603515625,
+      271.35235595703125
+    ],
+    "text": "m",
+    "suggestion": "m",
+    "category": "auxiliary",
+    "characters": [
+      {
+        "bbox": [
+          379.3843688964844,
+          263.85235595703125,
+          385.2193603515625,
+          271.35235595703125
+        ],
+        "char": "m",
+        "suggestion": "m",
+        "accepted": true,
+        "source": "pdf_text",
+        "font": "TimesNewRomanPSMT",
+        "font_size": 7.5,
+        "shape_score": 1.0,
+        "pdf_path_indices": []
+      }
+    ],
+    "detection_source": "pdf_text",
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "来自PDF字体文字与坐标；地质代号类别和字体编码仍需人工核对"
+      ]
+    },
+    "id": "T0050"
+  }
+]

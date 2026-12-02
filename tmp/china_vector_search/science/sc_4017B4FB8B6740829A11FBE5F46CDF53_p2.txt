@@ -1,0 +1,74 @@
+http://geochina.cgs.gov.cn 中国地质, 2019, 46(4)
+controlled by thrust nappe deep faults, hosted in carbonatite tectonic slices, and transformed by superficial hedge structures. The
+early Yanshanian metallogenesis can be subdivided into two groups: (1) Mo −Cu metallogenic system related to the I −type
+(porphyritic) granodiorite; (2) W−Cu metallogenic system related to the S−type granite. The Zhuxi area is characterized by two
+orefields (Taqian−Zhuxi and Zhangjiawu−Yuexing) and two magmatic steps (Maojiayuan−Zhangjiawu and Zhuxi−Taqian). The
+discovery of the Zhuxi giant W−Cu deposit opens a window for the deep mineral exploration in the geotectogene of the Qinzhou−
+Hangzhou metallogenic belt.
+Key words：thrust nappe structure; I−and S−type magma−mineralization series; multi−step mineralization; Zhuxi ore concentration
+area
+About the first author: OUYANG Yongpeng, male, born in 1988, master, engineer, mainly engages in geological prospecting
+exploration；E−mail: yongpeng0524@163.com.
+About the corresponding author：LIAO Shaoping, male, born in 1969, master, senior engineer, mainly engages in geological
+prospecting and research；E−mail: jxlsp@126.com.
+Fund support：Supported by China Geological Survey Program (No. 121201103000150017, No.12120113065300, No.DD20160082,No.
+DD20190012,No.DD20160346) and Jiangxi Geological and Mineral Exploration and Development Bureau Foundation (No.
+JBGMED [2017]78).
+1
+引
+言
+赣东北朱溪钨铜多金属矿集区位于钦杭成矿
+带中段萍乐坳陷带东部，以景德镇浮梁县朱溪为中
+心，西起乐平市塔前，东至婺源县赋春。萍乐坳陷
+带斜贯江西省中部，上叠于晋宁期钦杭结合带和加
+里东期由新元古界万年群组成的万年逆冲推覆体
+之上，呈NEE 向展布(杨明桂等，1997，2009，2015，
+2016a, b；刘一等，2016)，由上古生界—中侏罗统海
+陆交互相沉积组成。该坳陷带长期以煤、非金属矿
+产较为重要，内生金属矿床规模相对较小。21世纪
+以来，通过深部找矿，朱溪深隐伏世界级钨矿床的
+发现，引起了广泛关注。早在20 世纪90 年代初项
+新葵(1992)就系统论述过朱溪矿集区中新生代构造
+演化与成矿作用，认为区内构造演化与成矿可分为
+三个阶段，一是海西—印支期海底火山喷发在石炭
+—二叠系中形成矿源层，二是燕山期岩浆侵位对矿
+源层叠加改造形成以铜为主的多金属矿床，三是喜
+马拉雅早期万年群浅变质岩推滑覆于晚古生代—
+中生代地层及矿床之上，最终形成隐伏—半隐伏矿
+床。近些年众多学者围绕朱溪钨铜多金属矿床对
+该区做了大量科研工作，主要集中在朱溪矿床地质
+特征(Chen et al., 2016)、成岩-成矿年代学(李岩等，
+2014；万浩章等，2015；刘战庆，2016；Chen et al.,
+2016；Pan et al., 2017, 2018；Song et al., 2018a, b；贺
+晓龙等，2018)、成矿作用过程(欧阳永棚等，2018)等
+方面，刘善宝等(2014)还对朱溪矿集区岩浆岩进行
+了系统研究，表明区内至少有3 期岩浆活动(850 Ma
+花岗闪长斑岩和煌斑岩脉、160 Ma花岗闪长斑岩和
+煌斑岩、146 Ma 花岗岩)和2 期成矿作用(与160 Ma
+岩浆岩有关的塔前钨钼矿床和月形铜多金属矿床、
+与146 Ma 花岗岩有关的朱溪矽卡岩型铜钨矿床)。
+此外，亦有部分研究涉及到构造控岩-控矿特征，其
+中谢涛等(2015)对朱溪矿区构造控矿特征进行了简
+要论述，认为朱溪矿床的形成受岩体接触带、滑脱
+构造、层间裂隙-破碎带等多重构造控制；霍海龙等
+(2018)通过对矿集区中生代推覆构造特征及年代学
+研究，认为区内与推覆构造同期或稍晚的岩浆作用
+沿推覆构造界面侵位并在适当的位置成矿。但目
+前为止，鲜有学者系统总结过矿集区找矿进展及构
+造控岩-控矿作用。本次研究是在前人已有研究成
+果的基础上，结合最新勘查成果，对矿集区进行了
+整体性时空四维结构研究和深层找矿预测。
+2
+成矿地质背景
+研究区位于萍乐坳陷带东部(图1a)，七宝山
+—朱溪逆冲推覆深断裂带东段，包括塔前—赋春、
+横路—大游山两支深断裂带(图1b)。受九岭逆冲推
+覆带前缘影响，形成构造岩片堆叠结构，使坳陷带
+遭到破坏，沉积盖层已碎片化，自北向南依次为毛
+公尖、景德镇、朱溪、涌山等构造岩片。朱溪矿集区
+可分为2 个构造岩片。北部为朱溪岩片，处于七宝
+山—朱溪逆冲推覆深断裂带下盘，由塔前—赋春单
+斜与杨草尖变质岩块组成；南部为涌山岩片，处于
+第46卷第4期
+879
+欧阳永棚等：赣东北朱溪矿集区构造控岩−控矿特征

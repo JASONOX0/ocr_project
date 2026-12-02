@@ -1,0 +1,51 @@
+基于对数比变换的地球化学异常识别与找矿预测—以滇中大红
+山铜铁多金属矿床60 m 水平为例
+成卓
+1,2,韩润生
+1,2,龚红胜
+1,2,赵冻
+1,2,康许浩
+2,毛星
+2,周银康
+2,韩大伟
+3,孙龙
+3
+CHENG Zhuo1,2，HAN Runsheng1,2，GONG Hongsheng1,2，ZHAO Dong1,2，KANG Xuhao2，MAO Xing2，
+ZHOU Yinkang2，HAN Dawei3，SUN Long3
+1.昆明理工大学国土资源工程学院，云南昆明，650093；
+2.有色金属矿产地质调查中心西南地质调查所，云南昆明，650093；
+3.玉溪矿业有限公司，云南玉溪，653100
+1.Kunming University of Science and Technology, School of Land and Resources Engineering, Kunming 650093, Yunnan, China;
+2.Southwest Geological Survey Institute of Nonferrous Metals Geological Survey Center, Kunming 650093, Yunnan, China;
+3.Yuxi Mining Co., Ltd., Yuxi 653100, Yunnan, China;
+Geochemical anomaly identification and prospecting prediction based on logarithmic ratio transformation:
+Taking the 60m level of Dahongshan copper-iron polymetallic deposit in central Yunnan as an example
+Abstract：[Objective] The key to exploration geochemical prospecting lies in the effective interpretation of geochemical data an
+d the identification of ore-related anomalies from complex geological information. However, the Dahongshan Cu-Fe polymetallic
+deposit is constrained by multi-stage magmatic activities and complex tectonism in the region. Geochemical anomalies in the mi
+ning area are characterized by multi-stage superposition, complex background and weakened mineralization signals, which brings
+great difficulties to anomaly identification, and relevant studies remain insufficient. [Methods] To address the challenge of geoch
+emical anomaly identification under the complex geological setting of the Dahongshan Cu-Fe polymetallic deposit, geochemical d
+ata from 125 samples collected in tunnels at the 60 m level were analyzed by combining additive log-ratio transformation (AL
+R) and factor analysis for geochemical anomaly recognition and prospectivity modeling. [Results] The results show that compara
+tive exploratory data analysis (EDA) reveals that ALR-transformed data can effectively improve the data distribution structure, be
+tter approximate a normal distribution, and more appropriately characterize the compositional features of geochemical elements. C
+ompared with simple log transformation, factor analysis based on ALR transformation achieves a cumulative variance contributio
+n of 82.001%. Three groups of element assemblages closely associated with mineralization are extracted: the metamorphic hydrot
+hermal mineralization assemblage (Sr, HREE, Cd, Li, Sc, Pb, Zn, LREE), the volcanic exhalative sedimentary mineralization asse
+mblage (Cs, Rb, Ti, Be, Ge, V, Cr, Ni, Ga, Co, Zn, Sn), and the hydrothermal overprinting mineralization assemblage (Cu, Au,
+Mo, Bi, As, In, Sb, W). On the basis of integrated geochemical anomaly characteristics, it is inferred that the deep orebody st
+rikes NW–SE and dips towards the NW. Anomalies are markedly concentrated in the core of the Dibadu anticline and zones wi
+th well-developed secondary folds, indicating that these structural sites are favorable ore-forming spaces. Two prospecting targets
+are delineated accordingly. [Significance] The research results have guiding significance for guiding the prospecting and explora
+tion of Dahongshan copper-iron deposit, and also provide an effective method for processing complex component data.
+Keywords: additive log-ratio transformation; factor analysis; abnormal identification; prospecting prediction; Dahongshan copper-
+iron polymetallic deposit
+基金项目：校企合作重点项目（YXKY-JSGLB-08-(202)210）；云岭学者项目（2014）；云南省矿产资源预测与评价工程研究中心项目(2011)；云南省高校和
+昆明理工大学成矿动力学与隐伏矿预测创新团队项目(2009、2010)
+Key University-Enterprise Cooperation Project (YXKY-JSGLB-08-(2022)210); Yunling Scholar Program (2014); Project of Yunnan Engineering Research Ce
+nter for Mineral Resource Prediction and Evaluation (2011); Innovative Team Project of Ore-Forming Dynamics and Blind Deposit Prediction of Yunnan P
+rovincial Universities and Kunming University of Science and Technology (2009, 2010).
+第一作者：成卓（1999—），男，在读硕士，矿物学、岩石学、矿床学专业。Email：1966212204@qq.com
+通讯作者：韩润生(1964—)，男，研究员，博士生导师，从事构造成矿动力学及隐伏矿床预测、矿床学研究。Email: 554670042@qq.com
+《地质力学学报》预出版

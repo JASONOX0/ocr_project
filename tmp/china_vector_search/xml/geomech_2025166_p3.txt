@@ -1,0 +1,54 @@
+isotopically light carbon values point to thermal cracking of organic matter within high-to-overmature marine source rocks.
+Conversely,  localized  structural  belts  exhibit  elevated  CO2  concentrations  with  significantly  heavier  carbon  isotopic
+signatures, suggesting an inorganic origin driven by the thermal metamorphism of carbonate rocks. The presence of H2S
+traces  is  a  diagnostic  feature  consistent  with  the  thermal  decomposition  of  sulfate  (TDS).  Stable  carbon  and  hydrogen
+isotope  analyses  indicate  that  the  natural  gases  are  predominantly  oil-cracked  gases  formed  under  highly  evolved
+conditions, derived from sapropelic organic matter precursors. Furthermore, quantitative modeling using a binary mixing
+model based on methane and ethane carbon isotopes uncovers a distinct "dual-source mixed accumulation" pattern with
+notable spatial heterogeneity. Regionally, high-quality marine shales from the Silurian Longmaxi Formation serve as the
+primary hydrocarbon source; they contribute between 53% and 100% of the accumulated gas and play a dominant role in
+charging. In contrast, within specific structural domains such as the Guanyinchang structure, the Longsheng well area, and
+the Lutan 1 well, the contribution of self-sourced carbonate rocks of the Middle Permian Maokou Formation's first member
+(Mao-1 Member) rises sharply, reaching 61% to 75%. This highlights that self-sourced gas replenishment in fault or fold-
+controlled structural zones is critically important and should not be overlooked. [Conclusions] Based on our integrated
+geochemical and modeling investigations, several key conclusions emerge. First, the natural gas in the Maokou Formation
+is  primarily  cracking  gas  from  high-to-overmature  crude  oil  originating  from  sapropelic  organic  matter.  Second,  the
+accumulation process is not attributable to a single source, but rather to a dual-source mixture, jointly from underlying
+Silurian Longmaxi marine shales and Middle Permian Mao-1 carbonate rocks. Finally, spatial variations in regional fault
+networks  and  erosional  unconformities  serve  as  the  fundamental  geological  controls  governing  the  heterogeneous
+distribution of gas source contributions across different structural units. [Significance] This study establishes a gas supply
+pattern defined by a "distinct primary-secondary relationship with localized variations," effectively resolving long-standing
+controversies  about  the  origin  of  Permian  gas  in  the  Southern  Sichuan  Basin.  Moreover,  this  study  deepens  our
+understanding  of  multi-source  petroleum  charge  mechanisms  controlled  by  complex  fault-conduit  networks,  offering
+valuable scientific guidance and reference cases for future exploration and resource assessment in deep marine carbonate
+strata within similar multi-source superimposed sedimentary basins.
+Keywords: genesis and sources of natural gas；geochemistry；Maokou Formation；Middle Permian；Southern Sichuan area；
+Sichuan Basin
+摘     要：近年来四川盆地蜀南地区中二叠统茅口组天然气勘探持续获得突破，但气源构成与成因来源仍
+存在争议，制约勘探部署。通过天然气组分、碳氢同位素分析，系统研究了该区天然气的地球化学特
+征、成因类型及来源。研究结果表明：蜀南地区茅口组天然气的干燥系数普遍大于0.99，为典型的高演化
+干气，以甲烷为主，重烃含量低；非烃气体以N2、CO2 和微量H2S 为主，CO2 主要源自高过成熟海相烃源
+岩有机质热裂解，局部高含量CO2 为无机成因，H2S 主要由硫酸盐热裂解作用形成。天然气碳氢同位素特
+征显示，其为典型的高—过成熟原油裂解气，母质以腐泥型为主。基于二元混源模型定量计算，蜀南地
+区茅口组天然气具有双源混合特征，主体以志留系龙马溪组烃源岩供烃为主（贡献率为53%～100%）；
+观音场构造、隆盛井区及泸探1 井等地区的天然气则主要来自于中二叠统茅口组一段烃源岩（贡献率为
+61%～75%）。区域构造–输导条件差异控制了气源贡献的空间分异，形成区内“主次分明、局部差异”的
+气源供给格局。
+关键词：天然气成因来源；地球化学；茅口组；中二叠统；蜀南地区；四川盆地
+中图分类号：P593　 　 文献标识码：A　 　 文章编号：1006−6616（2026）06−1464−18
+DOI： 10.12090/j.issn.1006-6616.2025166
+ 
+ 0　引言
+自20 世纪50 年代以来，四川盆地中二叠统茅
+口组作为关键天然气产层，一直是油气勘探的重点
+层系（陈宗清，2007；江青春等，2012；汪泽成等，
+2018；张健等，2018；赵娟等，2018；黄士鹏等，2019；
+刘雯等，2020；杨雨等，2021；文龙等，2025）。该层系
+早期勘探活动主要集中在四川盆地南部（蜀南）地
+区。2005—2008 年期间，随着长兴组—飞仙关组台
+缘礁滩领域取得突破性进展（普光、元坝等大—中
+型气田发现），勘探重心发生战略性转移，茅口组勘
+第 6 期
+高兆龙，等：四川盆地蜀南地区中二叠统茅口组天然气地球化学特征及成因来源判识
+1465
+《地质力学学报》预出版

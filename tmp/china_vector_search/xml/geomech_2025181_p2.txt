@@ -1,0 +1,41 @@
+引用格式：廖毅炼，黄宝春，王建华，等，202×. 华南及青藏高原东南缘新生代两阶段构造演化模型的古地磁制约[J]. 地质力学
+学报，卷（期）：页码.DOI: 10. 12090 / j. issn. 1006-6616. 2025181
+Citation: LIAO Y L, HUANG B C, WANG J H, et al., 202×. Paleomagnetic constraints on a two-stage Cenozoic tectonic framework of the
+South China Block and the southeastern Tibetan Plateau[J]. Journal of Geomechanics, ×××. DOI: 10. 12090 / j. issn. 1006-6616. 2025181
+华南及青藏高原东南缘新生代两阶段构造演化模型的古地磁制约
+
+廖毅炼1,2,3，黄宝春1,2,3，王建华4，鲁洪亮1,2,3，孙启顺1,2,3，陈再旭
+LIAO Yilian1, 2, 3, HUANG Baochun1, 2, 3, WANG Jianhua4, LU Hongliang1, 2, 3, SUN Qishun1, 2, 3, CHEN Zaixu1, 2, 3
+1．北京大学地球与空间科学学院，北京100871；
+2．北京大学造山带与地壳演化教育部重点实验室，北京100871；
+3．北京大学深地探测与矿产勘查全国重点实验室，北京100871；
+4．曲靖师范学院，云南曲靖655011
+1.
+School of Earth and Space Sciences, Peking University, Beijing 100871, China;
+2.
+MOEKLab-OBCE,, Peking University, Beijing 100871, China;
+3.
+SKLab-DeepMinE, Peking University, Beijing 100871, China;
+4.
+Qujing Normal University, Qujing 655011, Yunnan, China
+Paleomagnetic constraints on a two-stage Cenozoic tectonic framework of the South China Block and the
+southeastern Tibetan Plateau
+Abstract: [Objective] The kinematic history of the South China Block (SCB) following the breakup of Gondwana is
+of critical significance for constraining the timing of the initial opening of the Ailao Shan–Song Ma Paleo-Tethys
+Ocean basin. However, the understanding of this process has been limited by the scarcity of reliable paleomagnetic data.
+[Methods] In this study, systematic paleomagnetic, rock magnetic, and petrographic analyses were conducted on red
+beds and limestones of the Upper Silurian Kuanti Formation from the Qujing area, Yunnan Province. [Results] The
+samples were, however, very likely remagnetized during the Cenozoic. Rock magnetic analyses indicate that the red
+beds are predominated by hematite as the primary carrier of magnetization, with minor contributions possibly from
+magnetite/titanomagnetite. Anisotropy of magnetic susceptibility (AMS) results reveal combined features of
+sedimentary, incipient deformation and strong cleavage fabrics, suggesting that the sediments may have undergone
+significant syn-depositional or post-depositional tectonic deformation. Lithological observations indicate that the
+magnetic minerals within both the red beds and limestones are primarily authigenic. From 14 sites (85 red bed and
+limestone specimens), a stable, high-temperature or high-field characteristic remanent magnetization (ChRM)
+component, converging towards the origin, was isolated, yielding a mean direction of Declination (Dg) = 332.2°,
+Inclination (Ig) = 51.6°, precision parameter (kg) = 19.0, confidence cone half-angle of the mean direction (α95) = 9.4°
+基金项目：国家自然科学基金重点项目（92055205）
+This research is financially supported by the Major Research plan of the National Natural Science Foundation of China (Grant No. 92055205)
+第一作者：廖毅炼（1998—），男，在读博士，从事构造磁学研究。Email: yilianliao@stu.pku.edu.cn
+通讯作者：黄宝春（1966—），男，教授，长期从事构造磁学、磁性地层学、岩石磁组构等领域的综合研究。Email: bchuang@pku.edu.cn
+《地质力学学报》预出版

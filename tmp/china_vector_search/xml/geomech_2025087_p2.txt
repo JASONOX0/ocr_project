@@ -1,0 +1,52 @@
+ 
+引用格式：赵凯，胡洪瑾，徐建永，等，xxxx. 油源断层输导能力定量评价及其对油气富集的控制作用[J]. 地质力学学报，x（x）：1−12.
+DOI：10.12090/j.issn.1006-6616.2025087
+Citation: ZHAO K，HU H J，XU J Y，et al.，xxxx. Quantitative Evaluation of the Hydrocarbon Transport Capacity of Oil-Source Faults and Its Controlling
+Effects on Hydrocarbon Accumulation[J]. Journal of Geomechanics，x（x）：1−12. DOI：10.12090/j.issn.1006-6616.2025087
+油源断层输导能力定量评价及其对油气富集的控制作用
+赵　凯1， 胡洪瑾2， 徐建永1， 黄胜兵1， 郭　刚1， 李　楠1
+ZHAO Kai1，HU Hongjin2，XU Jianyong1，HUANG Shengbing1，GUO Gang1，LI Nan1
+1.　中海油研究总院有限责任公司，北京 100028；
+2.　自然资源部油气资源战略研究中心，北京 100860
+1.　CNOOC Research Institute Ltd., Beijing 100028, China;
+2.　Strategic Research Center of Oil and Gas Resources, Ministry of Natural Resources, Beijing 100860, China
+Quantitative Evaluation of the Hydrocarbon Transport Capacity of Oil-Source Faults and Its
+Controlling Effects on Hydrocarbon Accumulation
+Abstract:   [Objective] Clarifying the controlling effect of the oil-source fault transport capacity on shallow oil and gas
+accumulation  in  fault-depression  basins  can  provide  a  quantifiable  theoretical  basis  and  technical  support  for  the
+optimization of favorable shallow oil and gas zones. [Methods] The study first clarifies the role and influencing factors of
+faults in the vertical migration of oil and gas through the analysis of fault transport mechanisms, then verifies the effect of
+key parameters combined with physical simulation experiments, and further integrates multiple parameters to establish a
+quantitative evaluation model of the fault transport capacity. Through the functional relationship Q = f(sinθ, cosα, L, E), the
+quantitative coupling between the fault dip angle (θ), the angle between strike and principal compressive stress (α), the
+extension length (L), and the hydrocarbon expulsion intensity (E) is analyzed. [Results] The study shows that the oil and
+gas  transport  capacity  of  faults  is  mainly  controlled  by  fault  static  characteristics,  fault  activity  characteristics,  and  the
+hydrocarbon supply capacities of source rocks, and the transport capacity has a linear functional relationship with factors
+such  as  the  fault  extension  length,  the  cosine  value  of  the  angle  between  the  fault  strike  and  the  regional  principal
+compressive stress, the sine value of the fault dip angle, the hydrocarbon expulsion intensity of source rocks, and the fault
+activity rate and time during the main hydrocarbon accumulation period. [Conclusion] When applied to the Zhanhua Sag,
+the fault transport capacity is divided into three grades: Grade A (Q > 10), Grade B (1 ≤ Q ≤ 10), and Grade C (Q < 1).
+Empirical results show that the oil and gas enrichment degree and the consistency with the Neogene oil and gas enrichment
+zones  are  significantly  higher  in  the  areas  controlled  by  Grade  A-B  faults  than  in  areas  controlled  by  Grade  C  faults.
+[Significance] This study deepens the understanding of the laws governing the formation of fault-controlled reservoirs in
+fault-depression basins and provides a scientific basis for the selection of favorable shallow oil and gas zones.
+Keywords: oil-source fault；transport capacity；quantitative evaluation；Bohai Bay Basin；Zhanhua depression；Neogene
+摘     要：明确断陷盆地油源断层输导能力对浅层油气富集的控制作用，可为浅层油气有利区带优选提供
+可量化的理论依据与技术支撑。首先通过断层输导机理分析研究，厘清断层在油气垂向运移中的作用与
+ 
+ 
+基金项目：国家科技重大专项项目（2025ZD1402801-07）
+This  research  was  financially  supported  by  the  National  Science  and  Technology  Major  Project  of  the  Ministry  of  Science  and  Technology  of  China  (Grant
+2025ZD1402801-07)
+第一作者：赵凯（1992—），男，博士，工程师，从事油气地质研究。Email：zhaokai0529@126.com
+通信作者：胡洪瑾（1991—），女，博士，副研究员，从事油气地质与资源评价研究。Email：huhongjin1991@163.com
+收稿日期：2025−07−18；修回日期：2026−02−04；录用日期：2026−02−09；网络出版日期：；责任编辑：范二平
+Received：2025−07−18；Revised：2026−02−04；Accepted：2026−02−09；Available Online：；Handling Editor：FAN Erping
+ 
+第 x 卷第 x 期
+地   质   力   学   学   报
+Vol. x No. x
+xxxx 年 11 月
+JOURNAL OF GEOMECHANICS
+xxxx  xxxx
+《地质力学学报》预出版

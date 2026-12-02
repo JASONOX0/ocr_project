@@ -1,0 +1,35 @@
+http://geochina.cgs.gov.cn 中国地质, 2016, 43(4)
+ArF，波长为193 nm）；实验室采用He作为剥蚀物质
+的载气，束斑直径为30 μm，剥蚀深度为20~40 μm，
+频率为10 Hz；方式为单点剥蚀，每个分析点的气体
+背景采集时间为30 s，信号采集时间为40 s；用美国
+国家标准人工合成硅酸盐玻璃标准参考物质NIST
+SRM 610 进行仪器最佳化调试，数据采集选用质量
+峰采点的跳峰方式，每完成5个待测样品测定，插入
+测标样一次。年龄计算以国际标准锆石91500作为
+外部物质，元素含量采用NIST SRM610 作为外标，
+由于SiO2在锆石中较为稳定，采用
+29Si 作为内标。
+数据处理采用GLITTER (ver4.0, Macquarie
+University)程序,采用Isoplot3.0 程序
+[16]计算加权平
+均年龄并绘制谐和图，所获得同位素比值和年龄误
+差都在1σ之内。详细的实验原理和过程以及所使
+用的仪器可参见文献袁洪林等
+[17]。
+2.2 主量、微量元素分析方法
+所采集地球化学样品均在咸阳核工业203研究
+所分析测试中心分析完成。主量元素采用荷兰帕
+纳科制造的AxiosX 射线光谱仪分析，分析精度（相
+对标准差）一般小于1%；稀土元素用电感耦合等离
+子体质谱法（XSERIES2 型ICP-MS）分析，微量元
+素用电感耦合等离子体发射光谱法（ICP-AES）分
+图2 斜长角闪岩野外及镜下特征
+a、b—样品呈透镜状或豆荚状产出；c—单偏镜下斜长角闪岩；d—正交镜下斜长角闪岩
+Q—石英；Am—角闪石；Ep—绿帘石；Ch—绿泥石；Bi—黑云母
+Fig. 2 Photos of the outcrops and microscopic identification
+a,b-Amphibolite in lenticular or podiform form in the open pit; c-Amphibolite (plainlight); d- Amphibolite (crossed nicols)
+Q-Quartz; Am-Amphibole; Ep-Epidote; Ch-Chlorite; Bi-Biotite
+第43卷第4期
+1153
+毕政家等：阿尔金南缘帕夏拉依档沟斜长角闪岩年代学、地球化学及其构造意义

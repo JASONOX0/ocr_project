@@ -1,0 +1,1446 @@
+[
+  {
+    "id": "regression_stacked_indices",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        6000,
+        3800,
+        7400,
+        4700
+      ],
+      "coordinate_origin": [
+        6000,
+        3800
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        1400,
+        900
+      ],
+      "strings": 1,
+      "characters": 7,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_latin_italic_l",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        17000,
+        1600,
+        18400,
+        2500
+      ],
+      "coordinate_origin": [
+        17000,
+        1600
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        1400,
+        900
+      ],
+      "strings": 2,
+      "characters": 5,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_beta_mu",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        3460,
+        3490,
+        3890,
+        3750
+      ],
+      "coordinate_origin": [
+        3460,
+        3490
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        430,
+        260
+      ],
+      "strings": 1,
+      "characters": 2,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_enclosed_label",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        14354,
+        3892,
+        15154,
+        4292
+      ],
+      "coordinate_origin": [
+        14354,
+        3892
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        800,
+        400
+      ],
+      "strings": 1,
+      "characters": 5,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_delta_mu_near_line",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        8080,
+        5600,
+        8420,
+        5840
+      ],
+      "coordinate_origin": [
+        8080,
+        5600
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        340,
+        240
+      ],
+      "strings": 1,
+      "characters": 2,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_long_descender",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        15941,
+        8364,
+        16741,
+        8764
+      ],
+      "coordinate_origin": [
+        15941,
+        8364
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        800,
+        400
+      ],
+      "strings": 1,
+      "characters": 6,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_range_and_superscript",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        20124,
+        13701,
+        20924,
+        14101
+      ],
+      "coordinate_origin": [
+        20124,
+        13701
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        800,
+        400
+      ],
+      "strings": 1,
+      "characters": 6,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_numeric_subscript",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        11757,
+        548,
+        12557,
+        948
+      ],
+      "coordinate_origin": [
+        11757,
+        548
+      ],
+      "sample_split": "previous_development",
+      "image_size": [
+        800,
+        400
+      ],
+      "strings": 1,
+      "characters": 4,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "regression_label_above_boundary",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        18734,
+        10292,
+        19534,
+        10692
+      ],
+      "coordinate_origin": [
+        18734,
+        10292
+      ],
+      "sample_split": "previous_development_clipped_example",
+      "image_size": [
+        800,
+        400
+      ],
+      "strings": 1,
+      "characters": 4,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "northwest",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        3000,
+        2800,
+        4800,
+        4400
+      ],
+      "coordinate_origin": [
+        3000,
+        2800
+      ],
+      "sample_split": "development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 4,
+      "characters": 10,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "northcentral",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        9000,
+        2400,
+        10800,
+        4000
+      ],
+      "coordinate_origin": [
+        9000,
+        2400
+      ],
+      "sample_split": "development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 5,
+      "characters": 12,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "centerwest",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        6000,
+        7000,
+        7800,
+        8600
+      ],
+      "coordinate_origin": [
+        6000,
+        7000
+      ],
+      "sample_split": "development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 4,
+      "characters": 10,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "center",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        11000,
+        7500,
+        12800,
+        9100
+      ],
+      "coordinate_origin": [
+        11000,
+        7500
+      ],
+      "sample_split": "negative_development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 0,
+      "characters": 0,
+      "auxiliary_groups": 2,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "centereast",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        16300,
+        10000,
+        18100,
+        11600
+      ],
+      "coordinate_origin": [
+        16300,
+        10000
+      ],
+      "sample_split": "development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 2,
+      "characters": 6,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "southwest",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        3800,
+        13300,
+        5600,
+        14900
+      ],
+      "coordinate_origin": [
+        3800,
+        13300
+      ],
+      "sample_split": "development_clipped_example",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 1,
+      "characters": 4,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "southcentral",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        12500,
+        14500,
+        14300,
+        16100
+      ],
+      "coordinate_origin": [
+        12500,
+        14500
+      ],
+      "sample_split": "development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 3,
+      "characters": 5,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "southeast",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        19900,
+        13000,
+        21700,
+        14600
+      ],
+      "coordinate_origin": [
+        19900,
+        13000
+      ],
+      "sample_split": "development",
+      "image_size": [
+        1800,
+        1600
+      ],
+      "strings": 2,
+      "characters": 9,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "holdout_northeast",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        17000,
+        2600,
+        19000,
+        4300
+      ],
+      "coordinate_origin": [
+        17000,
+        2600
+      ],
+      "sample_split": "spatial_holdout_v4",
+      "image_size": [
+        2000,
+        1700
+      ],
+      "strings": 3,
+      "characters": 12,
+      "auxiliary_groups": 2,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  },
+  {
+    "id": "holdout_southeast",
+    "summary": {
+      "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/27.png",
+      "pdf": "/Users/shiqichen/Desktop/ocr_project/1.pdf",
+      "config": {
+        "min_height": 28,
+        "max_height": 220,
+        "max_width": 300,
+        "max_fill_channel": 0.3,
+        "min_shape_score": 0.48,
+        "string_gap": 0.75
+      },
+      "registration": {
+        "source_size": [
+          23501,
+          18367
+        ],
+        "native_to_pdf": [
+          [
+            0.05999999702217876,
+            2.0852332455974747e-08,
+            637.9797446992343
+          ],
+          [
+            -2.0852332455974747e-08,
+            0.05999999702217876,
+            156.0003770311094
+          ]
+        ],
+        "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+        "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+        "inliers": 4893,
+        "matches": 4932,
+        "median_error_native_pixels": 0.007472684266334492,
+        "p95_error_native_pixels": 0.1750022365553856,
+        "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+      },
+      "map_bounds": [
+        490,
+        420,
+        23051,
+        17911
+      ],
+      "font_templates": [
+        "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Supplemental/Arial Italic.ttf"
+      ],
+      "source_region": [
+        15000,
+        12800,
+        17300,
+        14700
+      ],
+      "coordinate_origin": [
+        15000,
+        12800
+      ],
+      "sample_split": "spatial_holdout_v4",
+      "image_size": [
+        2300,
+        1900
+      ],
+      "strings": 3,
+      "characters": 11,
+      "auxiliary_groups": 0,
+      "uncertain_groups": 0,
+      "mode": "vector_path_detection",
+      "recognition_enabled": false,
+      "accuracy": null,
+      "native_pixel_crops": true,
+      "note": "PDF path detection, not raster-only OCR or a verified accuracy claim. One path is a candidate glyph, not universally a guaranteed character. Masks preserve original PDF geometry, including hidden-under-line strokes."
+    }
+  }
+]

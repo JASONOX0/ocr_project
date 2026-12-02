@@ -1,0 +1,26 @@
+1993）；另一部分红层样品显示强劈理组构（图3e），K2 偏离投影中心，可能是多期构造叠加或测量、样品制备
+误差等原因所引起的。灰岩样品的AMS 结果仅来自于QJ138 和QJ139 这2 个采点，显示初始弱变形组构特征
+（图3f）。综上所述，虽然部分关底组样品显示沉积组构或初始弱变形组构的特征；但另一部分样品呈现强劈
+理组构，表明其可能遭受了显著的同沉积或沉积后构造变形的影响，其所携带的原生剩磁很可能遭到了改造或
+破坏（Lu et al.，2025）。
+F—外加磁场强度；M/Mmax—磁化强度/饱和磁化强度；T—温度；IRM—等温剩磁强度；logB—外加磁场强度对数；dM/dlogB—磁
+化强度随外加磁场强度对数的变化梯度；Bcr—矫顽力；DP—矫顽力谱分布宽窄
+a、b、c—等温剩磁获得曲线和反向场退磁曲线；d、e、f—磁滞回线；g、h、i—磁化率温度曲线图；j、k—三轴等温剩磁热退磁
+曲线；l—等温剩磁获得曲线的矫顽力谱分析
+图2 云南曲靖上志留统关底组红层的岩石磁学结果
+Fig. 2 Representative rock magnetic results of the sampling section
+(a, b, c) Acquisition curves of isothermal remnant magnetization (IRM) and back-field demagnetization curves; (d, e, f) Hysteresis loops; (g,
+h, i) Magnetic susceptibility variation of temperature (κ-T) curves of representative samples; (j, k) Thermal demagnetization curves of
+composite IRM; (l) The coercivity spectra analysis
+F—applied magnetic field intensity; M/Mmax—magnetization normalized to saturation magnetization; T—temperature; IRM—isothermal
+remanent magnetization; logB—logarithm of the applied magnetic field; dM/dlogB—gradient of magnetization with respect to log(applied
+field); Bcr—coercivity; DP—dispersion, width of the coercivity spectrum
+2.3
+退磁结果
+文章仅在关底组红层和灰岩样品中获得了稳定可靠的退磁结果。其中红层样品采用热退磁方法，灰岩样品
+采用热退磁、交变退磁、热和交变混合退磁方法。在热和交变混合退磁方法中首先对灰岩样品加热到300~320 ℃，
+消除灰岩中针铁矿、磁黄铁矿等的影响，之后再使用交变退磁。关底组红层和灰岩样品的退磁行为几乎一致且
+稳定：除通常在低温阶段天然剩磁（NRM）方向有所变化外，大多数样品的Z 氏图（Zijderveld，2013）都以稳
+定的单一组分趋于原点，似乎仅存在一个特征剩磁方向。关底组灰岩样品的NRM 强度大致在0.01~0.02 A/m 之
+间，而红层样品的NRM 强度集中在0.01~0.1 A/m。赤平投影图显示，NRM 从靠近现代地磁场的方向出发，在
+《地质力学学报》预出版

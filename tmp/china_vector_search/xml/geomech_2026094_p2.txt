@@ -1,0 +1,48 @@
+A preliminary exploration of Extremal-Entropy Mineralization Theory for Jiaodong gold deposits:
+proposal of two metallogenic end members and thermodynamic constraints on their formation
+mechanisms
+Abstract:   [Objective] Traditionally, the Jiaodong gold deposits are mainly classified into altered-rock type and quartz-
+vein type. Both types are controlled by a unified geodynamic mechanism, and extensive multi-isotope studies have revealed
+a  broadly  homogeneous  nature  of  the  ore-forming  fluids,  with  both  the  ore-forming  materials  and  hydrothermal  fluids
+showing predominantly deep-seated characteristics. However, how a common deep-sourced hydrothermal system evolved
+to produce two deposits with markedly different geological characteristics remains inadequately understood. [Methods]
+We  employ  thermodynamic  modeling  to  investigate  the  evolution  of  ore-forming  fluids  and  the  mechanisms  of  gold
+precipitation in the two types of gold deposits. Based on the systematic differences in the spatial configuration of ore-
+forming materials between quartz vein-type and altered-rock-type gold deposits, we propose a “low-entropy–high-entropy”
+end-member  framework:  the  former  is  characterized  by  unloading  along  preferential  fluid  pathways  and  localized
+concentration of ore-forming materials, whereas the latter is characterized by fluid infiltration through complex fracture
+networks,  extensive  fluid–rock  interaction,  and  dispersed  distribution  of  ore-forming  materials.  This  end-member
+framework  provides  a  geological  basis  for  the  thermodynamic  modeling,  on  which  two  representative  metallogenic
+scenarios—unloading  along  preferential  pathways  and  widespread  fluid  infiltration  coupled  with  fluid–rock
+interaction—are  established  to  compare  their  effects  on  mineral  assemblages  and  gold  precipitation.  [Results]  The
+simulations show that most pyrite crystallized prior to native gold, consistent with the common occurrence of native gold
+along intergranular or intragranular fractures in pyrite and its close association with fine-grained pyrite. Extensive pyrite
+crystallization continuously consumes HS− in the fluid and modifies the stability of Au complexes, while inducing reducing
+conditions that promote the conversion and precipitation of Au from complexed forms to native gold. [Conclusions] Pyrite
+formation and its sustained regulation of fluid chemistry may represent an important mechanism controlling gold unloading
+and enrichment in the Jiaodong gold deposits. The final localization of ore bodies is controlled by the regulation of fluid
+flow by fault geometry. Gently dipping segments and composite sites of fault branching become favorable sites for gold
+precipitation because reduced fluid flow velocity promotes fluid accumulation, while prolonged fluid residence enhances
+fluid–rock interaction. In contrast, steeply dipping fault segments mainly serve as fluid conduits. Together, these features
+constitute  a  spatial  differentiation  mechanism  of  “ fluid  transport–ore-forming  material  precipitation.”   [Significance]
+Guided by the end-member metallogenic framework, diagnostic information of the metallogenic end members, including
+geological, geophysical, and geochemical characteristics, can be extracted to establish an integrated prospecting model for
+the metallogenic system, thereby potentially advancing metallogenic prediction from qualitative to quantitative approaches.
+Keywords: Jiaodong  gold  deposits；ore-forming  thermodynamic  modeling；ore  localization；the  Extremal-Entropy
+Mineralization Theory；gold precipitation mechanism
+摘     要：传统上，胶东金矿主体被划分为石英脉型和破碎带蚀变岩型，二者受控于统一的地球动力学机
+制。多同位素研究结果显示，成矿流体呈现大范围的均一性，成矿物质与成矿热液均表现出显著的深源
+特征。然而，统一的深部热液来源如何演化并形成两类地质特征截然不同的矿床尚未有令人信服的解
+释。文章尝试采用热力学软件模拟方法，探讨两类金矿的成矿流体演化过程与金沉淀机制。基于石英脉
+型与蚀变岩型金矿在成矿物质空间配置上的系统差异，提出“低熵−高熵”端元认识。石英脉型金矿对应
+低熵端元，以优势通道卸载和成矿物质局部集中为特征；蚀变岩型金矿对应高熵端元，以复杂裂隙渗
+流、水−岩反应及成矿物质分散分配为特征。该端元认识为热力学模拟提供了地质依据，据此设置优势通
+道卸载与广泛渗流条件下水−岩反应两类典型成矿情景，以对比不同成矿过程对矿物组合及Au 沉淀的影
+响。模拟表明，大部分黄铁矿结晶早于自然金，这也解释了自然金多出现在黄铁矿晶间或晶内裂隙，并
+与细粒黄铁矿关系密切。黄铁矿大量结晶可持续消耗流体中的HS−并改变Au 络合物的稳定性，同时伴随
+还原作用，促进Au 由络合态向自然金转化并沉淀。因此，黄铁矿形成及其对流体化学条件的持续调节，
+是控制胶东金矿Au 卸载与富集的重要机制。矿体最终定位则受控于断层几何形态对流体运移过程的调
+控。缓倾转折段和断裂分支复合部位因流体流速降低，淤积、停留时间长，水−岩反应增强，成为Au 沉
+1224
+李四光地质科学奖获奖者研究成果专辑（第四辑）　https://journal.geomech.ac.cn
+2026

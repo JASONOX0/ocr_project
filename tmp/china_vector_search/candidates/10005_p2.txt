@@ -1,0 +1,75 @@
+杨泽黎等：白乃庙岛弧东段早古生代火山岩年代学、地球化学特征及地质意义
+2 期
+Zircon LA-ICP-MS U-Pb dating shows that the ages of felsic and the intermediate-basic rocks are 430.5 Ma and 417.6 Ma,
+respectively. Felsic volcanic rocks were formed under the Paleo-Asian Ocean subduction setting, and the intermediate-basic rocks
+were likely generated in a post-collisional setting with signatures of lagged arc-type volcanic rocks. Zircon U-Pb ages indicate that the
+eastward extension of Bainaimiao arc was formed later than the western segment, and with a low degree of metamorphism and
+deformation, reflecting that the two flanks of the Bainaimiao arc might have underwent different evolution history and an eastward
+closure trend of the Paleo-Asian Ocean is thus inferred.
+Key words: early Paleozoic; volcanic rocks; Bainaimiao arc; Xing-Meng Orogenic Belt; Paleo-Asian Ocean
+Corresponding author: LIU Yang, Engineer; E-mail: 125313766@qq.com
+中亚造山带位于西伯利亚板块与中朝板块之
+间，是全球最大的增生造山带，也是世界范围内
+显生宙地壳增生与改造最为显著的地区（Wu et
+al., 2000; Jahn et al., 2004; Hong et al., 2004; Wang et
+al., 2009）。自新元古代大陆裂解形成古亚洲洋以
+来，中亚造山带经历了长期复杂的地质演化，在
+区域内形成大面积的岩浆岩（Khain et al., 2003；
+Windley et al., 2007；Kröner et al., 2014），其地质演
+化历史一直是地学界研究的热点。兴蒙造山带作
+为中亚造山带东段的重要组成部分，早古生代以
+来经历多期次大洋俯冲、碰撞拼合、后造山垮塌
+等构造事件，记录了古亚洲洋俯冲及西伯利亚和
+华北板块碰撞拼合的重要信息（Xiao et al., 2003;
+朱永峰等，2004; Jian et al., 2008; Xu et al., 2015），
+因此，正确认识兴蒙造山带的地质演化对于恢复
+中亚造山带地区的构造历史有着重要的意义。兴
+蒙造山带已积累大量研究，多数学者认为古亚洲
+洋在早古生代经历了南北两侧的双向俯冲（Xu et
+al., 2013; Li et al., 2014; Liu et al., 2017），并形成了
+相应的两条早古生代岛弧俯冲带（Jian et al.,
+2008），北带位于苏尼特左旗-锡林浩特一线，南
+带则位于巴特敖包-达茂旗-白乃庙-温都尔庙-正
+镶白旗地区。其中，南部俯冲带存在较为完整的
+俯冲记录，包括含有蛇绿岩组合在内的温都尔庙
+俯冲增生杂岩带以及白乃庙群岛弧岩浆岩，并且
+在构造位置上与传统的板块边界叠加，构成了华
+北陆块与兴蒙造山带的碰撞边界（图1a）。
+作为早古生代俯冲岩浆作用的响应，白乃庙
+群主要分布于苏尼特右旗西南部白乃庙、徐尼乌
+苏一带（图1b），主要由变质火山岩和变质碎屑岩
+组成。由于其对兴蒙造山带早古生代构造演化的
+重要制约作用，因此一直受到研究者的关注
+（Zhang et al., 2013, 2014; Zhou et al., 2018）。然而前
+人对白乃庙群的研究绝大多数都局限在建组的白
+乃庙-徐尼乌苏周边或以西地区，并且年龄信息多
+来自于岛弧带的侵入体或矿体，而真正代表地层
+或火山岩本身的年龄数据较少（Zhang et al.,
+2014；Zhou et al., 2016），因而不能全面反映白乃
+庙岛弧的特征，制约了对早古生代兴蒙造山带南
+缘构造演化历史的认识。最近本项目在以往研究
+较少的白乃庙以东地区开展工作，在原划定的额
+里图组火山岩中新识别出一套早古生代火山岩，
+同时通过与传统白乃庙地区火山岩进行对比，发
+现这些新识别的火山岩具有和现有白乃庙岩群较
+为不同的特征，具体表现在地层中火山岩呈大套
+连片分布，且变质变形程度较弱，片理化不强，
+剖面测制发现岩性组合中作为白乃庙岩群主体的
+绿泥石片岩类较少，可能经历了和白乃庙主体岩
+群不同的地质演化。因此，本次研究即从此类特
+征不同的火山岩入手，在岩石学、锆石U-Pb年代
+学和地球化学分析基础上，结合与区域上同期岩
+浆作用的对比，以探讨岩石成因及性质，完善对
+白乃庙岛弧的认识，进而为这一地区早古生代构
+造演化提供相应约束。
+1
+地质背景及岩石学特征
+白乃庙岛弧带位于兴蒙造山带与华北板块之
+间，北部与温都尔庙增生杂岩相邻，主要由白乃
+庙群火山沉积岩组合及同期侵入岩组成。其中白
+乃庙群主要分布在苏右旗南部白乃庙地区，地层
+上部与中志留统徐尼乌苏组呈角度不整合接触，
+传统上白乃庙群主要由绿泥阳起片岩和绿泥斜长
+片岩、变质安山岩、玄武岩、流纹岩及变质碎屑
+岩组成，火山岩中发育密集的陡倾片理，并伴随
+207

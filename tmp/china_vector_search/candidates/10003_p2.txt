@@ -1,0 +1,77 @@
+徐翔等：大别山花凉亭-弥陀剪切带与超高压变质岩片的斜向差异折返
+2 期
+reveals the decreasing U-Pb zircon ages of the prograde metamorphism and UHP peak metamorphism from south to north. The South
+and Central Dabie UHP zones experienced coeval high-pressure eclogite facies metamorphism at 215~225 Ma and greenschist facies
+metamorphism at 191~195 Ma. The relatively younger
+40Ar/
+39Ar ages of muscovite and biotite near the Tanlu fault may be affected by
+ductile activation of the Tanlu fault. The isobaric and isothermal contours of the peak metamorphism in the South and Central Dabie
+UHP zones are oblique to the trend of the Hualiangting-Mituo shear zone, suggesting oblique exhumation of UHP rocks. We proposed
+that the South Dabie low-temperature/UHP zone was first exhumed towards SE as a tectonic slice at ~236 Ma, which was followed by fast
+exhumation of the Central and North Dabie UHP zones. The relative motion (i.e., different exhumation rates and oblique exhumation
+angels) between these UHP metamorphic slices was adjusted by ductile shear zones.
+Key words: Dabie orogenic belt; ductile shear zone; quartz fabric; ultrahigh-pressure metamorphic rocks; exhumation
+Corresponding author: WANG Qin, Professor; E-mail: qwang@nju.edu.cn
+自阿尔卑斯造山带和挪威加里东造山带发现
+柯石英以来（Chopin, 1984; Smith, 1984），全球显
+生宙造山带中已发现了20余个含柯石英、微粒金刚
+石或超硅石榴子石的超高压变质带，证明陆陆碰撞
+过程中，低密度的陆壳物质可以俯冲到>80 km再快
+速折返（Liou et al., 2009; Zheng, 2012 and references
+therein）。因此，超高压变质带已成为研究板块汇
+聚边界构造演化和壳幔物质循环的重要地区，而
+超高压变质岩的变形是认识俯冲带流变性质和超
+高压变质岩折返机制的基础。
+大别-苏鲁造山带是世界上规模最大、保存
+最好的超高压变质带，在榴辉岩、片麻岩、片
+岩、大理岩、石英岩中普遍发现柯石英、微粒金
+刚石和超高压矿物显微出溶结构，证明扬子陆块
+的巨量陆壳物质曾在早三叠世俯冲至华北板块之下
+（e.g., Okay et al., 1989; Wang et al., 1991; Xu et al.,
+1992, 2003; Ye et al., 2000; Zheng, 2008）。前人对大
+别-苏鲁造山带的岩石学和地球化学进行了详细
+的研究，超高压变质岩的空间分布和Pb 同位素差
+异暗示了俯冲陆壳内部的拆离和超高压岩石的多
+板片差异折返（Li et al., 2003, 2009; Liu et al.,
+2007a），但是对构造变形研究较少。Hacker 等
+（2000）认为大别山超高压变质带在东部俯冲较
+深，西侧俯冲较浅，晚三叠世—早侏罗世板片折
+返过程中出现斜向旋转，造成变质带的温压分布
+不均。林伟等（2008）根据几何学与运动学分
+析，识别出桐柏—红安—大别造山带的三期构造
+折返：235~250 Ma 高压变质岩同碰撞早期折返、
+205~235 Ma 超高压变质岩同碰撞晚期折返、早白
+垩世NW-SE向伸展导致的碰撞后折返。苏鲁造山
+带高压-超高压变质岩的折返历史与大别山基本
+一致，而且石英的中高温组构和低温组构分别形
+成于角闪岩相和绿片岩相的温压条件，为重建超
+高压变质岩的折返过程提供了重要约束（Xu et
+al., 2006, 2009）。
+前人根据大别山超高压变质岩的峰期变质条
+件的空间分布，将花凉亭-弥陀韧性剪切带作为大
+别山中温-超高压变质带和低温-超高压变质带的
+分界（Okay, 1993; Carswell et al., 1997），但是其构
+造特征及其与超高压变质岩折返的关系尚未深入
+研究。因此，本文对花凉亭-弥陀韧性剪切带开展
+了野外构造观测和石英组构测量，并结合前人的
+岩石学和同位素定年成果，确定该剪切带的运动
+学特征、变形条件和区域构造意义，探讨大别山
+超高压变质带的折返过程。
+1
+地质背景
+古特提斯洋的闭合导致华南板块和华北板块
+在早中生代发生陆陆碰撞，形成了大别-苏鲁造山
+带，大别山和苏鲁被郯庐左行走滑断裂带错断~
+500 km （e.g., Faure et al., 2003; Liu et al., 2006; Xu et
+al., 2006; Zheng, 2008; Liou et al., 2009 and references
+therein）。根据岩石峰期变质条件的差异，大别造
+山带自北向南可分为五个构造单元：（I）北淮阳绿
+片岩相变质带，（II）北大别高温-超高压变质带，
+（III）中大别中温-超高压变质带，（IV）南大别低
+温-超高压变质带，（V）宿松低温-高压变质带
+（图1; Xu et al., 2005; Liu et al., 2007a）。北淮阳构造
+带由佛子岭群和庐镇关杂岩组成，为一套低级变
+质的复理石建造和火山—沉积岩建造，代表扬子
+板块向北俯冲过程中被刮削下来的增生楔，未经
+历深俯冲作用（林伟等, 2005; Zheng et al., 2005）。
+183

@@ -1,0 +1,59 @@
+http://geochina.cgs.gov.cn 中国地质, 2019, 46(3)
+新世侵入岩断裂或破碎带中，矿体大致呈北西—北
+北西走向（图2b）。此外，在轧轧龙矿区及外围，也
+存在铜矿化和铁铅矿化，规模很小（高旭, 2013）。
+花岗斑岩中的铅锌矿多呈星点状或稀疏浸染状（图
+3a，d），赋存于构造中的铅锌矿多呈块状-脉状-细
+脉状（图3b，c）。矿石矿物主要为方铅矿、闪锌矿、
+黄铜矿、黄铁矿和毒砂等（图3d，e，f）。
+3
+样品采集及分析测试
+本文用于S、Pb 同位素分析测试的样品均采自
+德新和轧轧龙铅锌矿床不同矿体（图2，DXI-Qp、
+DXI-Gn、DXW2、DXII 及DXIII 等均为采样点号）
+的露天坑道或探槽或平垌中的原生矿石或含方铅
+矿、闪锌矿、黄铁矿花岗斑岩。德新矿区分别采集S
+同位素和Pb同位素样品14件，包含9件硫化物样品
+和5 件含矿花岗斑岩样品；轧轧龙矿区分别采集S
+同位素和Pb 同位素样品19 件和15 件，均为硫化物
+样品。分析方法及步骤如下：选取具代表性样品，
+经手工进行逐级破碎、过筛，在双目镜下挑选40~60
+目、纯度>99%的单矿物样品5g 以上。将挑纯后的
+单矿物样品在玛瑙钵里研磨至200 目以下，送实验
+室分析。S、Pb 同位素样品分析测试均在核工业北
+京地质研究院分析测试研究中心完成。其中，硫同
+位素样品是将硫化物单矿物与氧化亚铜按一定比
+例研磨、混合均匀后，进行氧化反应，生成SO2 并用
+冷冻法收集，然后用MAT251 气体同位素质谱仪分
+析硫同位素组成，测量结果以V-CDT为标准，分析
+精度优于±0.2‰；铅同位素样品先用混合酸分解，然
+后用树脂交换法分离出铅，蒸干后用热表面电离质
+谱法进行铅同位素测量，仪器型号为ISOPROBE-
+T，测量精度为对1μg
+206Pb/
+204Pb低于0.05%，
+208Pb/
+206Pb
+一般不大于0.005‰。
+4
+测试结果
+4.1 S同位素
+则学地区铅锌矿金属矿物与斑岩硫化物
+δ
+34SVCDT组成见表1。德新矿区方铅矿的δ
+34SVCDT为
+3.5‰~5.6‰，均值为4.90‰（n=4）；闪锌矿δ
+34SVCDT为
+7.0‰~7.1‰，均值为7.05‰（n=2）；黄铁矿δ
+34SVCDT为
+6.8‰~7.4‰，均值为7.10‰（n=3）。硫化物硫同位
+图3 德新和轧轧龙矿区岩矿石宏观和微观照片
+a—德新矿区含矿花岗斑岩；b—德新矿区脉状矿石；c—轧轧龙矿区细脉状矿石；d—含矿花岗斑岩显微照片（正交偏光）；
+e—德新矿区矿石显微照片（反射光）；f—轧轧龙矿区矿石显微照片（反射光）
+Fig.3 Macrophotographs and microphotographs of rocks and ores in Dexin and Zhazhalong
+(d is macrophotographs of ore-bearing granite porphyry in Dexin; b-Macrophotographs of vein lead-zinc ores in Dexin;
+c-Macrophotographs of fine vein lead-zinc ores in Zhazhalong; d-Microphotographs of ore-bearing granite porphyry in Dexin (crossed nicols );
+e-Microphotographs of vein lead-zinc ores in Dexin (reflection ); f-Microphotographs of fine vein lead-zinc ores in Zhazhalong (reflection)
+第46卷第3期
+633
+柯贤忠等：西藏则学地区热液脉型铅锌矿S、Pb同位素组成及其对成矿物质来源的启示

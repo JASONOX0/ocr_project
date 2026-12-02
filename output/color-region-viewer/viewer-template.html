@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.pdf · 彩色区域查看器</title>
+<style>
+:root{color-scheme:light;--ink:#253b39;--muted:#6d807b;--accent:#176454;--border:#dce5df;--paper:#fff;--bg:#f3f6f2}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}button,input{font:inherit}button{background:#fff;border:1px solid var(--border);border-radius:7px;padding:7px 12px;color:var(--ink);cursor:pointer}button:hover{background:#eaf2ed}button:focus-visible,input:focus-visible{outline:3px solid #72ac9b;outline-offset:2px}button.primary{background:var(--accent);color:white;border-color:var(--accent)}header{max-width:1680px;margin:auto;padding:26px 30px 20px;display:flex;justify-content:space-between;align-items:center;gap:20px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--accent);margin-bottom:5px}h1{font-size:24px;letter-spacing:.5px;font-weight:600;margin:0}header p{color:var(--muted);margin:6px 0 0}.badge{border:1px solid var(--border);border-radius:30px;padding:7px 14px;white-space:nowrap;color:var(--accent);background:#fff}main{max-width:1680px;margin:auto;padding:0 30px 24px;display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:18px}.workspace,.details{background:var(--paper);border:1px solid var(--border);border-radius:14px;overflow:hidden}.toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding:13px 16px;border-bottom:1px solid var(--border)}.controls{display:flex;align-items:center;gap:7px}.toolbar label{display:flex;gap:7px;align-items:center;font-size:13px;cursor:pointer}.toolbar input{accent-color:var(--accent)}#viewport{height:calc(100vh - 255px);min-height:440px;position:relative;overflow:hidden;background:#fff;touch-action:none}#map{width:100%;height:100%;display:block;user-select:none}.region{pointer-events:fill;cursor:crosshair}.has-selection .region{opacity:.16}.has-selection .region.active{opacity:1}.isolated.has-selection .region:not(.active){opacity:0}#highlight path{fill:none;stroke:#123e35;stroke-width:1.7;vector-effect:non-scaling-stroke;stroke-linejoin:round}.foot{padding:11px 16px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--border)}.details{align-self:start;padding:22px}.section-label{font-size:12px;color:var(--muted);letter-spacing:.5px}#name{font-size:23px;font-weight:600;margin:5px 0 16px}.selection-preview{height:224px;background:#f5f7f3;border:1px solid #e4eae3;border-radius:10px;display:grid;place-items:center;overflow:hidden;position:relative}.selection-preview svg{width:100%;height:100%}.placeholder{position:absolute;text-align:center;color:var(--muted);font-size:13px;padding:20px;pointer-events:none}.color-row{display:flex;align-items:center;gap:10px;padding:18px 0;border-bottom:1px solid var(--border)}#swatch{display:block;width:34px;height:34px;border:1px solid var(--border);border-radius:7px;background:#f3f6f2}#hex{font:15px ui-monospace,monospace}#rgb{font:12px/1.5 ui-monospace,monospace;color:var(--muted)}#state{font-size:13px;color:var(--accent);margin:16px 0 12px;min-height:42px}#release{width:100%}.note{font-size:12px;color:var(--muted);margin:18px 0 0}.key{font:11px ui-monospace,monospace;border:1px solid var(--border);padding:1px 4px;border-radius:4px}#zoom-label{min-width:46px;text-align:center;font-size:12px;color:var(--muted)}@media(max-width:850px){header{padding:20px;align-items:flex-start}.badge{display:none}main{padding:0 16px 20px;grid-template-columns:1fr}.details{display:grid;grid-template-columns:170px 1fr;gap:0 20px;padding:18px}.selection-preview{grid-column:1;grid-row:1/6;height:170px}.section-label,#name,.color-row,#state,#release,.note{grid-column:2}.note{grid-column:1/3}.details #name{font-size:18px;margin:0}.color-row{padding:6px 0}.details #state{margin:6px 0}#viewport{height:62vh;min-height:350px}.foot{flex-wrap:wrap}.toolbar{padding:10px}.toolbar label{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div><div class="eyebrow">PDF / COLOR EXPLORER</div><h1>彩色区域查看器</h1><p>鼠标移到色块上查看完整轮廓，点击可固定当前区域。</p></div><div class="badge">1.pdf · __COUNT__ 个彩色填充对象</div></header>
+<main>
+<section class="workspace" aria-label="交互地图">
+<div class="toolbar"><div class="controls"><button id="main-view" class="primary">主图</button><button id="page-view">整页</button><button id="zoom-out" aria-label="缩小">−</button><span id="zoom-label">100%</span><button id="zoom-in" aria-label="放大">＋</button></div><label><input type="checkbox" id="isolate">仅显示当前区域</label></div>
+<div id="viewport"><!-- VECTOR_MAP --></div>
+<div class="foot"><span>滚轮缩放 · 按住空格拖动 · 点击固定 · <span class="key">Esc</span> 取消固定</span><span id="status" aria-live="polite">将鼠标移到任意彩色区域</span></div>
+</section>
+<aside class="details" aria-label="当前区域详情"><div class="section-label">当前区域</div><div id="name">尚未选择</div><div class="selection-preview"><span id="placeholder" class="placeholder">悬停色块后<br>在这里单独查看它的形状</span><svg id="detail" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="选中区域的独立预览"></svg></div><div class="color-row"><span id="swatch"></span><div><div id="hex">—</div><div id="rgb">—</div></div></div><div id="state">悬停查看，点击固定。</div><button id="release" type="button">取消固定 / 清除选择</button><p class="note">按 PDF 原始填充对象区分区域，编号不代表地层名称。同色的独立对象分别选择；一个对象也可能包含多个不相连的部分。彩色文字和符号也可能被选中。</p></aside>
+</main>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id),svg=$('map'),viewport=$('viewport'),group=$('regions'),highlight=$('highlight'),detail=$('detail');
+const NS='http://www.w3.org/2000/svg',full=[0,0,__PAGE_W__,__PAGE_H__],main=[655,170,1375,1080];
+let view=main.slice(),baseline=main[2],selected=null,pinned=false,space=false,drag=null,suppressClick=false;
+const info={name:$('name'),hex:$('hex'),rgb:$('rgb'),swatch:$('swatch'),state:$('state'),status:$('status')};
+detail.append(svg.querySelector('defs').cloneNode(true));
+// Give the detail SVG its own clip IDs, so each preview has independent references.
+for(const el of detail.querySelectorAll('[id]'))el.id='detail-'+el.id;
+const preview=document.createElementNS(NS,'g');detail.append(preview);
+function updateView(){svg.setAttribute('viewBox',view.join(' '));$('zoom-label').textContent=Math.round(baseline/view[2]*100)+'%'}
+function makeShape(path,forDetail){
+ const clone=path.cloneNode(false);for(const attr of ['id','class','data-index','data-color','data-clips'])clone.removeAttribute(attr);
+ let node=clone;for(const id of (path.dataset.clips||'').split(',').filter(Boolean).reverse()){
+  const g=document.createElementNS(NS,'g');g.setAttribute('clip-path',`url(#${forDetail?'detail-':''}${id})`);g.append(node);node=g;
+ }return node;
+}
+function show(path){
+ if(selected===path)return;
+ if(selected)selected.classList.remove('active');selected=path;highlight.replaceChildren();preview.replaceChildren();
+ svg.classList.toggle('has-selection',!!path);$('placeholder').hidden=!!path;
+ if(!path){info.name.textContent='尚未选择';info.hex.textContent='—';info.rgb.textContent='—';info.swatch.style.background='';info.state.textContent='悬停查看，点击固定。';info.status.textContent='将鼠标移到任意彩色区域';return}
+ path.classList.add('active');highlight.append(makeShape(path,false));preview.append(makeShape(path,true));
+ const b=path.getBBox(),pad=Math.max(b.width,b.height)*.09+1;detail.setAttribute('viewBox',[b.x-pad,b.y-pad,b.width+pad*2,b.height+pad*2].join(' '));
+ const hex=path.dataset.color,rgb=hex.match(/[\da-f]{2}/gi).map(x=>parseInt(x,16));
+ info.name.textContent='区域 '+String(path.dataset.index).padStart(3,'0');info.hex.textContent=hex;info.rgb.textContent=`RGB ${rgb.join(' · ')}`;info.swatch.style.background=hex;updatePin();
+}
+function updatePin(){info.state.textContent=pinned?'已固定当前区域。取消固定后可继续悬停查看。':selected?'正在查看此填充对象。点击色块可固定。':'悬停查看，点击固定。';info.status.textContent=pinned?'已固定 · Esc 取消':selected?'正在查看区域 '+selected.dataset.index:'将鼠标移到任意彩色区域'}
+function clear(){pinned=false;show(null);updatePin()}
+function point(e){return new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse())}
+function zoom(factor,at){const w=view[2]*factor;if(w<full[2]/40||w>full[2]*2.5)return;at=at||{x:view[0]+view[2]/2,y:view[1]+view[3]/2};view=[at.x+(view[0]-at.x)*factor,at.y+(view[1]-at.y)*factor,w,view[3]*factor];updateView()}
+svg.addEventListener('pointermove',e=>{if(drag||space||pinned)return;const p=e.target.closest('.region');if(p)show(p);else show(null)});
+viewport.addEventListener('pointerleave',()=>{if(!pinned&&!drag)show(null)});
+svg.addEventListener('click',e=>{if(suppressClick){suppressClick=false;return}if(space)return;const p=e.target.closest('.region');if(p){if(pinned&&selected===p){pinned=false;updatePin()}else{pinned=false;show(p);pinned=true;updatePin()}}else if(!pinned)clear()});
+viewport.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(Math.max(-100,Math.min(100,e.deltaY))*.002),point(e))},{passive:false});
+viewport.addEventListener('pointerdown',e=>{if((space||e.button===1)&&e.isPrimary){e.preventDefault();drag={x:e.clientX,y:e.clientY,view:view.slice()};viewport.setPointerCapture(e.pointerId);viewport.style.cursor='grabbing'}});
+viewport.addEventListener('pointermove',e=>{if(!drag)return;const scale=svg.getScreenCTM().a;view=[drag.view[0]-(e.clientX-drag.x)/scale,drag.view[1]-(e.clientY-drag.y)/scale,drag.view[2],drag.view[3]];suppressClick=true;updateView()});
+function endDrag(){drag=null;viewport.style.cursor=space?'grab':''}
+viewport.addEventListener('pointerup',endDrag);viewport.addEventListener('pointercancel',endDrag);
+window.addEventListener('keydown',e=>{if(e.code==='Space'&&!['INPUT','BUTTON'].includes(document.activeElement.tagName)){e.preventDefault();space=true;viewport.style.cursor='grab'}if(e.key==='Escape')clear()});
+window.addEventListener('keyup',e=>{if(e.code==='Space'){space=false;if(!drag)viewport.style.cursor=''}});window.addEventListener('blur',()=>{space=false;endDrag()});
+$('isolate').addEventListener('change',e=>svg.classList.toggle('isolated',e.target.checked));$('release').addEventListener('click',clear);
+$('zoom-in').addEventListener('click',()=>zoom(.8));$('zoom-out').addEventListener('click',()=>zoom(1.25));
+function reset(v,button){view=v.slice();baseline=v[2];clear();updateView();$('main-view').classList.toggle('primary',button==='main');$('page-view').classList.toggle('primary',button==='page')}
+$('main-view').addEventListener('click',()=>reset(main,'main'));$('page-view').addEventListener('click',()=>reset(full,'page'));updateView();
+})();
+</script>
+</body></html>

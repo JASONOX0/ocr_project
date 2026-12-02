@@ -1,0 +1,63 @@
+banded  limestone  microfacies  is  the  least  favorable.  Centers  of  manganese  enrichment  are  distributed  within  a  zone
+approximately  500–1000  m  northwest  of  the  Xialei–Lingma  synsedimentary  fault.  The  thickness  and  Mn  grades  of
+rhodochrosite ore beds vary considerably among different mining areas (segments). Outward from the Xialei Mining Area,
+the manganese ore beds gradually thin and their Mn grades decrease. Moreover, the thickness and Mn grade of ore beds
+II+III generally show positive correlations with those of ore bed I. The ore-forming fluids were dominated by submarine
+hydrothermal fluids, and the sedimentary metallogenic environment was weakly oxidizing to oxidizing. Compared with the
+overlying  and  underlying  wall  rocks,  the  manganese-bearing  rock  series  are  characterized  by  a  combination  of  low
+resistivity and high magnetic susceptibility. [Conclusions] Based on these results, a comprehensive prospecting model for
+Devonian rhodochrosite deposits was established and validated through exploration tests in the Xialei–Longbang area. The
+model captures the key ore-controlling factors and prospecting criteria of sedimentary manganese deposits in the region.
+[Significance]  The  combination  of  MPMT  and  drilling  is  applicable  to  sedimentary  manganese  exploration  in
+southwestern Guangxi and provides important guidance for deep and concealed ore prospecting.
+Keywords: sedimentary  manganese  deposits；ore-controlling  factors；prospecting  model；Devonian；multi-polarization
+magnetotelluric method (MPMT)；southwestern Guangxi
+摘     要：桂西南下雷−龙邦地区是中国重要的锰矿矿集区，目前面临沉积型锰矿赋存规律重构不清、有效
+勘查技术方法缺乏等难题。文章在分析成矿地质背景的基础上，对比研究了该矿集区典型矿床的地质特
+征、含锰岩系地球化学特征及多极化大地电磁测深法（MPMT）勘探试验结果。结果表明，研究区可划分
+为下雷−上映、龙邦−地州2 个次级成锰盆地，其中下雷−上映成锰盆地发育钙质硅质岩、钙质硅质岩−硅
+质灰岩、硅质灰岩−泥质条带灰岩3 种沉积微相，龙邦−地州成锰盆地仅发育硅质灰岩−泥质条带灰岩1 种
+沉积微相；就成矿有利性而言，钙质硅质岩型最佳，钙质硅质岩−硅质灰岩型次之，硅质灰岩−
+泥质条带灰岩型最差。锰质富集中心分布于下雷−灵马同沉积断层西北侧约500～1000 m 范围内；不同矿
+区（段）碳酸锰矿层厚度及Mn 品位变化较大，以下雷矿区为中心向外，锰矿层呈现厚度减薄、Mn 品位
+降低的趋势，且Ⅱ+Ⅲ矿层与Ⅰ矿层的厚度、品位总体具有正相关性。成矿流体主要为海底热液，成矿沉
+积环境为弱氧化—氧化环境。含锰岩系相对上、下围岩表现为低电阻率−高磁化率组合特征。通过上述研
+究，建立了桂西南下雷−龙邦地区泥盆系碳酸锰矿综合找矿模型，指出MPMT 法和钻探工程组合方法在桂
+西南地区具有良好适用性，对沉积型锰矿的攻深找盲具有重要指导意义。
+关键词：沉积型锰矿；控矿因素；找矿模型；泥盆系；多极化大地电磁法（MPMT）；桂西南
+中图分类号：P611；P612；P631　 　 文献标识码：A　 　 文章编号：1006−6616（2026）05−1265−19
+DOI： 10.12090/j.issn.1006-6616.2026087
+ 
+ 0　引言
+锰是支撑钢铁冶金、新能源动力电池、高端新
+材料产业的战略性关键金属原料（郭馨莲等，2026）。
+海相沉积型锰矿是中国锰资源最核心载体，占全国
+锰矿资源总量的73 %（付勇等，2014；阴江宁和肖克
+炎，2014；丛源等，2018）。中国沉积锰矿多形成于中
+元古代—早中生代裂谷型盆地，赋存于陆内裂谷、
+陆间坳拉槽、大陆边缘伸展构造环境（杜远生等，
+2023）。长期以来，围绕锰矿成矿物质来源、富集机
+制及古海洋氧化还原环境三大核心科学问题形成
+多种不同观点。①在锰质物源研究方面，多数研究
+证实海底热液流体是大型沉积锰矿锰质的首要供
+给源，深部断裂释放富Mn 热流体进入海盆后参与
+成矿，陆源风化物质只提供少量锰质（Yu et al.，
+2016；薛友智等，2019；杨瑞东等，2022；周皓宇等，
+2024；郭宁宁等，2026）；仅少数小型锰矿床以陆源物
+质为主，热液贡献微弱。②在锰质沉淀富集机制方
+面，目前主流成矿理论分为3 类基础模型，并逐步
+纳入微生物作用补充完善：氧化沉淀模型，即富
+Mn2+ 缺氧水体与表层富氧海水混合，锰元素氧化形
+成氢氧化物沉降，包括细分锰泵、闭塞盆地、氧化
+带扩张等子模型（Calvert and Pedersen，1996；Roy，2006；
+Maynard，2010；Ma et al.，2019）；缺氧直接沉淀模型，
+即闭塞深水盆地底层水体持续缺氧，Mn2+ 直接与碳
+酸盐根结合形成原生碳酸锰（周琦，2008；Chen et
+al.，2022，2023）；微生物辅助成矿模型，即微生物催
+化锰的氧化−还原循环，大幅提升锰富集效率，可作
+为前2 类模型的补充机制（Huang et al.，2022；余文超
+等，2025；陈旭等，2026）。③在古海洋氧化还原环
+境判别方面，传统判别手段依托Ce 异常、碳同位
+1266
+李四光地质科学奖获奖者研究成果专辑（第四辑）　https://journal.geomech.ac.cn
+2026

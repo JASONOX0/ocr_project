@@ -1,0 +1,21 @@
+{
+ "pass": true,
+ "project": "map-20261128-151824-4d6c62",
+ "checks": [
+  "library listed",
+  "opened structure doc-20261128-151824-bbf104",
+  "detected map-20261128-151824-4d6c62",
+  "box confirmed S0001",
+  "marked no leader",
+  "region options: 尚未确定 / 不对应 | 填充色块 F00010-001 · 面积 9122.1 · 框下覆盖",
+  "boundary faces pickable: 75",
+  "structure note: 本图：以边界线为主的图。填充色块 5 个（覆盖 13%），边界围成的面 75 个",
+  "region confirmed",
+  "reload restored: S0001\n轮廓字形\nJ2x\n对应已确认",
+  "evaluation shows 1 complete chain",
+  "back to library",
+  "project listed for continue",
+  "all-map evaluation"
+ ],
+ "errors": []
+}

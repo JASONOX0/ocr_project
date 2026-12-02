@@ -1,0 +1,174 @@
+[
+  {
+    "bbox": [
+      702,
+      197,
+      753,
+      245
+    ],
+    "characters": [
+      {
+        "bbox": [
+          702,
+          197,
+          753,
+          245
+        ],
+        "ink_area": 1145,
+        "pdf_bbox": [
+          1340.080078125,
+          617.7899780273438,
+          1343.1600341796875,
+          620.699951171875
+        ],
+        "pdf_path_indices": [
+          35884
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.67358,
+        "shape_matches": [
+          [
+            "4",
+            0.67358
+          ],
+          [
+            "A",
+            0.62728
+          ],
+          [
+            "+",
+            0.5798
+          ]
+        ],
+        "source_bbox": [
+          11702,
+          7697,
+          11753,
+          7745
+        ],
+        "clipped_by_crop": false
+      }
+    ],
+    "shape_hint": "4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_001.png"
+    },
+    "source_bbox": [
+      11702,
+      7697,
+      11753,
+      7745
+    ],
+    "string_clipped_by_crop": false,
+    "needs_review": false
+  },
+  {
+    "bbox": [
+      719,
+      251,
+      781,
+      301
+    ],
+    "characters": [
+      {
+        "bbox": [
+          719,
+          252,
+          748,
+          300
+        ],
+        "ink_area": 326,
+        "pdf_bbox": [
+          1341.0999755859375,
+          621.1599731445312,
+          1342.8399658203125,
+          623.989990234375
+        ],
+        "pdf_path_indices": [
+          35963
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82702,
+        "shape_matches": [
+          [
+            "7",
+            0.82702
+          ],
+          [
+            "γ",
+            0.66658
+          ],
+          [
+            "1",
+            0.6424
+          ]
+        ],
+        "source_bbox": [
+          11719,
+          7752,
+          11748,
+          7800
+        ],
+        "clipped_by_crop": false
+      },
+      {
+        "bbox": [
+          755,
+          251,
+          781,
+          301
+        ],
+        "ink_area": 446,
+        "pdf_bbox": [
+          1342.554931640625,
+          621.0599365234375,
+          1345.5989990234375,
+          624.5259399414062
+        ],
+        "pdf_path_indices": [
+          35964
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82695,
+        "shape_matches": [
+          [
+            "8",
+            0.82695
+          ],
+          [
+            "3",
+            0.68954
+          ],
+          [
+            "δ",
+            0.65331
+          ]
+        ],
+        "source_bbox": [
+          11755,
+          7751,
+          11781,
+          7801
+        ],
+        "clipped_by_crop": false
+      }
+    ],
+    "shape_hint": "78",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_002.png"
+    },
+    "source_bbox": [
+      11719,
+      7751,
+      11781,
+      7801
+    ],
+    "string_clipped_by_crop": false,
+    "needs_review": false
+  }
+]

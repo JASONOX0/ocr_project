@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "checks": [
+    "real PDF upload",
+    "multiple pages",
+    "native font layer toggle",
+    "font-only PDF detection",
+    "correct target count",
+    "pending status",
+    "clear local crop",
+    "narrow layout"
+  ],
+  "errors": []
+}

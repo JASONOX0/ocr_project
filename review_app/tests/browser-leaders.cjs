@@ -1,0 +1,53 @@
+const os=require('os'),path=require('path'),fs=require('fs/promises'),{spawn}=require('child_process');
+const {chromium}=require(os.homedir()+'/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const root=path.resolve(__dirname,'../..'),qa=root+'/tmp/independent_leader_qa',base='http://127.0.0.1:8767';
+const assert=(v,m)=>{if(!v)throw Error(m)};
+(async()=>{
+ await fs.mkdir(qa,{recursive:true});await fs.rm(qa+'/1',{recursive:true,force:true});await fs.cp(root+'/outputs/vector_review_projects/1',qa+'/1',{recursive:true});
+ const productionBefore=await fs.readFile(root+'/outputs/vector_review_projects/1/review-state.json','utf8'),associationBefore=await fs.readFile(qa+'/1/associations/association-state.json','utf8');
+ const server=spawn(os.homedir()+'/miniconda3/envs/ocr_project/bin/python',['-u','geology_review.py','serve','--root',qa,'--project','1','--port','8767'],{cwd:root,stdio:'ignore'});let browser;
+ try{
+  for(let i=0;i<100;i++){try{if((await fetch(base+'/api/projects')).ok)break}catch(e){}await new Promise(r=>setTimeout(r,100))}
+  browser=await chromium.launch({headless:true,channel:'chrome'});const page=await browser.newPage({viewport:{width:1550,height:1020}}),errors=[],requests=[];
+  page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
+  const leaders=async()=>await(await fetch(base+'/api/leaders?project=1')).json();
+  const waitStatus=async text=>page.waitForFunction(text=>document.getElementById('leader-status').textContent.includes(text),text);
+  await page.goto(base+'/?project=1&label=S0066');await page.waitForFunction(()=>document.getElementById('selected-title').textContent==='S0066'&&+document.getElementById('detail-image').getAttribute('width')<100&&document.getElementById('loading-image').hidden);
+  let widthData=await leaders(),regression=widthData.matches.find(m=>m.label_id==='S0066');assert(widthData.width_profile.widths[0]===.14,'PDF reference pen width not inferred');assert(regression.candidates[0].pdf_path_indices.length===2&&!regression.candidates[0].warnings.length,'S0066 repeated paint still misclassified as network');assert(await page.locator('#leaders-overlay path:not(.line-halo)').count()===1,'S0066 leader not directly visible');for(const id of ['S0021','S0066','S0071','S0078','S0225','S0291','S0340','S0350'])assert(widthData.matches.find(m=>m.label_id===id).candidates.some(c=>!c.warnings.length&&c.pdf_path_indices.length>=2),'Duplicate-leader regression: '+id);await page.screenshot({path:root+'/tmp/pdfs/width-consistent-S0066.png',fullPage:true});
+  await page.locator('#search').fill('S0203');await page.locator('.candidate').click();await page.locator('#leader-options .line-option>button:first-child').nth(0).click();await page.waitForFunction(()=>!document.getElementById('confirm-leader').disabled);await page.locator('#leader-options .line-option>button:first-child').nth(1).click();await page.waitForFunction(()=>document.querySelectorAll('#leader-options button.chosen').length===2);await page.locator('#confirm-leader').click();await waitStatus('已人工确认：有引导线');assert((await leaders()).matches.find(m=>m.label_id==='S0203').review.selected.length===2,'Multiple real leaders cannot be confirmed');
+  await page.goto(base+'/?project=1&label=S0103');await page.waitForFunction(()=>document.getElementById('selected-title').textContent==='S0103');await page.waitForSelector('#leader-options button');
+  await page.waitForFunction(()=>+document.getElementById('detail-image').getAttribute('width')<100&&document.getElementById('loading-image').hidden);
+  assert(await page.locator('body').evaluate(n=>n.classList.contains('compact')),'Compact not default');
+  assert(!await page.locator('#open-regions').isVisible(),'Region association is still in compact flow');
+  assert(await page.locator('#boxes g[data-id="S0103"] rect').count()===1,'Detection rectangle absent');
+  const data=await leaders(),m=data.matches.find(m=>m.label_id==='S0103');assert(m.candidates[0].pdf_path_indices.includes(15283),'Known short leader not ranked first');
+  assert(await page.locator('#leaders-overlay path').count()>0,'Short candidates absent');
+  await page.screenshot({path:root+'/tmp/pdfs/simple-leader-review.png',fullPage:true});
+  await page.locator('#leader-options .line-option button').first().click();await page.waitForFunction(()=>!document.getElementById('confirm-leader').disabled);await page.locator('#confirm-leader').click();await waitStatus('已人工确认：有引导线');
+  let saved=(await leaders()).matches.find(r=>r.label_id==='S0103');assert(saved.review.status==='confirmed'&&saved.review.selected[0].pdf_path_indices.includes(15283),'Confirmation not saved');
+  await page.reload();await waitStatus('已人工确认：有引导线');assert(await page.locator('#leaders-overlay path.confirmed').count()===1,'Confirmed short line lost on reload');
+  await page.locator('#no-leader').click();await waitStatus('已人工确认：没有引导线');assert(await page.locator('#leaders-overlay path').count()===0,'No-leader decision still highlights lines');
+  await page.locator('#reset-leader').click();await waitStatus('检出');await page.locator('#leader-options .exclude-line').first().click();await page.waitForFunction(()=>!document.getElementById('reset-leader').disabled);saved=(await leaders()).matches.find(r=>r.label_id==='S0103');assert(saved.review.rejected.length===1,'Candidate rejection lost');
+  await page.locator('#reset-leader').click();await page.waitForFunction(()=>!document.getElementById('manual-leader').disabled);await page.locator('#manual-leader').click();
+  const pixel=async(x,y)=>await page.locator('#map').evaluate((s,[x,y])=>{const p=new DOMPoint(x,y).matrixTransform(s.getScreenCTM());return {x:p.x,y:p.y}},[x,y]);
+  const a=await pixel(1790,432),b=await pixel(1794,430);await page.mouse.move(a.x,a.y);await page.mouse.down();await page.mouse.move(b.x,b.y,{steps:5});await page.mouse.up();await page.waitForFunction(()=>document.getElementById('leader-options').textContent.includes('已手动补线'));
+  await page.locator('#confirm-leader').click();await waitStatus('已人工确认：有引导线');saved=(await leaders()).matches.find(r=>r.label_id==='S0103');assert(saved.review.selected[0].origin==='manual','Manual line not saved');
+  const r0=await fs.readFile(qa+'/1/review-state.json','utf8');assert(r0===productionBefore,'Line review changed string annotations');
+  // Move the selected detection rectangle, then check that its old line review
+  // cannot remain confirmed at the new position.
+  let bounds=await page.locator('#boxes g[data-id="S0103"] rect').boundingBox();await page.locator('#select-tool').click();await page.mouse.move(bounds.x+bounds.width/2,bounds.y+bounds.height/2);await page.mouse.down();await page.mouse.move(bounds.x+bounds.width/2+8,bounds.y+bounds.height/2,{steps:5});await page.mouse.up();await page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));await page.waitForFunction(()=>!document.getElementById('leader-status').textContent.includes('已人工确认'));
+  assert(await page.locator('#confirm-leader').isDisabled(),'Moved box retained leader confirmation');
+  await page.locator('#undo').click();await page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));
+  // Add a missing label box and delete/restore it using the existing persistence.
+  await page.locator('#draw-tool').click();const c=await pixel(1797,436),d=await pixel(1800,438);await page.mouse.move(c.x,c.y);await page.mouse.down();await page.mouse.move(d.x,d.y,{steps:5});await page.mouse.up();await page.locator('#label-text').fill('人工核对');await page.locator('#label-text').press('Tab');await page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));
+  const added=await page.locator('#selected-title').textContent();assert(added.startsWith('M-'),'Missing-label addition failed');await page.locator('#reject').click();await page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));let st=await(await fetch(base+'/api/state?project=1')).json();assert(st.annotations.find(r=>r.id===added).box_status==='rejected','Delete did not persist');
+  await page.locator('#undo').click();await page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));
+  await page.locator('#grid-tab').click();await page.locator('[data-cell="R1C1"]').click();await page.locator('#mark-grid').click();await page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));await page.locator('#show-leaders').uncheck();await page.locator('#show-boxes').uncheck();assert(await page.locator('#leaders-overlay path').count()===0&&await page.locator('#boxes rect').count()===0,'Original-only toggles failed');
+  await page.locator('#labels-tab').click();await page.locator('#filter').selectOption('line-missing');const n=await page.locator('.candidate').count();assert(n>0,'Missing-leader audit filter empty');
+  await page.locator('#toggle-layout').click();await page.waitForURL(/advanced=1/);await page.waitForSelector('.candidate');assert(await page.locator('#open-project').isVisible(),'Full review tool unavailable');
+  assert(!requests.some(u=>u.includes('/api/associations')||u.includes('/api/associate?')),'Region geometry used by independent review');
+  assert(await fs.readFile(qa+'/1/associations/association-state.json','utf8')===associationBefore,'Association state modified');assert(await fs.readFile(root+'/outputs/vector_review_projects/1/review-state.json','utf8')===productionBefore,'Production label review modified by QA');
+  await page.goto(base+'/?project=1&label=S0103');await page.waitForFunction(()=>document.getElementById('selected-title').textContent==='S0103');await page.setViewportSize({width:390,height:844});await page.screenshot({path:root+'/tmp/pdfs/simple-leader-mobile.png',fullPage:true});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),'Mobile overflow');assert(!errors.length,errors.join(';'));
+  console.log(JSON.stringify({result:'PASS',checks:['original PDF and boxes','S0066 and eight duplicate-leader regressions','automatic reference width','multiple leaders per string','known real short leader ranked first','choose/confirm/reload','confirmed absence','reject candidate','manual line','box changes invalidate leader review','add/delete/undo strings','grid omission audit','missing-line filter','full review entry','zero region requests','mobile'],missingCandidateLabels:n}));
+ }finally{if(browser)await browser.close();server.kill('SIGTERM')}
+})().catch(e=>{console.error(e);process.exit(1)});

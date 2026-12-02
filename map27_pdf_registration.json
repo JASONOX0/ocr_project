@@ -1,0 +1,14 @@
+{
+  "source_size": [23501, 18367],
+  "native_to_pdf": [
+    [0.05999999702217876, 2.0852332455974747e-08, 637.9797446992343],
+    [-2.0852332455974747e-08, 0.05999999702217876, 156.0003770311094]
+  ],
+  "raster_sha256": "85a549f9e660c78f757174c434b7803614f276df2c1da206f1a70ec67bb161d0",
+  "pdf_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+  "inliers": 4893,
+  "matches": 4932,
+  "median_error_native_pixels": 0.007472684266334492,
+  "p95_error_native_pixels": 0.1750022365553856,
+  "note": "ORB coarse registration then SIFT native-pixel feature refinement in 17 map regions. No expected label boxes or character annotations used. Error describes feature alignment, NOT detection accuracy. Valid only for these two SHA-256-identified source files."
+}

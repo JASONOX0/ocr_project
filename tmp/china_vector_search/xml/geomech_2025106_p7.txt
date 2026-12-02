@@ -1,0 +1,33 @@
+Fig.2  Sedimentary characteristics of the Meishucun Formation in the Leibo area, southern Sichuan
+(a) Siliceous bands and tuffaceous siliceous rocks in dolomite from the lower part of the Meishucun Formation; (b) Three
+layers of tuffaceous siliceous rocks in dolomite; (c) Collophanite bands in siliceous dolomite; (d) Grayish-yellow tuffaceous
+siliceous rock; (e) Photomicrograph of tuffaceous siliceous rock under crossed polarized light (+)
+2  测试方法及流程
+采集测试样品约3 kg。样品粉碎、单矿物挑选、制靶等前处理工作，以及透反射和阴极发光图像采集，均
+在南京宏创地质勘查技术服务有限公司完成。样品接收后，切除表面氧化或者污渍的部分，然后清洗、晾干，
+机械破碎至250~180 μm，经淘洗、电磁分选后挑出锆石制靶，共获得锆石380 余颗。透反射拍照测试所用的
+仪器为OLYMPUS CX-43 光学显微镜，配备MSH2-H 显微镜相机，图像处理软件为明美显微数码成像系统。
+阴极发光（CL）图像采集使用TESCAN Mira3 LMH 型场发射扫描电镜，配备1 个TESCAN 原厂CL 探头及2
+个金竟科技CL 探头。测试条件为：加速电压7 kV，电流3 nA，工作距离15 mm，视域宽度140 μm；图像采
+集选取Resolution 高清模式，获取时间为96 s；亮度和对比度调节至保证矿物环带清晰可见。样品测试前经喷
+镀导电膜处理，膜厚约10 nm。CL 图像显示，样品PM010-7 中约80%的锆石自形程度较好，约20%较差，从
+中挑选自形程度较好的锆石进行测试。
+锆石U-Pb 同位素定年在南京宏创地质勘查技术服务有限公司微区分析实验室使用激光剥蚀电感耦合等
+−
+离子体质谱仪（LA-ICPMS）完成。激光剥蚀平台采用美国Applied Spectra 公司的Resolution SE 型193 nm 深
+紫外激光剥蚀进样系统，配备S155 型双体积样品池。质谱仪采用美国Agilent 公司的Agilent 7900 型电感耦合
+等离子体质谱仪。以锆石91500 作为校正标样，GJ-1 作为监测标样，每隔6~7 个样品点分析2 个91500 标样及
+1 个GJ-1 标样。实验测定的91500 年龄为1062±6 Ma（2σ，n=10），GJ-1 年龄为603±5 Ma （2σ，n=5），均
+与推荐值在误差范围内一致。
+锆石Lu-Hf 同位素测试同样在南京宏创地质勘查技术服务有限公司完成，采用美国Applied Spectra 公司的
+ASI J-100 飞秒激光和Thermo Finnigan Neptune 型多接收电感耦合等离子体质谱仪（MC-ICP-MS）联用技术。
+激光剥蚀频率为8 Hz，剥蚀坑直径为24 μm，能量密度为1.5 J/cm2，剥蚀时间为31 s。由于锆石中176Lu/177Hf
+比值非常低 (通常小于0.002)，176Lu 对176Hf 的同质异位素干扰可以忽略；176Yb 对176Hf 的干扰则根据Yb 自然
+丰度及实测173Yb/172Yb 值予以矫正。Hf 同位素分析点与U-Pb 年龄分析点尽量布置于同一环带内，以确保二者
+分析相对应。测试过程中，Plešovice 作为校正标样，91500 作为监控标样，测得的176Hf/177Hf 值分别为
+0.282483±0.000006（2σ，n =5）和0.282293±0.000014（2σ，n=2），与推荐值在误差范围内一致。
+3  测试结果
+3.1  锆石形态特征
+阴极发光（CL）图像显示，测试锆石多为长柱状，长宽比为3:2~4:1。锆石自形程度好，表面干净，裂纹
+不发育，韵律环带清晰，无不规则内核，具岩浆锆石特征（图3）。
+《地质力学学报》预出版

@@ -1,0 +1,63 @@
+{
+  "schema": "geology-region-input/v1",
+  "source": {
+    "sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+    "page": 1,
+    "page_size": [
+      2562.5,
+      1566.719970703125
+    ],
+    "clip": [
+      667.1,
+      182.0,
+      2020.4,
+      1230.4
+    ],
+    "coordinate_system": "PDF points, unrotated page; top-left origin; x right, y down; xyxy."
+  },
+  "review_revision": 68,
+  "labels": [
+    {
+      "id": "M-19dcc427-9563-4ba0-b028-079a008e5696",
+      "bbox_pdf": [
+        1918.66548,
+        251.35649,
+        1935.48882,
+        255.82524
+      ],
+      "text": "Pt₁",
+      "text_confirmed": false,
+      "origin": "manual",
+      "original_bbox_pdf": null,
+      "original_pdf_path_indices": [],
+      "geometry_changed": false,
+      "region_id": "F00061-001",
+      "leader_path_ids": [],
+      "association_status": "auto",
+      "note": ""
+    },
+    {
+      "id": "M-d5a6f27e-96cd-4b49-8971-b9d257a224b0",
+      "bbox_pdf": [
+        1951.40618,
+        248.85908,
+        1966.37953,
+        254.16416
+      ],
+      "text": "Ar₃Z",
+      "text_confirmed": false,
+      "origin": "manual",
+      "original_bbox_pdf": null,
+      "original_pdf_path_indices": [],
+      "geometry_changed": false,
+      "region_id": "F00042-001",
+      "leader_path_ids": [],
+      "association_status": "auto",
+      "note": ""
+    }
+  ],
+  "unresolved_candidates": 361,
+  "unreviewed_grid_cells": 29,
+  "review_complete": false,
+  "note": "Only explicitly confirmed target boxes. OCR confirmation is separate. Current region proposals are included when available; stale proposals carry no region ID. Review completion is not an automatic accuracy score."
+}

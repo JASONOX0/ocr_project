@@ -1,0 +1,12 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/sb52hi","index":5,"layout":{"id":"ly/8jedsjyx","name":"Blank"},"backgroundColor":"rgba(255,255,255,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/va5knm18","kind":"textbox","name":"漏检修复实例：S0066","position":{"left":52,"top":38,"width":1176,"height":65},"text":"漏检修复实例：S0066","style":{"fontSize":44,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/u9wje1kn","kind":"textbox","name":"6","position":{"left":1190,"top":672,"width":38,"height":25},"text":"6","style":{"fontSize":18,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"sh/98n2lwj2","kind":"textbox","name":"旧版检测","position":{"left":52,"top":124,"width":558,"height":38},"text":"旧版检测","style":{"fontSize":27,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/87e1cr2h","kind":"textbox","name":"优化后","position":{"left":670,"top":124,"width":558,"height":38},"text":"优化后","style":{"fontSize":27,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"im/faxgb21k","kind":"image","position":{"left":52,"top":177,"width":558,"height":373},"fit":"contain","alt":"旧版候选结果回放，重复描画导致该引导线被判为网络并折叠"},
+{"id":"im/e94fixkz","kind":"image","position":{"left":670,"top":177,"width":558,"height":373},"fit":"contain","alt":"优化后合并重描，S0066 的真实短引导线直接显示"},
+{"id":"sh/03a983u9","kind":"textbox","name":"重复描线被误判为边界网络","position":{"left":52,"top":574,"width":558,"height":43},"text":"重复描线被误判为边界网络","style":{"fontSize":25,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/l4jq18vu","kind":"textbox","name":"合并重复路径，再按线宽检查","position":{"left":670,"top":574,"width":558,"height":43},"text":"合并重复路径，再按线宽检查","style":{"fontSize":25,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/qd8r2tw7","kind":"textbox","name":"已恢复 8 处同原因实例，其余位置继续人工核对。","position":{"left":52,"top":638,"width":1176,"height":38},"text":"已恢复 8 处同原因实例，其余位置继续人工核对。","style":{"fontSize":24,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

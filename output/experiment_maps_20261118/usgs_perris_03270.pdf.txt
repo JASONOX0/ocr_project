@@ -1,0 +1,753 @@
+CORRELATION OF MAP UNITS
+U.S. DEPARTMENT OF THE INTERIOR
+U.S. GEOLOGICAL SURVEY
+OPEN-FILE REPORT 03-270
+PRELIMINARY GEOLOGIC MAP OF THE PERRIS  7.5' QUADRANGLE, RIVERSIDE COUNTY, CALIFORNIA
+Base from U.S. Geological Survey
+7.5' Perris quadrangle, 1967
+Polyconic projection
+1
+0
+1   MILE
+1
+2
+1   KILOMETER
+0
+.5
+1
+CONTOUR  INTERVAL  20  FEET
+SCALE  1:24,000
+DESCRIPTION OF MAP UNITS
+MODERN SURFICIAL DEPOSITS—Sediment recently transported and 
+deposited in channels and washes, on surfaces of alluvial fans and alluvial 
+plains, and on hillslopes.  Soil-profile development is non-existent.  
+Includes:
+Artificial fill (late Holocene)—Deposits of fill resulting from human 
+construction or mining activities; restricted to dam at Perris Reservoir 
+and dikes east of Perris
+Active-wash deposits (late Holocene)—Deposits of active alluvium; 
+confined to main channel of San Jacinto River.  Consists mostly of 
+unconsolidated sand and gravel in ephemeral river channel.  Sediment 
+subject to localized reworking mainly during winter months.
+Active valley deposits (late Holocene)—Active and recently active fluvial 
+deposits along valley floors; gravel, sand, and silt; unconsolidated.  
+Occupies broader channel flanking main channel of Santa Ana River 
+YOUNG SURFICIAL DEPOSITS—Sedimentary units that are slightly 
+consolidated to cemented and slightly to moderately dissected.  Alluvial-fan 
+deposits (Qyf series) typically have high coarse:fine clast ratios.  Younger 
+surficial units have upper surfaces that are capped by slight to moderately 
+developed pedogenic-soil profiles (A/C to A/AC/BcambricCox profiles).  
+Includes:
+Young alluvial-fan deposits (Holocene and late Pleistocene)—Gray-hued 
+sand and cobble- and gravel-sand deposits.   Restricted to limited areas 
+along east and west edges of quadrangle
+Young axial-valley floor deposits (Holocene and late Pleistocene)—Gray, 
+unconsolidated alluvium consisting of coarse-grained sand and lesser 
+gravel and silt.  Restricted to two small areas in western Lakeview 
+Mountains
+Young alluvial-valley deposits (Holocene and late Pleistocene)—Silty to 
+sandy alluvium on valley floors; gray, unconsolidated.  Underlies large 
+area along axis of Perris Valley
+OLD SURFICIAL DEPOSITS—Sedimentary units that are moderately 
+consolidated and slightly to moderately dissected.  Older surficial deposits 
+have upper surfaces that are capped by moderately to well-developed 
+pedogenic soils (A/AB/B/Cox profiles and Bt horizons as much as 1 to 2 m 
+thick and maximum hues in the range of 10YR 5/4 and 6/4 through 7.5YR 
+6/4 to 4/4 and mature Bt horizons reaching 5YR 5/6).  Includes:
+Old alluvial-fan deposits (late to middle Pleistocene)—Indurated, sandy 
+alluvial-fan deposits.  Covers extensive area surrounding western 
+Lakeview Mountains; commonly at base of steep bedrock slopes.   
+Most of unit is slightly to moderately dissected and reddish-brown.  
+Some Qof includes thin, discontinuous surface layer of Holocene 
+alluvial fan material
+VERY OLD SURFICIAL DEPOSITS—Sediments that are slightly to 
+well consolidated to indurated, and moderately to well dissected.  Upper 
+surfaces are capped by moderate to well developed pedogenic soils 
+(A/AB/B/Cox profiles having Bt horizons as much as 2 to 3 m thick and 
+maximum hues in the range 7.5YR 6/4 and 4/4 to 2.5YR 5/6)
+Very old alluvial-fan deposits (early Pleistocene)—Mostly well-dissected, 
+well-indurated, reddish-brown sand deposits.  Commonly contains 
+duripans and locally silcretes.  Forms large area flanking Perris Valley 
+and west side of San Jacinto River Valley.  Typically flanks steep 
+bedrock slopes
+Very old alluvial-fan deposits, Unit 1 (early Pleistocene)—Mostly well-
+dissected, well-indurated, reddish-brown sand deposits.  Commonly 
+contains duripans and locally silcretes.  Restricted to several small 
+areas in Lakeview Mountains and one area north of Perris Reservoir.  
+Distinguished from Qvof on basis of geomorphic form
+Very old axial-channel deposits (early Pleistocene)—Gravel, sand, and 
+silt; reddish-brown, well-indurated, surfaces well-dissected
+Rocks of the Peninsular Ranges batholith
+Lakeview Mountains pluton (Cretaceous)—Chiefly biotite-hornblende 
+tonalite, but includes genetically related bodies of distinctly different 
+compositions.  Originally termed Lakeview quartz-hornblende diorite 
+by Dudley (1935), and then Lakeview Mountain tonalite by Larsen 
+(1948).  Larsen’s usage of Lakeview Mountain tonalite included much 
+granitic and metamorphic rock in Mount Eden area to the east, and a 
+variety of granitic rocks within San Jacinto Mountains and in area south 
+of Hemet.  Morton (1969) redefined usage of name, and restricted it to 
+pluton which underlies most of Lakeview Mountains and southern part 
+of Bernasconi Hills, more closely approximating original usage by 
+Dudley (1935).  Pluton underlies about 125 km2, mostly in surrounding 
+quadrangles.  It is steep-walled and tear-dropped shaped in plan, 
+markedly concordant with surrounding rock bodies, but conspicuously 
+deviating from northwest structural grain of older rocks in this part of 
+Peninsular Ranges.  Contact with surrounding rocks is relatively sharp 
+and well located, but in quadrangle to north it is gradational zone 
+several meters wide.  
+Abundant, steeply dipping, planar and curviplanar schlieren 
+characterize most of pluton; some are wispy and irregular shaped, and 
+some folded.  All range in composition from nearly pure quartz-
+plagioclase rock to pure hornblende-biotite rock.  Schliere approaching 
+these two end member compositions are commonly juxtaposed.  Strike 
+of most schlieren in outer parts of pluton mimic outer form of pluton; 
+inward, orientation is progressively more random.  Intersecting 
+schlieren are rare, but where found, show inconsistent cross-cutting age 
+relationships.  Pluton subdivided into:
+Tonalite—Gray, medium- to coarse-grained, massive to foliated, biotite-
+hornblende tonalite; contains no potassium feldspar.  Average color 
+index about 25.  Mineralogically, tonalite ranges from 34 to 70 percent 
+plagioclase, 13 to 32 percent quartz, 4 to 29 percent hornblende, and 7 
+to 22 percent biotite.  Plagioclase is subhedral to anhedral, faintly to 
+intensely zoned andesine ranging in composition from an32 to an48.  
+Some is antiperthitic.  Quartz is anhedral, generally containing minute 
+rutile needles; some highly oriented.  Anhedral to subhedral biotite 
+averages 4 mm in length, locally as large as 1.5 cm.  Rarely has 
+intergrowths and overgrowths of sphene.  Subhedral stout prisms to 
+anhedral hornblende occurs; some contain small colorless masses of 
+cumingtonite in cores.  Accessory minerals include epidote, 
+clinozoisite, sphene, magnetite-ilmenite, apatite, and zircon.  Grain-size 
+of most minerals is uniform throughout pluton, increasing slightly in 
+central part of pluton, roughly coincident with appearance of poikilitic 
+biotite.  Tonalite is characterized by ubiquitous, abundant schlieren; 
+locally unit is all schlieren, rendering rock extremely heterogeneous at 
+outcrop scale.  In addition to schlieren, tonalite contains relatively fine-
+grained, ellipsoidal, biotite-hornblende melanocratic inclusions 
+throughout body; color index of inclusions averages 35.  Some 
+schlieren large enough to map at 1:24,000 scale (Morton, 1969, 1972; 
+Morton and others, 1969).  Thin, highly elongate septa of fine-grained 
+tonalite in southernmost part of pluton are parallel to outer margin of 
+pluton, and have foliated, megacrystic texture interpreted as 
+protoclastic.  Rock in these septa is dark-gray, containing stumpy black 
+hornblende in fine-grained granoblastic matrix of plagioclase, quartz, 
+and biotite, which appears to have undergone extreme grain-size 
+reduction and moderate recrystallization.  Some hornblende is bent, 
+fractured, and recrystallized as is fine-grained quartz.  Concordant U/Pb 
+age on zircon is 100 Maid and 98 Maip; 40Ar/39Ar age on hornblende 
+is 99.6Ma (compare to contoured conventional K/Ar ages in diagram 
+below)
+Melanocratic tonalite—Lenticular masses of nearly black rock ranging 
+from 50 to 100 percent biotite and hornblende; scattered throughout 
+most of pluton, but concentrated in central and northeast part.  In this 
+quadrangle, unit appears once in southeast corner of map.  Have similar 
+relationship to tonalite forming main part of Lakeview Mountains 
+pluton as leucocratic masses do; appear to be very large scale schlieren
+Tonalite and granodiorite, undifferentiated—Intermixed tonalite and 
+granodiorite.  Restricted to small area at north end of pluton, 1 km 
+south of dam
+Comb-layered gabbro—Gabbro, comb-layered.   Found along south 
+margin of Lakeview Mountains pluton 
+Monzogranite of Bernasconi Pass (Cretaceous)—Biotite and biotite-
+hornblende monzogranite; pale tan- to tan-weathering, medium grained, 
+hypidiomorphic-granular or porphyritic, foliated.  Includes:
+Migmatitic rocks within monzogranite of Bernasconi Pass 
+(Cretaceous)—Monzogranite containing abundant masses of mafic 
+rock
+Tonalite of Bernasconi Hills (Cretaceous)—Biotite hornblende tonalite; 
+gray, medium-grained, hypidiomorphic-granular, massive to indistinctly 
+foliated.  Differs from Lakeview Mountain tonalite by presence of K-
+feldspar, smaller grain size, and lack of schlieren
+Val Verde pluton (Cretaceous)—Relatively uniform pluton composed of 
+biotite-hornblende tonalite.  Termed Perris quartz diorite by Dudley 
+(1935), Val Verde tonalite by Osborn (1939), and included within 
+Bonsall tonalite by Larsen (1948).  Name Val Verde adopted by Morton 
+(1999) based on detailed study of Osborn (1939) near Val Verde, a 
+former settlement and railway siding midway between Perris and 
+Riverside.  Apparently steep-walled Val Verde pluton is eroded to mid-
+pluton level.  Emplacement age of the pluton is 105.7 Maid.   40Ar/39Ar 
+age of hornblende is 100 Ma, biotite 95 Ma and potassium feldspar 
+88.5 Ma.  Includes:
+Tonalite—Gray-weathering, relatively homogeneous, massive- to well-
+foliated, medium- to coarse-grained, hypautomorphic-granular biotite-
+hornblende tonalite; principal rock type of Val Verde pluton.  Contains 
+subequal biotite and hornblende, quartz and plagioclase.  Potassium 
+feldspar generally less than two percent of rock.  Where present, 
+foliation typically strikes northwest and dips moderately to steeply 
+northeast.  Northern part of pluton contains younger, intermittently 
+developed, northeast-striking foliation.  In central part of pluton, 
+tonalite is mostly massive, and contains sparse segregational masses of 
+mesocratic to melanocratic tonalite.  Elliptical- to pancake-shaped, 
+meso-to melanocratic inclusions are common
+Generic Cretaceous granitic rocks of the Peninsular Ranges batholith
+Granite Pegmatite dikes (Cretaceous)—Leucocratic, mostly tabular, 
+pegmatitic-textured granitic dikes
+Granite dikes (Cretaceous)—Tabular leucocratic coarse- to very coarse-
+grained granitic textured dikes.  Biotite and muscovite are common 
+minor minerals
+Granite, undifferentiated (Cretaceous)—Leucocratic fine- to coarse-
+grained massive granite and biotite monzogranite.  Most is equigranular 
+and consists of quartz and alkali feldspars.  In leucocratic granite, 
+biotite is a widespread varietal mineral.  Forms elongate dike-like band 
+northeast of El Cerrito
+Tonalite, undifferentiated (Cretaceous)—Gray, medium-grained biotite-
+hornblende tonalite, typically foliated.  Restricted to small area in 
+southeastern part of quadrangle
+Diorite, undifferentiated (Cretaceous)—Mostly fine- to medium-grained, 
+massive, dark gray to black hornblende diorite.  Limited exposures on 
+Bernasconi Pass
+Heterogeneous granitic rocks (Cretaceous)—Heterogeneous mixture of 
+granitic rocks containing some schist and gneiss.  Granitic rocks range 
+in composition from hornblende-rich quartz diorite to leucocratic 
+tonalite and from potassium feldspar-free rocks to granodiorite and 
+quartz diorite.  Most are medium-grained and have textures ranging 
+from hypidiomorphic-granular to xenomorphic-granular.  Some rocks 
+are inequigranular having mafic minerals slightly, but distinctly, finer 
+grained than quartz and feldspar.  Plagioclase is zoned, sodic to 
+intermediate andesine ranging from 1 to 4 mm in length.  Potassium 
+feldspar, where present, is untwinned and microcline-twinned, anhedral 
+and interstitial grains mostly under 2 mm in size.   Quartz content is 
+distinctly lower than in tonalite units to the south, less than 10 percent 
+in most rocks; occurs as anhedral, strained, interstitial grains.  
+Hornblende generally less abundant than biotite; subhedral to anhedral, 
+irregular-shaped grains ranging in size from 0.3 to 2.5 mm.  Biotite 
+occurs as plates and irregular to poikilitic grains, some partly altered to 
+chlorite.  In leucocratic rocks, primary muscovite is sparse constituent 
+0.5 mm long, mostly intergrown with biotite.  Accessory minerals 
+include apatite, sphene, zircon, and magnetite-ilmenite.  Unit forms 
+extensive, but discontinuous body south of quadrangle.  Most abundant 
+non-granitic fraction of this unit is mesocratic, fine- to medium-
+grained, massive to foliated mafic rock composed of about 50 percent 
+hornblende and biotite.  Rock is even grained, though locally contains 
+porphyroblasts of plagioclase; white quartz-feldspar-rich layers are 
+widespread.  Some of these leucocratic layers are oriented parallel to 
+foliation, some cut foliation at high-angles, and some are ptygmatically 
+folded.  Labeled Khg(s) where submerged in Lake Perris
+End rocks of Peninsular Ranges batholith
+Phyllite and schist (Mesozoic)—Dark gray to black, fissile phyllite, well-
+foliated fine-grained biotite schist, and impure quartzite.  Contains 
+relatively pervasive lineation in the phyllite and schist produced by 
+streaks of biotite.  Restricted to the southwest corner of the quadrangle.  
+Unit is extensively exposed in the Romoland and Lake Elsinore 
+quadrangles to the south and southwest
+Mixed metamorphic rocks and granitic rocks (Cretaceous and 
+Paleozoic?)—Metasedimentary rocks intruded by variable amounts of 
+massive to foliated granitic rocks.  Metamorphic rocks predominate 
+over granitic rocks 
+Biotite schist (Paleozoic?)—Medium-to dark-gray, fine-grained biotite 
+schist and biotite-quartz-feldspar schist.  Locally contains sillimanite 
+and cordierite.  Commonly includes minor amounts of quartzite and 
+calc-silicate hornfels.  Limited exposures in the Bernasconi Hills
+Version 1.0
+By
+Douglas M. Morton1  
+Digital preparation by
+  Kelly R. Bovard1 and Rachel M. Alvarez1 
+SURROUNDING 7.5' QUADRANGLES
+Classification of plutonic rock types (from IUGA, 1973, and Streckeisen, 1973).
+A, alkali feldspar;  P, plagioclase feldspar;  Q, quartz.
+Quartz
+Syenite
+Quartz
+Monzonite
+Quartz
+Monzodiorite
+Syenite
+Monzonite
+Monzodiorite
+Granite
+Alkali-feldspar Granite
+Tonalite
+Diorite
+Syenogranite
+Granodiorite
+Monzogranite
+Quartz
+Diorite
+90
+65
+35
+10
+5
+20
+60
+Q
+Q
+A
+P
+60
+20
+5
+60
+117o 15' 
+33o 52' 30"
+117
+o 07' 30"
+33
+o 52' 30" 
+117
+o 07' 30"
+33
+o 45'
+117o 15' 
+33o 45'
+QUATERNARY
+CENOZOIC
+Holocene
+Pleistocene
+CRETACEOUS
+In the Description of Map Units, the Ma following U/Pb ages has an attached 
+subscript; Maid for isotope dilution analyses, and Maip for ion probe analyses.
+MESOZOIC
+Geology mapped by D.M. Morton, 
+1991, 1995 and 1996. 
+GN
+MN
+15o
+Prepared in cooperation with the
+CALIFORNIA GEOLOGICAL SURVEY
+Contact—Solid where located within ±15 meters
+Kp—Granite pegmatite dikes
+Kg—Granite dikes
+Strike and dip of igneous foliation
+     Inclined
+     Vertical
+Strike and dip of igneous joints
+     Inclined
+    Vertical
+Strike and dip of metamorphic foliation
+     Inclined
+     Vertical
+Bearing and plunge of metamorphic lineations
+     Inclined
+45
+55
+1U.S. Geological Survey
+Department of Earth Sciences
+University of California
+Riverside, CA  92521
+    GEOLOGIC SUMMARY 
+The Perris quadrangle is located in the northern part of the 
+Peninsular Ranges Province within the central part of the Perris block, 
+a relatively stable, rectangular in plan area located between the Elsinore 
+and San Jacinto fault zones. 
+The quadrangle is underlain by Cretaceous age and older basement 
+rocks.  The Cretaceous plutonic rocks are part of the composite 
+Peninsular Ranges batholith.  A wide variety of intermediate 
+composition granitic rocks are located in the quadrangle.  These rocks 
+are mainly of tonalitic composition but range from monzogranite to 
+diorite.  Most rock is faintly to intensely foliated.  Many are 
+heterogenous and contain varying amounts of meso-and melanocratic 
+discoidal-shaped inclusions.  Some rocks are composed essentially of 
+inclusion material and some are migmatitic.  Included within these 
+granitic rocks are a few septa of Paleozoic(?) schist of upper 
+amphibolite metamorphic grade.
+Metamorphic rocks of probable Mesozoic age occur in the 
+southwest corner of the quadrangle.  Most of these rocks are well-
+foliated phyllite of Mesozoic age.  The metamorphic grade of these 
+rocks is greenschist or sub-greenschist.  Rocks of probable Paleozoic 
+age occur as scattered masses within plutonic rocks in the northern part 
+of the quadrangle.  These rocks are of amphibolite grade and include 
+cordierite and sillimanite biotite schist. 
+In the center and southeast quarter of the quadrangle, biotite-
+hornblende tonalite of the Lakeview Mountains pluton is characterized 
+by ubiquitous schlieren and by a lack of potassium feldspar.  Masses of 
+leucocratic and melanocratic rock occur scattered throughout the 
+pluton.  Mesocratic-to melanocratic discoidal-shaped inclusions are 
+oriented parallel to the schlieren.  A small body of comb-layered 
+gabbro is located with the tonalite near the southern margin of the 
+pluton.  The tonalite contains rare-earth bearing, zoned pegmatite dikes.
+Biotite-hornblende tonalite located in the southwest part of the 
+quadrangle is part of the Val Verde pluton.  This tonalite is similar to 
+that of the Lakeview Mountains pluton but lacks the ubiquitous 
+schlieren and contains potassium feldspar.
+Diagonally crossing the quadrangle is the channel and flood plain 
+of the ephemeral San Jacinto River.  Most of the alluviated area west of 
+the San Jacinto River consists of Pleistocene age fluvial deposits, which 
+have a degraded upper surface that is preserved in some places near the 
+contact with granitic rocks.  The upper part of these deposits form the 
+Paloma surface of Woodford and others (1971).  A modern-to 
+Holocene-age drainage channel is within these older Pleistocene 
+deposits.  Younger Pleistocene alluvial fans emanate from the Lakeview 
+Mountains east of the San Jacinto River.
+REFERENCES
+Dudley, P.H., 1935, Geology of a portion of the Perris block, southern 
+California: California Jour. of Mines and Geology. v. 31, no. 4, p. 487-
+506.
+Larsen, E.S., 1948, Batholith and associated rocks of Corona, Elsinore, and 
+San Luis Rey quadrangles, southern California: Geol. Soc. of America 
+Mem. 29, 182 p.
+Morton, D. M., 1969, The Lakeview Mountains pluton, southern California 
+batholith: Part I, petrology and structure: Geol. Soc. America Bull.,    
+v. 80, p. 1539-1552.
+Morton, D. M., 1972, Geology of the Lakeview -Perris quadrangles, 
+Riverside County, California: California Div. Mines and Geology Map 
+Sheet 19.
+Morton, D. M., 1999, Preliminary digital geologic map of the Santa Ana 30' 
+X 60' quadrangle, southern California: U.S. Geological Survey Open-
+File Report 99-172, 61p., scale, 1:100,000.
+Osborn, E.F., 1939, Structural petrology of the Val Verde Tonalite, southern 
+California: Geological Society of America Bulletin, v. 50, p. 921-950.
+Rogers, T.H., 1965, Santa Ana sheet: California Division of Mines and 
+Geology geologic map of California, scale, 1:250,000.
+Woodford, A.O., Shelton, J.S., Doehring, D.O., and Morton, R.K., 1971, 
+Pliocene-Pleistocene history of the Perris Block, southern California: 
+Geological Society of America Bulletin, v. 82, p. 3421-3448.
+65
+104
+98
+95
+115
+108
+103
+114
+101
+94
+116
+110
+109
+109
+109
+96
+102
+104
+90
+96
+93
+92
+100
+102
+95
+94
+103
+94
+108
+108
+82
+87
+87
+86
+86
+81
+88
+88
+86
+86
+88
+87
+86
+83
+85
+85
+90
+91
+91
+90
+92
+88
+85
+81
+84
+84
+79
+73
+71
+68
+71
+73
+80
+61
+60
+63
+66
+92
+89
+90
+61
+66
+60
+59
+55
+54
+58
+56
+57
+53
+67
+68
+69
+52
+51
+50
+48
+49
+47
+44
+42
+40
+41
+43
+34
+46
+45
+16
+17
+33
+26
+27
+31
+38
+39
+37
+30
+29
+28
+25
+22
+24
+21
+23
+19
+20
+18
+13
+12
+11
+15
+14
+74
+96
+10
+73
+107
+64
+106
+105
+63
+62
+96
+104
+108
+116
+108
+102
+96
+106
+104
+102
+100
+102
+100
+98
+106
+98
+88
+100
+90
+Corona
+Perris
+Lake
+Elsinore
+86
+84
+84
+78
+72
+64
+S A N
+J A C
+I N T O
+F A U L T
+Z O N E
+E L S I N O R E
+F
+A U L T
+Z O
+N E
+C
+H I N
+O F
+A
+U
+L T
+Palm Springs
+Indio
+0
+5
+10
+15
+20KM
+90
+6
+6a
+1
+2
+4
+8
+9
+7
+5
+3
+32
+35
+36
+67
+39a
+70
+71
+72
+N
+Location of Perris quadrangle relative to major structural blocks of the northern Peninsular Ranges 
+batholith.  Conventional potassium-argon biotite ages of Cretaceous granitic rocks are hand contoured, and 
+are considered to reflect the cooling history of the batholith rather than representing ages of emplacement.  
+Contouring of ages in each of the three structural blocks separated by the Elsinore and San Jacinto fault 
+zones, was done independently of ages in adjacent blocks.  Red band shows offset of 98 to 108 contours 
+across Elsinore fault zone.  Faults as shown are simplified from Rogers, 1965. 
+63
+37
+Sample locality, showing 
+sample 
+numbers 
+and 
+potassium-argon ages.
+W
+H
+I T
+T
+I
+E
+R
+F A U
+L T
+Z O
+N
+E
+Santa Rosa Mts
+mylonite zone
+Santa Ana 
+Block
+Perris
+Block
+San Jacinto
+Block
+Approximate location of 
+boundary 
+separating 
+plutons 
+having 
+well 
+developed 
+penetrative 
+fabrics on the east, from 
+essentially structureless 
+plutons on the west.
+101
+1a
+  Perris 7.5'
+quadrangle
+Riverside
+LOCATION MAP
+Perris
+7.5'
+Romoland
+Winchester
+Elsinore
+Steele Peak
+Lakeview
+Riverside East
+El Casco
+This report is preliminary and has not been reviewed for conformity 
+with U.S. Geological Survey editorial standards or with the North 
+American Stratigraphic Code.  Any use of trade, firm, or product names in 
+this publication is for descriptive purposes only and does not imply 
+endorsement by the U.S. Government.  
+This map was printed on an electronic plotter directly from digital files. 
+Dimensional calibration may vary between electronic plotters and 
+between X and Y directions on the same plotter, and paper may change 
+size due to atmospheric conditions; therefore, scale and proportions may 
+not be true on plots of this map.
+Digital 
+files 
+available 
+on 
+World 
+Wide 
+Web 
+at 
+http://geopubs.wr.usgs.gov/open-file/of03-270/
+60
+On some SCAMP geologic map plots, including the Perris 7.5' quadrangle, characteristic 
+grain size information is displayed using subscripted alpha characters (e.g., Qyfg, Qova, 
+after the unit label), where the characters conform to the following definitions:
+a - arenaceous; sand or sand bearing (very coarse sand through very fine sand)
+b - boulders or containing boulders (>25mm)
+g - gravel or containing gravel (cobble through granule gravel)
+s - silt or silty
+c - clay or clay bearing
+m- marl
+p - peat
+Where a unit label has more than one subscripted character, in all cases, the first 
+character modified the second (e.g., Qyfag indicates arenaceous gravel).
+Sunnymead
+95
+55
+Generic Cretaceous rocks of 
+the Peninsular Ranges 
+batholith
+Kp
+Khg(s)
+Kgu
+Kt
+Kd
+Khg
+Qof
+Qyv
+Qv
+Qya
+Qvof1
+Qvof
+Qvoa
+Qyf
+Qw
+Qaf
+Klmt
+Klmm
+Klmtg
+Klmc
+Kbpg
+Kbpm
+Ktbh
+Kvt
+}p
+|s
+PALEOZOIC
+Kg|
+?
+?
+Kg
+Qyv
+Qv
+Qya
+Qyf
+Qw
+Qaf
+Qof
+Qvof1
+Qvof
+Qvoa
+Klmt
+Klmm
+Klmc
+Kp
+Kgu
+Kt
+Kd
+Khg
+Kbpg
+Kbpm
+Ktbh
+Kvt
+}p
+|s
+Kg
+KgPz
+Klmtg

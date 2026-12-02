@@ -1,0 +1,7263 @@
+[
+  {
+    "bbox": [
+      22600,
+      456,
+      22662,
+      503
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22600,
+          456,
+          22624,
+          503
+        ],
+        "component_id": 4,
+        "source": "intact",
+        "ink_area": 344,
+        "shape_score": 0.96255,
+        "shape_matches": [
+          [
+            "3",
+            0.96255
+          ],
+          [
+            "3",
+            0.84123
+          ],
+          [
+            "8",
+            0.6261
+          ]
+        ],
+        "neutral_fraction": 0.8343,
+        "prototype_score": 0.96255,
+        "prototype_id": 41,
+        "prototype_support": 4,
+        "font_score": 0.84123,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22631,
+          456,
+          22662,
+          503
+        ],
+        "component_id": 5,
+        "source": "intact",
+        "ink_area": 556,
+        "shape_score": 0.94043,
+        "shape_matches": [
+          [
+            "0",
+            0.94043
+          ],
+          [
+            "0",
+            0.91252
+          ],
+          [
+            "θ",
+            0.84126
+          ]
+        ],
+        "neutral_fraction": 0.8489,
+        "prototype_score": 0.94043,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.91252,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_001.png"
+    }
+  },
+  {
+    "bbox": [
+      14229,
+      699,
+      14443,
+      748
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14229,
+          699,
+          14257,
+          747
+        ],
+        "component_id": 43,
+        "source": "intact",
+        "ink_area": 412,
+        "shape_score": 0.94599,
+        "shape_matches": [
+          [
+            "2",
+            0.94599
+          ],
+          [
+            "2",
+            0.84117
+          ],
+          [
+            "3",
+            0.59634
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94599,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.84117,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14274,
+          699,
+          14303,
+          748
+        ],
+        "component_id": 28,
+        "source": "intact",
+        "ink_area": 504,
+        "shape_score": 0.95043,
+        "shape_matches": [
+          [
+            "6",
+            0.95043
+          ],
+          [
+            "6",
+            0.92789
+          ],
+          [
+            "b",
+            0.7164
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95043,
+        "prototype_id": 26,
+        "prototype_support": 6,
+        "font_score": 0.92789,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14317,
+          700,
+          14348,
+          747
+        ],
+        "component_id": 30,
+        "source": "intact",
+        "ink_area": 426,
+        "shape_score": 0.94469,
+        "shape_matches": [
+          [
+            "4",
+            0.94315
+          ],
+          [
+            "4",
+            0.94469
+          ],
+          [
+            "d",
+            0.65481
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94315,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.94469,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14362,
+          700,
+          14393,
+          747
+        ],
+        "component_id": 31,
+        "source": "intact",
+        "ink_area": 403,
+        "shape_score": 0.95422,
+        "shape_matches": [
+          [
+            "4",
+            0.94091
+          ],
+          [
+            "4",
+            0.95422
+          ],
+          [
+            "1",
+            0.68628
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94091,
+        "prototype_id": 67,
+        "prototype_support": 3,
+        "font_score": 0.95422,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14407,
+          701,
+          14443,
+          736
+        ],
+        "component_id": 32,
+        "source": "intact",
+        "ink_area": 180,
+        "shape_score": 0.98779,
+        "shape_matches": [
+          [
+            "+",
+            0.98779
+          ],
+          [
+            "+",
+            0.69757
+          ],
+          [
+            "j",
+            0.62028
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.98779,
+        "prototype_id": 28,
+        "prototype_support": 4,
+        "font_score": 0.69757,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2644+",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_002.png"
+    }
+  },
+  {
+    "bbox": [
+      13438,
+      761,
+      13653,
+      809
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13438,
+          761,
+          13468,
+          809
+        ],
+        "component_id": 51,
+        "source": "intact",
+        "ink_area": 418,
+        "shape_score": 0.93547,
+        "shape_matches": [
+          [
+            "2",
+            0.93547
+          ],
+          [
+            "2",
+            0.84461
+          ],
+          [
+            "3",
+            0.6247
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93547,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.84461,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13484,
+          761,
+          13513,
+          809
+        ],
+        "component_id": 52,
+        "source": "intact",
+        "ink_area": 493,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "6",
+            1.0
+          ],
+          [
+            "6",
+            0.94717
+          ],
+          [
+            "b",
+            0.71496
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 26,
+        "prototype_support": 6,
+        "font_score": 0.94717,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13527,
+          762,
+          13559,
+          808
+        ],
+        "component_id": 54,
+        "source": "intact",
+        "ink_area": 438,
+        "shape_score": 0.97982,
+        "shape_matches": [
+          [
+            "4",
+            0.97982
+          ],
+          [
+            "4",
+            0.97603
+          ],
+          [
+            "1",
+            0.64934
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.97982,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.97603,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13572,
+          762,
+          13603,
+          808
+        ],
+        "component_id": 55,
+        "source": "intact",
+        "ink_area": 449,
+        "shape_score": 0.96373,
+        "shape_matches": [
+          [
+            "4",
+            0.96373
+          ],
+          [
+            "4",
+            0.96025
+          ],
+          [
+            "d",
+            0.65135
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96373,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.96025,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13617,
+          762,
+          13653,
+          797
+        ],
+        "component_id": 56,
+        "source": "intact",
+        "ink_area": 157,
+        "shape_score": 0.95876,
+        "shape_matches": [
+          [
+            "+",
+            0.95876
+          ],
+          [
+            "+",
+            0.6491
+          ],
+          [
+            "j",
+            0.62904
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95876,
+        "prototype_id": 28,
+        "prototype_support": 4,
+        "font_score": 0.6491,
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2644+",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_003.png"
+    }
+  },
+  {
+    "bbox": [
+      14580,
+      888,
+      14792,
+      939
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14580,
+          891,
+          14604,
+          938
+        ],
+        "component_id": 78,
+        "source": "intact",
+        "ink_area": 348,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "3",
+            1.0
+          ],
+          [
+            "3",
+            0.87045
+          ],
+          [
+            "8",
+            0.63401
+          ]
+        ],
+        "neutral_fraction": 0.9971,
+        "prototype_score": 1.0,
+        "prototype_id": 41,
+        "prototype_support": 4,
+        "font_score": 0.87045,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14621,
+          890,
+          14651,
+          938
+        ],
+        "component_id": 79,
+        "source": "intact",
+        "ink_area": 413,
+        "shape_score": 0.9367,
+        "shape_matches": [
+          [
+            "2",
+            0.9367
+          ],
+          [
+            "2",
+            0.86183
+          ],
+          [
+            "3",
+            0.63284
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9367,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.86183,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14665,
+          888,
+          14695,
+          939
+        ],
+        "component_id": 75,
+        "source": "intact",
+        "ink_area": 553,
+        "shape_score": 0.9838,
+        "shape_matches": [
+          [
+            "9",
+            0.9838
+          ],
+          [
+            "9",
+            0.92599
+          ],
+          [
+            "g",
+            0.66821
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9838,
+        "prototype_id": 40,
+        "prototype_support": 4,
+        "font_score": 0.92599,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14710,
+          888,
+          14740,
+          939
+        ],
+        "component_id": 76,
+        "source": "intact",
+        "ink_area": 562,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "9",
+            1.0
+          ],
+          [
+            "9",
+            0.93306
+          ],
+          [
+            "g",
+            0.66838
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 40,
+        "prototype_support": 4,
+        "font_score": 0.93306,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14755,
+          891,
+          14792,
+          926
+        ],
+        "component_id": 80,
+        "source": "intact",
+        "ink_area": 160,
+        "shape_score": 0.92211,
+        "shape_matches": [
+          [
+            "+",
+            0.92211
+          ],
+          [
+            "+",
+            0.70645
+          ],
+          [
+            "I",
+            0.57326
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92211,
+        "prototype_id": 28,
+        "prototype_support": 4,
+        "font_score": 0.70645,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "3299+",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_004.png"
+    }
+  },
+  {
+    "bbox": [
+      18111,
+      1374,
+      18173,
+      1421
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18111,
+          1374,
+          18135,
+          1421
+        ],
+        "component_id": 251,
+        "source": "intact",
+        "ink_area": 353,
+        "shape_score": 0.97741,
+        "shape_matches": [
+          [
+            "3",
+            0.97741
+          ],
+          [
+            "3",
+            0.84879
+          ],
+          [
+            "δ",
+            0.61681
+          ]
+        ],
+        "neutral_fraction": 0.8924,
+        "prototype_score": 0.97741,
+        "prototype_id": 41,
+        "prototype_support": 4,
+        "font_score": 0.84879,
+        "tile_id": 12,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          18142,
+          1374,
+          18173,
+          1421
+        ],
+        "component_id": 252,
+        "source": "intact",
+        "ink_area": 562,
+        "shape_score": 0.93523,
+        "shape_matches": [
+          [
+            "0",
+            0.93523
+          ],
+          [
+            "0",
+            0.8992
+          ],
+          [
+            "θ",
+            0.82771
+          ]
+        ],
+        "neutral_fraction": 0.9306,
+        "prototype_score": 0.93523,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.8992,
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_005.png"
+    }
+  },
+  {
+    "bbox": [
+      6048,
+      1384,
+      6056,
+      1417
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6048,
+          1384,
+          6056,
+          1417
+        ],
+        "component_id": 69,
+        "source": "intact",
+        "ink_area": 162,
+        "shape_score": 0.92161,
+        "shape_matches": [
+          [
+            "ι",
+            0.92161
+          ],
+          [
+            "f",
+            0.81797
+          ],
+          [
+            "t",
+            0.79697
+          ]
+        ],
+        "neutral_fraction": 0.8086,
+        "prototype_score": 0.92161,
+        "prototype_id": 9,
+        "prototype_support": 3,
+        "font_score": 0.81797,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_006.png"
+    }
+  },
+  {
+    "bbox": [
+      21092,
+      1590,
+      21154,
+      1638
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21092,
+          1590,
+          21116,
+          1638
+        ],
+        "component_id": 180,
+        "source": "intact",
+        "ink_area": 353,
+        "shape_score": 0.95483,
+        "shape_matches": [
+          [
+            "3",
+            0.95483
+          ],
+          [
+            "3",
+            0.78169
+          ],
+          [
+            "8",
+            0.58153
+          ]
+        ],
+        "neutral_fraction": 0.813,
+        "prototype_score": 0.95483,
+        "prototype_id": 19,
+        "prototype_support": 6,
+        "font_score": 0.78169,
+        "tile_id": 14,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21123,
+          1590,
+          21154,
+          1638
+        ],
+        "component_id": 181,
+        "source": "intact",
+        "ink_area": 562,
+        "shape_score": 0.94288,
+        "shape_matches": [
+          [
+            "0",
+            0.94288
+          ],
+          [
+            "0",
+            0.91916
+          ],
+          [
+            "θ",
+            0.864
+          ]
+        ],
+        "neutral_fraction": 0.8221,
+        "prototype_score": 0.94288,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.91916,
+        "tile_id": 14,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_007.png"
+    }
+  },
+  {
+    "bbox": [
+      21957,
+      1709,
+      22032,
+      1768
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21957,
+          1709,
+          21974,
+          1768
+        ],
+        "component_id": 230,
+        "source": "intact",
+        "ink_area": 279,
+        "shape_score": 0.8762,
+        "shape_matches": [
+          [
+            "(",
+            0.8762
+          ],
+          [
+            "t",
+            0.60947
+          ],
+          [
+            "f",
+            0.60616
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.43903,
+        "prototype_id": 23,
+        "prototype_support": 25,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22003,
+          1709,
+          22032,
+          1757
+        ],
+        "component_id": 231,
+        "source": "intact",
+        "ink_area": 417,
+        "shape_score": 0.95469,
+        "shape_matches": [
+          [
+            "2",
+            0.95469
+          ],
+          [
+            "2",
+            0.87918
+          ],
+          [
+            "3",
+            0.63338
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95469,
+        "prototype_id": 59,
+        "prototype_support": 4,
+        "font_score": 0.87918,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "(2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_008.png"
+    }
+  },
+  {
+    "bbox": [
+      12614,
+      1831,
+      12675,
+      1879
+    ],
+    "characters": [
+      {
+        "bbox": [
+          12614,
+          1831,
+          12638,
+          1879
+        ],
+        "component_id": 137,
+        "source": "intact",
+        "ink_area": 355,
+        "shape_score": 0.92888,
+        "shape_matches": [
+          [
+            "3",
+            0.92888
+          ],
+          [
+            "3",
+            0.76062
+          ],
+          [
+            "8",
+            0.57242
+          ]
+        ],
+        "neutral_fraction": 0.7887,
+        "prototype_score": 0.92888,
+        "prototype_id": 19,
+        "prototype_support": 6,
+        "font_score": 0.76062,
+        "tile_id": 8,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          12645,
+          1831,
+          12675,
+          1878
+        ],
+        "component_id": 138,
+        "source": "intact",
+        "ink_area": 483,
+        "shape_score": 0.97056,
+        "shape_matches": [
+          [
+            "5",
+            0.97056
+          ],
+          [
+            "5",
+            0.83855
+          ],
+          [
+            "6",
+            0.74942
+          ]
+        ],
+        "neutral_fraction": 0.8095,
+        "prototype_score": 0.97056,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.83855,
+        "tile_id": 8,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "35",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_009.png"
+    }
+  },
+  {
+    "bbox": [
+      21530,
+      2182,
+      21559,
+      2230
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21530,
+          2182,
+          21559,
+          2230
+        ],
+        "component_id": 243,
+        "source": "intact",
+        "ink_area": 420,
+        "shape_score": 0.9746,
+        "shape_matches": [
+          [
+            "2",
+            0.9746
+          ],
+          [
+            "2",
+            0.89813
+          ],
+          [
+            "3",
+            0.61442
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9746,
+        "prototype_id": 25,
+        "prototype_support": 17,
+        "font_score": 0.89813,
+        "tile_id": 14,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_010.png"
+    }
+  },
+  {
+    "bbox": [
+      18449,
+      2322,
+      18456,
+      2351
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18449,
+          2322,
+          18456,
+          2351
+        ],
+        "component_id": 307,
+        "source": "intact",
+        "ink_area": 110,
+        "shape_score": 0.86031,
+        "shape_matches": [
+          [
+            "ι",
+            0.86031
+          ],
+          [
+            "ι",
+            0.80519
+          ],
+          [
+            "l",
+            0.79444
+          ]
+        ],
+        "neutral_fraction": 0.8455,
+        "prototype_score": 0.86031,
+        "prototype_id": 55,
+        "prototype_support": 6,
+        "font_score": 0.80519,
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_011.png"
+    }
+  },
+  {
+    "bbox": [
+      18391,
+      2495,
+      18405,
+      2523
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18391,
+          2495,
+          18405,
+          2523
+        ],
+        "ink_area": 121,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.83964,
+        "shape_matches": [
+          [
+            "I",
+            0.83964
+          ]
+        ],
+        "prototype_id": 12,
+        "prototype_support": 6,
+        "seed_bbox": [
+          18393,
+          2498,
+          18403,
+          2521
+        ],
+        "tile_id": 27,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "I",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_012.png"
+    }
+  },
+  {
+    "bbox": [
+      16963,
+      2563,
+      17026,
+      2613
+    ],
+    "characters": [
+      {
+        "bbox": [
+          16963,
+          2563,
+          16988,
+          2613
+        ],
+        "component_id": 41,
+        "source": "intact",
+        "ink_area": 411,
+        "shape_score": 0.96427,
+        "shape_matches": [
+          [
+            "8",
+            0.96427
+          ],
+          [
+            "8",
+            0.81689
+          ],
+          [
+            "3",
+            0.6759
+          ]
+        ],
+        "neutral_fraction": 0.7324,
+        "prototype_score": 0.96427,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.81689,
+        "tile_id": 26,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          16995,
+          2565,
+          17026,
+          2611
+        ],
+        "component_id": 43,
+        "source": "intact",
+        "ink_area": 462,
+        "shape_score": 0.96553,
+        "shape_matches": [
+          [
+            "5",
+            0.96553
+          ],
+          [
+            "5",
+            0.8525
+          ],
+          [
+            "6",
+            0.73568
+          ]
+        ],
+        "neutral_fraction": 0.8442,
+        "prototype_score": 0.96553,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.8525,
+        "tile_id": 26,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "85",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_013.png"
+    }
+  },
+  {
+    "bbox": [
+      3541,
+      2660,
+      3597,
+      2708
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3541,
+          2660,
+          3566,
+          2708
+        ],
+        "component_id": 10,
+        "source": "intact",
+        "ink_area": 382,
+        "shape_score": 0.95133,
+        "shape_matches": [
+          [
+            "3",
+            0.95133
+          ],
+          [
+            "3",
+            0.85151
+          ],
+          [
+            "δ",
+            0.61921
+          ]
+        ],
+        "neutral_fraction": 0.7382,
+        "prototype_score": 0.95133,
+        "prototype_id": 7,
+        "prototype_support": 88,
+        "font_score": 0.85151,
+        "tile_id": 17,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3579,
+          2660,
+          3597,
+          2707
+        ],
+        "component_id": 11,
+        "source": "intact",
+        "ink_area": 355,
+        "shape_score": 0.95862,
+        "shape_matches": [
+          [
+            "1",
+            0.95862
+          ],
+          [
+            "ι",
+            0.89005
+          ],
+          [
+            "1",
+            0.8762
+          ]
+        ],
+        "neutral_fraction": 0.6817,
+        "prototype_score": 0.95862,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.89005,
+        "tile_id": 17,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "31",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_014.png"
+    }
+  },
+  {
+    "bbox": [
+      18555,
+      2796,
+      18620,
+      2844
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18555,
+          2796,
+          18585,
+          2844
+        ],
+        "component_id": 108,
+        "source": "intact",
+        "ink_area": 491,
+        "shape_score": 0.97817,
+        "shape_matches": [
+          [
+            "6",
+            0.97817
+          ],
+          [
+            "6",
+            0.93333
+          ],
+          [
+            "b",
+            0.71767
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.97817,
+        "prototype_id": 26,
+        "prototype_support": 6,
+        "font_score": 0.93333,
+        "tile_id": 27,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          18589,
+          2797,
+          18620,
+          2844
+        ],
+        "component_id": 109,
+        "source": "intact",
+        "ink_area": 553,
+        "shape_score": 0.94133,
+        "shape_matches": [
+          [
+            "0",
+            0.94133
+          ],
+          [
+            "0",
+            0.89705
+          ],
+          [
+            "θ",
+            0.82598
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94133,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.89705,
+        "tile_id": 27,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "60",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_015.png"
+    }
+  },
+  {
+    "bbox": [
+      13817,
+      3068,
+      13883,
+      3114
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13817,
+          3068,
+          13849,
+          3114
+        ],
+        "component_id": 659,
+        "source": "intact",
+        "ink_area": 470,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "4",
+            1.0
+          ],
+          [
+            "4",
+            0.98061
+          ],
+          [
+            "1",
+            0.67075
+          ]
+        ],
+        "neutral_fraction": 0.7298,
+        "prototype_score": 1.0,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.98061,
+        "tile_id": 24,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13852,
+          3068,
+          13883,
+          3114
+        ],
+        "component_id": 660,
+        "source": "intact",
+        "ink_area": 499,
+        "shape_score": 0.95042,
+        "shape_matches": [
+          [
+            "5",
+            0.95042
+          ],
+          [
+            "5",
+            0.85656
+          ],
+          [
+            "δ",
+            0.72236
+          ]
+        ],
+        "neutral_fraction": 0.7996,
+        "prototype_score": 0.95042,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85656,
+        "tile_id": 24,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "45",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_016.png"
+    }
+  },
+  {
+    "bbox": [
+      19757,
+      3153,
+      19821,
+      3200
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19757,
+          3153,
+          19785,
+          3200
+        ],
+        "component_id": 90,
+        "source": "intact",
+        "ink_area": 289,
+        "shape_score": 0.9574,
+        "shape_matches": [
+          [
+            "7",
+            0.9574
+          ],
+          [
+            "7",
+            0.91919
+          ],
+          [
+            "J",
+            0.62106
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9574,
+        "prototype_id": 58,
+        "prototype_support": 6,
+        "font_score": 0.91919,
+        "tile_id": 28,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          19790,
+          3153,
+          19821,
+          3200
+        ],
+        "component_id": 91,
+        "source": "intact",
+        "ink_area": 552,
+        "shape_score": 0.93839,
+        "shape_matches": [
+          [
+            "0",
+            0.93839
+          ],
+          [
+            "0",
+            0.89703
+          ],
+          [
+            "θ",
+            0.82624
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93839,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.89703,
+        "tile_id": 28,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "70",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_017.png"
+    }
+  },
+  {
+    "bbox": [
+      20449,
+      3201,
+      20478,
+      3249
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20449,
+          3201,
+          20478,
+          3249
+        ],
+        "component_id": 64,
+        "source": "intact",
+        "ink_area": 426,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "2",
+            1.0
+          ],
+          [
+            "2",
+            0.92848
+          ],
+          [
+            "3",
+            0.64758
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 59,
+        "prototype_support": 4,
+        "font_score": 0.92848,
+        "tile_id": 29,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_018.png"
+    }
+  },
+  {
+    "bbox": [
+      22670,
+      3263,
+      22732,
+      3310
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22670,
+          3263,
+          22695,
+          3310
+        ],
+        "component_id": 284,
+        "source": "intact",
+        "ink_area": 351,
+        "shape_score": 0.94237,
+        "shape_matches": [
+          [
+            "3",
+            0.94237
+          ],
+          [
+            "3",
+            0.80219
+          ],
+          [
+            "8",
+            0.60059
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94237,
+        "prototype_id": 19,
+        "prototype_support": 6,
+        "font_score": 0.80219,
+        "tile_id": 30,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22702,
+          3263,
+          22732,
+          3310
+        ],
+        "component_id": 285,
+        "source": "intact",
+        "ink_area": 545,
+        "shape_score": 0.98576,
+        "shape_matches": [
+          [
+            "0",
+            0.98576
+          ],
+          [
+            "0",
+            0.91159
+          ],
+          [
+            "θ",
+            0.84674
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.98576,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.91159,
+        "tile_id": 30,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "30",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_019.png"
+    }
+  },
+  {
+    "bbox": [
+      3167,
+      3310,
+      3179,
+      3342
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3167,
+          3310,
+          3179,
+          3342
+        ],
+        "component_id": 80,
+        "source": "intact",
+        "ink_area": 172,
+        "shape_score": 0.95012,
+        "shape_matches": [
+          [
+            "ι",
+            0.93407
+          ],
+          [
+            "ι",
+            0.95012
+          ],
+          [
+            "I",
+            0.87882
+          ]
+        ],
+        "neutral_fraction": 0.7616,
+        "prototype_score": 0.93407,
+        "prototype_id": 52,
+        "prototype_support": 4,
+        "font_score": 0.95012,
+        "tile_id": 17,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_020.png"
+    }
+  },
+  {
+    "bbox": [
+      15877,
+      4291,
+      15942,
+      4338
+    ],
+    "characters": [
+      {
+        "bbox": [
+          15877,
+          4292,
+          15908,
+          4338
+        ],
+        "component_id": 506,
+        "source": "intact",
+        "ink_area": 464,
+        "shape_score": 0.96402,
+        "shape_matches": [
+          [
+            "5",
+            0.96402
+          ],
+          [
+            "5",
+            0.8539
+          ],
+          [
+            "6",
+            0.73055
+          ]
+        ],
+        "neutral_fraction": 0.8233,
+        "prototype_score": 0.96402,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.8539,
+        "tile_id": 41,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          15913,
+          4291,
+          15942,
+          4338
+        ],
+        "component_id": 507,
+        "source": "intact",
+        "ink_area": 419,
+        "shape_score": 0.95307,
+        "shape_matches": [
+          [
+            "2",
+            0.95307
+          ],
+          [
+            "2",
+            0.87398
+          ],
+          [
+            "3",
+            0.60685
+          ]
+        ],
+        "neutral_fraction": 0.8401,
+        "prototype_score": 0.95307,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.87398,
+        "tile_id": 41,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "52",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_021.png"
+    }
+  },
+  {
+    "bbox": [
+      19981,
+      4590,
+      20010,
+      4638
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19981,
+          4590,
+          20010,
+          4638
+        ],
+        "component_id": 72,
+        "source": "intact",
+        "ink_area": 432,
+        "shape_score": 0.97594,
+        "shape_matches": [
+          [
+            "2",
+            0.97594
+          ],
+          [
+            "2",
+            0.91352
+          ],
+          [
+            "3",
+            0.65406
+          ]
+        ],
+        "neutral_fraction": 0.8218,
+        "prototype_score": 0.97594,
+        "prototype_id": 59,
+        "prototype_support": 4,
+        "font_score": 0.91352,
+        "tile_id": 43,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_022.png"
+    }
+  },
+  {
+    "bbox": [
+      22094,
+      5142,
+      22183,
+      5202
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22094,
+          5153,
+          22109,
+          5200
+        ],
+        "component_id": 154,
+        "source": "intact",
+        "ink_area": 299,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "l",
+            1.0
+          ],
+          [
+            "l",
+            0.98631
+          ],
+          [
+            "1",
+            0.967
+          ]
+        ],
+        "neutral_fraction": 0.99,
+        "prototype_score": 1.0,
+        "prototype_id": 29,
+        "prototype_support": 11,
+        "font_score": 0.98631,
+        "context_protected": true,
+        "tile_id": 45,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22121,
+          5150,
+          22151,
+          5202
+        ],
+        "component_id": 153,
+        "source": "intact",
+        "ink_area": 554,
+        "shape_score": 0.91566,
+        "shape_matches": [
+          [
+            "9",
+            0.91566
+          ],
+          [
+            "9",
+            0.86619
+          ],
+          [
+            "g",
+            0.62875
+          ]
+        ],
+        "neutral_fraction": 0.9567,
+        "prototype_score": 0.91566,
+        "prototype_id": 40,
+        "prototype_support": 4,
+        "font_score": 0.86619,
+        "tile_id": 45,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22167,
+          5164,
+          22181,
+          5196
+        ],
+        "ink_area": 221,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90241,
+        "shape_matches": [
+          [
+            "ι",
+            0.90241
+          ]
+        ],
+        "prototype_id": 71,
+        "prototype_support": 3,
+        "recovery_method": "text_context_window",
+        "tile_id": 60,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22177,
+          5142,
+          22183,
+          5174
+        ],
+        "ink_area": 148,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87992,
+        "shape_matches": [
+          [
+            "ι",
+            0.87992
+          ]
+        ],
+        "prototype_id": 63,
+        "prototype_support": 3,
+        "recovery_method": "text_context_window",
+        "tile_id": 60,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "l9ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_023.png"
+    }
+  },
+  {
+    "bbox": [
+      19633,
+      5816,
+      19699,
+      5863
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19633,
+          5816,
+          19664,
+          5862
+        ],
+        "component_id": 122,
+        "source": "intact",
+        "ink_area": 452,
+        "shape_score": 0.97315,
+        "shape_matches": [
+          [
+            "4",
+            0.96866
+          ],
+          [
+            "4",
+            0.97315
+          ],
+          [
+            "d",
+            0.64219
+          ]
+        ],
+        "neutral_fraction": 0.9093,
+        "prototype_score": 0.96866,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.97315,
+        "tile_id": 58,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          19668,
+          5816,
+          19699,
+          5863
+        ],
+        "component_id": 123,
+        "source": "intact",
+        "ink_area": 557,
+        "shape_score": 0.93491,
+        "shape_matches": [
+          [
+            "0",
+            0.93491
+          ],
+          [
+            "0",
+            0.88432
+          ],
+          [
+            "θ",
+            0.81415
+          ]
+        ],
+        "neutral_fraction": 0.9066,
+        "prototype_score": 0.93491,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.88432,
+        "tile_id": 58,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "40",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_024.png"
+    }
+  },
+  {
+    "bbox": [
+      22236,
+      5954,
+      22302,
+      6002
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22236,
+          5954,
+          22266,
+          6002
+        ],
+        "component_id": 115,
+        "source": "intact",
+        "ink_area": 423,
+        "shape_score": 0.9471,
+        "shape_matches": [
+          [
+            "2",
+            0.9471
+          ],
+          [
+            "2",
+            0.86217
+          ],
+          [
+            "3",
+            0.6312
+          ]
+        ],
+        "neutral_fraction": 0.8889,
+        "prototype_score": 0.9471,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.86217,
+        "tile_id": 60,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22271,
+          5955,
+          22302,
+          6002
+        ],
+        "component_id": 116,
+        "source": "intact",
+        "ink_area": 560,
+        "shape_score": 0.94203,
+        "shape_matches": [
+          [
+            "0",
+            0.94203
+          ],
+          [
+            "0",
+            0.90982
+          ],
+          [
+            "θ",
+            0.8382
+          ]
+        ],
+        "neutral_fraction": 0.9143,
+        "prototype_score": 0.94203,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.90982,
+        "tile_id": 60,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "20",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_025.png"
+    }
+  },
+  {
+    "bbox": [
+      18811,
+      6203,
+      18827,
+      6252
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18811,
+          6203,
+          18827,
+          6252
+        ],
+        "ink_area": 324,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.84963,
+        "shape_matches": [
+          [
+            "l",
+            0.84963
+          ]
+        ],
+        "prototype_id": 29,
+        "prototype_support": 11,
+        "seed_bbox": [
+          18816,
+          6202,
+          18823,
+          6241
+        ],
+        "tile_id": 73,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "l",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_026.png"
+    }
+  },
+  {
+    "bbox": [
+      18965,
+      6218,
+      18974,
+      6266
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18965,
+          6218,
+          18974,
+          6266
+        ],
+        "ink_area": 380,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.82846,
+        "shape_matches": [
+          [
+            "l",
+            0.82846
+          ]
+        ],
+        "prototype_id": 29,
+        "prototype_support": 11,
+        "seed_bbox": [
+          18966,
+          6220,
+          18975,
+          6265
+        ],
+        "tile_id": 73,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "l",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_027.png"
+    }
+  },
+  {
+    "bbox": [
+      17500,
+      6515,
+      17557,
+      6562
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17500,
+          6515,
+          17529,
+          6562
+        ],
+        "component_id": 274,
+        "source": "intact",
+        "ink_area": 300,
+        "shape_score": 0.89059,
+        "shape_matches": [
+          [
+            "7",
+            0.89059
+          ],
+          [
+            "7",
+            0.78259
+          ],
+          [
+            "γ",
+            0.68491
+          ]
+        ],
+        "neutral_fraction": 0.8467,
+        "prototype_score": 0.89059,
+        "prototype_id": 58,
+        "prototype_support": 6,
+        "font_score": 0.78259,
+        "tile_id": 57,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          17540,
+          6515,
+          17557,
+          6562
+        ],
+        "component_id": 275,
+        "source": "intact",
+        "ink_area": 310,
+        "shape_score": 0.97017,
+        "shape_matches": [
+          [
+            "1",
+            0.97017
+          ],
+          [
+            "ι",
+            0.83501
+          ],
+          [
+            "1",
+            0.82017
+          ]
+        ],
+        "neutral_fraction": 0.9226,
+        "prototype_score": 0.97017,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.83501,
+        "context_protected": true,
+        "tile_id": 57,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "71",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_028.png"
+    }
+  },
+  {
+    "bbox": [
+      3088,
+      6664,
+      3176,
+      6730
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3088,
+          6683,
+          3119,
+          6730
+        ],
+        "component_id": 31,
+        "source": "intact",
+        "ink_area": 517,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "5",
+            1.0
+          ],
+          [
+            "5",
+            0.86874
+          ],
+          [
+            "6",
+            0.76386
+          ]
+        ],
+        "neutral_fraction": 0.7621,
+        "prototype_score": 1.0,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.86874,
+        "tile_id": 62,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3123,
+          6683,
+          3154,
+          6730
+        ],
+        "component_id": 32,
+        "source": "intact",
+        "ink_area": 510,
+        "shape_score": 0.9835,
+        "shape_matches": [
+          [
+            "5",
+            0.9835
+          ],
+          [
+            "5",
+            0.85343
+          ],
+          [
+            "6",
+            0.75226
+          ]
+        ],
+        "neutral_fraction": 0.7569,
+        "prototype_score": 0.9835,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85343,
+        "tile_id": 62,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3170,
+          6664,
+          3176,
+          6696
+        ],
+        "ink_area": 156,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91538,
+        "shape_matches": [
+          [
+            "ι",
+            0.91538
+          ]
+        ],
+        "prototype_id": 63,
+        "prototype_support": 3,
+        "recovery_method": "text_context_window",
+        "tile_id": 62,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "55ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_029.png"
+    }
+  },
+  {
+    "bbox": [
+      11719,
+      7751,
+      11781,
+      7801
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11719,
+          7752,
+          11748,
+          7800
+        ],
+        "component_id": 12,
+        "source": "intact",
+        "ink_area": 327,
+        "shape_score": 0.93638,
+        "shape_matches": [
+          [
+            "7",
+            0.93638
+          ],
+          [
+            "7",
+            0.82889
+          ],
+          [
+            "γ",
+            0.66549
+          ]
+        ],
+        "neutral_fraction": 0.8349,
+        "prototype_score": 0.93638,
+        "prototype_id": 58,
+        "prototype_support": 6,
+        "font_score": 0.82889,
+        "tile_id": 68,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          11755,
+          7751,
+          11781,
+          7801
+        ],
+        "component_id": 11,
+        "source": "intact",
+        "ink_area": 444,
+        "shape_score": 0.96913,
+        "shape_matches": [
+          [
+            "8",
+            0.96913
+          ],
+          [
+            "8",
+            0.82787
+          ],
+          [
+            "3",
+            0.68692
+          ]
+        ],
+        "neutral_fraction": 0.8649,
+        "prototype_score": 0.96913,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.82787,
+        "tile_id": 68,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "78",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_030.png"
+    }
+  },
+  {
+    "bbox": [
+      21706,
+      8135,
+      21917,
+      8184
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21706,
+          8136,
+          21730,
+          8184
+        ],
+        "component_id": 142,
+        "source": "intact",
+        "ink_area": 352,
+        "shape_score": 0.94171,
+        "shape_matches": [
+          [
+            "3",
+            0.94171
+          ],
+          [
+            "3",
+            0.73123
+          ],
+          [
+            "ι",
+            0.5438
+          ]
+        ],
+        "neutral_fraction": 0.8011,
+        "prototype_score": 0.94171,
+        "prototype_id": 19,
+        "prototype_support": 6,
+        "font_score": 0.73123,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21750,
+          8136,
+          21774,
+          8184
+        ],
+        "component_id": 143,
+        "source": "intact",
+        "ink_area": 355,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "3",
+            1.0
+          ],
+          [
+            "3",
+            0.8045
+          ],
+          [
+            "8",
+            0.5836
+          ]
+        ],
+        "neutral_fraction": 0.8,
+        "prototype_score": 1.0,
+        "prototype_id": 19,
+        "prototype_support": 6,
+        "font_score": 0.8045,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21791,
+          8136,
+          21822,
+          8183
+        ],
+        "component_id": 144,
+        "source": "intact",
+        "ink_area": 556,
+        "shape_score": 0.93825,
+        "shape_matches": [
+          [
+            "0",
+            0.93825
+          ],
+          [
+            "0",
+            0.91194
+          ],
+          [
+            "θ",
+            0.84002
+          ]
+        ],
+        "neutral_fraction": 0.8345,
+        "prototype_score": 0.93825,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.91194,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21836,
+          8135,
+          21865,
+          8183
+        ],
+        "component_id": 139,
+        "source": "intact",
+        "ink_area": 421,
+        "shape_score": 0.94878,
+        "shape_matches": [
+          [
+            "2",
+            0.94878
+          ],
+          [
+            "2",
+            0.85959
+          ],
+          [
+            "3",
+            0.63
+          ]
+        ],
+        "neutral_fraction": 0.8005,
+        "prototype_score": 0.94878,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.85959,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21881,
+          8137,
+          21917,
+          8171
+        ],
+        "component_id": 145,
+        "source": "intact",
+        "ink_area": 192,
+        "shape_score": 0.92616,
+        "shape_matches": [
+          [
+            "+",
+            0.92616
+          ],
+          [
+            "+",
+            0.69745
+          ],
+          [
+            "j",
+            0.54659
+          ]
+        ],
+        "neutral_fraction": 0.5729,
+        "prototype_score": 0.92616,
+        "prototype_id": 28,
+        "prototype_support": 4,
+        "font_score": 0.69745,
+        "tile_id": 90,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "3302+",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_031.png"
+    }
+  },
+  {
+    "bbox": [
+      22384,
+      9270,
+      22450,
+      9318
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22384,
+          9270,
+          22413,
+          9318
+        ],
+        "component_id": 721,
+        "source": "intact",
+        "ink_area": 421,
+        "shape_score": 0.9371,
+        "shape_matches": [
+          [
+            "2",
+            0.9371
+          ],
+          [
+            "2",
+            0.86423
+          ],
+          [
+            "3",
+            0.63275
+          ]
+        ],
+        "neutral_fraction": 0.867,
+        "prototype_score": 0.9371,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.86423,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22419,
+          9271,
+          22450,
+          9317
+        ],
+        "component_id": 722,
+        "source": "intact",
+        "ink_area": 463,
+        "shape_score": 0.96273,
+        "shape_matches": [
+          [
+            "5",
+            0.96273
+          ],
+          [
+            "5",
+            0.85972
+          ],
+          [
+            "6",
+            0.73835
+          ]
+        ],
+        "neutral_fraction": 0.8834,
+        "prototype_score": 0.96273,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85972,
+        "tile_id": 90,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "25",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_032.png"
+    }
+  },
+  {
+    "bbox": [
+      1768,
+      9411,
+      1834,
+      9459
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1768,
+          9411,
+          1798,
+          9459
+        ],
+        "component_id": 140,
+        "source": "intact",
+        "ink_area": 460,
+        "shape_score": 0.95307,
+        "shape_matches": [
+          [
+            "2",
+            0.95307
+          ],
+          [
+            "2",
+            0.87068
+          ],
+          [
+            "3",
+            0.64335
+          ]
+        ],
+        "neutral_fraction": 0.7696,
+        "prototype_score": 0.95307,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.87068,
+        "tile_id": 76,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1803,
+          9412,
+          1834,
+          9459
+        ],
+        "component_id": 141,
+        "source": "intact",
+        "ink_area": 492,
+        "shape_score": 0.97139,
+        "shape_matches": [
+          [
+            "5",
+            0.97139
+          ],
+          [
+            "5",
+            0.85956
+          ],
+          [
+            "6",
+            0.74082
+          ]
+        ],
+        "neutral_fraction": 0.811,
+        "prototype_score": 0.97139,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85956,
+        "tile_id": 76,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "25",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_033.png"
+    }
+  },
+  {
+    "bbox": [
+      22673,
+      10368,
+      22736,
+      10418
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22673,
+          10368,
+          22698,
+          10418
+        ],
+        "component_id": 189,
+        "source": "intact",
+        "ink_area": 440,
+        "shape_score": 0.98074,
+        "shape_matches": [
+          [
+            "8",
+            0.98074
+          ],
+          [
+            "8",
+            0.8268
+          ],
+          [
+            "3",
+            0.68603
+          ]
+        ],
+        "neutral_fraction": 0.8636,
+        "prototype_score": 0.98074,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.8268,
+        "tile_id": 105,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22705,
+          10369,
+          22736,
+          10416
+        ],
+        "component_id": 190,
+        "source": "intact",
+        "ink_area": 496,
+        "shape_score": 0.97928,
+        "shape_matches": [
+          [
+            "5",
+            0.97928
+          ],
+          [
+            "5",
+            0.85018
+          ],
+          [
+            "6",
+            0.75435
+          ]
+        ],
+        "neutral_fraction": 0.8931,
+        "prototype_score": 0.97928,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85018,
+        "tile_id": 105,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "85",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_034.png"
+    }
+  },
+  {
+    "bbox": [
+      18718,
+      10761,
+      18743,
+      10811
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18718,
+          10761,
+          18743,
+          10811
+        ],
+        "component_id": 422,
+        "source": "intact",
+        "ink_area": 423,
+        "shape_score": 0.96996,
+        "shape_matches": [
+          [
+            "8",
+            0.96996
+          ],
+          [
+            "8",
+            0.8204
+          ],
+          [
+            "3",
+            0.6755
+          ]
+        ],
+        "neutral_fraction": 0.7565,
+        "prototype_score": 0.96996,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.8204,
+        "tile_id": 103,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "8",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_035.png"
+    }
+  },
+  {
+    "bbox": [
+      1608,
+      11856,
+      1776,
+      11906
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1608,
+          11856,
+          1634,
+          11906
+        ],
+        "component_id": 577,
+        "source": "intact",
+        "ink_area": 470,
+        "shape_score": 0.94208,
+        "shape_matches": [
+          [
+            "8",
+            0.94208
+          ],
+          [
+            "8",
+            0.82496
+          ],
+          [
+            "3",
+            0.71491
+          ]
+        ],
+        "neutral_fraction": 0.6957,
+        "prototype_score": 0.94208,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.82496,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1650,
+          11858,
+          1681,
+          11905
+        ],
+        "component_id": 580,
+        "source": "intact",
+        "ink_area": 493,
+        "shape_score": 0.95413,
+        "shape_matches": [
+          [
+            "5",
+            0.95413
+          ],
+          [
+            "5",
+            0.85799
+          ],
+          [
+            "6",
+            0.72368
+          ]
+        ],
+        "neutral_fraction": 0.8154,
+        "prototype_score": 0.95413,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85799,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1695,
+          11858,
+          1726,
+          11904
+        ],
+        "component_id": 581,
+        "source": "intact",
+        "ink_area": 473,
+        "shape_score": 0.97776,
+        "shape_matches": [
+          [
+            "4",
+            0.97104
+          ],
+          [
+            "4",
+            0.97776
+          ],
+          [
+            "1",
+            0.65401
+          ]
+        ],
+        "neutral_fraction": 0.8013,
+        "prototype_score": 0.97104,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.97776,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1740,
+          11858,
+          1776,
+          11893
+        ],
+        "component_id": 582,
+        "source": "intact",
+        "ink_area": 177,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "+",
+            1.0
+          ],
+          [
+            "+",
+            0.71025
+          ],
+          [
+            "j",
+            0.62846
+          ]
+        ],
+        "neutral_fraction": 0.7966,
+        "prototype_score": 1.0,
+        "prototype_id": 28,
+        "prototype_support": 4,
+        "font_score": 0.71025,
+        "tile_id": 106,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "854+",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_036.png"
+    }
+  },
+  {
+    "bbox": [
+      1515,
+      12148,
+      1578,
+      12198
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1515,
+          12148,
+          1540,
+          12198
+        ],
+        "component_id": 692,
+        "source": "intact",
+        "ink_area": 443,
+        "shape_score": 0.98292,
+        "shape_matches": [
+          [
+            "8",
+            0.98292
+          ],
+          [
+            "8",
+            0.82887
+          ],
+          [
+            "3",
+            0.68605
+          ]
+        ],
+        "neutral_fraction": 0.7652,
+        "prototype_score": 0.98292,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.82887,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1547,
+          12149,
+          1578,
+          12197
+        ],
+        "component_id": 693,
+        "source": "intact",
+        "ink_area": 582,
+        "shape_score": 0.97116,
+        "shape_matches": [
+          [
+            "0",
+            0.97116
+          ],
+          [
+            "0",
+            0.92655
+          ],
+          [
+            "θ",
+            0.86486
+          ]
+        ],
+        "neutral_fraction": 0.8282,
+        "prototype_score": 0.97116,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.92655,
+        "tile_id": 106,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "80",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_037.png"
+    }
+  },
+  {
+    "bbox": [
+      21381,
+      12355,
+      21447,
+      12403
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21381,
+          12355,
+          21413,
+          12401
+        ],
+        "component_id": 307,
+        "source": "intact",
+        "ink_area": 444,
+        "shape_score": 0.9838,
+        "shape_matches": [
+          [
+            "4",
+            0.9838
+          ],
+          [
+            "4",
+            0.97394
+          ],
+          [
+            "1",
+            0.66593
+          ]
+        ],
+        "neutral_fraction": 0.8356,
+        "prototype_score": 0.9838,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.97394,
+        "tile_id": 134,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21417,
+          12355,
+          21447,
+          12403
+        ],
+        "component_id": 308,
+        "source": "intact",
+        "ink_area": 532,
+        "shape_score": 0.97717,
+        "shape_matches": [
+          [
+            "0",
+            0.97717
+          ],
+          [
+            "0",
+            0.90741
+          ],
+          [
+            "θ",
+            0.8343
+          ]
+        ],
+        "neutral_fraction": 0.8985,
+        "prototype_score": 0.97717,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.90741,
+        "tile_id": 134,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "40",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_038.png"
+    }
+  },
+  {
+    "bbox": [
+      18908,
+      12388,
+      18967,
+      12435
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18908,
+          12388,
+          18925,
+          12435
+        ],
+        "component_id": 165,
+        "source": "intact",
+        "ink_area": 348,
+        "shape_score": 0.95851,
+        "shape_matches": [
+          [
+            "1",
+            0.95851
+          ],
+          [
+            "ι",
+            0.9015
+          ],
+          [
+            "l",
+            0.87615
+          ]
+        ],
+        "neutral_fraction": 0.6897,
+        "prototype_score": 0.95851,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.9015,
+        "context_protected": true,
+        "tile_id": 133,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          18936,
+          12388,
+          18967,
+          12435
+        ],
+        "component_id": 166,
+        "source": "intact",
+        "ink_area": 563,
+        "shape_score": 0.93583,
+        "shape_matches": [
+          [
+            "0",
+            0.93583
+          ],
+          [
+            "0",
+            0.88781
+          ],
+          [
+            "θ",
+            0.8176
+          ]
+        ],
+        "neutral_fraction": 0.8455,
+        "prototype_score": 0.93583,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.88781,
+        "tile_id": 133,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "10",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_039.png"
+    }
+  },
+  {
+    "bbox": [
+      7915,
+      12823,
+      7978,
+      12874
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7915,
+          12823,
+          7941,
+          12874
+        ],
+        "component_id": 425,
+        "source": "intact",
+        "ink_area": 484,
+        "shape_score": 0.93541,
+        "shape_matches": [
+          [
+            "8",
+            0.93541
+          ],
+          [
+            "8",
+            0.80996
+          ],
+          [
+            "3",
+            0.71406
+          ]
+        ],
+        "neutral_fraction": 0.6591,
+        "prototype_score": 0.93541,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.80996,
+        "tile_id": 125,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          7948,
+          12824,
+          7978,
+          12872
+        ],
+        "component_id": 427,
+        "source": "intact",
+        "ink_area": 468,
+        "shape_score": 0.95615,
+        "shape_matches": [
+          [
+            "2",
+            0.95615
+          ],
+          [
+            "2",
+            0.88005
+          ],
+          [
+            "3",
+            0.6425
+          ]
+        ],
+        "neutral_fraction": 0.75,
+        "prototype_score": 0.95615,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.88005,
+        "tile_id": 125,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "82",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_040.png"
+    }
+  },
+  {
+    "bbox": [
+      1130,
+      13275,
+      1192,
+      13325
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1130,
+          13276,
+          1159,
+          13324
+        ],
+        "component_id": 358,
+        "source": "intact",
+        "ink_area": 344,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "7",
+            1.0
+          ],
+          [
+            "7",
+            0.93168
+          ],
+          [
+            "J",
+            0.64566
+          ]
+        ],
+        "neutral_fraction": 0.7035,
+        "prototype_score": 1.0,
+        "prototype_id": 58,
+        "prototype_support": 6,
+        "font_score": 0.93168,
+        "tile_id": 121,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1167,
+          13275,
+          1192,
+          13325
+        ],
+        "component_id": 355,
+        "source": "intact",
+        "ink_area": 473,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "8",
+            1.0
+          ],
+          [
+            "8",
+            0.84227
+          ],
+          [
+            "3",
+            0.6978
+          ]
+        ],
+        "neutral_fraction": 0.666,
+        "prototype_score": 1.0,
+        "prototype_id": 57,
+        "prototype_support": 8,
+        "font_score": 0.84227,
+        "tile_id": 121,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "78",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_041.png"
+    }
+  },
+  {
+    "bbox": [
+      993,
+      13642,
+      1000,
+      13668
+    ],
+    "characters": [
+      {
+        "bbox": [
+          993,
+          13642,
+          1000,
+          13668
+        ],
+        "ink_area": 119,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.84431,
+        "shape_matches": [
+          [
+            "ι",
+            0.84431
+          ]
+        ],
+        "prototype_id": 9,
+        "prototype_support": 3,
+        "seed_bbox": [
+          994,
+          13644,
+          998,
+          13666
+        ],
+        "tile_id": 136,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_042.png"
+    }
+  },
+  {
+    "bbox": [
+      17992,
+      14207,
+      18023,
+      14254
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17992,
+          14207,
+          18023,
+          14254
+        ],
+        "component_id": 25,
+        "source": "intact",
+        "ink_area": 462,
+        "shape_score": 0.96464,
+        "shape_matches": [
+          [
+            "5",
+            0.96464
+          ],
+          [
+            "5",
+            0.84212
+          ],
+          [
+            "6",
+            0.72633
+          ]
+        ],
+        "neutral_fraction": 0.8463,
+        "prototype_score": 0.96464,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.84212,
+        "tile_id": 147,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "5",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_043.png"
+    }
+  },
+  {
+    "bbox": [
+      20263,
+      15155,
+      20292,
+      15207
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20263,
+          15155,
+          20292,
+          15207
+        ],
+        "component_id": 5,
+        "source": "intact",
+        "ink_area": 559,
+        "shape_score": 0.93588,
+        "shape_matches": [
+          [
+            "9",
+            0.93588
+          ],
+          [
+            "9",
+            0.86985
+          ],
+          [
+            "g",
+            0.63167
+          ]
+        ],
+        "neutral_fraction": 0.8515,
+        "prototype_score": 0.93588,
+        "prototype_id": 40,
+        "prototype_support": 4,
+        "font_score": 0.86985,
+        "tile_id": 164,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "9",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_044.png"
+    }
+  },
+  {
+    "bbox": [
+      5044,
+      15698,
+      5108,
+      15746
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5044,
+          15698,
+          5073,
+          15746
+        ],
+        "component_id": 99,
+        "source": "intact",
+        "ink_area": 341,
+        "shape_score": 0.95149,
+        "shape_matches": [
+          [
+            "7",
+            0.95149
+          ],
+          [
+            "7",
+            0.85215
+          ],
+          [
+            "γ",
+            0.67398
+          ]
+        ],
+        "neutral_fraction": 0.6745,
+        "prototype_score": 0.95149,
+        "prototype_id": 58,
+        "prototype_support": 6,
+        "font_score": 0.85215,
+        "tile_id": 153,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5077,
+          15698,
+          5108,
+          15745
+        ],
+        "component_id": 100,
+        "source": "intact",
+        "ink_area": 519,
+        "shape_score": 0.97353,
+        "shape_matches": [
+          [
+            "5",
+            0.97353
+          ],
+          [
+            "5",
+            0.86261
+          ],
+          [
+            "6",
+            0.73749
+          ]
+        ],
+        "neutral_fraction": 0.7437,
+        "prototype_score": 0.97353,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.86261,
+        "tile_id": 153,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "75",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_045.png"
+    }
+  },
+  {
+    "bbox": [
+      16329,
+      15806,
+      16389,
+      15853
+    ],
+    "characters": [
+      {
+        "bbox": [
+          16329,
+          15806,
+          16345,
+          15853
+        ],
+        "component_id": 84,
+        "source": "intact",
+        "ink_area": 343,
+        "shape_score": 0.95918,
+        "shape_matches": [
+          [
+            "1",
+            0.95918
+          ],
+          [
+            "ι",
+            0.85214
+          ],
+          [
+            "1",
+            0.84237
+          ]
+        ],
+        "neutral_fraction": 0.7114,
+        "prototype_score": 0.95918,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.85214,
+        "context_protected": true,
+        "tile_id": 161,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          16357,
+          15806,
+          16389,
+          15853
+        ],
+        "component_id": 85,
+        "source": "intact",
+        "ink_area": 451,
+        "shape_score": 0.97673,
+        "shape_matches": [
+          [
+            "4",
+            0.97673
+          ],
+          [
+            "4",
+            0.95846
+          ],
+          [
+            "1",
+            0.71603
+          ]
+        ],
+        "neutral_fraction": 0.7716,
+        "prototype_score": 0.97673,
+        "prototype_id": 67,
+        "prototype_support": 3,
+        "font_score": 0.95846,
+        "tile_id": 161,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "14",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_046.png"
+    }
+  },
+  {
+    "bbox": [
+      15219,
+      16286,
+      15285,
+      16334
+    ],
+    "characters": [
+      {
+        "bbox": [
+          15219,
+          16286,
+          15249,
+          16334
+        ],
+        "component_id": 468,
+        "source": "intact",
+        "ink_area": 434,
+        "shape_score": 0.91486,
+        "shape_matches": [
+          [
+            "2",
+            0.91486
+          ],
+          [
+            "2",
+            0.82482
+          ],
+          [
+            "3",
+            0.62548
+          ]
+        ],
+        "neutral_fraction": 0.8433,
+        "prototype_score": 0.91486,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.82482,
+        "tile_id": 160,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          15254,
+          16287,
+          15285,
+          16334
+        ],
+        "component_id": 470,
+        "source": "intact",
+        "ink_area": 558,
+        "shape_score": 0.93626,
+        "shape_matches": [
+          [
+            "0",
+            0.93626
+          ],
+          [
+            "0",
+            0.8838
+          ],
+          [
+            "θ",
+            0.81404
+          ]
+        ],
+        "neutral_fraction": 0.8387,
+        "prototype_score": 0.93626,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.8838,
+        "tile_id": 160,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "20",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_047.png"
+    }
+  },
+  {
+    "bbox": [
+      11684,
+      16727,
+      11714,
+      16775
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11684,
+          16727,
+          11714,
+          16775
+        ],
+        "component_id": 73,
+        "source": "intact",
+        "ink_area": 430,
+        "shape_score": 0.931,
+        "shape_matches": [
+          [
+            "2",
+            0.931
+          ],
+          [
+            "2",
+            0.83947
+          ],
+          [
+            "3",
+            0.62393
+          ]
+        ],
+        "neutral_fraction": 0.8,
+        "prototype_score": 0.931,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.83947,
+        "tile_id": 173,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_048.png"
+    }
+  },
+  {
+    "bbox": [
+      4815,
+      16778,
+      4823,
+      16809
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4815,
+          16778,
+          4823,
+          16809
+        ],
+        "component_id": 272,
+        "source": "intact",
+        "ink_area": 148,
+        "shape_score": 0.93666,
+        "shape_matches": [
+          [
+            "ι",
+            0.93666
+          ],
+          [
+            "ι",
+            0.88197
+          ],
+          [
+            "I",
+            0.85998
+          ]
+        ],
+        "neutral_fraction": 0.8378,
+        "prototype_score": 0.93666,
+        "prototype_id": 10,
+        "prototype_support": 6,
+        "font_score": 0.88197,
+        "tile_id": 168,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_049.png"
+    }
+  },
+  {
+    "bbox": [
+      17614,
+      16781,
+      17674,
+      16828
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17614,
+          16781,
+          17630,
+          16828
+        ],
+        "component_id": 8,
+        "source": "intact",
+        "ink_area": 302,
+        "shape_score": 0.90883,
+        "shape_matches": [
+          [
+            "1",
+            0.90883
+          ],
+          [
+            "J",
+            0.81034
+          ],
+          [
+            "j",
+            0.78092
+          ]
+        ],
+        "neutral_fraction": 0.9503,
+        "prototype_score": 0.90883,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.81034,
+        "context_protected": true,
+        "tile_id": 177,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          17643,
+          16781,
+          17674,
+          16828
+        ],
+        "component_id": 9,
+        "source": "intact",
+        "ink_area": 436,
+        "shape_score": 0.97047,
+        "shape_matches": [
+          [
+            "4",
+            0.97047
+          ],
+          [
+            "4",
+            0.95955
+          ],
+          [
+            "1",
+            0.70113
+          ]
+        ],
+        "neutral_fraction": 0.8601,
+        "prototype_score": 0.97047,
+        "prototype_id": 67,
+        "prototype_support": 3,
+        "font_score": 0.95955,
+        "tile_id": 177,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "14",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_050.png"
+    }
+  },
+  {
+    "bbox": [
+      19498,
+      16988,
+      19557,
+      17035
+    ],
+    "characters": [
+      {
+        "bbox": [
+          19498,
+          16989,
+          19514,
+          17035
+        ],
+        "component_id": 3,
+        "source": "intact",
+        "ink_area": 338,
+        "shape_score": 0.95422,
+        "shape_matches": [
+          [
+            "1",
+            0.95422
+          ],
+          [
+            "ι",
+            0.89498
+          ],
+          [
+            "I",
+            0.86836
+          ]
+        ],
+        "neutral_fraction": 0.7278,
+        "prototype_score": 0.95422,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.89498,
+        "tile_id": 178,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          19526,
+          16988,
+          19557,
+          17035
+        ],
+        "component_id": 2,
+        "source": "intact",
+        "ink_area": 459,
+        "shape_score": 0.96253,
+        "shape_matches": [
+          [
+            "5",
+            0.96253
+          ],
+          [
+            "5",
+            0.8278
+          ],
+          [
+            "6",
+            0.75305
+          ]
+        ],
+        "neutral_fraction": 0.8606,
+        "prototype_score": 0.96253,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.8278,
+        "tile_id": 178,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "15",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_051.png"
+    }
+  },
+  {
+    "bbox": [
+      10734,
+      17050,
+      10764,
+      17098
+    ],
+    "characters": [
+      {
+        "bbox": [
+          10734,
+          17050,
+          10764,
+          17098
+        ],
+        "component_id": 78,
+        "source": "intact",
+        "ink_area": 515,
+        "shape_score": 0.97706,
+        "shape_matches": [
+          [
+            "6",
+            0.97706
+          ],
+          [
+            "6",
+            0.936
+          ],
+          [
+            "b",
+            0.72401
+          ]
+        ],
+        "neutral_fraction": 0.8233,
+        "prototype_score": 0.97706,
+        "prototype_id": 26,
+        "prototype_support": 6,
+        "font_score": 0.936,
+        "tile_id": 172,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "6",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_052.png"
+    }
+  },
+  {
+    "bbox": [
+      18119,
+      17124,
+      18181,
+      17172
+    ],
+    "characters": [
+      {
+        "bbox": [
+          18119,
+          17124,
+          18143,
+          17172
+        ],
+        "ink_area": 362,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93939,
+        "shape_matches": [
+          [
+            "3",
+            0.93939
+          ]
+        ],
+        "prototype_id": 19,
+        "prototype_support": 6,
+        "seed_bbox": [
+          18130,
+          17144,
+          18141,
+          17168
+        ],
+        "tile_id": 177,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          18150,
+          17124,
+          18181,
+          17171
+        ],
+        "component_id": 20,
+        "source": "intact",
+        "ink_area": 475,
+        "shape_score": 0.97107,
+        "shape_matches": [
+          [
+            "5",
+            0.97107
+          ],
+          [
+            "5",
+            0.85599
+          ],
+          [
+            "6",
+            0.73786
+          ]
+        ],
+        "neutral_fraction": 0.8358,
+        "prototype_score": 0.97107,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.85599,
+        "tile_id": 177,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "35",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_053.png"
+    }
+  },
+  {
+    "bbox": [
+      11721,
+      17174,
+      11778,
+      17222
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11721,
+          17174,
+          11750,
+          17222
+        ],
+        "component_id": 161,
+        "source": "intact",
+        "ink_area": 428,
+        "shape_score": 0.96992,
+        "shape_matches": [
+          [
+            "2",
+            0.96992
+          ],
+          [
+            "2",
+            0.89457
+          ],
+          [
+            "3",
+            0.61195
+          ]
+        ],
+        "neutral_fraction": 0.8154,
+        "prototype_score": 0.96992,
+        "prototype_id": 25,
+        "prototype_support": 17,
+        "font_score": 0.89457,
+        "tile_id": 173,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          11762,
+          17176,
+          11778,
+          17222
+        ],
+        "component_id": 162,
+        "source": "intact",
+        "ink_area": 296,
+        "shape_score": 0.96131,
+        "shape_matches": [
+          [
+            "1",
+            0.96131
+          ],
+          [
+            "ι",
+            0.82632
+          ],
+          [
+            "J",
+            0.81822
+          ]
+        ],
+        "neutral_fraction": 0.9628,
+        "prototype_score": 0.96131,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.82632,
+        "context_protected": true,
+        "tile_id": 173,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "21",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_054.png"
+    }
+  },
+  {
+    "bbox": [
+      15754,
+      17451,
+      15786,
+      17497
+    ],
+    "characters": [
+      {
+        "bbox": [
+          15754,
+          17451,
+          15786,
+          17497
+        ],
+        "component_id": 188,
+        "source": "intact",
+        "ink_area": 455,
+        "shape_score": 0.99155,
+        "shape_matches": [
+          [
+            "4",
+            0.99155
+          ],
+          [
+            "4",
+            0.97871
+          ],
+          [
+            "1",
+            0.66438
+          ]
+        ],
+        "neutral_fraction": 0.7758,
+        "prototype_score": 0.99155,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.97871,
+        "tile_id": 176,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_055.png"
+    }
+  },
+  {
+    "bbox": [
+      13493,
+      17522,
+      13523,
+      17571
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13493,
+          17522,
+          13523,
+          17571
+        ],
+        "component_id": 241,
+        "source": "intact",
+        "ink_area": 513,
+        "shape_score": 0.9517,
+        "shape_matches": [
+          [
+            "6",
+            0.9517
+          ],
+          [
+            "6",
+            0.92523
+          ],
+          [
+            "b",
+            0.71752
+          ]
+        ],
+        "neutral_fraction": 0.8441,
+        "prototype_score": 0.9517,
+        "prototype_id": 26,
+        "prototype_support": 6,
+        "font_score": 0.92523,
+        "tile_id": 174,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "6",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_056.png"
+    }
+  },
+  {
+    "bbox": [
+      11005,
+      17643,
+      11071,
+      17690
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11005,
+          17643,
+          11037,
+          17690
+        ],
+        "component_id": 129,
+        "source": "intact",
+        "ink_area": 432,
+        "shape_score": 0.97872,
+        "shape_matches": [
+          [
+            "4",
+            0.97872
+          ],
+          [
+            "4",
+            0.95978
+          ],
+          [
+            "1",
+            0.7241
+          ]
+        ],
+        "neutral_fraction": 0.838,
+        "prototype_score": 0.97872,
+        "prototype_id": 67,
+        "prototype_support": 3,
+        "font_score": 0.95978,
+        "tile_id": 172,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          11040,
+          17643,
+          11071,
+          17690
+        ],
+        "component_id": 130,
+        "source": "intact",
+        "ink_area": 469,
+        "shape_score": 0.95453,
+        "shape_matches": [
+          [
+            "5",
+            0.95453
+          ],
+          [
+            "5",
+            0.83497
+          ],
+          [
+            "6",
+            0.71311
+          ]
+        ],
+        "neutral_fraction": 0.8316,
+        "prototype_score": 0.95453,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.83497,
+        "tile_id": 172,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "45",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_057.png"
+    }
+  },
+  {
+    "bbox": [
+      14494,
+      699,
+      14670,
+      748
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14494,
+          700,
+          14510,
+          747
+        ],
+        "component_id": 33,
+        "source": "intact",
+        "ink_area": 340,
+        "shape_score": 0.95952,
+        "shape_matches": [
+          [
+            "1",
+            0.95952
+          ],
+          [
+            "ι",
+            0.85345
+          ],
+          [
+            "1",
+            0.84099
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95952,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.85345,
+        "context_protected": true,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14533,
+          699,
+          14561,
+          747
+        ],
+        "component_id": 29,
+        "source": "intact",
+        "ink_area": 413,
+        "shape_score": 0.94501,
+        "shape_matches": [
+          [
+            "2",
+            0.94501
+          ],
+          [
+            "2",
+            0.84043
+          ],
+          [
+            "3",
+            0.59721
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94501,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.84043,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14577,
+          700,
+          14632,
+          747
+        ],
+        "component_id": 34,
+        "source": "intact",
+        "ink_area": 964,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "M",
+            1.0
+          ],
+          [
+            "M",
+            0.84394
+          ],
+          [
+            "H",
+            0.58475
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 30,
+        "prototype_support": 5,
+        "font_score": 0.84394,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14642,
+          713,
+          14670,
+          748
+        ],
+        "component_id": 35,
+        "source": "intact",
+        "ink_area": 365,
+        "shape_score": 0.93925,
+        "shape_matches": [
+          [
+            "a",
+            0.93925
+          ],
+          [
+            "a",
+            0.88204
+          ],
+          [
+            "B",
+            0.67433
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93925,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.88204,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "12Ma",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_058.png"
+    }
+  },
+  {
+    "bbox": [
+      13705,
+      761,
+      13880,
+      809
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13705,
+          762,
+          13721,
+          809
+        ],
+        "component_id": 57,
+        "source": "intact",
+        "ink_area": 308,
+        "shape_score": 0.99167,
+        "shape_matches": [
+          [
+            "1",
+            0.99167
+          ],
+          [
+            "1",
+            0.90468
+          ],
+          [
+            "l",
+            0.90375
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.99167,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.90468,
+        "context_protected": true,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13742,
+          761,
+          13772,
+          809
+        ],
+        "component_id": 53,
+        "source": "intact",
+        "ink_area": 418,
+        "shape_score": 0.93547,
+        "shape_matches": [
+          [
+            "2",
+            0.93547
+          ],
+          [
+            "2",
+            0.84461
+          ],
+          [
+            "3",
+            0.6247
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93547,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.84461,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13787,
+          762,
+          13842,
+          809
+        ],
+        "component_id": 58,
+        "source": "intact",
+        "ink_area": 983,
+        "shape_score": 0.95857,
+        "shape_matches": [
+          [
+            "M",
+            0.95857
+          ],
+          [
+            "M",
+            0.83055
+          ],
+          [
+            "H",
+            0.57907
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95857,
+        "prototype_id": 30,
+        "prototype_support": 5,
+        "font_score": 0.83055,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13853,
+          775,
+          13880,
+          809
+        ],
+        "component_id": 60,
+        "source": "intact",
+        "ink_area": 379,
+        "shape_score": 0.93787,
+        "shape_matches": [
+          [
+            "a",
+            0.93787
+          ],
+          [
+            "a",
+            0.89196
+          ],
+          [
+            "B",
+            0.71525
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93787,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.89196,
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "12Ma",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_059.png"
+    }
+  },
+  {
+    "bbox": [
+      14355,
+      786,
+      14543,
+      838
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14355,
+          789,
+          14405,
+          837
+        ],
+        "component_id": 46,
+        "source": "intact",
+        "ink_area": 600,
+        "shape_score": 0.99623,
+        "shape_matches": [
+          [
+            "U",
+            0.99623
+          ],
+          [
+            "U",
+            0.85849
+          ],
+          [
+            "υ",
+            0.75222
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.99623,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.85849,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14412,
+          812,
+          14452,
+          816
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 48,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14461,
+          789,
+          14498,
+          836
+        ],
+        "component_id": 47,
+        "source": "intact",
+        "ink_area": 614,
+        "shape_score": 0.97586,
+        "shape_matches": [
+          [
+            "P",
+            0.97586
+          ],
+          [
+            "P",
+            0.87682
+          ],
+          [
+            "p",
+            0.77358
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.97586,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.87682,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14512,
+          786,
+          14543,
+          838
+        ],
+        "component_id": 45,
+        "source": "intact",
+        "ink_area": 528,
+        "shape_score": 0.92633,
+        "shape_matches": [
+          [
+            "b",
+            0.92633
+          ],
+          [
+            "b",
+            0.86458
+          ],
+          [
+            "h",
+            0.72603
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92633,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.86458,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_060.png"
+    }
+  },
+  {
+    "bbox": [
+      13566,
+      848,
+      13754,
+      899
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13566,
+          850,
+          13615,
+          898
+        ],
+        "component_id": 75,
+        "source": "intact",
+        "ink_area": 601,
+        "shape_score": 0.91955,
+        "shape_matches": [
+          [
+            "U",
+            0.91955
+          ],
+          [
+            "U",
+            0.76932
+          ],
+          [
+            "υ",
+            0.73505
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.91955,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.76932,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13622,
+          873,
+          13663,
+          877
+        ],
+        "ink_area": 161,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 80,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13671,
+          850,
+          13709,
+          897
+        ],
+        "component_id": 76,
+        "source": "intact",
+        "ink_area": 622,
+        "shape_score": 0.99023,
+        "shape_matches": [
+          [
+            "P",
+            0.99023
+          ],
+          [
+            "P",
+            0.86826
+          ],
+          [
+            "p",
+            0.77697
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.99023,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.86826,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          13722,
+          848,
+          13754,
+          899
+        ],
+        "component_id": 74,
+        "source": "intact",
+        "ink_area": 517,
+        "shape_score": 0.92396,
+        "shape_matches": [
+          [
+            "b",
+            0.92396
+          ],
+          [
+            "b",
+            0.88185
+          ],
+          [
+            "h",
+            0.75608
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92396,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.88185,
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_061.png"
+    }
+  },
+  {
+    "bbox": [
+      14836,
+      888,
+      15018,
+      939
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14836,
+          890,
+          14865,
+          938
+        ],
+        "component_id": 81,
+        "source": "intact",
+        "ink_area": 409,
+        "shape_score": 0.96302,
+        "shape_matches": [
+          [
+            "2",
+            0.96302
+          ],
+          [
+            "2",
+            0.88942
+          ],
+          [
+            "3",
+            0.63403
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96302,
+        "prototype_id": 59,
+        "prototype_support": 4,
+        "font_score": 0.88942,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14880,
+          888,
+          14910,
+          939
+        ],
+        "component_id": 77,
+        "source": "intact",
+        "ink_area": 562,
+        "shape_score": 0.98271,
+        "shape_matches": [
+          [
+            "9",
+            0.98271
+          ],
+          [
+            "9",
+            0.92398
+          ],
+          [
+            "g",
+            0.66882
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.98271,
+        "prototype_id": 40,
+        "prototype_support": 4,
+        "font_score": 0.92398,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14926,
+          890,
+          14980,
+          938
+        ],
+        "component_id": 82,
+        "source": "intact",
+        "ink_area": 992,
+        "shape_score": 0.93213,
+        "shape_matches": [
+          [
+            "M",
+            0.93213
+          ],
+          [
+            "M",
+            0.77431
+          ],
+          [
+            "H",
+            0.56042
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93213,
+        "prototype_id": 30,
+        "prototype_support": 5,
+        "font_score": 0.77431,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14991,
+          904,
+          15018,
+          938
+        ],
+        "component_id": 85,
+        "source": "intact",
+        "ink_area": 378,
+        "shape_score": 0.94385,
+        "shape_matches": [
+          [
+            "a",
+            0.94385
+          ],
+          [
+            "a",
+            0.90526
+          ],
+          [
+            "B",
+            0.71616
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94385,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.90526,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "29Ma",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_062.png"
+    }
+  },
+  {
+    "bbox": [
+      14704,
+      977,
+      14892,
+      1028
+    ],
+    "characters": [
+      {
+        "bbox": [
+          14704,
+          979,
+          14754,
+          1027
+        ],
+        "component_id": 93,
+        "source": "intact",
+        "ink_area": 598,
+        "shape_score": 0.91238,
+        "shape_matches": [
+          [
+            "U",
+            0.91238
+          ],
+          [
+            "U",
+            0.82729
+          ],
+          [
+            "υ",
+            0.72383
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.91238,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.82729,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14760,
+          1002,
+          14801,
+          1006
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 95,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14809,
+          979,
+          14847,
+          1026
+        ],
+        "component_id": 94,
+        "source": "intact",
+        "ink_area": 610,
+        "shape_score": 0.98178,
+        "shape_matches": [
+          [
+            "P",
+            0.98178
+          ],
+          [
+            "P",
+            0.86304
+          ],
+          [
+            "p",
+            0.77498
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.98178,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.86304,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          14860,
+          977,
+          14892,
+          1028
+        ],
+        "component_id": 92,
+        "source": "intact",
+        "ink_area": 515,
+        "shape_score": 0.91496,
+        "shape_matches": [
+          [
+            "b",
+            0.91496
+          ],
+          [
+            "b",
+            0.87832
+          ],
+          [
+            "5",
+            0.74896
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.91496,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.87832,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_063.png"
+    }
+  },
+  {
+    "bbox": [
+      22074,
+      1705,
+      22235,
+      1768
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22074,
+          1710,
+          22105,
+          1757
+        ],
+        "component_id": 234,
+        "source": "intact",
+        "ink_area": 556,
+        "shape_score": 0.93879,
+        "shape_matches": [
+          [
+            "0",
+            0.93879
+          ],
+          [
+            "0",
+            0.89945
+          ],
+          [
+            "θ",
+            0.82764
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93879,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.89945,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22118,
+          1705,
+          22165,
+          1757
+        ],
+        "component_id": 226,
+        "source": "intact",
+        "ink_area": 681,
+        "shape_score": 0.95576,
+        "shape_matches": [
+          [
+            "G",
+            0.95576
+          ],
+          [
+            "G",
+            0.80847
+          ],
+          [
+            "O",
+            0.76373
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95576,
+        "prototype_id": 50,
+        "prototype_support": 5,
+        "font_score": 0.80847,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22177,
+          1723,
+          22205,
+          1757
+        ],
+        "component_id": 241,
+        "source": "intact",
+        "ink_area": 368,
+        "shape_score": 0.92485,
+        "shape_matches": [
+          [
+            "a",
+            0.92485
+          ],
+          [
+            "a",
+            0.89069
+          ],
+          [
+            "B",
+            0.72804
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92485,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.89069,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22217,
+          1708,
+          22235,
+          1768
+        ],
+        "component_id": 232,
+        "source": "intact",
+        "ink_area": 267,
+        "shape_score": 0.83482,
+        "shape_matches": [
+          [
+            ")",
+            0.83482
+          ],
+          [
+            "j",
+            0.63763
+          ],
+          [
+            "J",
+            0.54522
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.48922,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "0Ga)",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_064.png"
+    }
+  },
+  {
+    "bbox": [
+      22010,
+      1796,
+      22198,
+      1847
+    ],
+    "characters": [
+      {
+        "bbox": [
+          22010,
+          1798,
+          22060,
+          1846
+        ],
+        "component_id": 251,
+        "source": "intact",
+        "ink_area": 574,
+        "shape_score": 0.96537,
+        "shape_matches": [
+          [
+            "U",
+            0.96537
+          ],
+          [
+            "U",
+            0.8342
+          ],
+          [
+            "υ",
+            0.74348
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96537,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.8342,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22067,
+          1821,
+          22107,
+          1825
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 255,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22116,
+          1798,
+          22153,
+          1845
+        ],
+        "component_id": 252,
+        "source": "intact",
+        "ink_area": 616,
+        "shape_score": 0.98741,
+        "shape_matches": [
+          [
+            "P",
+            0.98741
+          ],
+          [
+            "P",
+            0.879
+          ],
+          [
+            "p",
+            0.78087
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.98741,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.879,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22167,
+          1796,
+          22198,
+          1847
+        ],
+        "component_id": 250,
+        "source": "intact",
+        "ink_area": 535,
+        "shape_score": 0.89135,
+        "shape_matches": [
+          [
+            "b",
+            0.89135
+          ],
+          [
+            "b",
+            0.84404
+          ],
+          [
+            "h",
+            0.7788
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.89135,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.84404,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_065.png"
+    }
+  },
+  {
+    "bbox": [
+      21608,
+      2179,
+      21865,
+      2242
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21608,
+          2183,
+          21624,
+          2230
+        ],
+        "component_id": 455,
+        "source": "intact",
+        "ink_area": 297,
+        "shape_score": 0.98848,
+        "shape_matches": [
+          [
+            "1",
+            0.98848
+          ],
+          [
+            "1",
+            0.90692
+          ],
+          [
+            "l",
+            0.88878
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.98848,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.90692,
+        "context_protected": true,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21645,
+          2183,
+          21676,
+          2230
+        ],
+        "component_id": 456,
+        "source": "intact",
+        "ink_area": 469,
+        "shape_score": 0.9643,
+        "shape_matches": [
+          [
+            "5",
+            0.9643
+          ],
+          [
+            "5",
+            0.83749
+          ],
+          [
+            "6",
+            0.7241
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9643,
+        "prototype_id": 20,
+        "prototype_support": 16,
+        "font_score": 0.83749,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21690,
+          2179,
+          21736,
+          2231
+        ],
+        "component_id": 451,
+        "source": "intact",
+        "ink_area": 684,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "G",
+            1.0
+          ],
+          [
+            "G",
+            0.82547
+          ],
+          [
+            "C",
+            0.7755
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 50,
+        "prototype_support": 5,
+        "font_score": 0.82547,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21749,
+          2196,
+          21777,
+          2231
+        ],
+        "component_id": 461,
+        "source": "intact",
+        "ink_area": 380,
+        "shape_score": 0.96281,
+        "shape_matches": [
+          [
+            "a",
+            0.96281
+          ],
+          [
+            "a",
+            0.89994
+          ],
+          [
+            "B",
+            0.6695
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96281,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.89994,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21790,
+          2182,
+          21807,
+          2242
+        ],
+        "component_id": 457,
+        "source": "intact",
+        "ink_area": 272,
+        "shape_score": 0.90995,
+        "shape_matches": [
+          [
+            "(",
+            0.90995
+          ],
+          [
+            "f",
+            0.5481
+          ],
+          [
+            "t",
+            0.52781
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.44395,
+        "prototype_id": 23,
+        "prototype_support": 25,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21836,
+          2182,
+          21865,
+          2230
+        ],
+        "component_id": 458,
+        "source": "intact",
+        "ink_area": 420,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "2",
+            1.0
+          ],
+          [
+            "2",
+            0.92267
+          ],
+          [
+            "3",
+            0.60887
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 25,
+        "prototype_support": 17,
+        "font_score": 0.92267,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "15Ga(2",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_066.png"
+    }
+  },
+  {
+    "bbox": [
+      21907,
+      2179,
+      22067,
+      2242
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21907,
+          2183,
+          21937,
+          2231
+        ],
+        "component_id": 459,
+        "source": "intact",
+        "ink_area": 548,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "0",
+            1.0
+          ],
+          [
+            "0",
+            0.92863
+          ],
+          [
+            "θ",
+            0.84809
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 45,
+        "prototype_support": 15,
+        "font_score": 0.92863,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21951,
+          2179,
+          21997,
+          2231
+        ],
+        "component_id": 452,
+        "source": "intact",
+        "ink_area": 684,
+        "shape_score": 0.99222,
+        "shape_matches": [
+          [
+            "G",
+            0.99222
+          ],
+          [
+            "G",
+            0.82528
+          ],
+          [
+            "C",
+            0.77698
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.99222,
+        "prototype_id": 50,
+        "prototype_support": 5,
+        "font_score": 0.82528,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22010,
+          2196,
+          22038,
+          2231
+        ],
+        "component_id": 462,
+        "source": "intact",
+        "ink_area": 377,
+        "shape_score": 0.96021,
+        "shape_matches": [
+          [
+            "a",
+            0.96021
+          ],
+          [
+            "a",
+            0.89694
+          ],
+          [
+            "B",
+            0.66535
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96021,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.89694,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22049,
+          2181,
+          22067,
+          2242
+        ],
+        "component_id": 453,
+        "source": "intact",
+        "ink_area": 264,
+        "shape_score": 0.77772,
+        "shape_matches": [
+          [
+            ")",
+            0.77772
+          ],
+          [
+            "j",
+            0.62474
+          ],
+          [
+            "J",
+            0.51648
+          ]
+        ],
+        "neutral_fraction": 0.9924,
+        "prototype_score": 0.45214,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "0Ga)",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_067.png"
+    }
+  },
+  {
+    "bbox": [
+      21713,
+      2269,
+      21900,
+      2320
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21713,
+          2272,
+          21763,
+          2320
+        ],
+        "component_id": 478,
+        "source": "intact",
+        "ink_area": 594,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "U",
+            1.0
+          ],
+          [
+            "U",
+            0.86282
+          ],
+          [
+            "υ",
+            0.75102
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.86282,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21770,
+          2295,
+          21810,
+          2299
+        ],
+        "ink_area": 157,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 490,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21819,
+          2272,
+          21856,
+          2319
+        ],
+        "component_id": 479,
+        "source": "intact",
+        "ink_area": 614,
+        "shape_score": 0.97392,
+        "shape_matches": [
+          [
+            "P",
+            0.97392
+          ],
+          [
+            "P",
+            0.87593
+          ],
+          [
+            "p",
+            0.77328
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.97392,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.87593,
+        "tile_id": 15,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21870,
+          2269,
+          21900,
+          2320
+        ],
+        "component_id": 475,
+        "source": "intact",
+        "ink_area": 502,
+        "shape_score": 0.9733,
+        "shape_matches": [
+          [
+            "b",
+            0.9733
+          ],
+          [
+            "b",
+            0.91458
+          ],
+          [
+            "h",
+            0.74166
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9733,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.91458,
+        "tile_id": 15,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_068.png"
+    }
+  },
+  {
+    "bbox": [
+      20521,
+      3197,
+      20695,
+      3250
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20521,
+          3201,
+          20550,
+          3249
+        ],
+        "component_id": 65,
+        "source": "intact",
+        "ink_area": 497,
+        "shape_score": 0.99343,
+        "shape_matches": [
+          [
+            "6",
+            0.99343
+          ],
+          [
+            "6",
+            0.94373
+          ],
+          [
+            "b",
+            0.71797
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.99343,
+        "prototype_id": 26,
+        "prototype_support": 6,
+        "font_score": 0.94373,
+        "tile_id": 29,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20566,
+          3202,
+          20595,
+          3249
+        ],
+        "component_id": 66,
+        "source": "intact",
+        "ink_area": 295,
+        "shape_score": 0.95644,
+        "shape_matches": [
+          [
+            "7",
+            0.95644
+          ],
+          [
+            "7",
+            0.88697
+          ],
+          [
+            "γ",
+            0.62494
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95644,
+        "prototype_id": 58,
+        "prototype_support": 6,
+        "font_score": 0.88697,
+        "tile_id": 29,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20609,
+          3197,
+          20655,
+          3250
+        ],
+        "component_id": 63,
+        "source": "intact",
+        "ink_area": 683,
+        "shape_score": 0.93666,
+        "shape_matches": [
+          [
+            "G",
+            0.93666
+          ],
+          [
+            "G",
+            0.81361
+          ],
+          [
+            "O",
+            0.76483
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93666,
+        "prototype_id": 50,
+        "prototype_support": 5,
+        "font_score": 0.81361,
+        "tile_id": 29,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20668,
+          3215,
+          20695,
+          3249
+        ],
+        "component_id": 67,
+        "source": "intact",
+        "ink_area": 379,
+        "shape_score": 0.93156,
+        "shape_matches": [
+          [
+            "a",
+            0.93156
+          ],
+          [
+            "a",
+            0.8834
+          ],
+          [
+            "B",
+            0.71143
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93156,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.8834,
+        "tile_id": 29,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "67Ga",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_069.png"
+    }
+  },
+  {
+    "bbox": [
+      20478,
+      3288,
+      20665,
+      3339
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20478,
+          3290,
+          20525,
+          3339
+        ],
+        "component_id": 71,
+        "source": "intact",
+        "ink_area": 579,
+        "shape_score": 0.74597,
+        "shape_matches": [
+          [
+            "U",
+            0.74597
+          ],
+          [
+            "υ",
+            0.72095
+          ],
+          [
+            "u",
+            0.70074
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.84688,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "tile_id": 29,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20535,
+          3313,
+          20575,
+          3317
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 73,
+        "tile_id": 29,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20585,
+          3291,
+          20621,
+          3337
+        ],
+        "component_id": 72,
+        "source": "intact",
+        "ink_area": 589,
+        "shape_score": 0.96809,
+        "shape_matches": [
+          [
+            "P",
+            0.96809
+          ],
+          [
+            "P",
+            0.86548
+          ],
+          [
+            "E",
+            0.7688
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96809,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.86548,
+        "tile_id": 29,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20635,
+          3288,
+          20665,
+          3338
+        ],
+        "component_id": 70,
+        "source": "intact",
+        "ink_area": 504,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "b",
+            1.0
+          ],
+          [
+            "b",
+            0.92833
+          ],
+          [
+            "h",
+            0.77329
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.92833,
+        "tile_id": 29,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_070.png"
+    }
+  },
+  {
+    "bbox": [
+      20052,
+      4586,
+      20228,
+      4640
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20052,
+          4588,
+          20082,
+          4640
+        ],
+        "component_id": 71,
+        "source": "intact",
+        "ink_area": 571,
+        "shape_score": 0.8805,
+        "shape_matches": [
+          [
+            "9",
+            0.8805
+          ],
+          [
+            "9",
+            0.84087
+          ],
+          [
+            "g",
+            0.61178
+          ]
+        ],
+        "neutral_fraction": 0.8354,
+        "prototype_score": 0.8805,
+        "prototype_id": 40,
+        "prototype_support": 4,
+        "font_score": 0.84087,
+        "tile_id": 43,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20097,
+          4591,
+          20128,
+          4637
+        ],
+        "component_id": 59,
+        "source": "intact",
+        "ink_area": 430,
+        "shape_score": 0.97938,
+        "shape_matches": [
+          [
+            "4",
+            0.97938
+          ],
+          [
+            "4",
+            0.97388
+          ],
+          [
+            "1",
+            0.69405
+          ]
+        ],
+        "neutral_fraction": 0.8651,
+        "prototype_score": 0.97938,
+        "prototype_id": 67,
+        "prototype_support": 3,
+        "font_score": 0.97388,
+        "tile_id": 44,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20141,
+          4586,
+          20187,
+          4638
+        ],
+        "component_id": 56,
+        "source": "intact",
+        "ink_area": 693,
+        "shape_score": 0.9757,
+        "shape_matches": [
+          [
+            "G",
+            0.9757
+          ],
+          [
+            "G",
+            0.82006
+          ],
+          [
+            "O",
+            0.76362
+          ]
+        ],
+        "neutral_fraction": 0.8398,
+        "prototype_score": 0.9757,
+        "prototype_id": 50,
+        "prototype_support": 5,
+        "font_score": 0.82006,
+        "tile_id": 44,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20200,
+          4604,
+          20228,
+          4638
+        ],
+        "component_id": 61,
+        "source": "intact",
+        "ink_area": 388,
+        "shape_score": 0.95396,
+        "shape_matches": [
+          [
+            "a",
+            0.95396
+          ],
+          [
+            "a",
+            0.90919
+          ],
+          [
+            "B",
+            0.71052
+          ]
+        ],
+        "neutral_fraction": 0.7835,
+        "prototype_score": 0.95396,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.90919,
+        "tile_id": 44,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "94Ga",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_071.png"
+    }
+  },
+  {
+    "bbox": [
+      20010,
+      4676,
+      20198,
+      4728
+    ],
+    "characters": [
+      {
+        "bbox": [
+          20010,
+          4679,
+          20060,
+          4727
+        ],
+        "component_id": 102,
+        "source": "intact",
+        "ink_area": 611,
+        "shape_score": 0.9884,
+        "shape_matches": [
+          [
+            "U",
+            0.9884
+          ],
+          [
+            "U",
+            0.84812
+          ],
+          [
+            "υ",
+            0.7538
+          ]
+        ],
+        "neutral_fraction": 0.8363,
+        "prototype_score": 0.9884,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.84812,
+        "tile_id": 43,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20067,
+          4702,
+          20107,
+          4706
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 87,
+        "tile_id": 44,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20116,
+          4679,
+          20153,
+          4726
+        ],
+        "component_id": 82,
+        "source": "intact",
+        "ink_area": 612,
+        "shape_score": 0.98336,
+        "shape_matches": [
+          [
+            "P",
+            0.98336
+          ],
+          [
+            "P",
+            0.87761
+          ],
+          [
+            "p",
+            0.78693
+          ]
+        ],
+        "neutral_fraction": 0.8971,
+        "prototype_score": 0.98336,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.87761,
+        "tile_id": 44,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          20167,
+          4676,
+          20198,
+          4728
+        ],
+        "component_id": 78,
+        "source": "intact",
+        "ink_area": 536,
+        "shape_score": 0.93766,
+        "shape_matches": [
+          [
+            "b",
+            0.93766
+          ],
+          [
+            "b",
+            0.87361
+          ],
+          [
+            "h",
+            0.74301
+          ]
+        ],
+        "neutral_fraction": 0.8209,
+        "prototype_score": 0.93766,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.87361,
+        "tile_id": 44,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_072.png"
+    }
+  },
+  {
+    "bbox": [
+      21967,
+      8135,
+      22144,
+      8183
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21967,
+          8136,
+          21984,
+          8183
+        ],
+        "component_id": 146,
+        "source": "intact",
+        "ink_area": 303,
+        "shape_score": 0.96912,
+        "shape_matches": [
+          [
+            "1",
+            0.96912
+          ],
+          [
+            "ι",
+            0.82793
+          ],
+          [
+            "1",
+            0.82459
+          ]
+        ],
+        "neutral_fraction": 0.9208,
+        "prototype_score": 0.96912,
+        "prototype_id": 4,
+        "prototype_support": 31,
+        "font_score": 0.82793,
+        "context_protected": true,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22006,
+          8135,
+          22035,
+          8183
+        ],
+        "component_id": 140,
+        "source": "intact",
+        "ink_area": 422,
+        "shape_score": 0.96079,
+        "shape_matches": [
+          [
+            "2",
+            0.96079
+          ],
+          [
+            "2",
+            0.88729
+          ],
+          [
+            "3",
+            0.63356
+          ]
+        ],
+        "neutral_fraction": 0.7915,
+        "prototype_score": 0.96079,
+        "prototype_id": 24,
+        "prototype_support": 47,
+        "font_score": 0.88729,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22051,
+          8136,
+          22106,
+          8183
+        ],
+        "component_id": 147,
+        "source": "intact",
+        "ink_area": 995,
+        "shape_score": 0.98531,
+        "shape_matches": [
+          [
+            "M",
+            0.98531
+          ],
+          [
+            "M",
+            0.83493
+          ],
+          [
+            "H",
+            0.59601
+          ]
+        ],
+        "neutral_fraction": 0.8503,
+        "prototype_score": 0.98531,
+        "prototype_id": 30,
+        "prototype_support": 5,
+        "font_score": 0.83493,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          22116,
+          8149,
+          22144,
+          8183
+        ],
+        "component_id": 152,
+        "source": "intact",
+        "ink_area": 371,
+        "shape_score": 0.91771,
+        "shape_matches": [
+          [
+            "a",
+            0.91771
+          ],
+          [
+            "a",
+            0.87837
+          ],
+          [
+            "B",
+            0.7129
+          ]
+        ],
+        "neutral_fraction": 0.8086,
+        "prototype_score": 0.91771,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.87837,
+        "tile_id": 90,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "12Ma",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_073.png"
+    }
+  },
+  {
+    "bbox": [
+      21829,
+      8222,
+      22016,
+      8273
+    ],
+    "characters": [
+      {
+        "bbox": [
+          21829,
+          8224,
+          21876,
+          8273
+        ],
+        "component_id": 162,
+        "source": "intact",
+        "ink_area": 575,
+        "shape_score": 0.74633,
+        "shape_matches": [
+          [
+            "U",
+            0.74633
+          ],
+          [
+            "υ",
+            0.71985
+          ],
+          [
+            "u",
+            0.69929
+          ]
+        ],
+        "neutral_fraction": 0.8087,
+        "prototype_score": 0.84828,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21886,
+          8247,
+          21926,
+          8251
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 168,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21936,
+          8225,
+          21972,
+          8271
+        ],
+        "component_id": 163,
+        "source": "intact",
+        "ink_area": 589,
+        "shape_score": 0.97071,
+        "shape_matches": [
+          [
+            "P",
+            0.97071
+          ],
+          [
+            "P",
+            0.86797
+          ],
+          [
+            "p",
+            0.76898
+          ]
+        ],
+        "neutral_fraction": 0.8557,
+        "prototype_score": 0.97071,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.86797,
+        "tile_id": 90,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          21986,
+          8222,
+          22016,
+          8272
+        ],
+        "component_id": 161,
+        "source": "intact",
+        "ink_area": 505,
+        "shape_score": 0.99681,
+        "shape_matches": [
+          [
+            "b",
+            0.99681
+          ],
+          [
+            "b",
+            0.92632
+          ],
+          [
+            "h",
+            0.77808
+          ]
+        ],
+        "neutral_fraction": 0.8238,
+        "prototype_score": 0.99681,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.92632,
+        "tile_id": 90,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_074.png"
+    }
+  },
+  {
+    "bbox": [
+      1820,
+      11857,
+      1959,
+      11905
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1820,
+          11858,
+          1851,
+          11904
+        ],
+        "component_id": 583,
+        "source": "intact",
+        "ink_area": 475,
+        "shape_score": 0.97606,
+        "shape_matches": [
+          [
+            "4",
+            0.97264
+          ],
+          [
+            "4",
+            0.97606
+          ],
+          [
+            "d",
+            0.65142
+          ]
+        ],
+        "neutral_fraction": 0.7853,
+        "prototype_score": 0.97264,
+        "prototype_id": 27,
+        "prototype_support": 14,
+        "font_score": 0.97606,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1865,
+          11857,
+          1920,
+          11905
+        ],
+        "component_id": 584,
+        "source": "intact",
+        "ink_area": 1078,
+        "shape_score": 0.94622,
+        "shape_matches": [
+          [
+            "M",
+            0.94622
+          ],
+          [
+            "M",
+            0.82353
+          ],
+          [
+            "H",
+            0.59239
+          ]
+        ],
+        "neutral_fraction": 0.7755,
+        "prototype_score": 0.94622,
+        "prototype_id": 30,
+        "prototype_support": 5,
+        "font_score": 0.82353,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1930,
+          11870,
+          1959,
+          11905
+        ],
+        "component_id": 585,
+        "source": "intact",
+        "ink_area": 414,
+        "shape_score": 0.91677,
+        "shape_matches": [
+          [
+            "a",
+            0.91677
+          ],
+          [
+            "a",
+            0.87135
+          ],
+          [
+            "B",
+            0.69948
+          ]
+        ],
+        "neutral_fraction": 0.7391,
+        "prototype_score": 0.91677,
+        "prototype_id": 31,
+        "prototype_support": 11,
+        "font_score": 0.87135,
+        "tile_id": 106,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "4Ma",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_075.png"
+    }
+  },
+  {
+    "bbox": [
+      1688,
+      11943,
+      1876,
+      11995
+    ],
+    "characters": [
+      {
+        "bbox": [
+          1688,
+          11946,
+          1739,
+          11995
+        ],
+        "component_id": 604,
+        "source": "intact",
+        "ink_area": 624,
+        "shape_score": 0.9488,
+        "shape_matches": [
+          [
+            "U",
+            0.9488
+          ],
+          [
+            "U",
+            0.90065
+          ],
+          [
+            "υ",
+            0.75735
+          ]
+        ],
+        "neutral_fraction": 0.7612,
+        "prototype_score": 0.9488,
+        "prototype_id": 36,
+        "prototype_support": 6,
+        "font_score": 0.90065,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1745,
+          11969,
+          1785,
+          11973
+        ],
+        "ink_area": 159,
+        "shape_score": null,
+        "shape_matches": [
+          [
+            "-",
+            null
+          ]
+        ],
+        "source": "range_bar_context",
+        "component_id": 608,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1793,
+          11946,
+          1832,
+          11993
+        ],
+        "component_id": 605,
+        "source": "intact",
+        "ink_area": 645,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "P",
+            1.0
+          ],
+          [
+            "P",
+            0.88204
+          ],
+          [
+            "p",
+            0.78261
+          ]
+        ],
+        "neutral_fraction": 0.8543,
+        "prototype_score": 1.0,
+        "prototype_id": 37,
+        "prototype_support": 9,
+        "font_score": 0.88204,
+        "tile_id": 106,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          1845,
+          11943,
+          1876,
+          11995
+        ],
+        "component_id": 603,
+        "source": "intact",
+        "ink_area": 557,
+        "shape_score": 0.93976,
+        "shape_matches": [
+          [
+            "b",
+            0.93976
+          ],
+          [
+            "b",
+            0.87771
+          ],
+          [
+            "h",
+            0.75101
+          ]
+        ],
+        "neutral_fraction": 0.7846,
+        "prototype_score": 0.93976,
+        "prototype_id": 35,
+        "prototype_support": 10,
+        "font_score": 0.87771,
+        "tile_id": 106,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "U-Pb",
+    "needs_review": false,
+    "reason": "numerical_age_fraction",
+    "files": {
+      "original": "other/aux_076.png"
+    }
+  }
+]

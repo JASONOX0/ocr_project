@@ -1,0 +1,65 @@
+Exploration Institute, Xining 810007, Qinghai, China）
+Abstract：The Songshunangou gold deposit is located on the southern margin of the central segment of the
+North Qilian Orogenic Belt, characterized by excellent metallogenic geological conditions. The eastern and
+western deposits have been discovered within the mining area, reaching large-scale deposit status. Although the
+area exhibits significant prospecting potential, the exploration direction requires further clarification to provide a
+scientific basis for the next phase of exploration planning. Based on this, this paper systematically summarizes
+the physical properties of rocks and ores in the Songshunangou gold deposit. It is concluded that the positive
+magnetic anomalies in the area are closely associated with the mineralized porphyry (Late Ordovician quartz
+diorite porphyry) and the ore-hosting volcanic rocks (basaltic andesite of the Upper Ordovician Koumenzi For-
+mation). Ground magnetic survey data from the mining area were processed using methods such as reduction-to-
+the-pole and upward continuation, delineating seven positive magnetic anomaly zones (T1, T2, T3, T4, T5, T6,
+and T7). Among these, the T1 anomaly zone coincides with the location of the Western Deposit. Field verifica-
+tion was conducted on the T2 and T3 magnetic anomaly zones. Analysis of surface outcrop samples collected
+during verification showed gold grades of 0.07–1.65 g/t and 0.10 – 0.29 g/t, respectively. Trenching work car-
+ried out in the T2 anomaly zone revealed a maximum gold grade of 0.54 g/t. The results indicate that the posi-
+tive magnetic anomaly zones possess favorable metallogenic geological conditions and promising prospecting
+potential, making them key target areas for further exploration.
+Keywords：Songshunangou；North Qilian；porphyry deposit；ground magnetic survey；prospecting direction
+斑岩型矿床作为全球金属矿产的重要来源，提供
+了全球约75% 的铜、90% 的钼及20% 的金，具有重要
+的经济价值，其成矿作用常与中酸性斑岩体密切相关，
+主要发育于俯冲相关的岩浆弧或大陆碰撞造山带（张
+寿庭等，2011；吕鹏瑞等，2020；钟世华等，2025）。特
+提斯成矿域是全球三大主要成矿域之一，具有形成斑
+岩型矿床的良好地质条件（吴福元等，2020；Wang et al.，
+2025；钟世华等，2025）。北祁连造山带位于特提斯成
+矿域东段的青藏高原北东缘，呈NW−SE 向延伸，是中
+国西部重要的铜金多金属成矿带，构成以铜、金、钨、
+钼为主的金属成矿系列（丛智超，2017）。目前在该成
+矿带已发现松树南沟金矿、浪力克铜矿、车路沟金矿
+等斑岩型矿床（张翔等，2023；王旭辉等，2025），红沟
+铜矿、石居里铜矿、白银厂铜矿等火山成因块状硫化
+物型矿床（Xu et al.，2024），以及小柳沟钨钼矿、西柳
+沟钨钼矿等矽卡岩型矿床（刘晓煌等，2007；赵辛敏等，
+2014；Wang et al.，2020；图1b）。
+松树南沟金矿区位于北祁连造山带中段南缘，前
+人在松树南沟金矿区开展了初步的研究工作。在矿
+床成因类型方面，Lang et al.（2024）、王旭辉等（2025）
+通过详细的野外调查和系统岩相学鉴定，确定西矿床
+为斑岩型金矿床，东矿床为中硫化型浅成低温热液金
+矿床，二者构成了一个斑岩−浅成低温热液成矿系统。
+前人研究表明，松树南沟金矿是北祁连造山带中一个
+达大型规模的斑岩−浅成低温热液型矿床，形成于与
+北祁连洋俯冲有关的岩浆弧环境中，是特提斯成矿域
+最古老的斑岩−浅成低温热液成矿系统（Lang et al.，
+2024；王旭辉等，2025），该矿区具有良好的斑岩−浅成
+低温热液成矿的地质条件，有望成为北祁连造山带内
+重要的金资源基地（王旭辉等，2025）。尽管矿区找矿
+潜力巨大，但找矿方向需要进一步厘定，为矿区下一
+步找矿工作部署提供科学依据。为此，笔者在前人已
+有工作基础之上，综合分析矿区地面磁测数据，圈定
+磁异常区，并优选磁异常区进行查证，研究成果将指
+明矿区下一步的主要找矿方向，科技支撑矿区的勘查
+工作部署。
+ 1　地质背景
+北祁连造山带主体呈NW−SE 向延伸，其北界受
+控于龙首山断裂，与阿拉善地块相接；南部受控于中
+祁连北缘断裂，与中祁连地块相连；北西侧被阿尔金
+断裂所切，与塔里木地块相邻（Shao et al.，2019；Sun et
+al.，2019；Zhang et al.，2021；党子豪等，2026；图1）。北
+祁连造山带内构造以褶皱构造及断裂构造为主。其
+中，褶皱构造主要发育有托莱山复式背斜和冷龙岭复
+330
+西　北　地　质　　NORTHWESTERN GEOLOGY
+2026 年

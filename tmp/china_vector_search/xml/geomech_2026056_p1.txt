@@ -1,0 +1,52 @@
+ 
+引用格式：侯明才，左银辉，胡亚召，等，2026. 川西高原三大断裂带高温地热成因与资源潜力研究[J]. 地质力学学报，32（5）：
+1062−1081. DOI：10.12090/j.issn.1006-6616.2026056
+Citation: HOU M C，ZUO Y H，HU Y Z，et al.，2026. Genesis and resource potential of high-temperature geothermal systems along the three major fault zones
+of the western Sichuan Plateau[J]. Journal of Geomechanics，32（5）：1062−1081. DOI：10.12090/j.issn.1006-6616.2026056
+川西高原三大断裂带高温地热成因与资源潜力研究
+侯明才1， 左银辉2， 胡亚召3， 牟蜚声2， 彭　勃4， 徐小青3， 张俊龙2
+HOU Mingcai1，ZUO Yinhui2，HU Yazhao3，MU Feisheng2，PENG Bo4，XU Xiaoqing3，ZHANG Junlong2
+1.　油气藏地质及开发工程国家重点实验室（成都理工大学），四川 成都 610059；
+2.　成都理工大学能源学院，四川 成都 610059；
+3.　四川省地质工程勘察院集团有限公司，四川 成都 611032；
+4.　成都理工大学地球与行星科学学院，四川 成都 610059
+1.　State Key Laboratory of Oil and Gas Reservoir Geology and Exploitation  & Institute of Sedimentary Geology (Chengdu University of
+Technology), Chengdu 610059, Sichuan, China;
+2.　College of Energy, Chengdu University of Technology, Chengdu 610059, Sichuan, China;
+3.　Sichuan Institute of Geological Engineering Investigation Group Co., Ltd., Chengdu 611032, Sichuan, China;
+4.　School of Earth and Planetary Sciences, Chengdu University of Technology, Chengdu 610059, Sichuan, China
+Genesis and resource potential of high-temperature geothermal systems along the three major fault
+zones of the western Sichuan Plateau
+Abstract:   [Objective] This study aims to elucidate the present-day geothermal field, geothermal-fluid evolution, and
+differential heat-control mechanisms of the Kangding–Luhuo, Ganzi–Litang, and Batang geothermal belts in the western
+Sichuan  Plateau.  [Methods]  Field  investigations  and  hydrochemical  analyses  were  conducted  on  55  hot  springs  and
+geothermal wells. Temperature-logging data from 10 boreholes, geothermal-gradient and terrestrial heat-flow data from
+two wells, and thermophysical measurements of 43 rock samples were integrated with regional fault-distribution and deep
+seismic-velocity data. [Results] The results show that hot springs in the western Sichuan Plateau are mainly distributed in
+belts along major deep faults, including the Xianshuihe, Ganzi–Litang, and Jinsha River faults. Geothermal gradients range
+from 17.5 to 59.7 ℃/km, while terrestrial heat flow ranges from 50.8 to 116.2 mW/m2, with an average of 77.2 mW/m2,
+showing an overall pattern of higher values in the southwest and lower values in the northeast. The geothermal fluids are
+predominantly of the HCO3-Na type and are mainly recharged by high-altitude meteoric water, with varying degrees of
+water–rock  interaction  and  cation  exchange  during  deep  circulation.  SiO2  geothermometry  indicates  that  reservoir
+temperatures are mainly concentrated between 100 and 180 ℃, with local values approaching or exceeding 200 ℃. Overall,
+the high-temperature geothermal systems in western Sichuan are fault-controlled hydrothermal systems jointly governed by
+the regional thermal background, deep heat input, heat and fluid transport along major deep faults, and deep circulation of
+meteoric water. Regional comparison indicates that the Ganzi–Litang geothermal belt is characterized by relatively high
+terrestrial heat flow and a substantial crustal heat-flow contribution, together with relatively stable fault-controlled fluid
+transport. The Batang geothermal belt exhibits pronounced deep thermal anomalies and is mainly controlled by strong deep
+ 
+ 
+基金项目：地球深部探测与矿产资源勘查国家科技重大专项（2024ZD1003501）
+This  research  was  financially  supported  by  Deep  Earth  Probe  and  Mineral  Resources  Exploration-National  Science  and  Technology  Major  Project  (Grant  No.
+2024ZD1003501).
+第一作者及通信作者：侯明才（1968—），男，教授，博士生导师，主要从事深时沉积学和古地理重建及深层超深层油气勘探研究与教
+学工作。Email：houmc@cdut.edu.cn
+收稿日期：2026−05−15；修回日期：2026−09−20；录用日期：2026−09−20；网络出版日期：2026−09−20；责任编辑：王婧
+Received：2026−05−15；Revised：2026−09−20；Accepted：2026−09−20；Available Online：2026−09−20；Handling Editor：WANG Jing
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

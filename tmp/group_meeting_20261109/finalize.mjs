@@ -1,0 +1,6 @@
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const root='/Users/shiqichen/Desktop/ocr_project',skill='/Users/shiqichen/.codex/plugins/cache/openai-primary-runtime/presentations/26.1105.12137/skills/presentations';
+const {finalizePresentation}=await import(pathToFileURL(skill+'/container_tools/artifact_tool_utils.mjs').href);
+const result=await finalizePresentation({workspaceDir:root,candidatePath:root+'/tmp/group_meeting_20261109/candidate-with-images.pptx',finalPath:root+'/output/group_meeting_20261109/组会汇报_矢量图解析与标注核对_正式版.pptx',pythonExecutable:'/Users/shiqichen/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3',integrityValidatorPath:skill+'/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:skill+'/container_tools/inspect_presentation_layout_geometry.py',layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-bullet-geometry','--validate-heading-fit'],requiredNativeTableOwnerSlides:[],requiredNativeChartOwnerSlides:[],fontPolicy:{basis:'design',families:['Hiragino Sans GB']},verifyArtifactToolImport:true,receiptPath:root+'/tmp/group_meeting_20261109/validation-with-images.json'});
+console.log(JSON.stringify(result));

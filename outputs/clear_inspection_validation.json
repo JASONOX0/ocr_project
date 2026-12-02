@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-06T08:36:06.592+00:00",
+  "unit_and_regression_tests_passed": 66,
+  "browser_clear_inspection": "passed",
+  "browser_original_associations": "passed",
+  "source_review_revision": 56,
+  "association_revision": 3,
+  "original_vector_glyph_labels": 364,
+  "undetermined_targets": 25,
+  "maximum_candidate_line_length_pdf_points": 24,
+  "render_scale_cap": 64,
+  "automatic_accuracy": "not independently measured",
+  "notes": [
+    "No OCR re-typesetting for selected source glyphs.",
+    "Displayed line uses real PDF endpoints.",
+    "Ambiguous competing targets are not forcibly assigned."
+  ]
+}

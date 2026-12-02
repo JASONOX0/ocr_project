@@ -1,0 +1,63 @@
+temperature  hydrothermal  Pb–Zn–Au–Ag  veins  (150～350  °C),  and  epithermal  Au–Ag  (100～300  °C)  mineralization.
+Distinct metallogenic systems can overlap at the same period. The application of this model to the Shuikoushan ore field
+achieved three prospecting breakthroughs. First, an IV-3 orebody cluster was newly identified east of the F22 fault in the
+Kangjiawan mining area, guided by the "anticline + N faults" model. Second, high-temperature Cu–Au mineralization was
+identified at depth in the overturned limb of the Kangjiawan structure, based on the understanding that concealed intrusions
+can  independently  develop  mineralization  across  the  full  temperature  range.  Third,  skarn-type  Cu–Fe  orebodies  and
+indications of porphyry-type Cu–Au mineralization were identified at depth in the Laoyachao–Yagongtang area, guided by
+the concept that mineralization in different temperature domains can serve as mutual prospecting indicators. [Significance]
+These  results  suggest  that  South  China  still  holds  extensive  exploration  potential  for  nonferrous  and  rare  metals.  The
+intracontinental  extensional  full-temperature  metallogenic  model  can  provide  new  exploration  strategies  and  target
+directions within mature mining districts.
+Keywords: intracontinental extension；full-temperature metallogenesis；Nanling；Shuikoushan；prospecting breakthrough
+摘     要：南岭成矿带中段是华南陆内岩浆热液复合成矿作用的典型区域，以水口山矿田为代表的大型铅
+锌铁铜金银多金属矿床集中发育，但经过百余年开发后浅部资源日渐枯竭，深部资源接续困难。文章从
+物质域、构造域、温度域和成矿域4 个维度出发，系统分析了区域有色稀有金属成矿系统的物质来源、
+控矿构造、温度分带、矿种组合及其时空变化关系，建立了陆内伸展全温度域成矿理论模式。该模式强
+调不同地壳层位来源、不同分异程度的岩浆在深大断裂与复式褶皱交汇空间集中侵位，递次发育高温伟
+晶岩−云英岩锂铍铌钽矿化（400～600 ℃）、中—高温矽卡岩−斑岩型钨锡铁铜矿化（250～550 ℃）、中温
+矽卡岩型铅锌矿化（200～450 ℃）、中—低温热液脉型铅锌金银矿化（150～350 ℃）和浅成低温热液型金
+银矿化（100～300 ℃）的完整成矿序列。以该理论为指导开展水口山矿田深边部找矿，提出“背斜+N 刀”
+找矿模型在康家湾矿区F22 断裂以东新揭露IV-3 矿体群；基于隐伏岩体独立发育全温度域矿化的认识揭露
+康家湾倒转翼深部高温铜金矿化；基于不同成矿温度域互为找矿标志理念在老鸦巢−鸭公塘深部揭露了矽
+卡岩型铜铁矿体和斑岩型铜金矿化线索。上述找矿实践表明，华南地区仍有广阔的有色稀有金属找矿空
+间，陆内伸展全温度域成矿模式可为勘查程度较高的老矿山深边部找矿提供新的找矿思路与方向。
+关键词：陆内伸展；全温度域成矿；南岭；水口山；找矿突破
+中图分类号：P612　 　 文献标识码：A　 　 文章编号：1006−6616（2026）05−1242−23
+DOI： 10.12090/j.issn.1006-6616.2026126
+ 
+ 0　引言
+南岭成矿带地处中国中东部，横跨赣、湘、粤、
+桂四省区，是中国乃至全球最重要的有色稀有金属
+矿集区，具有空间分布范围广、成矿时代集中、共
+伴生金属种类多样、矿床成因类型复杂的特点（陈
+毓川等，1989；舒良树等，2006；毛景文等，2007；陈骏
+等，2014）。1949 年以来，南岭开展了多轮找矿会
+战，并在长期实践过程中系统总结了“五层楼”钨
+矿、离子吸附型重稀土矿、花岗岩型铀矿以及成矿
+系列等成矿与找矿模型（程裕淇等，1979；郑永飞，
+1986；陈德潜和吴静淑，1990；胡瑞忠，1990；黄国龙
+等，2006；许建祥等，2008；王登红等，2010；赵芝等，
+2017），极大丰富了中国岩浆热液体系和表生成矿体
+系的认识，为南岭现有大型—超大型钨、锡、稀土、
+铀及其他稀有稀散元素的勘探提供了理论指导。
+然而随着浅部资源的枯竭，现有成矿理论对隐
+伏矿床的预测能力受限，常规地球物理与地球化学
+探测手段难以准确刻画区域复杂的地壳物质结构，
+深部找矿难度与找矿成本与日俱增（陈毓川等，
+1989；秦拯纬等，2022；王登红等，2022）。其中，多期
+次的构造运动和大规模的岩浆热液活动导致单一
+矿床的成矿要素难以识别，“五层楼+地下室”找矿
+模型可能叠加斑岩系统矿化，也可能存在横向矿化
+分带，经典成矿模型在复合成矿系统中的应用难度
+加大。此外，以往未被重视的低分异花岗岩和稀有
+稀散小矿种近年来逐渐受到关注（翟裕生等，2009；
+李胜虎，2015；Yang et al.，2018），亟需发展新的成矿
+理论指导新类型矿床勘查工作。与此同时，南岭地
+区大部分矿山开发已逾百年，复杂的巷道工程和强
+烈的地表活动严重干扰常规地球化学与地球物理
+探测手段，千米以深的成矿信息无法有效获取，深
+部资源勘查面临严峻挑战（赵鹏大等，2004）。为
+第 5 期
+王炯辉：陆内伸展全温度域成矿模式及其在水口山地区的找矿突破
+1243

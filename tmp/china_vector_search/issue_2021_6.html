@@ -1,0 +1,1332 @@
+<!doctype html>
+<HTML xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!--<meta name="viewport" content="width=device-width, initial-scale=1">-->
+<!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
+
+<TITLE>高校地质学报</TITLE>
+
+<SCRIPT language=javascript src="https://geology.nju.edu.cn/images/OPENWIN.JS"></SCRIPT>
+<script type="text/JavaScript" src="https://geology.nju.edu.cn/js/prototype.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/jquery/jquery.min.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/modelDialog1.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/layer2.1/layer.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/drag.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/store.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/download.js"></script>
+<LINK rel=stylesheet type=text/css href="https://geology.nju.edu.cn/js/manu/lrtk.css">
+<script language="javascript" src="https://geology.nju.edu.cn/js/manu/manu.js"></script>
+
+<script>
+MathJax = {
+tex: {
+inlineMath: [['$', '$'], ['\\(', '\\)']]
+},
+svg: {
+fontCache: 'global'
+}
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async src="https://geology.nju.edu.cn/js/mathJax3.0/tex-mml-chtml.js"></script>
+<script language="javascript">
+function collectArticle(id) {
+	var url = window.location.href;
+	jQuery.ajax({
+		url: "https://geology.nju.edu.cn/CN/user/addCollectArticle.do",
+		data: {
+			"articleId": id,
+			"url": url
+		},
+		type: "post",
+		success: function(res) {
+			if (res == "true") {
+				alert("收藏成功！");
+			} else if (res == "false") {
+				alert("您已经收藏过该篇文章啦！");
+			} else if (res.length > 5) {
+				window.location.href = "https://geology.nju.edu.cn/CN/user/userInfo_cn.jsp?url=" + res;
+			} else {
+				alert("收藏失败！");
+				window.location.reload();
+			}
+		},
+		error: function() {
+			alert("收藏失败！");
+		}
+	});
+}
+
+//可视化开始
+$(document).ready(function(){
+    var arrSpan=$("[id^='span_visual_article_']");
+    if(arrSpan && arrSpan.length && arrSpan.length>0 ){
+        for(var i=0;i<arrSpan.length;i++){
+            var articleID=arrSpan[i].id.toString().replace("span_visual_article_","");
+            jQuery.getJSON("https://geology.nju.edu.cn/CN/lexeme/existsCnctstInArticle.do?articleID="+articleID, null, function(json){
+                if(json.result){
+                    $("#span_visual_article_"+json.articleID).show();
+                }
+            });
+        }
+    }
+});
+//可视化结束
+
+$(document).ready(function(){
+	$(".figureClass").colorbox({rel:'figureClass', transition:"none", width:"80%", height:"80%"});
+	
+});
+//选中文章  文章块  变色
+function hightlightrowaction(rowid) {
+	var thisrow = $("#"+rowid);
+	if ($(thisrow).hasClass("selectedrow")) {
+		$(thisrow).removeClass("selectedrow");
+		$(thisrow).addClass("noselectrow");
+	} else {
+		$(thisrow).addClass("selectedrow");
+		$(thisrow).removeClass("noselectrow");
+	}
+}
+
+function lsdy2(attachType,articleId,qiKanWangZhi,nian,issn){
+	var pars = "attachType="+attachType+"&id="+articleId;
+		if(attachType == "RICH_HTML"){
+			jQuery.post(qiKanWangZhi+"/CN/article/downloadArticleFileFee.do?" + new Date(), pars, function(data){
+				window.location.href = qiKanWangZhi+"/article/"+nian+"/"+issn+"/"+articleId;
+			});			
+		}else{
+			window.location.href = qiKanWangZhi+"/CN/article/downloadArticleFile.do?attachType="+attachType+"&id="+articleId;	
+		}	
+			$('.layui-layer').hide();
+	$('.layui-layer-shade').hide();
+}
+function getScroll() {
+    var t, l, w, h; 11.     
+    if (document.documentElement && document.documentElement.scrollTop) { 
+        t = document.documentElement.scrollTop; 
+        l = document.documentElement.scrollLeft; 
+        w = document.documentElement.scrollWidth; 
+        h = document.documentElement.scrollHeight; 
+    } else if (document.body) { 
+        t = document.body.scrollTop; 
+        l = document.body.scrollLeft; 
+        w = document.body.scrollWidth; 
+        h = document.body.scrollHeight; 
+    } 
+    return { t: t, l: l, w: w, h: h }; 
+}
+function isready1(){
+	var flag=0;
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			break;
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	var form = document.getElementById("AbstractList");
+	form.action="../article/uniteZhaiYao.do";
+	form.submit();
+}
+function selectall(argu,checkBoxName){
+	var obj = document.getElementsByName(checkBoxName);
+    for(var i= 0;i<obj.length;i++){
+		obj[i].checked = argu.checked;
+        //hightlightrowaction('art'+obj[i].value);
+        var thisrow = $("#art"+obj[i].value);
+        if(obj[i].checked){
+        	if (!$(thisrow).hasClass("selectedrow")) {
+				$(thisrow).addClass("selectedrow");
+				$(thisrow).removeClass("noselectrow");
+			}
+        }else{
+        	if ($(thisrow).hasClass("selectedrow")) {
+				$(thisrow).removeClass("selectedrow");
+				$(thisrow).addClass("noselectrow");
+			}
+        }
+    }
+}
+//文章图片显示隐藏用
+function togthumb() {
+	$(".apwrap").toggleClass("hiden");
+	if($('.apwrap').hasClass('hiden'))
+		$("#thumbtn").attr("src", "https://geology.nju.edu.cn/images/sele_pic2.png");
+	else
+		$("#thumbtn").attr("src", "https://geology.nju.edu.cn/images/sele_pic1.png");
+}
+//导出
+function downloadCitations(type){
+	var flag=0;
+	var ids="";
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			ids+=obj[i].value+",";
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	window.location.href="https://geology.nju.edu.cn/CN/article/getTxtFiles.do?fileType="+type+"&articleIds="+ids;
+}
+function DrawImage(ImgD,FitWidth,FitHeight){
+	var image=new Image();
+	image.src=ImgD.src;
+	if(image.width>0 && image.height>0){
+		if(image.width/image.height>= FitWidth/FitHeight){
+			if(image.width>FitWidth){
+				ImgD.width=FitWidth;
+				ImgD.height=(image.height*FitWidth)/image.width;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		} else{
+			if(image.height>FitHeight){
+				ImgD.height=FitHeight;
+				ImgD.width=(image.width*FitHeight)/image.height;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		}
+	}
+}
+</SCRIPT>
+
+
+<link href="https://geology.nju.edu.cn/js/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://geology.nju.edu.cn/images/1006-7493/css/css.css">
+
+<script src="https://geology.nju.edu.cn/js/bootstrap/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="https://geology.nju.edu.cn/js/bootstrap/css/font-awesome.min.css">
+
+<!--兼容性问题-->
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+<script src="https://cdn.bootcss.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+<script src="https://cdn.bootcss.com/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+<link rel="stylesheet" href="https://geology.nju.edu.cn/images/1006-7493/css/item.css"><!--二级页面用到-->
+</HEAD>
+
+<!--本页所执行的功能已经写入过滤器，但很多vm调用此页，因本此页暂不能删除 -->
+	
+	 
+
+<body>
+
+<!--头部-->
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('b6a07b9c8a52405e934bad305af588de')</script>
+<!--头部-->
+<div class="ding">
+	<div class="ding2">
+						<span class="fl">
+						欢迎访问《高校地质学报》官方网站，今天是<script language="JavaScript" type="text/javascript">today=new Date();
+						function initArray(){
+						this.length=initArray.arguments.length
+						for(var i=0;i<this.length;i++)
+						this[i+1]=initArray.arguments[i]  }
+						var d=new initArray(
+						" 星期日",
+						" 星期一",
+						" 星期二",
+						" 星期三",
+						" 星期四",
+						" 星期五",
+						" 星期六");
+						document.write(
+						"<font color=ffffff style='font-size:11pt;font-family: 微软雅黑;'> ",
+						today.getFullYear(),"年",
+						today.getMonth()+1,"月",
+						today.getDate(),"日",
+						d[today.getDay()+1],
+						"</font>" );
+					   </script>
+					   </span>
+					   <span class="fengxiang fr">
+						   <div class="fl">分享到：</div>
+						   <div class="fxfx">
+						   <div class="bshare-custom"><div class="bsPromo bsPromo2"></div><a title="分享到微信" class="bshare-weixin" href="javascript:void(0);"></a><a title="分享到QQ好友" class="bshare-qqim" href="javascript:void(0);"></a><a title="分享到新浪微博" class="bshare-sinaminiblog"></a><a title="分享到QQ空间" class="bshare-qzone" href="javascript:void(0);"></a><a title="分享到电子邮件" class="bshare-email" href="javascript:void(0);"></a><a title="分享到一键通" class="bshare-bsharesync" href="javascript:void(0);"></a></div><script type="text/javascript" charset="utf-8" src="https://geology.nju.edu.cn/images/1006-7493/js/buttonLite.js#style=-1&amp;uuid=&amp;pophcol=2&amp;lang=zh"></script><script type="text/javascript" charset="utf-8" src="https://geology.nju.edu.cn/images/1006-7493/js/bshareC0.js"></script>
+							</div>
+					   </span>
+	</div>
+</div>
+
+<div class="header">
+	<div class="banner">
+		<div class="zuoc">
+			<img src="https://geology.nju.edu.cn/images/1006-7493/images/banner.png">
+		</div>
+		<div class="youc">
+				<div class="rssemail">
+				中文核心期刊<br>中国科技核心期刊<br>中国科学引文数据库(CSCD)来源期刊<br>美国化学文摘社（CAS）来源期刊
+				</div>
+		</div>
+	</div>	
+</div>
+
+<div class="daohang">
+	
+		<div class="navbar site-nav">
+				<div class="navbar-header">
+					<button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target=".navbar-collapse">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<a class="navbar-brand visible-xs" href=""></a>
+				</div>
+				<div class="navbar-collapse collapse" role="navigation">
+					<ul class="nav navbar-nav">
+					<li><a href="https://geology.nju.edu.cn/CN/1006-7493/home.shtml">首页</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column1.shtml">期刊介绍</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column2.shtml">编委会</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column3.shtml">投稿指南</a></li>
+					<li role="presentation" class="dropdown">
+					   <a href="#" class="dropdown-toggle" data-toggle="dropdown">在线期刊<b class="caret"></b></a>
+					   <ul class="dropdown-menu">
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showNewArticle.do">最新录用</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/1006-7493/current.shtml">当期目录</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showOldVolumn.do">过刊浏览</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showBrowseTopList.do?year=0">阅读排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showDownloadTopList.do">下载排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showBeiyincishuTop.do">引用排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/alert/showAlertInfo.do">E-mail Alert</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/rss/showRssInfo.do">RSS</a></li>
+						</ul>
+					</li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column4.shtml">期刊订阅</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column8.shtml">新闻公告</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column6.shtml">下载中心</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column5.shtml">联系我们</a></li>
+					<li><a href="https://geology.nju.edu.cn/EN/1006-7493/home.shtml" target="_blank">English</a></li>
+					</ul>
+			   </div>
+		</div>
+		
+</div>
+
+
+
+<!--中间-->
+<div class="container whitebg">
+<div class="row">
+	
+	<!--左-->
+	<div class="ej col-lg-9 col-md-9 col-sm-9">
+		<div class="content_nr">
+			<h4 class="item_title">当期目录</h4>
+			<ul>
+		 <!--目录-->
+           <div class="articles">
+				<div class="dqtab">
+					<div class="njq">2021年 第27卷 第6期 &nbsp;&nbsp; 刊出日期：2021-12-20</div>
+					<div class="syq">
+							 <a  href='../volumn/volumn_1248.shtml'>上一期</a>							&nbsp;&nbsp;
+							<a href='../volumn/volumn_1250.shtml'>下一期</a>					</div>
+					
+				</div>	
+				<form id="AbstractList" action="../article/uniteZhaiYao.do" method=post target=_blank>
+				
+                      					  					  					                     <div class="wenzhanglanmu">
+                    <A name="微生物岩土与地质工程专辑"></A>微生物岩土与地质工程专辑
+                    </DIV>
+                                                              
+                   
+					<DIV id='art10200' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2021011" class="biaoti">微生物地质工程技术及其应用</a>
+																
+								</dd>
+								<dd class="zuozhe">唐朝生, 泮晓华, 吕 超, 董志浩, 刘 博, 王殿龙, 李 昊, 程瑶佳, 施 斌</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			625-654.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2021011" target="_blank">10.16108/j.issn1006-7493.2021011</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10200').style.display=='block') document.getElementById('Abstract10200').style.display='none'; else document.getElementById('Abstract10200').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+2140</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10200','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (4447KB)
+										(<FONT color=red>
+
+
+
+
+2962
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2021011#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2021011#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10200" class="white_content zhaiyao">微生物地质工程技术是将微生物参与的生化过程加以控制和利用，来解决工程地质问题的一类新型岩土体水—力学特性改性技术。研究表明该技术具有低成本、环境友好、低能耗和过程可控的优点，是工程地质界近些年的一个热门研究内容，也是现代工程地质学科的重要发展方向。文章基于当前该技术取得的研究进展，系统总结了能被加以控制和高效利用的三种代表性微生物地质工程技术（微生物成矿作用、微生物膜作用及微生物产气作用）的原理及其应用领域。着重对研究最多、应用前景最广的微生物成矿作用改性岩土体力学特性、渗透特性、抗侵蚀性等工程性质及机理进行了阐述，并深入探讨了影响微生物成矿作用改性效果的关键因素（细菌种类、菌液浓度、环境温度、pH值、胶结液、土体性质及灌浆工艺）。此外，文章还详细论述了微生物成矿作用在地基处理、岛礁建设、防风固沙、水土保持、抗裂防渗、文物保护、地灾防治等领域的应用现状，并探讨了该技术当前面临的主要挑战及未来的重点研究方向。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10201' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020056" class="biaoti">MICP 对钙质砂单颗粒的破碎行为影响研究</a>
+																
+								</dd>
+								<dd class="zuozhe">申嘉伟, 周 博, 张 星, 吏 垚, 汪华斌</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			655-661.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020056" target="_blank">10.16108/j.issn1006-7493.2020056</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10201').style.display=='block') document.getElementById('Abstract10201').style.display='none'; else document.getElementById('Abstract10201').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1360</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10201','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (4152KB)
+										(<FONT color=red>
+
+
+
+
+3102
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020056#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020056#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10201" class="white_content zhaiyao">作为一种特殊的岩土介质材料，钙质砂具有在低压下易破碎的性质。微生物诱导方解石沉淀（MICP）技术得到了广泛的关注和认可，可用来改善钙质砂的破碎特性。文章从室内试验和离散元模拟两个角度分别对钙质砂颗粒MICP固化前后进行单颗粒压碎试验，通过Weibull分布和SEM扫描等探究了MICP对钙质砂颗粒破碎行为的影响。结果表明：离散元模拟得到的生存概率曲线及Weibull模量m值与试验结果均吻合较好，验证了该数值模型的有效性。与室内试验相比，数值模拟可以精确地反映颗粒的裂纹分布及破碎过程，且可以研究同一颗粒MICP固化前后的情形，弥补了室内实验的不足，但其取决于模型参数的选取；经过MICP固化后的钙质砂颗粒表面有明显的方解石结晶生成，颗粒表面及内孔隙分别得到一定程度的包裹和填充，导致颗粒破碎强度有明显的增强且离散性大大降低，破碎模式由“多峰型”向“单峰型”转变，局部裂纹减少，多以表面磨损和直接产生贯穿裂纹为主。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10202' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020094" class="biaoti">原位激发微生物成矿加固钙质砂的剪切与压缩特性研究</a>
+																
+								</dd>
+								<dd class="zuozhe">王逸杰, 蒋宁俊</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			662-669.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020094" target="_blank">10.16108/j.issn1006-7493.2020094</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10202').style.display=='block') document.getElementById('Abstract10202').style.display='none'; else document.getElementById('Abstract10202').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1205</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10202','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1316KB)
+										(<FONT color=red>
+
+
+
+
+1663
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020094#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020094#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10202" class="white_content zhaiyao">钙质砂广泛分布于热带海岸地区，其抗剪强度较低，在较高应力条件下极易破碎。因此，对以钙质砂为主要原料的地基材料进行加固，是海洋岩土工程领域的研究热点。基于尿素水解过程的碳酸钙成矿技术（MICP）是近年来地基材料加固领域的一项新技术。目前广泛使用的生物强化法实现MICP存在成本昂贵及环境适应性差等问题，制约了其大规模工程应用。研究采用原位生物激发MICP法对钙质砂进行加固，并对加固后试样开展直剪和一维压缩试验。结果表明：原位生物激发MICP方法可以在钙质砂中形成有效胶结，胶结水平最大可达6.26%。采用高浓度胶结溶液或增加注射次数可提高胶结水平。同时，加固后钙质砂的最大应力比、最大剪胀角以及残余内摩擦角均随胶结水平增加而显著增大，但竖向应力水平增大会抑制这些力学指标的增大。随胶结水平升高，试样压缩性显著减小；压缩后的原位激发MICP加固钙质砂中，细颗粒与粗颗粒的比例均随胶结水平的增加而增大。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10203' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020211" class="biaoti">纤维加筋MICP 固化钙质砂的抗拉强度特性研究</a>
+																
+								</dd>
+								<dd class="zuozhe">王殿龙, 唐朝生, 泮晓华, 刘 博, 李 昊, 吕 超, 程瑶佳</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			670-678.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020211" target="_blank">10.16108/j.issn1006-7493.2020211</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10203').style.display=='block') document.getElementById('Abstract10203').style.display='none'; else document.getElementById('Abstract10203').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1317</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10203','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (4299KB)
+										(<FONT color=red>
+
+
+
+
+1230
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020211#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020211#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10203" class="white_content zhaiyao">针对微生物诱导碳酸钙沉积 (MICP)固化钙质砂脆性强、抗拉强度低等问题，通过制备“8”字形MICP固化钙质砂试样并开展直接拉伸试验，对纤维加筋的改善作用、纤维-MICP联合加固机理及纤维掺量、纤维长度等影响因素进行了研究。结果表明：纤维加筋能够显著提高抗拉强度、峰值位移和残余强度，减轻峰值强度点的脆性破坏现象，但受纤掺量和长度的影响，总的来说，抗拉强度随纤维掺量的增加和长度的加长呈先增后减的趋势。相比无纤维试样，添加最优纤维掺量（0.6%）时，试样的抗拉强度增长了172.4%，峰值变形提升了158.1%。机理可解释为纤维增加了微生物的吸附量，促进碳酸钙在纤维与钙质砂之间以及纤维表面的沉积，增大纤维与钙质砂之间的界面作用力，整体提升钙质砂的抗拉强度特性。纤维的添加能够显著改变试样的变形特征，无纤维添加试样曲线仅有初始误差阶段和弹性阶段两个阶段，添加纤维后曲线表现为四个阶段包括初始误差阶段、弹性阶段、损伤破坏阶段和残余阶段。纤维掺量影响的内因是纤维与钙质砂的界面作用力和纤维空间分布状态随纤维掺量的变化而变化，纤维长度的影响主要和破坏面附近纤维数量和单位长度所能承担的拉应力相关。研究成果对以钙质砂为地基的岛礁工程的稳定性、安全性具有一定的指导意义。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10204' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2021075" class="biaoti">MICP 联合纤维加筋改性钙质砂力学特性研究</a>
+																
+								</dd>
+								<dd class="zuozhe">尹黎阳, 唐朝生, 张 龙</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			679-686.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2021075" target="_blank">10.16108/j.issn1006-7493.2021075</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10204').style.display=='block') document.getElementById('Abstract10204').style.display='none'; else document.getElementById('Abstract10204').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1421</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10204','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1813KB)
+										(<FONT color=red>
+
+
+
+
+1696
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2021075#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2021075#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10204" class="white_content zhaiyao">钙质砂是中国南海岛礁工程建设的主要建筑材料和地基土成份，其具有高孔隙、易破碎和强度低等不良工程地质特性。为改善钙质砂力学性能，提高其工程可靠性，提出利用微生物诱导碳酸钙沉积（MICP）协同纤维加筋改性钙质砂。文章通过开展无侧限抗压试验以及扫描电镜测试，对比分析不同纤维掺量下MICP固化钙质砂的力学响应特性及微观破坏机理。结果表明：（1）MICP技术能够有效固化钙质砂，并提升其力学强度；（2）纤维能够增加细菌定殖面积，提升碳酸钙沉积量，并由此提升试样延性和韧性，降低刚度；（3）应力应变曲线呈阶梯状多峰特征。在应力上升阶段，砂颗粒和碳酸钙会发生局部破碎；在峰后应力下降阶段，碳酸钙、砂颗粒、纤维的胶结作用增强了纤维的抗拔性能，限制了破坏面的发展；（4）碳酸钙、砂颗粒、纤维的耦合胶结作用是纤维加筋改善试样韧性、延性的根本原因。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10205' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020072" class="biaoti">生物固土用于防风固沙的研究进展</a>
+																
+								</dd>
+								<dd class="zuozhe">何 稼, 吴 敏, 孟 浩, 亓永帅, 高玉峰</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			687-696.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020072" target="_blank">10.16108/j.issn1006-7493.2020072</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10205').style.display=='block') document.getElementById('Abstract10205').style.display='none'; else document.getElementById('Abstract10205').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+2137</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10205','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1379KB)
+										(<FONT color=red>
+
+
+
+
+3123
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020072#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020072#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10205" class="white_content zhaiyao">文章对近年来基于生物固土技术的防风固沙研究进行了回顾和分析。常用于防风固沙的生物过程包括基于微生物或酶诱导碳酸钙沉积（MICP或EICP）的矿化固土技术，加入黄原胶等生物高聚物作为辅助剂，可获得更好的固土效果。土壤风蚀过程中，除了风力本身，风携带的跃移颗粒对土的撞击，也是侵蚀破坏的重要因素，这在生物固化土风蚀试验中体现明显。生物固化防风固沙的处理过程简单易行，以尿素和钙盐作为处理材料，用细菌或脲酶作为催化诱导媒介，对土体进行单遍喷洒处理即可获得很好的抗风效果。室内抗风试验中，将风蚀速率与临界起动风速两个指标结合是较为合理的评估方法。在室内和现场条件下，表面贯入强度测试可用来快速测定处理效果和抗风性能。目前的现场试验研究表明，生物固化土中植物可以生长，但是极端条件下生长受限。为了将该方法推向实用，需要从多重侵蚀因子作用下的抗风力侵蚀能力、生态恢复能力和现场施工技术等方面进一步研究探索。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10206' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020116" class="biaoti">微生物诱导碳酸盐在土体加固中的应用进展</a>
+																
+								</dd>
+								<dd class="zuozhe">周应征, 管大为, 成 亮</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			697-706.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020116" target="_blank">10.16108/j.issn1006-7493.2020116</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10206').style.display=='block') document.getElementById('Abstract10206').style.display='none'; else document.getElementById('Abstract10206').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1861</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10206','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1454KB)
+										(<FONT color=red>
+
+
+
+
+1952
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020116#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020116#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10206" class="white_content zhaiyao">微生物矿化是近年来在土体改良工程发展起来的一个新分支，主要研究微生物活性在改善土体颗粒特性方面的应用。微生物诱导碳酸盐沉积（MICP）是实现土体生物胶结最常用的方法之一，该技术借助脲酶菌的代谢行为诱导碳酸钙，将松散的砂颗粒胶结成整体，从而提高了土体的力学性能。文章系统性地介绍了MICP研究中的脲酶菌矿化机理、相关处理方法、影响因素、衍生新工艺脲酶诱导碳酸盐沉积EICP及MICP技术在岩土领域的相关现场试验，并对MICP的实用性进行了总结，最后简要讨论了现研究阶段MICP工程应用所面临的挑战和潜在解决方案。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10207' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020111" class="biaoti">微生物诱导矿化加固粉土坡面的径流与侵蚀特性</a>
+																
+								</dd>
+								<dd class="zuozhe">邵光辉, 杨 智, 唐 彪, 刘 鹏, 黄容聘, 赵志峰</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			707-715.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020111" target="_blank">10.16108/j.issn1006-7493.2020111</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10207').style.display=='block') document.getElementById('Abstract10207').style.display='none'; else document.getElementById('Abstract10207').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1100</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10207','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1344KB)
+										(<FONT color=red>
+
+
+
+
+1733
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020111#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020111#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10207" class="white_content zhaiyao">微生物诱导碳酸盐沉淀（MICP）是一种微生物矿化过程，能够胶结松散土体。将其应用于加固土体坡面提高抗降雨侵蚀能力具有潜在的发展前景。通过模拟降雨冲刷试验，对微生物诱导矿化加固前后粉土坡面的径流水动力与侵蚀特性开展研究，分析和讨论了水动力参数之间的相关性以及对土壤剥蚀率的影响规律。结果显示，加固后与加固前相比，粉土坡面径流的弗劳德数平均下降50%；在降雨前期的阻力系数平均下降66%，径流稳定后二者阻力系数接近；径流剪切力平均提高52%。径流系数与坡面入渗速率呈线性负相关（R<sup>2</sup>=0.857），与加固层的贯入强度呈指数负相关（R<sup>2</sup>=0.824）；入渗速率与加固层的贯入强度呈二次负相关R<sup>2</sup>=0.930）；径流剪切力与坡度呈指数正相关（R<sup>2</sup>=0.964）。加固粉土坡面的剥蚀率与加固层的贯入强度呈指数负相关（R<sup>2</sup>=0.822），与径流剪切力线性正相关（R2=0.912），临界径流剪切力为0.5 Pa。对于坡度10~25°的粉土坡面，微生物加固能将其剥蚀率从58.2~118.4 g/m2s降至2.4~21.2 g/m2s，剥蚀率最大降幅可达95.0%。粉土坡面经微生物诱导矿化加固后，水动力参数值发生显著变化，径流特性与水动力参数、加固层特性及坡度相关，坡面的抗冲刷侵蚀性能得到有效提升。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10208' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020073" class="biaoti">南方湿热区产脲酶菌固化海砂的碳酸钙结晶效果研究</a>
+																
+								</dd>
+								<dd class="zuozhe">黄 明, 张瑾璇, 刘子健, 许 凯</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			716-722.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020073" target="_blank">10.16108/j.issn1006-7493.2020073</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10208').style.display=='block') document.getElementById('Abstract10208').style.display='none'; else document.getElementById('Abstract10208').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1094</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10208','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (2184KB)
+										(<FONT color=red>
+
+
+
+
+1592
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020073#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020073#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10208" class="white_content zhaiyao">从南方湿热区自然环境中分离得到一株产脲酶矿化菌，并将其高产突变株应用到海砂室内MICP灌浆试验，结合扫描电子显微镜（SEM）、能谱仪（EDS）、拉曼（Raman）对固化后的产物进行细观形貌观测。通过分析碳酸钙的形貌、尺寸、空间分布、结晶状态等基本特征现象，初步探究南方湿热区产脲酶菌在碳酸钙结晶生长方面的调控作用及其固化土体的作用效果。结果表明：南方湿热区产脲酶菌固化土体具有可行性，但碳酸钙晶体形貌并不均一，晶体晶化过程、生物调控作用及土体结构均会对碳酸钙的生成情况造成影响；碳酸钙从无序到有序、分散到聚集、不稳定到稳定，最终生长聚集为完整的结构，在生长空间充足的环境下，碳酸钙更倾向于形成聚集体。研究结论可为进一步研究不同产脲酶菌诱导碳酸钙沉淀的作用过程与调控机制提供借鉴与参考。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10209' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020110" class="biaoti">微生物矿化作用改善不同孔隙砂岩抗冻融特性试验研究</a>
+																
+								</dd>
+								<dd class="zuozhe">泮晓华, 唐朝生, 施 斌</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			723-730.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020110" target="_blank">10.16108/j.issn1006-7493.2020110</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10209').style.display=='block') document.getElementById('Abstract10209').style.display='none'; else document.getElementById('Abstract10209').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1586</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10209','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (2219KB)
+										(<FONT color=red>
+
+
+
+
+2457
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020110#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020110#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10209" class="white_content zhaiyao">砂岩是地质遗迹和石质文物最为常见的岩石类型，冻融循环导致的风化劣化是引起其发生地质灾害的主要原因。降渗加固是解决该问题的根本途径。文章引入国际上新型的岩土体加固技术—微生物诱导碳酸钙沉淀（MICP），以中粒砂岩和微粒砂岩为例，通过开展MICP处理和冻融循环试验，研究其改善不同孔隙砂岩抗冻融特性的可行性，分析其改善机理。研究结果表明：（1）MICP作用能显著提高两类砂岩的抗冻融特性，主要改善机理是MICP过程生成的碳酸钙不仅填充了岩石孔隙，减小了孔隙水的体积和冻融损伤作用力，同时也加强了岩石颗粒之间的胶结强度，但孔隙因素对该过程有一定影响；（2）3轮次MICP处理后的岩样在冻融循环40次后未见明显表观破坏，而未经处理的岩样当冻融循环达到40轮次时在棱角处出现局部表观破坏且中粒砂岩破坏程度略大于微粒砂岩；（3）40轮次冻融循环作用后，中粒砂岩和微粒砂岩岩样孔隙率增加率从17.0%和14.8%降低到了4.4%和6.3%，质量损失率从0.22%和0.14%下降到了0.04%和0.02%，吸水率从6.8%和4.4%减小到了0.75%和1.5%，波速降低率从18.5%和12.4%降低到了7.3%和3.8%；（4）由于中粒砂岩孔隙大于微粒砂岩，其碳酸钙沉淀效率更高，有效处理深度更深，表层孔隙间距更大，从而在进行相同轮次MICP处理时，其孔隙率降低率、吸水率降低率、质量增长率、波速增长率均较大。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10210' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020095" class="biaoti">降雨条件下微生物技术治理崩岗侵蚀</a>
+																
+								</dd>
+								<dd class="zuozhe">路桦铭, 张智超, 肖 杨, 马国梁, 叶龙珍</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			731-737.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020095" target="_blank">10.16108/j.issn1006-7493.2020095</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10210').style.display=='block') document.getElementById('Abstract10210').style.display='none'; else document.getElementById('Abstract10210').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1133</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10210','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (6469KB)
+										(<FONT color=red>
+
+
+
+
+987
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020095#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020095#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10210" class="white_content zhaiyao">崩岗是中国花岗岩地区危害最大的一种土壤侵蚀方式，坡面防护是崩岗侵蚀治理的重要措施。为研究微生物诱导碳酸钙沉淀（MICP）技术在花岗岩崩岗侵蚀区冲刷防护中应用的可行性，以福建省崩岗最为发育的安溪县官桥镇花岗岩土质覆盖层为研究对象，进行降雨条件下微生物治理崩岗的模型试验研究。采用喷洒加固法对崩岗坡面进行处理，然后利用降雨模拟系统冲刷坡面，最后分析了MICP加固技术对泥沙产量及坡面侵蚀深度的影响。结果表明：与未加固边坡相比，MICP固化边坡泥沙产量由未加固的7648.43 g下降至266.61 g，较加固之前降低了96.51%；最大侵蚀深度由未加固的60 mm下降至除个别侵蚀坑外边坡表面基本未发生侵蚀。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10211' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020075" class="biaoti">不同颗粒尺寸条件下MICP 固化砂土的试验研究</a>
+																
+								</dd>
+								<dd class="zuozhe">许鹏旭, 温智力, 杨司盟, 刘志明, 冷 勐, 彭 劼</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			738-745.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020075" target="_blank">10.16108/j.issn1006-7493.2020075</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10211').style.display=='block') document.getElementById('Abstract10211').style.display='none'; else document.getElementById('Abstract10211').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1005</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10211','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1378KB)
+										(<FONT color=red>
+
+
+
+
+1842
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020075#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020075#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10211" class="white_content zhaiyao">通过选取3种不同颗粒尺寸的砂样进行微生物诱导碳酸钙（MICP）注浆试验，对同一尺寸试验组分别进行8、10、12次胶结液灌注，结合细菌吸附率、流出液Ca2+浓度、试样渗透系数、碳酸钙含量、孔隙结构和最终加固效果等数据，探讨了颗粒尺寸对MICP加固砂土的影响。试验结果表明，细菌吸附率与颗粒尺寸间存在一定联系，颗粒尺寸越大，细菌吸附量相对越少；同时颗粒尺寸会影响试样固化过程及孔隙结构的发展，颗粒尺寸较小的试样能留住更多的营养物质；固化过程中，颗粒尺寸较小的砂样由于孔隙较小、渗透系数小等原因，试样上部易形成淤堵，从而导致试样加固效果不均；大颗粒尺寸的试样，孔隙较大、持水能力弱，产生的碳酸钙含量偏低并在试样下部堆积，从而导致加固效果较差。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10212' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020106" class="biaoti">基于石灰石粉钙源的微生物固化砂土试验研究</a>
+																
+								</dd>
+								<dd class="zuozhe">程瑶佳, 唐朝生, 刘 博, 泮晓华, 王殿龙, 吕 超, 李 昊</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			746-753.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020106" target="_blank">10.16108/j.issn1006-7493.2020106</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10212').style.display=='block') document.getElementById('Abstract10212').style.display='none'; else document.getElementById('Abstract10212').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1404</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10212','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (2156KB)
+										(<FONT color=red>
+
+
+
+
+1992
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020106#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020106#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10212" class="white_content zhaiyao">微生物诱导碳酸钙沉积（MICP）作用是一种新型的土体改良技术。钙源作为MICP反应中重要的反应物，对微生物诱导碳酸钙沉积的效果有重要的影响。目前应用最广泛的钙源——氯化钙（CaCl2），具有成本高，环境污染性大的缺点。为此，文章提出利用石灰石粉提取钙源，通过在石灰石粉中加入乙酸溶液，释放钙离子用于微生物固化土体。通过开展无侧限抗压强度试验以及微观结构的扫描电镜观测、碳酸钙含量测定等分析，验证利用石灰石粉提取的钙源用于微生物诱导碳酸钙沉积作用固化土体的可行性，同时与醋酸钙和氯化钙固化砂柱进行了对比分析。研究结果表明：（1）石灰石粉用于微生物固化土体具有可行性，固化后砂柱的强度和碳酸钙含量较高，结构完整性高；（2）不同钙源固化砂柱的力学特性不同但均呈典型的脆性破坏模式，其中醋酸钙固化砂柱的无侧限抗压强度略高于石灰石钙源固化砂柱，氯化钙固化砂柱的无侧限抗压强度则远低于前两者且表面更加粗糙，孔隙更多，破坏后的完整性更低；（3）不同钙源固化砂柱的碳酸钙含量不同。醋酸钙和石灰石钙源固化砂柱的碳酸钙含量相近，而氯化钙固化砂柱中碳酸钙含量较低。不同钙源固化砂柱的碳酸钙含量和无侧限抗压强度基本呈正相关关系；（4）醋酸钙和石灰石钙源固化砂柱中砂土颗粒的表面和接触点间均沉积大量碳酸钙，碳酸钙晶体主要为薄片状堆叠的方解石。氯化钙固化砂柱中碳酸钙沉积量低于前两者，碳酸钙晶体主要为六面体状的方解石；（5）不同钙源主要通过影响微生物成矿过程的晶型、晶貌、晶体含量、晶体分布及胶结特征来改变固化效果。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10213' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020200" class="biaoti">酶诱导碳酸钙沉淀（EICP）技术及其在岩土工程中的应用</a>
+																
+								</dd>
+								<dd class="zuozhe">曹光辉, 刘士雨, 俞 缙, 蔡燕燕, 胡 洲, 毛坤海</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			754-768.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020200" target="_blank">10.16108/j.issn1006-7493.2020200</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10213').style.display=='block') document.getElementById('Abstract10213').style.display='none'; else document.getElementById('Abstract10213').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+5125</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10213','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (4975KB)
+										(<FONT color=red>
+
+
+
+
+7398
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020200#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020200#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10213" class="white_content zhaiyao">通过酶诱导生成碳酸钙沉淀来改良土壤的技术被称为EICP，由于其应用广泛，在过去十多年来引起了越来越多的关注。文章从EICP的机理出发，总结植物脲酶和细菌脲酶的提取方法，探究脲酶、钙源、尿素、脱脂奶粉、温度和pH等因素对EICP胶结效果的影响，归纳检测EICP加固试样的强度、碳酸钙含量、微观结构和成分的方法，并对EICP在岩土工程的应用进行总结与评述。目的是展示目前国内外关于EICP的研究现状，展望未来的研究方向及需要克服的问题。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10214' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020071" class="biaoti">基于脲酶诱导碳酸钙沉积固化土体的研究进展</a>
+																
+								</dd>
+								<dd class="zuozhe">赖汉江, 崔明娟</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			769-774.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020071" target="_blank">10.16108/j.issn1006-7493.2020071</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10214').style.display=='block') document.getElementById('Abstract10214').style.display='none'; else document.getElementById('Abstract10214').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1922</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10214','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (2123KB)
+										(<FONT color=red>
+
+
+
+
+2077
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020071#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020071#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10214" class="white_content zhaiyao">诱导碳酸钙沉积的土体固化是近年来岩土工程领域新兴起的新型环保地基处理技术， 该技术利用产脲酶菌的微生物诱导碳酸钙沉积（Microbially Induced Calcite Precipitation，即MICP技术）或基于脲酶的酶诱导碳酸钙沉积（Enzyme Induced Carbonate Precipitation，即EICP技术），将松散的土体颗粒胶结成为整体，达到提高土体抗剪强度的目的。与MICP技术相比，EICP技术不存在生物安全风险，无需考虑是否有氧，且可适用于更小粒径土体的处理，因此具备广阔的实际工程应用前景。文章从脲酶类型与来源、EICP固化土体处理方法及EICP固化土体强度增长等方面，对近20年基于脲酶诱导碳酸钙沉积固化土体的研究进行了回顾与总结。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10215' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020107" class="biaoti">垃圾填埋场覆层甲烷生物减排技术综述</a>
+																
+								</dd>
+								<dd class="zuozhe">孙文静, 孔 溢, 陈学萍, 刘孝阳</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			775-783.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020107" target="_blank">10.16108/j.issn1006-7493.2020107</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10215').style.display=='block') document.getElementById('Abstract10215').style.display='none'; else document.getElementById('Abstract10215').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1593</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10215','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1348KB)
+										(<FONT color=red>
+
+
+
+
+1964
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020107#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020107#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10215" class="white_content zhaiyao">垃圾填埋场服役期间会因微生物降解有机物释放大量甲烷，即使有气体收集装置，仍有甲烷逃逸到大气中。甲烷气体是造成温室效应的重要气体之一。甲烷氧化菌是以甲烷为唯一碳源的微生物，具有其优良的甲烷氧化效能。在中小型填埋场、老旧填埋场及开启集气装置已不再经济的大型填埋场，可在填埋场覆层中掺入甲烷氧化菌，对甲烷进行生物氧化，减少垃圾填埋场的甲烷释放量，从而减少温室效应，达到环保的目的。文章回顾了近些年国内外对甲烷氧化菌及其甲烷氧化效能的相关研究，对甲烷氧化菌的分类及其甲烷氧化机理，影响甲烷氧化菌氧化效能的因素以及甲烷氧化菌在垃圾填埋场中的应用等研究成果进行了总结，并对其今后的研究和应用提出了展望。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10216' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020212" class="biaoti">大豆脲酶促沉碳酸钙改良砂土地基承载特性模型试验研究：基于静力触探试验</a>
+																
+								</dd>
+								<dd class="zuozhe">郎钞棚, 马 明, 邱立冬, 杨远江, 李明东</dd>
+								<dd class="kmnjq">
+									2021, 27(6):&nbsp;
+																			784-788.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020212" target="_blank">10.16108/j.issn1006-7493.2020212</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10216').style.display=='block') document.getElementById('Abstract10216').style.display='none'; else document.getElementById('Abstract10216').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+979</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10216','https://geology.nju.edu.cn','2021','1249');return false;">PDF</a> (1255KB)
+										(<FONT color=red>
+
+
+
+
+1464
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020212#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020212#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10216" class="white_content zhaiyao">大豆脲酶促沉碳酸钙（SUICP）是一种新型土体改良技术，碳酸钙充填土内孔隙、胶结土颗粒，必将提高地基承载力。为了定量研究SUICP 灌浆对砂土地基承载力的提高作用，开展了内径38.5 cm、高度100 cm的砂柱模型试验，碳酸钙沉积量为砂土质量的3%，基于静力触探试验对地基承载特性改良效果进行了研究。发现砂土地基SUICP 灌浆处理前的锥尖阻力平均值为0.564 MPa，处理后平均值为0.783 MPa，增加38.9%；侧壁摩阻力处理前平均值为19.08 kPa，处理后平均值为26.92 kPa，增加49.83%；砂土地基承载力处理前平均值为79.02 kPa，处理后平均值为108.64 kPa，增加了45.09%。SUICP灌浆提高地基承载特性的原因包括两个方面，一是碳酸钙将砂土颗粒黏结在一起使得颗粒变大，二是碳酸钙的填充作用使得土体更加密实。通过本研究证实了SUICP灌浆对砂土地基承载力的提高作用，解释了发生机理。研究中也发现砂土地基改良的均匀性并不理想，还要进一步探索其发生机理，并研发更好的灌浆技术提高均匀性。<br></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+																	</form>
+				</div>	
+			<!--目录end-->	
+			</ul>
+		</div>
+	</div>
+	<!--左end-->
+	
+	<script language="javascript">
+			$(document).ready(function () {
+			$("#lw").load("../../CN/model/gyx.htm");
+			});
+</script>
+
+
+<div class="right-sidebar">
+<!--办公-->
+<div class="office_list border border-radius">
+	<div class="title_1">在线办公</div>
+	<ul>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zztg.jpg"></a></li>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zzcg.jpg"></a></li>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zjsg.jpg"></a></li>
+		<li><a href="http://gxdzxbeditor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/bjbg.jpg"></a></li>
+		<li><a href="http://gxdzxbeditor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zbbg.jpg"></a></li>
+	</ul>		
+</div>
+<!--办公end-->
+<div class="tab_list2 border border-radius">
+	<div class="title_1">信息公告</div>
+		<ul style="height:245px;">
+		<div id="lw"></div>
+		</ul>
+	<div class="gd"><a href="../news/folder.do?folderId=1">更多&gt;&gt;</a></div>
+</div>
+
+<div class="tab_list border border-radius">
+		<div class="title_1"><i class="glyphicon glyphicon-link"></i> 友情链接</div>
+		<ul style="height:290px;">
+		 													<li class="icon_list1">
+			<a href="https://www.nju.edu.cn/" target="_blank" title="南京大学">
+			南京大学
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geojournals.cn/default.aspx" target="_blank" title="中国地学期刊门户网">
+			中国地学期刊门户网
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://earth.scichina.com/" target="_blank" title=" 中国科学D辑">
+			 中国科学D辑
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.annualreviews.org/journal/earth" target="_blank" title=" Annual Review of Earth and Planetary Sciences">
+			 Annual Review of Earth and Planetary Sciences
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.journals.elsevier.com/earth-science-reviews/" target="_blank" title="Earth-Science Reviews">
+			Earth-Science Reviews
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="https://pubs.geoscienceworld.org/geology" target="_blank" title=" Geology">
+			 Geology
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geojournals.cn/dzxben/ch/index.aspx" target="_blank" title="Acta Geologica Sinica (English Edition)">
+			Acta Geologica Sinica (English Edition)
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geosociety.org.cn/" target="_blank" title=" 中国地质学会">
+			 中国地质学会
+			</a>
+			</li>
+																																																																																			</ul>
+		<div class="gd"><a href="../column/column7.shtml">更多...</a></div>
+</div>
+
+
+</div>	
+	
+</div>
+</div>
+<!--中间end-->
+
+<!--底部-->
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('82703b9c22ab44e5b835ad1b9dac88fb')</script>
+<!--底部-->
+<div class="footer">
+<div class="banquan">
+		版权所有 &copy; 《高校地质学报》编辑部<br>
+	地址：南京市栖霞区仙林大道163号， 南京大学朱共山楼317室　邮编：210023　<br>	电话：025-83594340　  Email：gxdzh@nju.edu.cn<br>	技术支持：<a href="http://www.magtech.com.cn" target="_blank" class="baise">北京玛格泰克科技发展有限公司</a><br>
+	<script>record('82703b9c22ab44e5b835ad1b9dac88fb')</script>   
+				总访问量 <label id="ipVisitsSum"></label>, 
+				今日访问 <label id="ipDaySum"></label>, 
+				在线人数 <label id="currentOnLine"></label>
+</div>	
+</div>
+<!--底部end-->
+
+<!--返回顶部-->
+<div class="top_web" id="backtop" style="display:block;">
+    <span class="glyphicon glyphicon-menu-up" aria-hidden="true" ></span>
+</div>
+<script type="text/javascript">
+    $(document).ready(function(){
+        $("#backtop").hide();
+        $(window).scroll(function () {
+            if ($(this).scrollTop() >50) {
+                $('#backtop').fadeIn();
+            } else {
+                $('#backtop').fadeOut();
+            }
+        });
+        $('#backtop').click(function () {
+            $('body,html').animate({
+                scrollTop: 0
+            }, 500);
+        });
+        $("pre").addClass("prettyprint");
+        prettyPrint();
+    });
+</script>
+<!--返回顶部end-->	
+
+</BODY>
+<!--图片显示  弹出窗口-->
+<link rel="stylesheet" href="https://geology.nju.edu.cn/js/colorbox/colorbox.css" />
+<script src="https://geology.nju.edu.cn/js/colorbox/jquery.colorbox.js"></script>
+<!--图片显示  弹出窗口   结束-->
+</HTML>

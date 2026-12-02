@@ -1,0 +1,1393 @@
+1
+0
+1
+½
+MILE
+1
+0
+1
+0.5
+KILOMETER
+Geologic Map of the Castle Rock 7.5' Quadrangle, Arizona and California
+By
+ P. Kyle House, Barbara E. John, Daniel V. Malmon, Debra Block, L. Sue Beard, Tracey J. Felger, Ryan S. Crow, Jonathan E. Schwing, and Colleen E. Cassidy
+2018
+SCALE 1:24,000
+Bedrock geology compiled and modified from John
+(1987) and Miller and John (1999) by L.S. Beard and D.
+Block. Surficial geology mapped by P.K House and D.V.
+Malmon between 2008 and 2017
+GIS support provided by E. Mennow
+Edited by J.L Zigler
+Manuscript approved for publication June 18, 2018
+Base from U.S. Geological Survey Castle Rock and
+Lake Havasu City North Digital Raster Graphics (DRGs)
+Coordinate System: NAD 1983 UTM Zone 11N
+Projection: Transverse Mercator
+Datum: North American 1983
+U.S. Department of the Interior
+U.S. Geological Survey
+Arizona
+California
+Nevada
+MAP LOCATION
+Scientific Investigations Map 3411
+Pamphlet accompanies map
+CONTOUR INTERVAL 40 FEET
+DOTTED LINES REPRESENT 20-FOOT CONTOURS
+Any use of trade, product, or firm names in this publication is for descriptive purposes only and does not
+imply endorsement by the U.S. Government
+This map was printed on an electronic plotter directly from digital files. Dimensional calibration may vary
+between electronic plotters and between X and Y directions on the same plotter, and paper may change
+size due to atmospheric conditions; therefore, scale and proportions may not be true on plots of this
+map.
+For sale by U.S. Geological Survey, Information Services, Box 25286, Federal Center, Denver, CO 80225,
+1–888–ASK–USGS
+Digital files available at https://doi.org/10.3133/sim3411
+Suggested Citation: House, P.K., John, B.E., Malmon, D.V., Block, D., Beard, L.S., Felger, T.J., Crow, R.S.,
+Schwing, J.E., and Cassidy, C.E, 2018, Geologic map of the Castle Rock 7.5' quadrangle, Arizona and
+California: Scientific Investigations Map 3411, pamphlet 15 p., scale 1:24,000,
+https://doi.org/10.3133/sim3411.
+ISSN 2329-132X (online)
+https://doi.org/10.3133/sim3411
+CORRELATION OF MAP UNITS
+MISCELLANEOU S
+DEPOSITS
+PIEDMONT 
+ALLU VIU M
+OF THE MOHAVE AND 
+CHEMEHU EVI MOU NTAINS
+ALLU VIU M OF THE COLORADO RIVER
+AND RELATED DEPOSITS
+QU ATERNARY
+Che me hu e vi Formation
+Bu llhe ad 
+Allu viu m
+Bou se
+Formation
+Ple istoce ne
+Plioce ne
+Mioce ne
+Che me hu e vi Mou ntains
+Plu tonic Su ite of
+John and Woode n (1990)
+Whale Mou ntain
+Se qu e nce
+Olig oce ne ?
+Holoce ne
+PIEDMONT 
+ALLU VIU M OF THE MOHAVE 
+AND CHEMEHU EVI MOU NTAINS
+ALLU VIU M OF THE COLORADO RIVER AND RELATED DEPOSITS
+Young piedmont alluvium, undivided (recent to upper Pleistocene)
+Unit 4 (low er Holocene(?) to upper Pleistocene)
+Unit 4a (upper Pleistocene)
+Older piedmont alluvium (middle Pleistocene to upper Pliocene(?))
+Intermediate-ag e piedmont alluvium, undivided (low er Holocene(?) to middle(?) Pleistocene)
+Unit 3 (upper Pleistocene)
+Unit 3b (upper Pleistocene)
+Unit 3a (upper Pleistocene) 
+Unit 2 (upper middle to middle(?) Pleistocene)
+Inactive piedmont alluvium (middle Holocene to upper Pleistocene)
+Riverside terrace sediments, undivided (upper Pleistocene)
+Terrace 3
+Terrace 2
+Terrace 1
+Alluvium of Blythe, Lak e Havasu deltaic facies (1938 to present)
+Chemehuevi Formation, undivided (upper Pleistocene)
+Sand-dominated facies
+Mud-dominated facies
+Older sand and mud deposits (upper Pleistocene)
+Boulder cong lomerate  (low er(?) Pleistocene to Pliocene)
+Bouse Formation, undivided (low er Pliocene)
+Clay, silt, and sand
+Marl or limestone
+Alluvium of Castle Rock (upper Miocene)
+Paleochannel-fill cong lomerate (low er Pliocene to upper Miocene)
+Older fang lomerate (upper Miocene)
+Granite-clast fang lomerate (Miocene)
+Granite meg abreccia (Miocene)
+Gneiss-clast meg abreccia (Miocene)
+ALLU VIAL 
+AND MEGABRECCIA DEPOSITS (SYN-EXTENSIONAL)
+LIST OF MAP UNITS
+CENOZOIC VOLCANIC ROCKS AND SEDIMENTS
+Basalt (Miocene)
+Sandstone (Miocene)
+Peach Spring Tuff (Miocene)
+V olcanic flow s and intrusions (Miocene and Olig ocene(?))
+Tw o-mica g ranodiorite and monzog ranite (Cretaceous)
+Chemehuevi Peak g ranodiorite (Cretaceous)
+Biotite g ranodiorite (Cretaceous)
+Porphyritic hornblende-biotite g ranodiorite (Cretaceous)
+MESOZOIC PLU TONIC ROCKS
+Che me hu e vi Mou ntains Plu tonic Su ite of John and Woode n (1990)
+Whale Mou ntain Se qu e nce
+Hornblende-biotite quartz diorite and quartz monzodiorite (Cretaceous or Jurassic)
+Biotite monzog ranite to syenog ranite (Cenozoic or Mesozoic)
+PROTEROZOIC ROCKS
+Porphyritic monzog ranite (Mesoproterozoic)
+Gneiss and mig matite (Paleoproterozoic)
+Mylonitized g neiss and mig matite (Paleoproterozoic)
+V olcanic-clast fang lomerate (Miocene)
+Bullhead 
+Alluvium (low er Pliocene)
+MISCELLANEOU S DEPOSITS
+Disturbed g round (recent)
+EXPLANATION OF MAP SYMBOLS
+Fault—Showing dip valu e and dire ction; solid whe re location is accu rate ; long dash
+       whe re location is approximate ; dotte d whe re location is conce ale d
+Detachment fault—Hachu re s on u ppe r plate ; solid whe re location is accu rate ;
+        dotte d whe re location is conce ale d
+Lineament
+Fluvial terrace scarp—Solid whe re location is accu rate ; dashe d whe re location is
+        approximate ; qu e rie d whe re ide ntity or e xiste nce is u nce rtain
+Shoreline—Contact arou nd ope n wate r or partially su b me rg e d u nits su ch as sandb ars and
+         marshe s; solid whe re location is accu rate ; dashe d whe re location is approximate
+Eolian sand deposits (Holocene to upper(?) Pleistocene)
+Gradational contact
+[Se e De scription of Map U nits (in pamphle t) for comple te u nit de scriptions. Some u nit e xposu re s on the printe d or 
+plotte d map are too small to disting u ish the color for u nit ide ntification. The se u nits are lab e le d whe re possib le , and
+u nlab e le d u nits are attrib u te d in the datab ase ]
+U nconformity
+Te rtiary or
+Cre tace ou s
+CRETACEOU S
+PROTEROZOIC
+Cre tace ou s 
+and (or) Ju rassic
+V olcanic-clast meg abreccia (Miocene)
+Horizontal bedding
+Inclined bedding —Showing strike and dip
+Inclined metamorphic foliation—Showing strike and dip
+Inclined mylonitic foliation— Showing strike and dip
+Inclined alig ned-mineral lineation—Showing b e aring and plu ng e . May b e comb ine d
+       with othe r symb ols
+V ertical flow banding , lamination, layering , or foliation in
+    ig neous rock —Showing strike
+Inclined flow banding , lamination, layering , or foliation in 
+    ig neous rock —Showing strike and dip
+Rive rside te rrace
+se dime nts
+Golden g ravel facies
+Sandstone and cong lomerate (Miocene)
+BASIN-FILL SEDIMENTS
+(POST-EXTENSIONAL)
+BASIN-FILL SEDIMENTS (POST-EXTENSIONAL)
+ALLU VIAL 
+AND MEGABRECCIA DEPOSITS
+(SYN-EXTENSIONAL)
+CENOZOIC VOLCANIC ROCKS
+AND SEDIMENTS
+35
+23
+50
+15
+47
+Active piedmont alluvium (upper to middle Holocene)
+Peach Spring Tuff-clast meg abreccia (Miocene)
+Sedimentary breccia (Miocene)
+Alluvium of Palo V erde Mesa (low er(?) Pleistocene)
+Gneiss-clast fang lomerate (Miocene)
+Unit 4b (low er Holocene(?) to upper Pleistocene)
+Allu viu m of Blythe
+Gravel facies
+Allu viu m of
+Palo Ve rde Me sa
+Late
+Ple istoce ne
+Historical
+Early Plioce ne
+Normal fault—Bar and b all on downthrown b lock; solid whe re location is accu rate ;
+        dotte d whe re location is conce ale d
+Fluvial transport direction
+Sediment transport direction determined from imbrication
+Sediment transport direction determined from flute casts
+Microfossil sample locality—Showing sample nu mb e r
+Golden sand facies
+Contact—Solid whe re location is accu rate ; long dash whe re location is approximate ;
+        short dash whe re location is infe rre d; dotte d whe re location is conce ale d;
+        qu e rie d whe re ide ntity or e xiste nce is u nce rtain
+TERTIARY
+Mf12892
+Geochronolog y sample locality—Showing sample nu mb e r and ag e
+MESOZOIC PLU TONIC ROCKS
+PROTEROZOIC ROCKS
+CMT-17
+15.24±0.02 Ma
+Qi
+qm
+Qi3
+Tv
+QTa
+Qcr
+d
+Tfo
+QTcb
+Qi3b
+d
+Tbo
+Tcb
+Qy
+Qe
+Qch
+Qi3a
+Qi4
+Qi
+Tv
+Ts
+Tb
+Qchg
+Yg
+Kg
+Qy
+Qe
+Ts
+Tbos
+qm
+Tvf
+Tfc
+Tb
+Tfo
+Tgf
+Yg
+Kg
+Qi3
+Qi4
+Qi2
+Qcr
+Tss
+Tcb
+Tsb
+Tac
+Tps
+Tfc
+Tvf
+Tbo
+Tgf
+Kbg
+Kgd
+Xgn
+Kpg
+Qco
+Qy2
+Qcp
+Qch
+Qy1
+Tbocm
+Qco
+Qi2
+Tvm
+QTa
+Tss
+Tgm
+Tgnf
+Tac
+Tsb
+Qi3a
+Qi4b
+Qi4a
+Qi3b
+Qcr1
+Qcr2
+Qcr3
+Qcr3
+Qcr2
+Qcr1
+Kpg
+Xgn
+Kgd
+Kbg
+Tbos
+Qy2
+Qcp
+Qy1
+KJqd
+Qchs
+Qchs
+Tvm
+Qcbd
+Qchg
+Tgm
+QTcb
+Tgnf
+Tvpm
+Tgnm
+Qi4b
+Qchm
+Xmgn
+Qchm
+Qi4a
+Tbogs
+KJqd
+Tbogg
+Qcbd
+Tvpm
+Tbocm
+Tgnm
+Xmgn
+Tbogs
+Tbogg
+Tps
+1000
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000 FEET
+John (1987a)
+Miller and John (1999)
+INDEX MAP SHOWING PUBLISHED GEOLOGIC MAPPING
+ SOURCES FOR THE CASTLE ROCK 7.5' QUADRANGLE
+Mf12892
+Mf12895
+CMT-17
+15.24±0.02 Ma
+CMT-4
+13.9±0.1 Ma
+92JM25
+15.54±0.03 Ma
+3
+45
+18 12
+20
+20
+30
+15
+20
+38
+39
+27
+30
+23
+25
+14
+8
+4
+9
+46
+45
+20
+10
+60
+30
+5
+7
+2
+70
+60
+16
+22
+10
+20
+65
+80
+16
+65
+15
+45
+50
+50
+75
+50
+70
+70
+10
+25
+7
+50
+70
+60
+75
+25
+50
+22
+10
+14
+40
+35
+30
+5
+5
+15
+32
+20
+24
+70
+30
+35
+12
+40
+20
+40
+32
+32
+32
+30
+22
+30
+41
+10
+21
+45
+40
+11
+15
+60
+40
+16
+41
+46
+22
+15
+36
+46
+46
+55
+55
+10
+56
+30
+18
+30
+70
+37
+52
+32
+35
+10
+46
+31
+40
+30
+51
+43
+33
+41
+41
+25
+25
+35
+36
+40
+30
+30
+55
+25
+16
+44
+25
+75
+45
+34
+42
+4
+25
+75
+70
+38
+45
+32
+65
+20
+62
+38
+83
+51
+34
+19
+15
+25
+34
+16
+14
+11
+34
+34
+23
+14
+22
+40
+58
+31
+25
+8
+17
+45
+52
+40
+55
+25
+55
+56
+60
+35
+18
+35
+15
+20
+40
+41
+35
+25
+30
+65
+50
+25
+45
+30
+25
+25
+45
+20
+25
+72
+40
+35
+65
+42
+24
+25
+43
+35
+45
+25
+20
+34
+30
+43
+30
+50
+15
+61
+19
+8
+29
+36
+39
+17
+20
+24
+30
+20
+26
+32
+22
+33
+26
+25
+30
+60
+20
+30
+60
+80
+70
+41
+45
+45
+6
+20
+21
+26
+13
+33
+19
+30
+26
+18
+18
+18
+4
+8
+4
+3
+5
+8
+3
+34
+25
+15
+21
+13
+11
+30
+5
+21
+7
+2
+5
+60
+5
+10
+3
+72
+48
+36
+53
+54
+45
+44
+24
+46
+57
+28
+21
+15
+40
+15
+20
+47
+26
+23
+26
+14
+60
+68
+36
+22
+13
+20
+30
+55
+40
+36
+12
+30
+24
+10
+38
+60
+80
+70
+28
+18
+11
+35
+27
+24
+10
+3
+40
+19
+Kg
+qm
+Tvf
+Qy
+Qi
+Qy
+Qy
+Qy2
+Qy2
+Qy2
+Tfo
+Qi4
+Qe
+Tv
+Tv
+Qy
+Yg
+Qi
+Tv
+Qy2
+Qy
+qm
+QTa?
+Tfo
+Tcb
+Qi4b
+Xgn
+Tgf
+Tfo?
+Kpg
+QTa
+Tvf
+Xgn
+Qcbd
+Kbg
+Kpg
+Qi3
+Xgn
+Tvf
+Kgd
+Kpg
+Tac
+Qi3
+Qchs
+Tgf
+Kgd
+Xgn
+Qcbd
+QTa
+Tgf
+Tgf
+Qcbd
+Qcbd
+Kgd
+Qi3b
+Tgf
+Qch
+Qi2
+Qi2
+Tvf
+QTa
+Qi3a
+Qi3a
+KJqd
+Qi3a
+Qchs
+Tbos
+Qi3a
+Xmgn
+Xmgn
+Tgnf
+Tvf
+Xmgn
+Qchm
+Qi3b
+Qchs
+Qi3b
+Qi3b
+Xmgn
+Qi3b
+Xmgn
+Qi3a
+Qi3a
+Qi4a
+Qi3b
+Qi3b
+Qchs
+Qi3b
+Qi3b
+Qi3a
+Xmgn
+Qcr3
+Qcr3
+Qcr3
+Qcr3
+Qcr2
+Qchg
+Qchg
+Qcr1
+Qi3b
+Qch?
+Tfo
+Qi4
+Qi4
+QTa
+Qcr3
+Tbocm
+Tbos
+Qi3
+Qy1
+Qi3b
+Qi4b
+Qi3b
+Qi2?
+Tfo
+Tfo
+Qi3b
+Qi4
+Tbocm
+Tbocm
+qm
+Qy1
+Qi3a
+Qi3a
+Qcp
+Qi4b
+Tbos?
+Tcb?
+Qi3b
+Qchg
+Tcb?
+Qy2
+Tb
+Qchg
+Qi3a
+Xmgn
+Qi3a
+Qy1
+Qch
+Qi3b
+Qi4
+Qi4
+Qy1
+Tcb
+Qchg
+Qcr3
+Qi3b
+Qi3b
+Qi4
+Qch
+Qi3b
+Tfc
+Qi3
+Qy
+Qi2?
+Qi3
+Tv
+Qi3a
+Qch?
+Qchg
+Qi3a
+Tbocm
+Qi3a
+Tbocm
+Qi3
+Tv
+Qch
+QTa
+Qch
+Qch?
+Qi3
+Tv
+Qch
+Qco
+Tb
+Qi3a
+Qi4a
+Qi3a
+Qchg
+Tbocm
+Qy1
+Qi4
+Tbocm
+Qcr2
+Qe
+Qcr2
+Tcb
+Qcr3
+Qchm
+Qi3a
+Qi3b
+Tfo
+Qi4
+Qy1
+QTa
+Qi2?
+QTa
+Tcb
+Qe
+Tcb
+Qchg
+Qi4
+Qcr1
+Qi3b
+Tgm
+Tvf
+Tfo
+Tgf
+Tb
+Tv
+Tv
+Qcr2
+Qch?
+Qchm
+Tps
+Qi3
+Tss
+Tss
+Qco
+Qi3b
+Qi4
+Qchg
+Qcbd
+Tfo
+Qi3a
+Qi3b
+QTa
+Qi
+Qi2?
+Qi3b
+qm
+QTa
+Tps
+Qi3
+Qchm
+Qi3
+Qi4a
+Qi2
+d
+Tac
+Tb
+Qcr3
+qm
+Tbocm
+Tbos
+Tbogs
+Tbocm
+d
+Xgn
+Xgn
+Qi4
+Qi3?
+Tfc
+QTcb
+Tcb
+d
+Tss
+QTcb
+Qchg
+Tfo
+Qi3
+Qi4b
+Tcb
+Qi
+Tbocm
+Tv
+Qco
+Tbogs
+Tgf
+Tgf
+Qch?
+Qcr3
+Qco
+Qchg
+Tcb?
+Qi3
+Qy1
+Qi2?
+QTa?
+Qe
+Qi4b
+Tvm
+Tss
+Tgnm
+Tvpm
+Tgm
+Tvm
+Tsb
+Qi4a
+Qi3b
+Qcr
+Tb
+Tvm
+Tps
+Tps
+Qi3b
+Tbogg
+Tbocm
+Tbogs
+Qy2
+Qy
+Qchm
+Qchs
+Qy2
+QTcb
+Qi4a
+Qi4b
+Kbg
+Tvm
+Tvf
+Tcb
+Tvf
+Tps
+Qe
+d
+Qy
+Qcr2
+Qcr2
+Qcr1
+Qcr3
+Qchm
+Tbo
+Kg
+Xgn
+Xgn
+QTa
+QTa
+Qi3
+Tsb
+Tvm
+QTa
+Tb
+Tgm
+Tvm Tgnf
+Tgm
+Qy
+Tvm
+Qi4a
+Qi4b
+Qy1
+Xgn
+Qy2
+Tps
+Qi3
+Qi4
+Qch
+Qi
+Qi3
+Qi
+Qi3
+Qi2
+Qch
+Xgn
+Tss
+Tps
+Tgf
+QTcb
+Qch
+Qch
+Tfo
+Qi3b
+Qch
+Tfo
+Qy
+Qcr
+Tfo?
+Qi3a
+Tvf
+Qy
+Qcr
+Qi2?
+Qcr3
+Qch
+Qcbd
+Qy
+Qch
+Tvf
+Qi3
+Qy2
+Tfo
+Qcr1
+Tgnf
+Qi3?
+Qi3b
+Qy
+Qi4a
+Qi2
+Qi3b
+Tcb
+QTa
+Qch?
+Qi3b
+Qcbd
+Qy2
+Qi4a
+Qi3a
+Qi3a
+Qi3
+Qi4
+Qi3
+Qi2
+Qi3b
+Qi3
+Qi3
+Qi3a
+Qi4
+Qy1
+Qi3a
+Qi2?
+Qy1
+Qi
+Qi3
+Qi
+Kgd
+Qy1
+Kbg
+Xmgn
+Kg
+Qi4
+Qi4
+Qi4a
+Qi3a
+Qy
+QTa
+Qi3b
+Qi3
+Qi3
+QTa
+Qi3b
+Qi3a
+QTa
+Qi3
+Qy1
+Qi4
+Qi3b
+Kbg
+Kg
+Qi3b
+Qi3
+Qi3
+Qi4
+Qi3b
+Qy1
+Qi3b
+Qch
+Qy
+Qchs
+Qi3
+Qi3b
+Qchg
+Qch
+Qy
+Tfo
+Qcr3
+Qi3
+Qch
+Qi3b
+Qchg
+Qi3b
+Qch
+Qch
+Qchm
+Qy1
+Qchg
+Qch?
+Qch?
+Tcb?
+Qi4
+Qi3a
+Qi3a
+Qchg
+Qch
+Qy1 Qchg
+Qch?
+Qi3a
+Qi3a
+Qi4
+Tfo
+Tcb?
+Qcr3
+Qy1
+Qch
+Qchg
+Qcr3
+Qi3b
+Tcb
+Qchg
+Qi3b
+Qy1
+Qchg
+Qi4a
+Qi3b
+Qch
+Qch?
+Qi4a
+Qi4b
+Qy1
+Qchg
+Qi3b
+Tcb
+Qy2
+Qch
+Qi4
+Qy1
+Qchg
+Qi3b
+Qi4
+Qi4b
+Qy1
+Qi4
+Qy1
+Qchg
+Qi4a
+Qi4b
+Qcr3
+Qi4
+Qi4b
+Qi3b
+Qcp
+Qi4b
+Qi4
+Qy1
+Qi3b
+Qi4
+qm
+Qi4
+Qi4
+Qi4b
+Qi4
+Qi4a
+Qi4a
+Qi3b
+Tfo
+qm
+Tcb
+Tbos
+Tbos
+Qy1
+Qi3b
+Qi3b
+Qi3a
+Qi4
+Qi3b
+QTa
+QTa
+qm
+QTa
+Qi3
+Qy1
+Tbogg
+Qy2
+Qy1
+Qi3b
+Qy1
+qm
+QTa?
+Qi
+Tbocm
+Xgn
+Qi3b
+QTa?
+Qy1
+d
+d
+Qy1
+Qcbd
+Qcbd
+Qi3
+Qchg
+Tac
+Qy1
+Qch
+Qy
+Qchm
+Qchm
+Tcb
+Tcb
+Tac
+Qchg
+Qe
+Qch
+Qi3b
+Qi4
+Qe
+Qi3
+Qchm
+Qe
+Qy
+Qy2
+Qch
+Qchm
+Qy1
+Qch
+Qy
+Qy1
+Qch
+Qi3b
+Qi2
+Qi3
+Qy1
+Qi3a
+Qi4
+Qch
+Qi3b
+Tvf
+Qch
+Tb
+Qi4b
+Qi4a
+Qchm
+Qe
+Qch
+Qchs
+Qchm
+Qch
+Qchm
+Tcb
+Qchm
+Tac
+Tac
+QTa
+QTcb
+Tfo
+Qi3
+Qchg
+Qcr
+QTa?
+Qch
+Qchg
+Qy
+Tcb
+Qchg
+Qe
+Qy
+Qi3b
+Qchm
+Tvf
+Qi4a
+Qi
+Qi3b
+Qy1
+Qi3a
+Qi
+Tss
+Qch
+Qi3b
+Tb
+Tb
+Tps
+Qi
+Qi4
+Tvf
+Tb
+Qch
+Qi3b
+Tss
+Tss
+Tvm
+Qch
+Qch
+Qi3b
+Qi4
+Qi3
+Qi3b
+Qi3a
+Qi3
+Qchm
+Qi
+Qy
+Qi3
+Qi3
+Qi3b
+Tps
+Tvm
+Ts
+Tv
+Tv
+Kbg
+114°22'30"
+114°22'30"
+114°30'
+114°30'
+34°37'30"
+34°37'30"
+34°30'
+34°30'
+114°22'30"
+114°22'30"
+114°25'
+114°25'
+114°27'30"
+114°27'30"
+34°37'30"
+34°35'
+34°35'
+34°32'30"
+34°32'30"
+114°30'
+34°37'30"
+34°30"
+34°30'
+114°30'
+APPROXIMATE MEAN
+DECLINATION, 2018
+MAGNETIC
+NORTH
+TRUE
+NORTH
+11°
+M
+O
+H
+A
+V
+E
+M
+T
+S

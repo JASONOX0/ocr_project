@@ -1,0 +1,385 @@
+{
+  "schema": "geology-label-review/v1",
+  "document_sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+  "project_id": "pdf-f5b8237d31cc8556",
+  "revision": 0,
+  "updated_at": "2026-11-06T04:51:41.576+00:00",
+  "annotations": [
+    {
+      "id": "S0001",
+      "bbox": [
+        1466.1,
+        515.0017,
+        1474.3,
+        520.9
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0002",
+      "bbox": [
+        1422.2,
+        521.6,
+        1425.5,
+        527.8
+      ],
+      "text": "δ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0003",
+      "bbox": [
+        1253.3,
+        541.0,
+        1276.3,
+        550.6
+      ],
+      "text": "πγδPt_{□}¹",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0004",
+      "bbox": [
+        1418.0,
+        541.5,
+        1426.2,
+        548.9
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0005",
+      "bbox": [
+        1275.7,
+        575.1,
+        1282.7,
+        583.1
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0006",
+      "bbox": [
+        1172.4,
+        577.2,
+        1179.9,
+        584.4
+      ],
+      "text": "δμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0007",
+      "bbox": [
+        1402.4,
+        589.5,
+        1408.8,
+        595.2
+      ],
+      "text": "N",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0008",
+      "bbox": [
+        1217.2,
+        606.9,
+        1224.7,
+        614.1
+      ],
+      "text": "δμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0009",
+      "bbox": [
+        1239.7,
+        619.8,
+        1247.2,
+        627.0
+      ],
+      "text": "δμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0010",
+      "bbox": [
+        1226.9,
+        655.7,
+        1233.2,
+        661.4
+      ],
+      "text": "N",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0011",
+      "bbox": [
+        1136.1,
+        660.9,
+        1142.5,
+        666.6
+      ],
+      "text": "N",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0012",
+      "bbox": [
+        1190.3,
+        698.3,
+        1197.3,
+        706.4
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0013",
+      "bbox": [
+        1224.2,
+        710.7,
+        1231.7,
+        717.9
+      ],
+      "text": "δμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0014",
+      "bbox": [
+        1264.7,
+        722.9,
+        1286.7,
+        732.2
+      ],
+      "text": "πγδPt_{□}^{□}",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0015",
+      "bbox": [
+        1167.2,
+        729.6,
+        1174.2,
+        737.7
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0016",
+      "bbox": [
+        1458.0,
+        762.7,
+        1464.4,
+        768.4
+      ],
+      "text": "N",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0017",
+      "bbox": [
+        1135.6,
+        776.1,
+        1143.2,
+        783.4
+      ],
+      "text": "δμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0018",
+      "bbox": [
+        1325.2,
+        782.3,
+        1332.2,
+        790.4
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0019",
+      "bbox": [
+        1408.2,
+        804.8,
+        1414.6,
+        810.4
+      ],
+      "text": "N",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0001",
+      "bbox": [
+        1480.2,
+        608.4,
+        1484.49318,
+        614.1
+      ],
+      "text": "□",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0001",
+      "bbox": [
+        1340.1,
+        617.8,
+        1343.2,
+        620.7
+      ],
+      "text": "^",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0002",
+      "bbox": [
+        1341.1,
+        621.0,
+        1344.8,
+        624.1
+      ],
+      "text": "□□",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    }
+  ],
+  "coverage": [],
+  "events": []
+}

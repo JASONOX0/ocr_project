@@ -1,0 +1,764 @@
+{
+  "revision": 28,
+  "reviews": {
+    "S0029": {
+      "signature": "395f9453d345ddb07d067ad3a2fd90953634e15e66080b29dcd75f83b0d2a5ca",
+      "choices": {
+        "P15395-0": "F00050-001"
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T10:35:57.920+00:00"
+    },
+    "S0049": {
+      "signature": "2d2c1a5b513be654fba625e4ce834d0a023383d7dd762a57814a6854df05e9c3",
+      "choices": {
+        "P15392-0": "F00068-001",
+        "P15393-0": "F00073-001"
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "还有一个引导线没有提取到区域",
+      "status": "problem",
+      "updated_at": "2026-11-17T10:36:14.695+00:00"
+    },
+    "S0073": {
+      "signature": "142edd871e523422a55d98f1ff74eed654b113d0e8f73e63bb737c81b715b308",
+      "choices": {
+        "P15445-0": "F00104-001",
+        "P15249-0": "F00107-001"
+      },
+      "issues": [
+        "line_wrong"
+      ],
+      "note": "只有一条引导线，另外一个是别的引导线",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:14:01.446+00:00"
+    },
+    "S0002": {
+      "signature": "3e8fe416518832a1c3b9fee6f4bb38272ac5e4a27f361f3d50cc594f10526beb",
+      "choices": {
+        "P15439-0": null,
+        "P15438-0": null,
+        "P15437-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:15:36.970+00:00"
+    },
+    "S0031": {
+      "signature": "9871c5a05b6b9559f25f4f7c254016fe5bc93d6ded7c320871a87a6a96fe7bf6",
+      "choices": {
+        "P15261-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:15:45.309+00:00"
+    },
+    "S0047": {
+      "signature": "d116ff6bce5f132c2ccee25c4c99c974b948deac303f757449a647e393a58b0b",
+      "choices": {
+        "P15288-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:15:50.041+00:00"
+    },
+    "S0059": {
+      "signature": "d24f09f8620e46ef6c91e69cefe9a67c06aaf528ddbd1572798e690a34ffa677",
+      "choices": {
+        "P15287-0": "F00087-001",
+        "P15286-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:16:01.889+00:00"
+    },
+    "S0062": {
+      "signature": "c58bd094b133db5e94a7115818b8dd15e8f3fa3c0752c5f557abc8cf63b72e7f",
+      "choices": {
+        "P15271-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:16:27.907+00:00"
+    },
+    "S0082": {
+      "signature": "7b9a75d6fc7d93ba4ae43baac886e50813c5f1473d532dcb74a747b6a22dd46d",
+      "choices": {
+        "P15280-0": null,
+        "P15279-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T03:16:38.036+00:00"
+    },
+    "S0037": {
+      "signature": "21ede529921304e5ba98a6a6311fe8c1acdbb6a2db72ec58e052c43940ce2603",
+      "choices": {
+        "P15253-0": null
+      },
+      "issues": [
+        "region_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T10:37:08.880+00:00"
+    },
+    "S0100": {
+      "signature": "efeb108ed24a9d3eea497b00e6810e3dc9ecb5c6f62435760e1b77c1f9f9d180",
+      "choices": {
+        "P15216-0": "F00143-001"
+      },
+      "issues": [
+        "line_missing"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T10:38:41.102+00:00"
+    },
+    "S0155": {
+      "signature": "0138e3ec69e42cb93b3e84ddc3221c8418975800a4302497f3b0cae04cdf6dfd",
+      "choices": {
+        "direct": "F00147-001"
+      },
+      "issues": [
+        "box"
+      ],
+      "note": "",
+      "status": "problem",
+      "updated_at": "2026-11-17T10:39:08.289+00:00"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-11-17T03:12:14.709+00:00",
+      "label_id": "S0029",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "395f9453d345ddb07d067ad3a2fd90953634e15e66080b29dcd75f83b0d2a5ca",
+        "choices": {
+          "P15395-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:12:14.709+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:12:48.106+00:00",
+      "label_id": "S0029",
+      "action": "problem",
+      "before": {
+        "signature": "395f9453d345ddb07d067ad3a2fd90953634e15e66080b29dcd75f83b0d2a5ca",
+        "choices": {
+          "P15395-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:12:14.709+00:00"
+      },
+      "after": {
+        "signature": "395f9453d345ddb07d067ad3a2fd90953634e15e66080b29dcd75f83b0d2a5ca",
+        "choices": {
+          "P15395-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:12:48.106+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:13:14.956+00:00",
+      "label_id": "S0049",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "2d2c1a5b513be654fba625e4ce834d0a023383d7dd762a57814a6854df05e9c3",
+        "choices": {
+          "P15392-0": "F00068-001",
+          "P15393-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "还有一个引导线没有提取到区域",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:13:14.956+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:14:01.446+00:00",
+      "label_id": "S0073",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "142edd871e523422a55d98f1ff74eed654b113d0e8f73e63bb737c81b715b308",
+        "choices": {
+          "P15445-0": "F00104-001",
+          "P15249-0": "F00107-001"
+        },
+        "issues": [
+          "line_wrong"
+        ],
+        "note": "只有一条引导线，另外一个是别的引导线",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:14:01.446+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:14:09.142+00:00",
+      "label_id": "S0049",
+      "action": "problem",
+      "before": {
+        "signature": "2d2c1a5b513be654fba625e4ce834d0a023383d7dd762a57814a6854df05e9c3",
+        "choices": {
+          "P15392-0": "F00068-001",
+          "P15393-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "还有一个引导线没有提取到区域",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:13:14.956+00:00"
+      },
+      "after": {
+        "signature": "2d2c1a5b513be654fba625e4ce834d0a023383d7dd762a57814a6854df05e9c3",
+        "choices": {
+          "P15392-0": "F00068-001",
+          "P15393-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "还有一个引导线没有提取到区域",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:14:09.142+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:14:21.156+00:00",
+      "action": "grid",
+      "cell_id": "R1C1",
+      "before": [],
+      "after": [
+        "R1C1"
+      ]
+    },
+    {
+      "at": "2026-11-17T03:14:23.179+00:00",
+      "action": "grid",
+      "cell_id": "R1C2",
+      "before": [
+        "R1C1"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2"
+      ]
+    },
+    {
+      "at": "2026-11-17T03:14:26.668+00:00",
+      "action": "grid",
+      "cell_id": "R1C3",
+      "before": [
+        "R1C1",
+        "R1C2"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3"
+      ]
+    },
+    {
+      "at": "2026-11-17T03:15:36.970+00:00",
+      "label_id": "S0002",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "3e8fe416518832a1c3b9fee6f4bb38272ac5e4a27f361f3d50cc594f10526beb",
+        "choices": {
+          "P15439-0": null,
+          "P15438-0": null,
+          "P15437-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:15:36.970+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:15:45.309+00:00",
+      "label_id": "S0031",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "9871c5a05b6b9559f25f4f7c254016fe5bc93d6ded7c320871a87a6a96fe7bf6",
+        "choices": {
+          "P15261-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:15:45.309+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:15:50.041+00:00",
+      "label_id": "S0047",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "d116ff6bce5f132c2ccee25c4c99c974b948deac303f757449a647e393a58b0b",
+        "choices": {
+          "P15288-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:15:50.041+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:16:01.889+00:00",
+      "label_id": "S0059",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "d24f09f8620e46ef6c91e69cefe9a67c06aaf528ddbd1572798e690a34ffa677",
+        "choices": {
+          "P15287-0": "F00087-001",
+          "P15286-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:16:01.889+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:16:06.547+00:00",
+      "action": "grid",
+      "cell_id": "R1C4",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4"
+      ]
+    },
+    {
+      "at": "2026-11-17T03:16:27.907+00:00",
+      "label_id": "S0062",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "c58bd094b133db5e94a7115818b8dd15e8f3fa3c0752c5f557abc8cf63b72e7f",
+        "choices": {
+          "P15271-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:16:27.907+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:16:38.036+00:00",
+      "label_id": "S0082",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "7b9a75d6fc7d93ba4ae43baac886e50813c5f1473d532dcb74a747b6a22dd46d",
+        "choices": {
+          "P15280-0": null,
+          "P15279-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:16:38.036+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T03:16:45.484+00:00",
+      "action": "grid",
+      "cell_id": "R1C5",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:35:57.920+00:00",
+      "label_id": "S0029",
+      "action": "draft",
+      "before": {
+        "signature": "395f9453d345ddb07d067ad3a2fd90953634e15e66080b29dcd75f83b0d2a5ca",
+        "choices": {
+          "P15395-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:12:48.106+00:00"
+      },
+      "after": {
+        "signature": "395f9453d345ddb07d067ad3a2fd90953634e15e66080b29dcd75f83b0d2a5ca",
+        "choices": {
+          "P15395-0": "F00050-001"
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T10:35:57.920+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T10:36:14.695+00:00",
+      "label_id": "S0049",
+      "action": "draft",
+      "before": {
+        "signature": "2d2c1a5b513be654fba625e4ce834d0a023383d7dd762a57814a6854df05e9c3",
+        "choices": {
+          "P15392-0": "F00068-001",
+          "P15393-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "还有一个引导线没有提取到区域",
+        "status": "problem",
+        "updated_at": "2026-11-17T03:14:09.142+00:00"
+      },
+      "after": {
+        "signature": "2d2c1a5b513be654fba625e4ce834d0a023383d7dd762a57814a6854df05e9c3",
+        "choices": {
+          "P15392-0": "F00068-001",
+          "P15393-0": "F00073-001"
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "还有一个引导线没有提取到区域",
+        "status": "problem",
+        "updated_at": "2026-11-17T10:36:14.695+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T10:37:08.880+00:00",
+      "label_id": "S0037",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "21ede529921304e5ba98a6a6311fe8c1acdbb6a2db72ec58e052c43940ce2603",
+        "choices": {
+          "P15253-0": null
+        },
+        "issues": [
+          "region_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T10:37:08.880+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T10:37:15.128+00:00",
+      "action": "grid",
+      "cell_id": "R1C6",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:37:16.652+00:00",
+      "action": "grid",
+      "cell_id": "R2C1",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:37:37.147+00:00",
+      "action": "grid",
+      "cell_id": "R2C2",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:38:00.182+00:00",
+      "action": "grid",
+      "cell_id": "R2C3",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:38:11.813+00:00",
+      "action": "grid",
+      "cell_id": "R2C4",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3",
+        "R2C4"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:38:29.311+00:00",
+      "action": "grid",
+      "cell_id": "R2C6",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3",
+        "R2C4"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3",
+        "R2C4",
+        "R2C6"
+      ]
+    },
+    {
+      "at": "2026-11-17T10:38:41.102+00:00",
+      "label_id": "S0100",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "efeb108ed24a9d3eea497b00e6810e3dc9ecb5c6f62435760e1b77c1f9f9d180",
+        "choices": {
+          "P15216-0": "F00143-001"
+        },
+        "issues": [
+          "line_missing"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T10:38:41.102+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T10:39:08.290+00:00",
+      "label_id": "S0155",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "0138e3ec69e42cb93b3e84ddc3221c8418975800a4302497f3b0cae04cdf6dfd",
+        "choices": {
+          "direct": "F00147-001"
+        },
+        "issues": [
+          "box"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-17T10:39:08.289+00:00"
+      }
+    },
+    {
+      "at": "2026-11-17T10:39:57.401+00:00",
+      "action": "grid",
+      "cell_id": "R3C1",
+      "before": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3",
+        "R2C4",
+        "R2C6"
+      ],
+      "after": [
+        "R1C1",
+        "R1C2",
+        "R1C3",
+        "R1C4",
+        "R1C5",
+        "R1C6",
+        "R2C1",
+        "R2C2",
+        "R2C3",
+        "R2C4",
+        "R2C6",
+        "R3C1"
+      ]
+    }
+  ],
+  "grid_coverage": [
+    "R1C1",
+    "R1C2",
+    "R1C3",
+    "R1C4",
+    "R1C5",
+    "R1C6",
+    "R2C1",
+    "R2C2",
+    "R2C3",
+    "R2C4",
+    "R2C6",
+    "R3C1"
+  ]
+}

@@ -1,0 +1,4 @@
+# Reuse the project's OCR dependencies; this adds vector-PDF rendering and detection.
+-r ../requirements-geology.txt
+PyMuPDF>=1.24.0
+shapely>=2.0.0

@@ -1,0 +1,124 @@
+{
+  "revision": 4,
+  "reviews": {
+    "M-d5c6b656-c5b": {
+      "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+      "algorithm_version": "endpoint-evidence-3",
+      "choices": {
+        "manual": "F00001-001"
+      },
+      "issues": [
+        "region_wrong"
+      ],
+      "note": "QA：检查区域匹配反馈是否保存",
+      "status": "problem",
+      "updated_at": "2026-11-22T07:28:45.966+00:00"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-11-22T07:28:44.970+00:00",
+      "label_id": "M-d5c6b656-c5b",
+      "action": "draft",
+      "before": null,
+      "after": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [],
+        "note": "",
+        "status": "pending",
+        "updated_at": "2026-11-22T07:28:44.970+00:00"
+      }
+    },
+    {
+      "at": "2026-11-22T07:28:45.358+00:00",
+      "label_id": "M-d5c6b656-c5b",
+      "action": "confirm",
+      "before": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [],
+        "note": "",
+        "status": "pending",
+        "updated_at": "2026-11-22T07:28:44.970+00:00"
+      },
+      "after": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [],
+        "note": "",
+        "status": "confirmed",
+        "updated_at": "2026-11-22T07:28:45.358+00:00"
+      }
+    },
+    {
+      "at": "2026-11-22T07:28:45.433+00:00",
+      "label_id": "M-d5c6b656-c5b",
+      "action": "draft",
+      "before": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [],
+        "note": "",
+        "status": "confirmed",
+        "updated_at": "2026-11-22T07:28:45.358+00:00"
+      },
+      "after": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [
+          "region_wrong"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-22T07:28:45.433+00:00"
+      }
+    },
+    {
+      "at": "2026-11-22T07:28:45.966+00:00",
+      "label_id": "M-d5c6b656-c5b",
+      "action": "draft",
+      "before": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [
+          "region_wrong"
+        ],
+        "note": "",
+        "status": "problem",
+        "updated_at": "2026-11-22T07:28:45.433+00:00"
+      },
+      "after": {
+        "signature": "4d3910c6c24f76d3775c3b33e253f945874483815de5c69505e6703439ed78ed",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "manual": "F00001-001"
+        },
+        "issues": [
+          "region_wrong"
+        ],
+        "note": "QA：检查区域匹配反馈是否保存",
+        "status": "problem",
+        "updated_at": "2026-11-22T07:28:45.966+00:00"
+      }
+    }
+  ]
+}

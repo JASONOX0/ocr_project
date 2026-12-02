@@ -1,0 +1,74 @@
+http://geochina.cgs.gov.cn 中国地质, 2019, 46(3)
+western part of the Gangdise Ag-Pb-Zn polymetallic metallogenic belt; nevertheless, the origin of ore-forming materials of the two
+deposits and their genetic relation with the Narusongduo Pb-Zn deposit remain unknown. A stable isotopic method for single mineral
+and whole rock was used to measure the S and Pb isotopic composition of the sulfide and ore-bearing granite porphyries from the
+two deposits and to trace their sources of ore-forming materials. It is shown that the δ
+34SVCDT values of sulfide and ore-bearing
+granite porphyry from Dexin and sulfide from Zhazhalong range from 3.5‰ to 7.4‰, from 4.4‰ to 6.2‰, and from 2.7‰ to 8.3‰,
+with an average being 6.1‰, 5.7% and 5.1%, respectively; the ratios of different lead isotopes in Dexin and Zhazhalong are stable,
+varying in similar ranges, and the μ values of lead isotope in the two deposits vary from 9.48 to 9.82 (9.64 on average) with similar
+△β, △γ variation ranges and average values, which suggests that the S and Pb isotopic compositions of the sulfide are consistent
+with those of the ore- bearing granite porphyries in the two deposits with normal lead characteristics, granitoid origin of sulfur
+isotope and upper crust origin of lead isotope predominately. With comprehensive analysis of geological background and previous
+researches, it is concluded that the Pb-Zn mineralization in Dexin, Zhazhalong and Narusongduo Pb-Zn deposits may be products
+of the same metallogenic system with consistent sulfur and lead isotopic characteristics, and the granite porphyries might have
+supplied ore-forming materials for the hydrothermal vein type lead-zinc deposits in Zexue area.
+Key words: sulfur isotope; lead isotope; lead-zinc deposit; Zexue area; Tibet
+About the first author:KE Xianzhong, born in 1984, doctor, assistant researcher, mainly engages in the study of regional geological
+and mineral resources survey; E-mail: xzhke208@163.com.
+Fund support: Supported by China Geological Survey Project (No. DD20160031).
+1
+引
+言
+西藏冈底斯带是青藏高原碰撞造山带内具较
+大成矿潜力的大型构造-岩浆成矿带，也是中国重
+要的斑岩铜矿带，目前在冈底斯带南缘已有甲马、
+驱龙、冲江、宫厅、朱诺等大型矿床及一系列中、小
+型矿床和矿化点（孟祥金, 2004）。近年，在冈底斯
+成矿带的北缘发现了许多以银铅锌为主的多金属
+矿床（化）点，它们构成了一条与南缘的斑岩铜矿带
+平行分布的银铅锌多金属成矿带。该成矿带在空
+间上严格受近东西向展布的措勤—旁多逆冲断裂
+带控制，以北东向展布的念青唐古拉为界，矿化分
+为东、西两段，东段矿床类型主要为矽卡岩型，如洛
+巴堆、龙马拉、帮浦、新嘎果、洞中松多等；西段矿床
+类型主要为热液型，如则学、德新、纳如松多、斯弄
+多、拉宗、夏龙等。总体上，东段的研究程度较高，
+西段的研究程度较低。
+则学地区位于冈底斯银铅锌多金属成矿带西
+段中东部谢通门县与南木林县交界位置，主体位于
+谢通门县境内，该地区金属矿产以铅锌多金属为
+主，代表性矿床为纳如松多铅锌多金属矿。该矿床
+包括东西两矿段，东矿段为隐爆角砾岩型，西矿段
+为矽卡岩型（纪现华等, 2012; 2014）。目前，该地区
+铅锌矿的研究工作主要集中于纳如松多铅锌矿含
+矿围岩的成岩时代、成矿时代及成因等。杨勇等
+（2010b）将纳如松多铅锌矿含矿斑岩与冈底斯南缘
+斑岩型铜矿带含矿斑岩进行系统对比，发现二者不
+仅成岩年龄相差较大，地球化学和岩石源区特征也
+存在显著差异。杨勇等（2010a）研究了纳如松多铅
+锌矿金属硫化物和含矿斑岩S、Pb同位素组成特征，
+认为二者具有一致的Pb同位素组成，粗晶斑岩和铅
+锌矿中的S 是同一演化体系的产物，据此推测矿区
+斑岩是成矿物质的主要提供者。纪现华等（2012）
+获得纳如松多矿区与矽卡岩型矿化有关的粗晶和
+细晶花岗斑岩的形成年龄（（62.5±0.8）Ma和（62.5±
+0.9）Ma），认为纳如松多铅锌矿形成于印度-亚洲
+大陆主碰撞阶段。纪现华等（2014）利用绢云母Ar-
+Ar 定年手段获得纳如松多矿区隐爆角砾岩型铅锌
+矿成矿年龄（坪年龄（57.8±0.7）Ma）。刘英超等
+（2015）通过研究认为纳如松多铅锌矿存在隐爆角
+砾岩型、矽卡岩型、矿层型和脉型4 种矿化，据此建
+立了一个独立的铅锌成矿系统并推测深部存在斑
+岩型铅锌矿化的可能。
+在纳如松多铅锌矿周边，产出许多热液脉型铅
+锌矿床（点），为冈底斯银铅锌多金属成矿带西段比
+较重要的矿床类型，关于该类型矿床的研究工作较
+少。柯贤忠等（2017）利用锆石U-Pb定年手段在纳
+如松多东部的德新矿区获得含铅锌矿花岗斑岩年
+630
+中
+国
+地
+质
+2019年

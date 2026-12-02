@@ -1,0 +1,882 @@
+<!doctype html>
+<HTML xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!--<meta name="viewport" content="width=device-width, initial-scale=1">-->
+<!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
+
+<TITLE>高校地质学报</TITLE>
+
+<SCRIPT language=javascript src="https://geology.nju.edu.cn/images/OPENWIN.JS"></SCRIPT>
+<script type="text/JavaScript" src="https://geology.nju.edu.cn/js/prototype.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/jquery/jquery.min.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/modelDialog1.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/layer2.1/layer.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/drag.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/store.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/download.js"></script>
+<LINK rel=stylesheet type=text/css href="https://geology.nju.edu.cn/js/manu/lrtk.css">
+<script language="javascript" src="https://geology.nju.edu.cn/js/manu/manu.js"></script>
+
+<script>
+MathJax = {
+tex: {
+inlineMath: [['$', '$'], ['\\(', '\\)']]
+},
+svg: {
+fontCache: 'global'
+}
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async src="https://geology.nju.edu.cn/js/mathJax3.0/tex-mml-chtml.js"></script>
+<script language="javascript">
+function collectArticle(id) {
+	var url = window.location.href;
+	jQuery.ajax({
+		url: "https://geology.nju.edu.cn/CN/user/addCollectArticle.do",
+		data: {
+			"articleId": id,
+			"url": url
+		},
+		type: "post",
+		success: function(res) {
+			if (res == "true") {
+				alert("收藏成功！");
+			} else if (res == "false") {
+				alert("您已经收藏过该篇文章啦！");
+			} else if (res.length > 5) {
+				window.location.href = "https://geology.nju.edu.cn/CN/user/userInfo_cn.jsp?url=" + res;
+			} else {
+				alert("收藏失败！");
+				window.location.reload();
+			}
+		},
+		error: function() {
+			alert("收藏失败！");
+		}
+	});
+}
+
+//可视化开始
+$(document).ready(function(){
+    var arrSpan=$("[id^='span_visual_article_']");
+    if(arrSpan && arrSpan.length && arrSpan.length>0 ){
+        for(var i=0;i<arrSpan.length;i++){
+            var articleID=arrSpan[i].id.toString().replace("span_visual_article_","");
+            jQuery.getJSON("https://geology.nju.edu.cn/CN/lexeme/existsCnctstInArticle.do?articleID="+articleID, null, function(json){
+                if(json.result){
+                    $("#span_visual_article_"+json.articleID).show();
+                }
+            });
+        }
+    }
+});
+//可视化结束
+
+$(document).ready(function(){
+	$(".figureClass").colorbox({rel:'figureClass', transition:"none", width:"80%", height:"80%"});
+	
+});
+//选中文章  文章块  变色
+function hightlightrowaction(rowid) {
+	var thisrow = $("#"+rowid);
+	if ($(thisrow).hasClass("selectedrow")) {
+		$(thisrow).removeClass("selectedrow");
+		$(thisrow).addClass("noselectrow");
+	} else {
+		$(thisrow).addClass("selectedrow");
+		$(thisrow).removeClass("noselectrow");
+	}
+}
+
+function lsdy2(attachType,articleId,qiKanWangZhi,nian,issn){
+	var pars = "attachType="+attachType+"&id="+articleId;
+		if(attachType == "RICH_HTML"){
+			jQuery.post(qiKanWangZhi+"/CN/article/downloadArticleFileFee.do?" + new Date(), pars, function(data){
+				window.location.href = qiKanWangZhi+"/article/"+nian+"/"+issn+"/"+articleId;
+			});			
+		}else{
+			window.location.href = qiKanWangZhi+"/CN/article/downloadArticleFile.do?attachType="+attachType+"&id="+articleId;	
+		}	
+			$('.layui-layer').hide();
+	$('.layui-layer-shade').hide();
+}
+function getScroll() {
+    var t, l, w, h; 11.     
+    if (document.documentElement && document.documentElement.scrollTop) { 
+        t = document.documentElement.scrollTop; 
+        l = document.documentElement.scrollLeft; 
+        w = document.documentElement.scrollWidth; 
+        h = document.documentElement.scrollHeight; 
+    } else if (document.body) { 
+        t = document.body.scrollTop; 
+        l = document.body.scrollLeft; 
+        w = document.body.scrollWidth; 
+        h = document.body.scrollHeight; 
+    } 
+    return { t: t, l: l, w: w, h: h }; 
+}
+function isready1(){
+	var flag=0;
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			break;
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	var form = document.getElementById("AbstractList");
+	form.action="../article/uniteZhaiYao.do";
+	form.submit();
+}
+function selectall(argu,checkBoxName){
+	var obj = document.getElementsByName(checkBoxName);
+    for(var i= 0;i<obj.length;i++){
+		obj[i].checked = argu.checked;
+        //hightlightrowaction('art'+obj[i].value);
+        var thisrow = $("#art"+obj[i].value);
+        if(obj[i].checked){
+        	if (!$(thisrow).hasClass("selectedrow")) {
+				$(thisrow).addClass("selectedrow");
+				$(thisrow).removeClass("noselectrow");
+			}
+        }else{
+        	if ($(thisrow).hasClass("selectedrow")) {
+				$(thisrow).removeClass("selectedrow");
+				$(thisrow).addClass("noselectrow");
+			}
+        }
+    }
+}
+//文章图片显示隐藏用
+function togthumb() {
+	$(".apwrap").toggleClass("hiden");
+	if($('.apwrap').hasClass('hiden'))
+		$("#thumbtn").attr("src", "https://geology.nju.edu.cn/images/sele_pic2.png");
+	else
+		$("#thumbtn").attr("src", "https://geology.nju.edu.cn/images/sele_pic1.png");
+}
+//导出
+function downloadCitations(type){
+	var flag=0;
+	var ids="";
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			ids+=obj[i].value+",";
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	window.location.href="https://geology.nju.edu.cn/CN/article/getTxtFiles.do?fileType="+type+"&articleIds="+ids;
+}
+function DrawImage(ImgD,FitWidth,FitHeight){
+	var image=new Image();
+	image.src=ImgD.src;
+	if(image.width>0 && image.height>0){
+		if(image.width/image.height>= FitWidth/FitHeight){
+			if(image.width>FitWidth){
+				ImgD.width=FitWidth;
+				ImgD.height=(image.height*FitWidth)/image.width;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		} else{
+			if(image.height>FitHeight){
+				ImgD.height=FitHeight;
+				ImgD.width=(image.width*FitHeight)/image.height;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		}
+	}
+}
+</SCRIPT>
+
+
+<link href="https://geology.nju.edu.cn/js/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://geology.nju.edu.cn/images/1006-7493/css/css.css">
+
+<script src="https://geology.nju.edu.cn/js/bootstrap/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="https://geology.nju.edu.cn/js/bootstrap/css/font-awesome.min.css">
+
+<!--兼容性问题-->
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+<script src="https://cdn.bootcss.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+<script src="https://cdn.bootcss.com/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+<link rel="stylesheet" href="https://geology.nju.edu.cn/images/1006-7493/css/item.css"><!--二级页面用到-->
+</HEAD>
+
+<!--本页所执行的功能已经写入过滤器，但很多vm调用此页，因本此页暂不能删除 -->
+	
+	 
+
+<body>
+
+<!--头部-->
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('b6a07b9c8a52405e934bad305af588de')</script>
+<!--头部-->
+<div class="ding">
+	<div class="ding2">
+						<span class="fl">
+						欢迎访问《高校地质学报》官方网站，今天是<script language="JavaScript" type="text/javascript">today=new Date();
+						function initArray(){
+						this.length=initArray.arguments.length
+						for(var i=0;i<this.length;i++)
+						this[i+1]=initArray.arguments[i]  }
+						var d=new initArray(
+						" 星期日",
+						" 星期一",
+						" 星期二",
+						" 星期三",
+						" 星期四",
+						" 星期五",
+						" 星期六");
+						document.write(
+						"<font color=ffffff style='font-size:11pt;font-family: 微软雅黑;'> ",
+						today.getFullYear(),"年",
+						today.getMonth()+1,"月",
+						today.getDate(),"日",
+						d[today.getDay()+1],
+						"</font>" );
+					   </script>
+					   </span>
+					   <span class="fengxiang fr">
+						   <div class="fl">分享到：</div>
+						   <div class="fxfx">
+						   <div class="bshare-custom"><div class="bsPromo bsPromo2"></div><a title="分享到微信" class="bshare-weixin" href="javascript:void(0);"></a><a title="分享到QQ好友" class="bshare-qqim" href="javascript:void(0);"></a><a title="分享到新浪微博" class="bshare-sinaminiblog"></a><a title="分享到QQ空间" class="bshare-qzone" href="javascript:void(0);"></a><a title="分享到电子邮件" class="bshare-email" href="javascript:void(0);"></a><a title="分享到一键通" class="bshare-bsharesync" href="javascript:void(0);"></a></div><script type="text/javascript" charset="utf-8" src="https://geology.nju.edu.cn/images/1006-7493/js/buttonLite.js#style=-1&amp;uuid=&amp;pophcol=2&amp;lang=zh"></script><script type="text/javascript" charset="utf-8" src="https://geology.nju.edu.cn/images/1006-7493/js/bshareC0.js"></script>
+							</div>
+					   </span>
+	</div>
+</div>
+
+<div class="header">
+	<div class="banner">
+		<div class="zuoc">
+			<img src="https://geology.nju.edu.cn/images/1006-7493/images/banner.png">
+		</div>
+		<div class="youc">
+				<div class="rssemail">
+				中文核心期刊<br>中国科技核心期刊<br>中国科学引文数据库(CSCD)来源期刊<br>美国化学文摘社（CAS）来源期刊
+				</div>
+		</div>
+	</div>	
+</div>
+
+<div class="daohang">
+	
+		<div class="navbar site-nav">
+				<div class="navbar-header">
+					<button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target=".navbar-collapse">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<a class="navbar-brand visible-xs" href=""></a>
+				</div>
+				<div class="navbar-collapse collapse" role="navigation">
+					<ul class="nav navbar-nav">
+					<li><a href="https://geology.nju.edu.cn/CN/1006-7493/home.shtml">首页</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column1.shtml">期刊介绍</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column2.shtml">编委会</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column3.shtml">投稿指南</a></li>
+					<li role="presentation" class="dropdown">
+					   <a href="#" class="dropdown-toggle" data-toggle="dropdown">在线期刊<b class="caret"></b></a>
+					   <ul class="dropdown-menu">
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showNewArticle.do">最新录用</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/1006-7493/current.shtml">当期目录</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showOldVolumn.do">过刊浏览</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showBrowseTopList.do?year=0">阅读排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showDownloadTopList.do">下载排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showBeiyincishuTop.do">引用排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/alert/showAlertInfo.do">E-mail Alert</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/rss/showRssInfo.do">RSS</a></li>
+						</ul>
+					</li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column4.shtml">期刊订阅</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column8.shtml">新闻公告</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column6.shtml">下载中心</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column5.shtml">联系我们</a></li>
+					<li><a href="https://geology.nju.edu.cn/EN/1006-7493/home.shtml" target="_blank">English</a></li>
+					</ul>
+			   </div>
+		</div>
+		
+</div>
+
+
+
+<!--中间-->
+<div class="container whitebg">
+<div class="row">
+	
+	<!--左-->
+	<div class="ej col-lg-9 col-md-9 col-sm-9">
+		<div class="content_nr">
+			<h4 class="item_title">当期目录</h4>
+			<ul>
+		 <!--目录-->
+           <div class="articles">
+				<div class="dqtab">
+					<div class="njq">2020年 第26卷 第4期 &nbsp;&nbsp; 刊出日期：2020-08-20</div>
+					<div class="syq">
+							 <a  href='../volumn/volumn_1240.shtml'>上一期</a>							&nbsp;&nbsp;
+							<a href='../volumn/volumn_1242.shtml'>下一期</a>					</div>
+					
+				</div>	
+				<form id="AbstractList" action="../article/uniteZhaiYao.do" method=post target=_blank>
+				
+                      					  					  					                     <div class="wenzhanglanmu">
+                    <A name="深时数字地球专辑: 地球科学大数据II"></A>深时数字地球专辑: 地球科学大数据II
+                    </DIV>
+                                                              
+                   
+					<DIV id='art10113' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020018" class="biaoti">古生物学数据库现状与数据驱动下的科学研究</a>
+																
+								</dd>
+								<dd class="zuozhe">邓怡颖，樊隽轩，王 玥，史宇坤，杨 娇，鲁铮博</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			361-383.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020018" target="_blank">10.16108/j.issn1006-7493.2020018</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10113').style.display=='block') document.getElementById('Abstract10113').style.display='none'; else document.getElementById('Abstract10113').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1445</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10113','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (7547KB)
+										(<FONT color=red>
+
+
+
+
+2973
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020018#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020018#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10113" class="white_content zhaiyao">化石数据是了解地球历史以及深时生命演化的重要信息来源。通过数百年的积累，古生物学家已经发表了海量的古生物学数据。过去三、四十年里，随着计算机、数据库和互联网技术的快速发展，国内外涌现出大量的古生物学数据库，彼此间的目标、体系架构、数据组织方式和服务对象通常存在显著差异，呈现百花齐放的特点。文章系统介绍了古生物学领域主要数据库的发展历史、数据表结构、数据特征和数据量等建设情况，对比分析了其数据整理方式、核心在线功能、数据共享特点和数据质量控制措施。同时，结合近年来数据驱动下的古生物学领域的科学研究实例，提出一站式全生态链数据平台的建设设想，为深时数字地球（DDE）建设多学科融合、数据开放与共享的大数据平台提供参考。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10114' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020019" class="biaoti">地球科学知识体系编辑平台</a>
+																
+								</dd>
+								<dd class="zuozhe">石顺中，闾海荣，董少春，李 艳，唐小芳，周成虎</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			384-394.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020019" target="_blank">10.16108/j.issn1006-7493.2020019</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10114').style.display=='block') document.getElementById('Abstract10114').style.display='none'; else document.getElementById('Abstract10114').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1527</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10114','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (3569KB)
+										(<FONT color=red>
+
+
+
+
+1868
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020019#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020019#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10114" class="white_content zhaiyao">随着信息技术和地球科学的发展，地球科学领域数据快速增长，积累了海量数据，亟需建立领域知识图谱促进地球科学大数据的利用。因此深时数字地球（DDE）提出构建地学知识库和知识图谱，为未来的地学研究提供新一代的基础科研工具，促进研究范式的变革。文章回顾了知识图谱的发展历史，对主要知识体系构建工具进行了调研。结合地球科学学科特点，梳理了地球科学知识体系对构建工具的需求，并设计和实现了一个面向地球科学知识体系的专业编辑平台：&ldquo;地球科学知识体系编辑平台&rdquo;。平台具有操作简单、协同编辑、协同审核等一系列特点，基本满足地球科学知识体系的建设需求，填补了这一领域的空白。平台上线以来，已经有18个地球科学领域的专业学科人员在线协同构建，极大提高了地球科学知识图谱建设的效率。在此基础上，结合目前地球科学知识图谱建设状况，从技术角度出发，对地球科学知识体系编辑平台的后续发展方向进行了讨论。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10115' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020020" class="biaoti">深时全球海平面变化重建方法的回顾与展望</a>
+																
+								</dd>
+								<dd class="zuozhe">许艺炜，胡修棉</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			395-410.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020020" target="_blank">10.16108/j.issn1006-7493.2020020</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10115').style.display=='block') document.getElementById('Abstract10115').style.display='none'; else document.getElementById('Abstract10115').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1387</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10115','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (1695KB)
+										(<FONT color=red>
+
+
+
+
+1967
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020020#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020020#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10115" class="white_content zhaiyao">全球海平面变化对古地理、古生物、古气候演化以及能源矿产分布具有重要的控制作用。然而，目前学界对深时海平面变化的驱动机制尚不清楚，部分归因于缺乏高精度全球海平面变化的恢复。文章回顾了全球海平面变化研究的起始与发展过程，归纳出五种类型的深时海平面变化重建方法和技术，即地层学、沉积学、洋盆动力学、同位素地球化学方法和大数据技术。并总结了上述研究方法的原理、优势和不足，并以白垩纪全球海平面重建为实例，讨论了当前深时全球海平面重建的难点和争议点，并对未来深时全球海平面变化重建进行了展望。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10116' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020021" class="biaoti">大数据驱动下变质岩岩石学研究展望</a>
+																
+								</dd>
+								<dd class="zuozhe">刘 博，翟明国，彭 澎，郭敬辉，刘 鹏</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			411-423.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020021" target="_blank">10.16108/j.issn1006-7493.2020021</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10116').style.display=='block') document.getElementById('Abstract10116').style.display='none'; else document.getElementById('Abstract10116').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1329</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10116','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (1994KB)
+										(<FONT color=red>
+
+
+
+
+1888
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020021#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020021#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10116" class="white_content zhaiyao">变质岩记录了地球特别是大陆形成以来的演化历史。变质作用是地球出现固态岩石后构造演化的物质记录，是地球岩石圈的黑匣子、深部探针和指示剂，是深时地质记录最典型的地质指纹。变质岩及变质作用承载了地球特别是大陆构造演化过程以及构造体制随时代演化的研究重任。随着变质相平衡研究的发展以及相关数据资料的积累，因应大数据时代的到来，如何完善变质岩岩石学知识体系，对分散的数据进行整合，形成新一代数据平台，运用大数据方法解决前沿科学问题，成为变质岩岩石学新的学科生长点。文章总结介绍了国内外与变质岩有关的数据库（如MetPetDB、PetDB等），并对近年的研究热点做了综述。笔者认为，大数据驱动下，可以针对一些相关科学问题先行开展研究，如：（1）早期大陆的物质、形成机制、生长过程和稳定化； （2）造山带、克拉通结构以及洋陆相互作用的过程；（3）壳&mdash;幔相互作用、接触带结构、能量、相转换与物质交换；（4）地球的热体制演化及其与大陆结构与成分演变的时空联系。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10117' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020022" class="biaoti">国内外古脊椎动物数据库综述</a>
+																
+								</dd>
+								<dd class="zuozhe">潘照晖，朱 敏</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			424-443.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020022" target="_blank">10.16108/j.issn1006-7493.2020022</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10117').style.display=='block') document.getElementById('Abstract10117').style.display='none'; else document.getElementById('Abstract10117').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1564</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10117','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (6834KB)
+										(<FONT color=red>
+
+
+
+
+2395
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020022#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020022#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10117" class="white_content zhaiyao">近20万年来地球生物多样性及地球环境经历了多种多样的变化，尤其是过去11000年以来人类活动加剧了地球环境的恶化和物种的快速消亡，有部分学者提出人类正经历地质历史上的第六次生物集群灭绝事件。古今生物多样性研究的融通，将现代生物多样性问题放进地质历史的框架中分析，是认识生物和环境协同演变规律的重要途径，也是预估人类、生态系统以及地球环境未来发展的重要手段。基于此，依赖于数据积累的一门新型学科：保育古生物学正在兴起，越来越多的学者开始重视化石数据资料的积累，并建立了多种门类和不同用途的数据库，如启动于1998年的PBDB（Paleobiology Database）等。这些优秀的数据库提供了高质量的在线免费服务，并已产出不少重要成果。文章介绍了国内外古脊椎动物学领域的相关数据库及数据驱动下的重要研究实例，希望借此为深时数字地球计划（Deep-time Digital Earth）整合和共享开源的古脊椎动物大数据提供参考。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10118' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/Y2020/V26/I4/444" class="biaoti">基于GPlates平台的&ldquo;深时&rdquo;板块构造重建：数据库现状与应用实例</a>
+																
+								</dd>
+								<dd class="zuozhe">林成发，刘少峰，Simon Williams</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			444-463.&nbsp;
+																										</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10118').style.display=='block') document.getElementById('Abstract10118').style.display='none'; else document.getElementById('Abstract10118').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+838</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10118','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (8817KB)
+										(<FONT color=red>
+
+
+
+
+2401
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/Y2020/V26/I4/444#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/Y2020/V26/I4/444#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10118" class="white_content zhaiyao"></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10119' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020024" class="biaoti">虚拟仿真技术在地质学中的应用</a>
+																
+								</dd>
+								<dd class="zuozhe">强伟帆，郭艳军，周 哲，周勇义</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			464-471.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020024" target="_blank">10.16108/j.issn1006-7493.2020024</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10119').style.display=='block') document.getElementById('Abstract10119').style.display='none'; else document.getElementById('Abstract10119').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1293</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10119','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (2438KB)
+										(<FONT color=red>
+
+
+
+
+1582
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020024#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020024#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10119" class="white_content zhaiyao">得益于计算机技术、人工智能技术、多媒体技术、传感器技术等的迅速发展，虚拟仿真在科学领域已经得到了广泛的应用并具有巨大的市场需求。在地质学中，国内外高校已经将虚拟仿真技术应用到教学中，使其打破了传统教学的时空限制。但目前虚拟仿真在该领域的应用还存在场景内容欠缺，交互感不足，细节展示不够等问题。为能够进一步拓展虚拟仿真技术在地质学中的应用思路，文章对虚拟仿真技术在多个科学学科中的应用情况进行研究，介绍了面向地学的综合型、国际化的沉浸式虚拟仿真实验室实例。综合型的地学虚拟仿真实验室的建立，将深度融合地学与虚拟仿真技术，为多学科交叉融合、国际化教学等未来的教学发展方向提供更有效的平台。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10120' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020025" class="biaoti">国际大洋科学钻探的数据资源与共享现状</a>
+																
+								</dd>
+								<dd class="zuozhe">鲁铮博，史宇坤，华 洪，拓守廷，叶训焱，邓怡颖，樊隽轩</dd>
+								<dd class="kmnjq">
+									2020, 26(4):&nbsp;
+																			472-480.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2020025" target="_blank">10.16108/j.issn1006-7493.2020025</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10120').style.display=='block') document.getElementById('Abstract10120').style.display='none'; else document.getElementById('Abstract10120').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1376</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10120','https://geology.nju.edu.cn','2020','1241');return false;">PDF</a> (3334KB)
+										(<FONT color=red>
+
+
+
+
+2101
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020025#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2020025#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10120" class="white_content zhaiyao">国际大洋科学钻探可以追溯到20世纪60年代的&ldquo;莫霍钻&rdquo;计划。在50余年的历史中，经历了深海钻探计划、大洋钻探计划、综合大洋钻探计划和国际大洋发现计划四个阶段，执行了300多个航次的洋底钻探任务。所获得的海量、珍贵的洋底数据，如今保存在多个数据库中。这些数据包括了测井信息、岩芯基概况信息、物理属性信息、化学属性信息、岩石特征、古生物化石内容等观测和实验分析结果，数据量巨大。这些数据还通常附于相关的大洋钻探出版物中发表，部分被相关专业数据库收录。总体来看，大洋钻探目前的数字化工作存在多个数据库间数据类型不匹配和数据检索方式单调等问题，不利于后续对于数据的再挖掘和利用。未来需要重视综合性大数据平台的建设，将不同来源、不同类型的多源异构数据有效融合，互联互通，并充分利用已有的大数据技术手段支撑相关的科学研究。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+																	</form>
+				</div>	
+			<!--目录end-->	
+			</ul>
+		</div>
+	</div>
+	<!--左end-->
+	
+	<script language="javascript">
+			$(document).ready(function () {
+			$("#lw").load("../../CN/model/gyx.htm");
+			});
+</script>
+
+
+<div class="right-sidebar">
+<!--办公-->
+<div class="office_list border border-radius">
+	<div class="title_1">在线办公</div>
+	<ul>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zztg.jpg"></a></li>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zzcg.jpg"></a></li>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zjsg.jpg"></a></li>
+		<li><a href="http://gxdzxbeditor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/bjbg.jpg"></a></li>
+		<li><a href="http://gxdzxbeditor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zbbg.jpg"></a></li>
+	</ul>		
+</div>
+<!--办公end-->
+<div class="tab_list2 border border-radius">
+	<div class="title_1">信息公告</div>
+		<ul style="height:245px;">
+		<div id="lw"></div>
+		</ul>
+	<div class="gd"><a href="../news/folder.do?folderId=1">更多&gt;&gt;</a></div>
+</div>
+
+<div class="tab_list border border-radius">
+		<div class="title_1"><i class="glyphicon glyphicon-link"></i> 友情链接</div>
+		<ul style="height:290px;">
+		 													<li class="icon_list1">
+			<a href="https://www.nju.edu.cn/" target="_blank" title="南京大学">
+			南京大学
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geojournals.cn/default.aspx" target="_blank" title="中国地学期刊门户网">
+			中国地学期刊门户网
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://earth.scichina.com/" target="_blank" title=" 中国科学D辑">
+			 中国科学D辑
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.annualreviews.org/journal/earth" target="_blank" title=" Annual Review of Earth and Planetary Sciences">
+			 Annual Review of Earth and Planetary Sciences
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.journals.elsevier.com/earth-science-reviews/" target="_blank" title="Earth-Science Reviews">
+			Earth-Science Reviews
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="https://pubs.geoscienceworld.org/geology" target="_blank" title=" Geology">
+			 Geology
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geojournals.cn/dzxben/ch/index.aspx" target="_blank" title="Acta Geologica Sinica (English Edition)">
+			Acta Geologica Sinica (English Edition)
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geosociety.org.cn/" target="_blank" title=" 中国地质学会">
+			 中国地质学会
+			</a>
+			</li>
+																																																																																			</ul>
+		<div class="gd"><a href="../column/column7.shtml">更多...</a></div>
+</div>
+
+
+</div>	
+	
+</div>
+</div>
+<!--中间end-->
+
+<!--底部-->
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('82703b9c22ab44e5b835ad1b9dac88fb')</script>
+<!--底部-->
+<div class="footer">
+<div class="banquan">
+		版权所有 &copy; 《高校地质学报》编辑部<br>
+	地址：南京市栖霞区仙林大道163号， 南京大学朱共山楼317室　邮编：210023　<br>	电话：025-83594340　  Email：gxdzh@nju.edu.cn<br>	技术支持：<a href="http://www.magtech.com.cn" target="_blank" class="baise">北京玛格泰克科技发展有限公司</a><br>
+	<script>record('82703b9c22ab44e5b835ad1b9dac88fb')</script>   
+				总访问量 <label id="ipVisitsSum"></label>, 
+				今日访问 <label id="ipDaySum"></label>, 
+				在线人数 <label id="currentOnLine"></label>
+</div>	
+</div>
+<!--底部end-->
+
+<!--返回顶部-->
+<div class="top_web" id="backtop" style="display:block;">
+    <span class="glyphicon glyphicon-menu-up" aria-hidden="true" ></span>
+</div>
+<script type="text/javascript">
+    $(document).ready(function(){
+        $("#backtop").hide();
+        $(window).scroll(function () {
+            if ($(this).scrollTop() >50) {
+                $('#backtop').fadeIn();
+            } else {
+                $('#backtop').fadeOut();
+            }
+        });
+        $('#backtop').click(function () {
+            $('body,html').animate({
+                scrollTop: 0
+            }, 500);
+        });
+        $("pre").addClass("prettyprint");
+        prettyPrint();
+    });
+</script>
+<!--返回顶部end-->	
+
+</BODY>
+<!--图片显示  弹出窗口-->
+<link rel="stylesheet" href="https://geology.nju.edu.cn/js/colorbox/colorbox.css" />
+<script src="https://geology.nju.edu.cn/js/colorbox/jquery.colorbox.js"></script>
+<!--图片显示  弹出窗口   结束-->
+</HTML>

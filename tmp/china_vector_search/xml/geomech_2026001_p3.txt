@@ -1,0 +1,41 @@
+structure framework in the Zhuguang uranium concentration area is SN-trending, and it is considered that
+during the formation of ore-bearing structure, the relatively complete rock block as Zhuguangshan complex
+rock mass was subjected to the maximum principal compressive stress in the near EW-trending. There was
+no NE-trending concealed structure in the middle part of the ore-concentrated area, so the principal stress
+trace remained unchanged, that is, the compressive stress trace was near EW trending and the tensile stress
+trace was near SN-trending, forming a near SN-trending ore-bearing structure. Due to the existence of NE-
+trending concealed structures in the north and south parts of the ore concentration area, the direction of the
+main stress trace is changed and the NE-trending ore-bearing structures are formed. [Significane] This
+study not only reasonably explains the regular changes of ore-bearing structural trends in different uranium
+fields in Zhuguang uranium concentration area, but also provides theoretical guidance for prospecting
+prediction in different parts of the ore concentration area, enriching the structural ore-controlling theory of
+hydrothermal uranium deposits, and has a demonstration role in the structural ore-controlling research of
+other ore concentration areas and ore fields as well.
+Keywords: hard rock type uranium deposit; SN-trending ore-bearing structure; ore-controlling structure
+framework; principal stress trace, concealed structure; Zhuguang uranium concentration area
+摘  要：诸广铀矿集中区是我国华南地区最重要的硬岩型铀矿资源和产业基地，有鹿井、三九、城口、
+长江、百顺、澜河、全安等铀矿田构成，矿床和矿体受构造控制明显，铀矿床产于花岗岩体内及接触
+带附近的早古生代浅变质碎屑岩中，赋矿围岩没有选择性。不同铀矿田含矿构造既有共性，又存在差
+异，导致对整个矿集区控矿构造的认识争议。文章在系统分析主要铀矿田含矿构造的形态、产状及其
+组合特征基础上，运用材料力学主应力迹线理论，结合矿集区区域性主断裂的形成历史，反演了含
+矿构造的形成机制。研究表明：矿集区内含矿构造的形态特征反映其形成时属于压性、压扭性力学性
+质。含矿构造走向总体上以近南北向为主，其次为北北东向和北北西向，少量北东向，个别北西向
+和北东东向，仅发育于浅变质碎屑岩中形成较早的层间断裂作为含矿构造时呈北西西向。不同铀矿
+田含矿构造的走向差异存在显著地域性规律，即矿集区中部含矿构造以北北西向（近南北向）为主，
+而矿集区北部和南部以北北东向为主，整体呈S 形。结合区域构造背景，厘定矿集区控矿构造格架是
+南北向构造，认为在含矿构造形成期，作为诸广山复式岩体比较完整的岩块受到近东西向最大主压
+应力的作用，在矿集区中部没有北东向隐伏构造影响，主应力迹线保持不变，即压应力迹线近东西
+向、张应力迹线近南北向，形成的是近南北向含矿构造；在矿集区北部和南部由于有北东向隐伏构造
+的存在，改变了主应力迹线的方向而形成偏北东向的含矿构造。该研究不仅合理解释了诸广铀矿集中
+区不同铀矿田含矿构造走向的规律性变化，为矿集区内不同部位的找矿预测提供理论指导，丰富了
+热液铀矿床的构造控矿理论，对其他矿集区、矿田的构造控矿研究也具有示范作用。
+关键词：硬岩型铀矿床；南北向含矿构造；控矿构造格架；主应力迹线；隐伏构造；诸广铀矿集中
+区
+中图分类号：P613      文献标识码：A     文章编号：1006-6616（2026）05-0015-26
+DOI: 10.12090/j.issn.1006-6616.2026001
+0  引言
+诸广铀矿集中区位于湘粤赣交界的诸广山地区，包括江西省赣州市崇义县西南部、大余县西部、
+广东省韶关市仁化县东北部、始兴县北部、南雄市西北部以及湖南省郴州市汝城县东南部。诸广铀矿
+集中区是我国迄今为止发现的最大的花岗岩型铀矿集中区，已有六十多年的铀矿勘查、开发和研究
+历史，已发现大、中、小型铀矿床六十多处，呈相对集中分布在鹿井、三九、城口、长江、百顺、澜河、
+《地质力学学报》预出版

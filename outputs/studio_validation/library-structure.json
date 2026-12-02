@@ -1,0 +1,5174 @@
+[
+  {
+    "name": "01_云南临沧_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 212,
+      "fills": 92,
+      "strokes": 199,
+      "images": 0,
+      "font_resources": 5,
+      "text_characters": 627,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#8DC7E9",
+          "count": 27
+        },
+        {
+          "color": "#9ABDAB",
+          "count": 15
+        },
+        {
+          "color": "#CD82A0",
+          "count": 12
+        },
+        {
+          "color": "#FF4BC4",
+          "count": 10
+        },
+        {
+          "color": "#EEDC00",
+          "count": 8
+        },
+        {
+          "color": "#58A951",
+          "count": 5
+        },
+        {
+          "color": "#1D252C",
+          "count": 4
+        },
+        {
+          "color": "#EBDF99",
+          "count": 4
+        },
+        {
+          "color": "#F1EB9C",
+          "count": 2
+        },
+        {
+          "color": "#F4BF9B",
+          "count": 2
+        },
+        {
+          "color": "#231F20",
+          "count": 1
+        },
+        {
+          "color": "#E7D780",
+          "count": 1
+        },
+        {
+          "color": "#1D9BD7",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.321,
+          "count": 163
+        },
+        {
+          "width": 0.122,
+          "count": 20
+        },
+        {
+          "width": 0.567,
+          "count": 10
+        },
+        {
+          "width": 0.85,
+          "count": 3
+        },
+        {
+          "width": 0.35,
+          "count": 2
+        },
+        {
+          "width": 1.133,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "02_安徽巢湖_银屏山地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1004,
+      "fills": 473,
+      "strokes": 563,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 468
+        },
+        {
+          "color": "#647B98",
+          "count": 5
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5671,
+          "count": 510
+        },
+        {
+          "width": 1.4174,
+          "count": 33
+        },
+        {
+          "width": 1.0083,
+          "count": 18
+        },
+        {
+          "width": 0.5261,
+          "count": 1
+        },
+        {
+          "width": 1.1343,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "03_贺兰山及周边_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1211,
+      "fills": 822,
+      "strokes": 390,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 515
+        },
+        {
+          "color": "#ED1C24",
+          "count": 136
+        },
+        {
+          "color": "#00A650",
+          "count": 37
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 27
+        },
+        {
+          "color": "#A54786",
+          "count": 22
+        },
+        {
+          "color": "#F5821F",
+          "count": 15
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 9
+        },
+        {
+          "color": "#F7ABAD",
+          "count": 9
+        },
+        {
+          "color": "#000000",
+          "count": 9
+        },
+        {
+          "color": "#BBBDC0",
+          "count": 8
+        },
+        {
+          "color": "#E6E7E8",
+          "count": 6
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 6
+        },
+        {
+          "color": "#806C64",
+          "count": 3
+        },
+        {
+          "color": "#8DD8F8",
+          "count": 3
+        },
+        {
+          "color": "#BCBEC0",
+          "count": 2
+        },
+        {
+          "color": "#CA6E6B",
+          "count": 2
+        },
+        {
+          "color": "#EC008C",
+          "count": 2
+        },
+        {
+          "color": "#939598",
+          "count": 1
+        },
+        {
+          "color": "#6D6E71",
+          "count": 1
+        },
+        {
+          "color": "#889976",
+          "count": 1
+        },
+        {
+          "color": "#FFF1D1",
+          "count": 1
+        },
+        {
+          "color": "#FFE7B9",
+          "count": 1
+        },
+        {
+          "color": "#FFE1A0",
+          "count": 1
+        },
+        {
+          "color": "#FFD581",
+          "count": 1
+        },
+        {
+          "color": "#FFCE6C",
+          "count": 1
+        },
+        {
+          "color": "#FEC753",
+          "count": 1
+        },
+        {
+          "color": "#FDBC35",
+          "count": 1
+        },
+        {
+          "color": "#F99D21",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.2271,
+          "count": 237
+        },
+        {
+          "width": 0.2001,
+          "count": 29
+        },
+        {
+          "width": 0.086,
+          "count": 25
+        },
+        {
+          "width": 0.2011,
+          "count": 19
+        },
+        {
+          "width": 0.2279,
+          "count": 14
+        },
+        {
+          "width": 0.2273,
+          "count": 13
+        },
+        {
+          "width": 0.143,
+          "count": 10
+        },
+        {
+          "width": 0.5682,
+          "count": 10
+        },
+        {
+          "width": 1.1372,
+          "count": 10
+        },
+        {
+          "width": 0.5699,
+          "count": 6
+        },
+        {
+          "width": 0.5692,
+          "count": 2
+        },
+        {
+          "width": 0.5675,
+          "count": 1
+        },
+        {
+          "width": 0.5001,
+          "count": 1
+        },
+        {
+          "width": 0.2007,
+          "count": 1
+        },
+        {
+          "width": 0.2004,
+          "count": 1
+        },
+        {
+          "width": 0.087,
+          "count": 1
+        },
+        {
+          "width": 0.2274,
+          "count": 1
+        },
+        {
+          "width": 0.5674,
+          "count": 1
+        },
+        {
+          "width": 0.2277,
+          "count": 1
+        },
+        {
+          "width": 0.8533,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "04_贺兰山_研究区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 771,
+      "fills": 695,
+      "strokes": 177,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 475
+        },
+        {
+          "color": "#00AEEF",
+          "count": 41
+        },
+        {
+          "color": "#C657A0",
+          "count": 30
+        },
+        {
+          "color": "#ED1C24",
+          "count": 25
+        },
+        {
+          "color": "#00A650",
+          "count": 24
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 21
+        },
+        {
+          "color": "#E6CD6B",
+          "count": 18
+        },
+        {
+          "color": "#C6B696",
+          "count": 8
+        },
+        {
+          "color": "#9AA680",
+          "count": 5
+        },
+        {
+          "color": "#DDC5A3",
+          "count": 3
+        },
+        {
+          "color": "#B2CABD",
+          "count": 3
+        },
+        {
+          "color": "#8F8C6C",
+          "count": 3
+        },
+        {
+          "color": "#94B38A",
+          "count": 3
+        },
+        {
+          "color": "#478776",
+          "count": 2
+        },
+        {
+          "color": "#ABB18F",
+          "count": 2
+        },
+        {
+          "color": "#F5821F",
+          "count": 2
+        },
+        {
+          "color": "#92A181",
+          "count": 1
+        },
+        {
+          "color": "#B1A27D",
+          "count": 1
+        },
+        {
+          "color": "#C5AA8C",
+          "count": 1
+        },
+        {
+          "color": "#8BA961",
+          "count": 1
+        },
+        {
+          "color": "#71865F",
+          "count": 1
+        },
+        {
+          "color": "#63A9B5",
+          "count": 1
+        },
+        {
+          "color": "#A2C7C6",
+          "count": 1
+        },
+        {
+          "color": "#D0E1B7",
+          "count": 1
+        },
+        {
+          "color": "#C4DBAF",
+          "count": 1
+        },
+        {
+          "color": "#7AA8AD",
+          "count": 1
+        },
+        {
+          "color": "#A54786",
+          "count": 1
+        },
+        {
+          "color": "#96B096",
+          "count": 1
+        },
+        {
+          "color": "#88886C",
+          "count": 1
+        },
+        {
+          "color": "#FFF200",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.4995,
+          "count": 68
+        },
+        {
+          "width": 0.2158,
+          "count": 66
+        },
+        {
+          "width": 0.5665,
+          "count": 18
+        },
+        {
+          "width": 0.999,
+          "count": 14
+        },
+        {
+          "width": 0.8522,
+          "count": 10
+        },
+        {
+          "width": 0.7083,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "05_广西桂北_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 576,
+      "fills": 263,
+      "strokes": 320,
+      "images": 4,
+      "font_resources": 5,
+      "text_characters": 559,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#A0C347",
+          "count": 61
+        },
+        {
+          "color": "#ECA573",
+          "count": 41
+        },
+        {
+          "color": "#EDA254",
+          "count": 34
+        },
+        {
+          "color": "#E6814F",
+          "count": 28
+        },
+        {
+          "color": "#E58269",
+          "count": 27
+        },
+        {
+          "color": "#EEA68F",
+          "count": 25
+        },
+        {
+          "color": "#F7D0C1",
+          "count": 19
+        },
+        {
+          "color": "#CA9499",
+          "count": 13
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 6
+        },
+        {
+          "color": "#DA3338",
+          "count": 4
+        },
+        {
+          "color": "#E48280",
+          "count": 3
+        },
+        {
+          "color": "#F2E442",
+          "count": 1
+        },
+        {
+          "color": "#332D2D",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.368,
+          "count": 181
+        },
+        {
+          "width": 0.709,
+          "count": 66
+        },
+        {
+          "width": 0.283,
+          "count": 64
+        },
+        {
+          "width": 0.51,
+          "count": 4
+        },
+        {
+          "width": 0.216,
+          "count": 2
+        },
+        {
+          "width": 0.3,
+          "count": 1
+        },
+        {
+          "width": 0.5,
+          "count": 1
+        },
+        {
+          "width": 0.7,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "06_广西三门街_局部地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 246,
+      "fills": 106,
+      "strokes": 149,
+      "images": 1,
+      "font_resources": 5,
+      "text_characters": 443,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#A0C347",
+          "count": 36
+        },
+        {
+          "color": "#EEA68F",
+          "count": 18
+        },
+        {
+          "color": "#ECA573",
+          "count": 13
+        },
+        {
+          "color": "#EDA254",
+          "count": 11
+        },
+        {
+          "color": "#E6814F",
+          "count": 7
+        },
+        {
+          "color": "#E58269",
+          "count": 7
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 5
+        },
+        {
+          "color": "#332D2D",
+          "count": 5
+        },
+        {
+          "color": "#F7D0C1",
+          "count": 1
+        },
+        {
+          "color": "#CA9499",
+          "count": 1
+        },
+        {
+          "color": "#E48280",
+          "count": 1
+        },
+        {
+          "color": "#DA3338",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.3,
+          "count": 64
+        },
+        {
+          "width": 0.5,
+          "count": 37
+        },
+        {
+          "width": 0.7,
+          "count": 36
+        },
+        {
+          "width": 0.2,
+          "count": 9
+        },
+        {
+          "width": 1.0,
+          "count": 3
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "07_四川义敦及三江_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 538,
+      "fills": 284,
+      "strokes": 254,
+      "images": 199,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 238
+        },
+        {
+          "color": "#2E3092",
+          "count": 23
+        },
+        {
+          "color": "#7570B3",
+          "count": 10
+        },
+        {
+          "color": "#F5821F",
+          "count": 5
+        },
+        {
+          "color": "#F7ABAD",
+          "count": 2
+        },
+        {
+          "color": "#00A650",
+          "count": 2
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 2
+        },
+        {
+          "color": "#FFCB04",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.4131,
+          "count": 115
+        },
+        {
+          "width": 0.2161,
+          "count": 69
+        },
+        {
+          "width": 0.4721,
+          "count": 43
+        },
+        {
+          "width": 0.5912,
+          "count": 7
+        },
+        {
+          "width": 0.4726,
+          "count": 7
+        },
+        {
+          "width": 1.0083,
+          "count": 5
+        },
+        {
+          "width": 0.4171,
+          "count": 4
+        },
+        {
+          "width": 0.4141,
+          "count": 1
+        },
+        {
+          "width": 0.2831,
+          "count": 1
+        },
+        {
+          "width": 0.5672,
+          "count": 1
+        },
+        {
+          "width": 0.5894,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "08_内蒙古巴音珠日和_地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 277,
+      "fills": 240,
+      "strokes": 68,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 235
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 4
+        },
+        {
+          "color": "#BCBEC0",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.485,
+          "count": 43
+        },
+        {
+          "width": 0.606,
+          "count": 22
+        },
+        {
+          "width": 0.97,
+          "count": 2
+        },
+        {
+          "width": 0.185,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "09_江西画子山_地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 518,
+      "fills": 374,
+      "strokes": 144,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#000000",
+          "count": 239
+        },
+        {
+          "color": "#FF317D",
+          "count": 23
+        },
+        {
+          "color": "#FFD800",
+          "count": 22
+        },
+        {
+          "color": "#F70814",
+          "count": 18
+        },
+        {
+          "color": "#E59B68",
+          "count": 17
+        },
+        {
+          "color": "#F2B095",
+          "count": 11
+        },
+        {
+          "color": "#FF0000",
+          "count": 8
+        },
+        {
+          "color": "#E4BC89",
+          "count": 6
+        },
+        {
+          "color": "#00FFFF",
+          "count": 6
+        },
+        {
+          "color": "#FA0000",
+          "count": 4
+        },
+        {
+          "color": "#0011FA",
+          "count": 3
+        },
+        {
+          "color": "#FC0808",
+          "count": 3
+        },
+        {
+          "color": "#FFFFB0",
+          "count": 2
+        },
+        {
+          "color": "#CACACA",
+          "count": 2
+        },
+        {
+          "color": "#FF6464",
+          "count": 2
+        },
+        {
+          "color": "#0D09FC",
+          "count": 2
+        },
+        {
+          "color": "#3200FA",
+          "count": 2
+        },
+        {
+          "color": "#FA000D",
+          "count": 2
+        },
+        {
+          "color": "#FCFFFF",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.174,
+          "count": 94
+        },
+        {
+          "width": 0.402,
+          "count": 24
+        },
+        {
+          "width": 0.804,
+          "count": 11
+        },
+        {
+          "width": 1.608,
+          "count": 2
+        },
+        {
+          "width": 0.4014,
+          "count": 2
+        },
+        {
+          "width": 0.3,
+          "count": 2
+        },
+        {
+          "width": 0.8022,
+          "count": 1
+        },
+        {
+          "width": 0.1738,
+          "count": 1
+        },
+        {
+          "width": 0.1739,
+          "count": 1
+        },
+        {
+          "width": 0.1735,
+          "count": 1
+        },
+        {
+          "width": 1.206,
+          "count": 1
+        },
+        {
+          "width": 0.8042,
+          "count": 1
+        },
+        {
+          "width": 0.8016,
+          "count": 1
+        },
+        {
+          "width": 0.173,
+          "count": 1
+        },
+        {
+          "width": 0.4027,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "10_云南兰坪_地质矿产图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 516,
+      "fills": 175,
+      "strokes": 377,
+      "images": 76,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 137
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 15
+        },
+        {
+          "color": "#BCBEC0",
+          "count": 9
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 8
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 3
+        },
+        {
+          "color": "#58595B",
+          "count": 2
+        },
+        {
+          "color": "#D6CC70",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 1.0569,
+          "count": 252
+        },
+        {
+          "width": 0.7081,
+          "count": 116
+        },
+        {
+          "width": 0.7134,
+          "count": 4
+        },
+        {
+          "width": 0.2283,
+          "count": 3
+        },
+        {
+          "width": 0.5284,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "11_西藏甲玛矿区_地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1276,
+      "fills": 924,
+      "strokes": 731,
+      "images": 21,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 815
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 74
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 19
+        },
+        {
+          "color": "#404041",
+          "count": 15
+        },
+        {
+          "color": "#808285",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.249,
+          "count": 295
+        },
+        {
+          "width": 0.124,
+          "count": 293
+        },
+        {
+          "width": 0.373,
+          "count": 84
+        },
+        {
+          "width": 0.19,
+          "count": 33
+        },
+        {
+          "width": 0.448,
+          "count": 13
+        },
+        {
+          "width": 0.622,
+          "count": 6
+        },
+        {
+          "width": 0.746,
+          "count": 3
+        },
+        {
+          "width": 1.244,
+          "count": 2
+        },
+        {
+          "width": 0.871,
+          "count": 1
+        },
+        {
+          "width": 0.323,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "12_四川川南_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 625,
+      "fills": 435,
+      "strokes": 190,
+      "images": 0,
+      "font_resources": 1,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#000000",
+          "count": 245
+        },
+        {
+          "color": "#231F20",
+          "count": 127
+        },
+        {
+          "color": "#030303",
+          "count": 31
+        },
+        {
+          "color": "#050505",
+          "count": 10
+        },
+        {
+          "color": "#080808",
+          "count": 10
+        },
+        {
+          "color": "#F7CA63",
+          "count": 6
+        },
+        {
+          "color": "#010405",
+          "count": 2
+        },
+        {
+          "color": "#F8CB63",
+          "count": 1
+        },
+        {
+          "color": "#FCFDFD",
+          "count": 1
+        },
+        {
+          "color": "#F7E678",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.342,
+          "count": 53
+        },
+        {
+          "width": 0.57,
+          "count": 42
+        },
+        {
+          "width": 0.217,
+          "count": 42
+        },
+        {
+          "width": 0.285,
+          "count": 21
+        },
+        {
+          "width": 0.142,
+          "count": 8
+        },
+        {
+          "width": 0.502,
+          "count": 7
+        },
+        {
+          "width": 0.427,
+          "count": 4
+        },
+        {
+          "width": 0.216,
+          "count": 4
+        },
+        {
+          "width": 0.37,
+          "count": 3
+        },
+        {
+          "width": 1.005,
+          "count": 2
+        },
+        {
+          "width": 0.399,
+          "count": 1
+        },
+        {
+          "width": 0.268,
+          "count": 1
+        },
+        {
+          "width": 0.057,
+          "count": 1
+        },
+        {
+          "width": 0.114,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "13_四川普格_研究区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 567,
+      "fills": 395,
+      "strokes": 172,
+      "images": 0,
+      "font_resources": 1,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 298
+        },
+        {
+          "color": "#F7B989",
+          "count": 73
+        },
+        {
+          "color": "#69C9E2",
+          "count": 4
+        },
+        {
+          "color": "#F7E678",
+          "count": 2
+        },
+        {
+          "color": "#EDC92C",
+          "count": 2
+        },
+        {
+          "color": "#EEC92C",
+          "count": 2
+        },
+        {
+          "color": "#010405",
+          "count": 2
+        },
+        {
+          "color": "#E0C219",
+          "count": 1
+        },
+        {
+          "color": "#6AB268",
+          "count": 1
+        },
+        {
+          "color": "#FAF5F3",
+          "count": 1
+        },
+        {
+          "color": "#000000",
+          "count": 1
+        },
+        {
+          "color": "#F4F3EA",
+          "count": 1
+        },
+        {
+          "color": "#F4EFEB",
+          "count": 1
+        },
+        {
+          "color": "#8CC98A",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        },
+        {
+          "color": "#FBF9F9",
+          "count": 1
+        },
+        {
+          "color": "#86FC66",
+          "count": 1
+        },
+        {
+          "color": "#60EB37",
+          "count": 1
+        },
+        {
+          "color": "#F3EEEB",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.216,
+          "count": 82
+        },
+        {
+          "width": 0.217,
+          "count": 19
+        },
+        {
+          "width": 0.57,
+          "count": 13
+        },
+        {
+          "width": 1.005,
+          "count": 13
+        },
+        {
+          "width": 1.424,
+          "count": 11
+        },
+        {
+          "width": 0.285,
+          "count": 10
+        },
+        {
+          "width": 0.854,
+          "count": 8
+        },
+        {
+          "width": 1.139,
+          "count": 5
+        },
+        {
+          "width": 0.502,
+          "count": 4
+        },
+        {
+          "width": 1.709,
+          "count": 2
+        },
+        {
+          "width": 1.851,
+          "count": 2
+        },
+        {
+          "width": 1.641,
+          "count": 1
+        },
+        {
+          "width": 1.566,
+          "count": 1
+        },
+        {
+          "width": 1.071,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "14_秦岭中部_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 261,
+      "fills": 245,
+      "strokes": 92,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 171
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 70
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 3
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.7092,
+          "count": 73
+        },
+        {
+          "width": 1.0003,
+          "count": 5
+        },
+        {
+          "width": 0.5672,
+          "count": 4
+        },
+        {
+          "width": 0.2161,
+          "count": 4
+        },
+        {
+          "width": 0.9923,
+          "count": 3
+        },
+        {
+          "width": 1.4174,
+          "count": 2
+        },
+        {
+          "width": 2.1266,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "15_秦岭两河口_岩体地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 239,
+      "fills": 204,
+      "strokes": 56,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 176
+        },
+        {
+          "color": "#00A650",
+          "count": 7
+        },
+        {
+          "color": "#ED1C24",
+          "count": 6
+        },
+        {
+          "color": "#FFF200",
+          "count": 5
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 3
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 2
+        },
+        {
+          "color": "#CCC0B7",
+          "count": 2
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 1
+        },
+        {
+          "color": "#E6E7E8",
+          "count": 1
+        },
+        {
+          "color": "#939598",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5672,
+          "count": 35
+        },
+        {
+          "width": 0.7092,
+          "count": 7
+        },
+        {
+          "width": 1.4174,
+          "count": 5
+        },
+        {
+          "width": 2.1266,
+          "count": 4
+        },
+        {
+          "width": 0.9923,
+          "count": 2
+        },
+        {
+          "width": 0.2161,
+          "count": 2
+        },
+        {
+          "width": 1.0003,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "16_内蒙古阿鲁科尔沁旗_林西组地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 300,
+      "fills": 221,
+      "strokes": 115,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 184
+        },
+        {
+          "color": "#ED1C24",
+          "count": 13
+        },
+        {
+          "color": "#E6E7E8",
+          "count": 9
+        },
+        {
+          "color": "#CCE7D3",
+          "count": 5
+        },
+        {
+          "color": "#8DD8F8",
+          "count": 5
+        },
+        {
+          "color": "#FFF684",
+          "count": 2
+        },
+        {
+          "color": "#647B98",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        },
+        {
+          "color": "#00AEEF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5672,
+          "count": 79
+        },
+        {
+          "width": 0.2161,
+          "count": 23
+        },
+        {
+          "width": 0.7092,
+          "count": 4
+        },
+        {
+          "width": 2.1266,
+          "count": 3
+        },
+        {
+          "width": 0.2831,
+          "count": 2
+        },
+        {
+          "width": 1.1343,
+          "count": 2
+        },
+        {
+          "width": 0.9923,
+          "count": 1
+        },
+        {
+          "width": 1.4174,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "17_河北窟窿山_复式岩体地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1032,
+      "fills": 790,
+      "strokes": 301,
+      "images": 0,
+      "font_resources": 1,
+      "text_characters": 139,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 670
+        },
+        {
+          "color": "#FF7D98",
+          "count": 32
+        },
+        {
+          "color": "#FAB12E",
+          "count": 13
+        },
+        {
+          "color": "#FF7380",
+          "count": 13
+        },
+        {
+          "color": "#FCC0C6",
+          "count": 11
+        },
+        {
+          "color": "#92CC81",
+          "count": 11
+        },
+        {
+          "color": "#FF00FE",
+          "count": 10
+        },
+        {
+          "color": "#FFF684",
+          "count": 9
+        },
+        {
+          "color": "#9ED18A",
+          "count": 6
+        },
+        {
+          "color": "#E8385B",
+          "count": 4
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 4
+        },
+        {
+          "color": "#ED1C24",
+          "count": 3
+        },
+        {
+          "color": "#93CB78",
+          "count": 2
+        },
+        {
+          "color": "#647B98",
+          "count": 1
+        },
+        {
+          "color": "#FCFCFC",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5672,
+          "count": 268
+        },
+        {
+          "width": 0.8503,
+          "count": 25
+        },
+        {
+          "width": 0.2161,
+          "count": 6
+        },
+        {
+          "width": 0.2831,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "18_四川甲基卡_稀有金属矿区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 506,
+      "fills": 200,
+      "strokes": 306,
+      "images": 387,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 104
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 45
+        },
+        {
+          "color": "#FF0000",
+          "count": 21
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 20
+        },
+        {
+          "color": "#000000",
+          "count": 9
+        },
+        {
+          "color": "#BCBEC0",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.22,
+          "count": 197
+        },
+        {
+          "width": 0.388,
+          "count": 42
+        },
+        {
+          "width": 0.003,
+          "count": 29
+        },
+        {
+          "width": 0.168,
+          "count": 9
+        },
+        {
+          "width": 0.441,
+          "count": 6
+        },
+        {
+          "width": 0.3314,
+          "count": 6
+        },
+        {
+          "width": 0.551,
+          "count": 4
+        },
+        {
+          "width": 0.331,
+          "count": 2
+        },
+        {
+          "width": 0.2208,
+          "count": 1
+        },
+        {
+          "width": 0.2198,
+          "count": 1
+        },
+        {
+          "width": 1.008,
+          "count": 1
+        },
+        {
+          "width": 0.5522,
+          "count": 1
+        },
+        {
+          "width": 0.552,
+          "count": 1
+        },
+        {
+          "width": 0.3882,
+          "count": 1
+        },
+        {
+          "width": 0.2201,
+          "count": 1
+        },
+        {
+          "width": 0.4513,
+          "count": 1
+        },
+        {
+          "width": 0.1681,
+          "count": 1
+        },
+        {
+          "width": 0.1678,
+          "count": 1
+        },
+        {
+          "width": 0.1676,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "19_云南宾川_峨眉山火山岩地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 133,
+      "fills": 43,
+      "strokes": 90,
+      "images": 7,
+      "font_resources": 2,
+      "text_characters": 266,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231916",
+          "count": 9
+        },
+        {
+          "color": "#ACCE22",
+          "count": 7
+        },
+        {
+          "color": "#EEEEEF",
+          "count": 4
+        },
+        {
+          "color": "#FEFEFE",
+          "count": 4
+        },
+        {
+          "color": "#FDD100",
+          "count": 4
+        },
+        {
+          "color": "#F08519",
+          "count": 3
+        },
+        {
+          "color": "#B04B87",
+          "count": 2
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        },
+        {
+          "color": "#A0D9F6",
+          "count": 1
+        },
+        {
+          "color": "#FFFCDB",
+          "count": 1
+        },
+        {
+          "color": "#CA5599",
+          "count": 1
+        },
+        {
+          "color": "#75838A",
+          "count": 1
+        },
+        {
+          "color": "#DCDDDD",
+          "count": 1
+        },
+        {
+          "color": "#98AAB4",
+          "count": 1
+        },
+        {
+          "color": "#EF8641",
+          "count": 1
+        },
+        {
+          "color": "#E62129",
+          "count": 1
+        },
+        {
+          "color": "#1000EE",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.2841,
+          "count": 70
+        },
+        {
+          "width": 1.0023,
+          "count": 8
+        },
+        {
+          "width": 0.7518,
+          "count": 6
+        },
+        {
+          "width": 0.5012,
+          "count": 5
+        },
+        {
+          "width": 0.59,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "20_塔里木及敦煌地区_地质简图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 691,
+      "fills": 397,
+      "strokes": 475,
+      "images": 5,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 199
+        },
+        {
+          "color": "#EC008C",
+          "count": 63
+        },
+        {
+          "color": "#F5821F",
+          "count": 44
+        },
+        {
+          "color": "#F7ABAD",
+          "count": 42
+        },
+        {
+          "color": "#AC1268",
+          "count": 23
+        },
+        {
+          "color": "#ED1C24",
+          "count": 16
+        },
+        {
+          "color": "#E8E6BF",
+          "count": 7
+        },
+        {
+          "color": "#808285",
+          "count": 2
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.2391,
+          "count": 390
+        },
+        {
+          "width": 0.1831,
+          "count": 78
+        },
+        {
+          "width": 0.7184,
+          "count": 2
+        },
+        {
+          "width": 1.1976,
+          "count": 2
+        },
+        {
+          "width": 0.2401,
+          "count": 2
+        },
+        {
+          "width": 0.1821,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "21_甘肃敦煌_东巴兔山地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 303,
+      "fills": 175,
+      "strokes": 158,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 129
+        },
+        {
+          "color": "#ED1C24",
+          "count": 11
+        },
+        {
+          "color": "#EC008C",
+          "count": 9
+        },
+        {
+          "color": "#0095DA",
+          "count": 9
+        },
+        {
+          "color": "#BBBDC0",
+          "count": 8
+        },
+        {
+          "color": "#FFF200",
+          "count": 3
+        },
+        {
+          "color": "#A7A9AC",
+          "count": 2
+        },
+        {
+          "color": "#FFF9AE",
+          "count": 1
+        },
+        {
+          "color": "#FED09E",
+          "count": 1
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5005,
+          "count": 85
+        },
+        {
+          "width": 0.3577,
+          "count": 62
+        },
+        {
+          "width": 0.7149,
+          "count": 4
+        },
+        {
+          "width": 0.1428,
+          "count": 3
+        },
+        {
+          "width": 0.109,
+          "count": 2
+        },
+        {
+          "width": 0.2861,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "22_大别山_地质简图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 241,
+      "fills": 187,
+      "strokes": 73,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 149
+        },
+        {
+          "color": "#F6ADCD",
+          "count": 13
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 10
+        },
+        {
+          "color": "#ED1C24",
+          "count": 9
+        },
+        {
+          "color": "#8DD8F8",
+          "count": 2
+        },
+        {
+          "color": "#FFCB04",
+          "count": 2
+        },
+        {
+          "color": "#9BD3AE",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.4312,
+          "count": 27
+        },
+        {
+          "width": 1.0791,
+          "count": 18
+        },
+        {
+          "width": 0.8773,
+          "count": 14
+        },
+        {
+          "width": 0.5396,
+          "count": 5
+        },
+        {
+          "width": 0.1651,
+          "count": 2
+        },
+        {
+          "width": 1.079,
+          "count": 2
+        },
+        {
+          "width": 1.076,
+          "count": 2
+        },
+        {
+          "width": 0.8769,
+          "count": 2
+        },
+        {
+          "width": 1.6186,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "23_内蒙古白乃庙_研究区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 741,
+      "fills": 485,
+      "strokes": 256,
+      "images": 228,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 438
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 24
+        },
+        {
+          "color": "#BBBDC0",
+          "count": 12
+        },
+        {
+          "color": "#6D6E70",
+          "count": 9
+        },
+        {
+          "color": "#E6E7E8",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5792,
+          "count": 140
+        },
+        {
+          "width": 0.2321,
+          "count": 69
+        },
+        {
+          "width": 0.2891,
+          "count": 33
+        },
+        {
+          "width": 0.8503,
+          "count": 9
+        },
+        {
+          "width": 0.2041,
+          "count": 2
+        },
+        {
+          "width": 0.5672,
+          "count": 2
+        },
+        {
+          "width": 0.5807,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "24_甘肃邓家沟_石英岩矿区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 16593,
+      "fills": 15193,
+      "strokes": 8978,
+      "images": 0,
+      "font_resources": 2,
+      "text_characters": 45,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 10678
+        },
+        {
+          "color": "#D4A435",
+          "count": 3188
+        },
+        {
+          "color": "#A65CA4",
+          "count": 1158
+        },
+        {
+          "color": "#EE2D2A",
+          "count": 45
+        },
+        {
+          "color": "#2656A7",
+          "count": 40
+        },
+        {
+          "color": "#A786BD",
+          "count": 23
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 14
+        },
+        {
+          "color": "#7580BF",
+          "count": 13
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 12
+        },
+        {
+          "color": "#AFB3DA",
+          "count": 7
+        },
+        {
+          "color": "#CCB3D6",
+          "count": 5
+        },
+        {
+          "color": "#F6E6A1",
+          "count": 4
+        },
+        {
+          "color": "#ECE94F",
+          "count": 3
+        },
+        {
+          "color": "#B49BC9",
+          "count": 2
+        },
+        {
+          "color": "#F1F2F2",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.06,
+          "count": 8937
+        },
+        {
+          "width": 0.02,
+          "count": 41
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "25_陕西南部_大地构造分区图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 998,
+      "fills": 454,
+      "strokes": 544,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#1D2525",
+          "count": 452
+        },
+        {
+          "color": "#231F20",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.4999,
+          "count": 359
+        },
+        {
+          "width": 0.216,
+          "count": 148
+        },
+        {
+          "width": 0.4251,
+          "count": 32
+        },
+        {
+          "width": 1.1336,
+          "count": 3
+        },
+        {
+          "width": 0.4988,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "26_陕西略阳_煎茶岭矿区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 904,
+      "fills": 516,
+      "strokes": 388,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#000202",
+          "count": 508
+        },
+        {
+          "color": "#231F20",
+          "count": 8
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.7085,
+          "count": 165
+        },
+        {
+          "width": 1.2753,
+          "count": 97
+        },
+        {
+          "width": 0.216,
+          "count": 96
+        },
+        {
+          "width": 0.4251,
+          "count": 17
+        },
+        {
+          "width": 0.4999,
+          "count": 12
+        },
+        {
+          "width": 0.4988,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "27_新疆阿拉尔_地质简图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 235,
+      "fills": 142,
+      "strokes": 220,
+      "images": 0,
+      "font_resources": 3,
+      "text_characters": 369,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#ED1C24",
+          "count": 106
+        },
+        {
+          "color": "#E7E8E9",
+          "count": 7
+        },
+        {
+          "color": "#A8AAAC",
+          "count": 7
+        },
+        {
+          "color": "#BDBEC1",
+          "count": 5
+        },
+        {
+          "color": "#231F20",
+          "count": 5
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 4
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 4
+        },
+        {
+          "color": "#818385",
+          "count": 2
+        },
+        {
+          "color": "#939598",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.567,
+          "count": 195
+        },
+        {
+          "width": 0.709,
+          "count": 19
+        },
+        {
+          "width": 0.85,
+          "count": 4
+        },
+        {
+          "width": 1.417,
+          "count": 1
+        },
+        {
+          "width": 0.992,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "28_内蒙古乌拉山_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 452,
+      "fills": 261,
+      "strokes": 191,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 136
+        },
+        {
+          "color": "#F5821F",
+          "count": 68
+        },
+        {
+          "color": "#55B64D",
+          "count": 28
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 9
+        },
+        {
+          "color": "#C7C4E2",
+          "count": 7
+        },
+        {
+          "color": "#A6CE38",
+          "count": 6
+        },
+        {
+          "color": "#0095DA",
+          "count": 2
+        },
+        {
+          "color": "#FFF9AE",
+          "count": 1
+        },
+        {
+          "color": "#9BD3AE",
+          "count": 1
+        },
+        {
+          "color": "#FFF684",
+          "count": 1
+        },
+        {
+          "color": "#00A650",
+          "count": 1
+        },
+        {
+          "color": "#54A275",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.6518,
+          "count": 117
+        },
+        {
+          "width": 0.9777,
+          "count": 72
+        },
+        {
+          "width": 1.6294,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "29_内蒙古乌拉山_矿区局部地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 152,
+      "fills": 103,
+      "strokes": 49,
+      "images": 0,
+      "font_resources": 0,
+      "text_characters": 0,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#231F20",
+          "count": 68
+        },
+        {
+          "color": "#00A650",
+          "count": 16
+        },
+        {
+          "color": "#ED1C24",
+          "count": 9
+        },
+        {
+          "color": "#FED09E",
+          "count": 3
+        },
+        {
+          "color": "#ED1651",
+          "count": 3
+        },
+        {
+          "color": "#EC008C",
+          "count": 2
+        },
+        {
+          "color": "#FFF200",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5668,
+          "count": 37
+        },
+        {
+          "width": 1.417,
+          "count": 11
+        },
+        {
+          "width": 0.8502,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "30_河南熊耳山_矿集区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 312,
+      "fills": 193,
+      "strokes": 256,
+      "images": 0,
+      "font_resources": 2,
+      "text_characters": 211,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FFF200",
+          "count": 60
+        },
+        {
+          "color": "#F05B73",
+          "count": 22
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 17
+        },
+        {
+          "color": "#ED1C24",
+          "count": 14
+        },
+        {
+          "color": "#FFF9AE",
+          "count": 13
+        },
+        {
+          "color": "#8ED8F8",
+          "count": 9
+        },
+        {
+          "color": "#FFFCD6",
+          "count": 8
+        },
+        {
+          "color": "#8981A8",
+          "count": 8
+        },
+        {
+          "color": "#FED19F",
+          "count": 6
+        },
+        {
+          "color": "#231F20",
+          "count": 6
+        },
+        {
+          "color": "#827EA9",
+          "count": 6
+        },
+        {
+          "color": "#849DAA",
+          "count": 4
+        },
+        {
+          "color": "#B4DCB7",
+          "count": 3
+        },
+        {
+          "color": "#FFF685",
+          "count": 3
+        },
+        {
+          "color": "#E9E8E6",
+          "count": 3
+        },
+        {
+          "color": "#CCD984",
+          "count": 2
+        },
+        {
+          "color": "#CEE9DE",
+          "count": 2
+        },
+        {
+          "color": "#F7F9DE",
+          "count": 2
+        },
+        {
+          "color": "#C6D486",
+          "count": 1
+        },
+        {
+          "color": "#F58346",
+          "count": 1
+        },
+        {
+          "color": "#54A276",
+          "count": 1
+        },
+        {
+          "color": "#ADAEB2",
+          "count": 1
+        },
+        {
+          "color": "#A9D8EF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.236,
+          "count": 175
+        },
+        {
+          "width": 0.82,
+          "count": 65
+        },
+        {
+          "width": 0.055,
+          "count": 8
+        },
+        {
+          "width": 1.093,
+          "count": 3
+        },
+        {
+          "width": 0.547,
+          "count": 3
+        },
+        {
+          "width": 1.64,
+          "count": 1
+        },
+        {
+          "width": 0.62,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "31_河南菁坪沟_金银矿床地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 274,
+      "fills": 103,
+      "strokes": 259,
+      "images": 0,
+      "font_resources": 7,
+      "text_characters": 343,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#827EA9",
+          "count": 24
+        },
+        {
+          "color": "#EC008C",
+          "count": 20
+        },
+        {
+          "color": "#54A275",
+          "count": 18
+        },
+        {
+          "color": "#ED1C24",
+          "count": 16
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 5
+        },
+        {
+          "color": "#FED09E",
+          "count": 4
+        },
+        {
+          "color": "#00AEEF",
+          "count": 3
+        },
+        {
+          "color": "#F7ABAD",
+          "count": 3
+        },
+        {
+          "color": "#231F20",
+          "count": 3
+        },
+        {
+          "color": "#FFF9AE",
+          "count": 2
+        },
+        {
+          "color": "#B4DCB6",
+          "count": 2
+        },
+        {
+          "color": "#E6E7E8",
+          "count": 2
+        },
+        {
+          "color": "#403F41",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.406,
+          "count": 154
+        },
+        {
+          "width": 0.813,
+          "count": 63
+        },
+        {
+          "width": 1.016,
+          "count": 31
+        },
+        {
+          "width": 0.155,
+          "count": 8
+        },
+        {
+          "width": 0.717,
+          "count": 3
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "32_青海东昆仑_洪水河区域构造图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1422,
+      "fills": 578,
+      "strokes": 1415,
+      "images": 0,
+      "font_resources": 4,
+      "text_characters": 232,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#F0C1D5",
+          "count": 130
+        },
+        {
+          "color": "#D3E6D5",
+          "count": 84
+        },
+        {
+          "color": "#96A8B1",
+          "count": 63
+        },
+        {
+          "color": "#F8EDBE",
+          "count": 53
+        },
+        {
+          "color": "#EFEEEF",
+          "count": 51
+        },
+        {
+          "color": "#F9E5EC",
+          "count": 45
+        },
+        {
+          "color": "#DB7E7A",
+          "count": 44
+        },
+        {
+          "color": "#EBA4A1",
+          "count": 28
+        },
+        {
+          "color": "#66236B",
+          "count": 18
+        },
+        {
+          "color": "#95A7B1",
+          "count": 17
+        },
+        {
+          "color": "#E4837E",
+          "count": 9
+        },
+        {
+          "color": "#84C8E9",
+          "count": 9
+        },
+        {
+          "color": "#DA7D79",
+          "count": 9
+        },
+        {
+          "color": "#E6D2D8",
+          "count": 4
+        },
+        {
+          "color": "#D45769",
+          "count": 3
+        },
+        {
+          "color": "#D75466",
+          "count": 2
+        },
+        {
+          "color": "#231916",
+          "count": 2
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        },
+        {
+          "color": "#D2E5D4",
+          "count": 1
+        },
+        {
+          "color": "#8B4D92",
+          "count": 1
+        },
+        {
+          "color": "#65236A",
+          "count": 1
+        },
+        {
+          "color": "#E7BACE",
+          "count": 1
+        },
+        {
+          "color": "#ECEAEB",
+          "count": 1
+        },
+        {
+          "color": "#149249",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.283,
+          "count": 1310
+        },
+        {
+          "width": 0.709,
+          "count": 59
+        },
+        {
+          "width": 0.85,
+          "count": 30
+        },
+        {
+          "width": 0.2,
+          "count": 12
+        },
+        {
+          "width": 0.567,
+          "count": 2
+        },
+        {
+          "width": 0.5,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "33_青海洪水河_矿区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 841,
+      "fills": 232,
+      "strokes": 645,
+      "images": 0,
+      "font_resources": 3,
+      "text_characters": 165,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#F08300",
+          "count": 53
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 48
+        },
+        {
+          "color": "#231916",
+          "count": 34
+        },
+        {
+          "color": "#E60013",
+          "count": 27
+        },
+        {
+          "color": "#D9E581",
+          "count": 21
+        },
+        {
+          "color": "#F9E4AD",
+          "count": 13
+        },
+        {
+          "color": "#F8D5E5",
+          "count": 10
+        },
+        {
+          "color": "#D0EBF8",
+          "count": 8
+        },
+        {
+          "color": "#EBE18D",
+          "count": 6
+        },
+        {
+          "color": "#718088",
+          "count": 4
+        },
+        {
+          "color": "#F6C7B9",
+          "count": 3
+        },
+        {
+          "color": "#FFF100",
+          "count": 2
+        },
+        {
+          "color": "#5AA573",
+          "count": 2
+        },
+        {
+          "color": "#796CAF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.425,
+          "count": 353
+        },
+        {
+          "width": 0.567,
+          "count": 159
+        },
+        {
+          "width": 0.709,
+          "count": 110
+        },
+        {
+          "width": 0.5,
+          "count": 20
+        },
+        {
+          "width": 1.134,
+          "count": 1
+        },
+        {
+          "width": 1.417,
+          "count": 1
+        },
+        {
+          "width": 0.283,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "34_青海洪水河_矿点地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 196,
+      "fills": 80,
+      "strokes": 130,
+      "images": 0,
+      "font_resources": 4,
+      "text_characters": 295,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#7950A1",
+          "count": 19
+        },
+        {
+          "color": "#ED1C24",
+          "count": 10
+        },
+        {
+          "color": "#E5B4A2",
+          "count": 7
+        },
+        {
+          "color": "#E7CDAD",
+          "count": 6
+        },
+        {
+          "color": "#654FA1",
+          "count": 6
+        },
+        {
+          "color": "#F89F7E",
+          "count": 5
+        },
+        {
+          "color": "#F27CAA",
+          "count": 4
+        },
+        {
+          "color": "#231F20",
+          "count": 4
+        },
+        {
+          "color": "#EB9CBB",
+          "count": 3
+        },
+        {
+          "color": "#ED1B2F",
+          "count": 3
+        },
+        {
+          "color": "#5D50A1",
+          "count": 3
+        },
+        {
+          "color": "#F1E3AB",
+          "count": 2
+        },
+        {
+          "color": "#B274B1",
+          "count": 2
+        },
+        {
+          "color": "#ED1B32",
+          "count": 2
+        },
+        {
+          "color": "#647B98",
+          "count": 2
+        },
+        {
+          "color": "#8452A1",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 1.0,
+          "count": 67
+        },
+        {
+          "width": 0.5,
+          "count": 22
+        },
+        {
+          "width": 0.567,
+          "count": 20
+        },
+        {
+          "width": 0.216,
+          "count": 11
+        },
+        {
+          "width": 0.709,
+          "count": 5
+        },
+        {
+          "width": 0.56,
+          "count": 3
+        },
+        {
+          "width": 0.283,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "35_青海沟里_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 2554,
+      "fills": 275,
+      "strokes": 2347,
+      "images": 0,
+      "font_resources": 2,
+      "text_characters": 75,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FFFFFF",
+          "count": 153
+        },
+        {
+          "color": "#010202",
+          "count": 35
+        },
+        {
+          "color": "#F69B9D",
+          "count": 21
+        },
+        {
+          "color": "#C48BBE",
+          "count": 16
+        },
+        {
+          "color": "#FBC5B8",
+          "count": 11
+        },
+        {
+          "color": "#CD8F7C",
+          "count": 8
+        },
+        {
+          "color": "#FDDED6",
+          "count": 7
+        },
+        {
+          "color": "#ECF1C0",
+          "count": 5
+        },
+        {
+          "color": "#DDB3D4",
+          "count": 4
+        },
+        {
+          "color": "#EDF2C4",
+          "count": 2
+        },
+        {
+          "color": "#9D9EA2",
+          "count": 2
+        },
+        {
+          "color": "#D09EC8",
+          "count": 2
+        },
+        {
+          "color": "#F8B3B5",
+          "count": 2
+        },
+        {
+          "color": "#DDB4D4",
+          "count": 2
+        },
+        {
+          "color": "#D09DC7",
+          "count": 1
+        },
+        {
+          "color": "#CC907B",
+          "count": 1
+        },
+        {
+          "color": "#C68BBD",
+          "count": 1
+        },
+        {
+          "color": "#F69A9E",
+          "count": 1
+        },
+        {
+          "color": "#989A9E",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.1079,
+          "count": 1111
+        },
+        {
+          "width": 0.2708,
+          "count": 956
+        },
+        {
+          "width": 0.027,
+          "count": 271
+        },
+        {
+          "width": 0.2429,
+          "count": 3
+        },
+        {
+          "width": 0.6386,
+          "count": 2
+        },
+        {
+          "width": 0.037,
+          "count": 1
+        },
+        {
+          "width": 0.5407,
+          "count": 1
+        },
+        {
+          "width": 0.4367,
+          "count": 1
+        },
+        {
+          "width": 0.5667,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "36_青海沟里_采样区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 167,
+      "fills": 118,
+      "strokes": 68,
+      "images": 0,
+      "font_resources": 4,
+      "text_characters": 82,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FFFFFF",
+          "count": 76
+        },
+        {
+          "color": "#EE2D2A",
+          "count": 12
+        },
+        {
+          "color": "#010202",
+          "count": 9
+        },
+        {
+          "color": "#95CA58",
+          "count": 4
+        },
+        {
+          "color": "#DDB3D4",
+          "count": 3
+        },
+        {
+          "color": "#EFE79F",
+          "count": 3
+        },
+        {
+          "color": "#C48BBE",
+          "count": 3
+        },
+        {
+          "color": "#EC6981",
+          "count": 3
+        },
+        {
+          "color": "#F69A9D",
+          "count": 2
+        },
+        {
+          "color": "#F9FAE1",
+          "count": 2
+        },
+        {
+          "color": "#989A9E",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.3218,
+          "count": 49
+        },
+        {
+          "width": 0.014,
+          "count": 11
+        },
+        {
+          "width": 0.1369,
+          "count": 3
+        },
+        {
+          "width": 0.3158,
+          "count": 1
+        },
+        {
+          "width": 0.2728,
+          "count": 1
+        },
+        {
+          "width": 0.2199,
+          "count": 1
+        },
+        {
+          "width": 0.027,
+          "count": 1
+        },
+        {
+          "width": 0.3268,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "37_北秦岭_构造地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 198,
+      "fills": 94,
+      "strokes": 134,
+      "images": 48,
+      "font_resources": 2,
+      "text_characters": 171,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#F8ACAE",
+          "count": 18
+        },
+        {
+          "color": "#A64787",
+          "count": 16
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 11
+        },
+        {
+          "color": "#FFF200",
+          "count": 8
+        },
+        {
+          "color": "#F48581",
+          "count": 6
+        },
+        {
+          "color": "#9CD3AE",
+          "count": 5
+        },
+        {
+          "color": "#2E3092",
+          "count": 5
+        },
+        {
+          "color": "#D2E388",
+          "count": 4
+        },
+        {
+          "color": "#00AEEF",
+          "count": 4
+        },
+        {
+          "color": "#00A650",
+          "count": 3
+        },
+        {
+          "color": "#A8AAAC",
+          "count": 2
+        },
+        {
+          "color": "#FAA74B",
+          "count": 2
+        },
+        {
+          "color": "#CCE7D4",
+          "count": 2
+        },
+        {
+          "color": "#C95889",
+          "count": 2
+        },
+        {
+          "color": "#231F20",
+          "count": 1
+        },
+        {
+          "color": "#D1D3D4",
+          "count": 1
+        },
+        {
+          "color": "#C757A1",
+          "count": 1
+        },
+        {
+          "color": "#7670B4",
+          "count": 1
+        },
+        {
+          "color": "#684388",
+          "count": 1
+        },
+        {
+          "color": "#E6E7E8",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.488,
+          "count": 57
+        },
+        {
+          "width": 0.5,
+          "count": 36
+        },
+        {
+          "width": 0.732,
+          "count": 15
+        },
+        {
+          "width": 0.61,
+          "count": 13
+        },
+        {
+          "width": 0.244,
+          "count": 7
+        },
+        {
+          "width": 1.221,
+          "count": 3
+        },
+        {
+          "width": 0.646,
+          "count": 1
+        },
+        {
+          "width": 0.366,
+          "count": 1
+        },
+        {
+          "width": 1.292,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "38_河南寨根_峡河岩群地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 176,
+      "fills": 97,
+      "strokes": 97,
+      "images": 46,
+      "font_resources": 2,
+      "text_characters": 149,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FFFFFF",
+          "count": 20
+        },
+        {
+          "color": "#A8AAAC",
+          "count": 18
+        },
+        {
+          "color": "#EDA9AB",
+          "count": 15
+        },
+        {
+          "color": "#BD5C86",
+          "count": 13
+        },
+        {
+          "color": "#EE2A27",
+          "count": 6
+        },
+        {
+          "color": "#D3EADB",
+          "count": 5
+        },
+        {
+          "color": "#F8DA98",
+          "count": 4
+        },
+        {
+          "color": "#ADAFB3",
+          "count": 4
+        },
+        {
+          "color": "#A65CA4",
+          "count": 4
+        },
+        {
+          "color": "#F5F6C7",
+          "count": 3
+        },
+        {
+          "color": "#684388",
+          "count": 2
+        },
+        {
+          "color": "#231F20",
+          "count": 1
+        },
+        {
+          "color": "#EE2D2A",
+          "count": 1
+        },
+        {
+          "color": "#EE2C26",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.366,
+          "count": 32
+        },
+        {
+          "width": 0.488,
+          "count": 28
+        },
+        {
+          "width": 0.5,
+          "count": 17
+        },
+        {
+          "width": 0.244,
+          "count": 6
+        },
+        {
+          "width": 0.413,
+          "count": 6
+        },
+        {
+          "width": 1.033,
+          "count": 5
+        },
+        {
+          "width": 1.221,
+          "count": 2
+        },
+        {
+          "width": 0.854,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "39_江南造山带_岩浆岩地质分布图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1034,
+      "fills": 85,
+      "strokes": 989,
+      "images": 849,
+      "font_resources": 2,
+      "text_characters": 230,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#9ED8F5",
+          "count": 29
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 23
+        },
+        {
+          "color": "#008BD5",
+          "count": 11
+        },
+        {
+          "color": "#1D2087",
+          "count": 9
+        },
+        {
+          "color": "#009844",
+          "count": 6
+        },
+        {
+          "color": "#EF8200",
+          "count": 3
+        },
+        {
+          "color": "#7385A1",
+          "count": 1
+        },
+        {
+          "color": "#212322",
+          "count": 1
+        },
+        {
+          "color": "#231815",
+          "count": 1
+        },
+        {
+          "color": "#F5AC3C",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5,
+          "count": 978
+        },
+        {
+          "width": 1.5,
+          "count": 11
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "40_南岭_区域构造及矿产地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 1159,
+      "fills": 770,
+      "strokes": 440,
+      "images": 0,
+      "font_resources": 3,
+      "text_characters": 264,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#8E72DD",
+          "count": 141
+        },
+        {
+          "color": "#E50012",
+          "count": 82
+        },
+        {
+          "color": "#9DD1C7",
+          "count": 68
+        },
+        {
+          "color": "#85D6A8",
+          "count": 57
+        },
+        {
+          "color": "#635A57",
+          "count": 46
+        },
+        {
+          "color": "#3E3A39",
+          "count": 44
+        },
+        {
+          "color": "#009FE8",
+          "count": 42
+        },
+        {
+          "color": "#F27F53",
+          "count": 40
+        },
+        {
+          "color": "#009844",
+          "count": 37
+        },
+        {
+          "color": "#B5E8D4",
+          "count": 32
+        },
+        {
+          "color": "#DF8FF2",
+          "count": 32
+        },
+        {
+          "color": "#0DB7D3",
+          "count": 28
+        },
+        {
+          "color": "#FFF000",
+          "count": 25
+        },
+        {
+          "color": "#F2F495",
+          "count": 20
+        },
+        {
+          "color": "#8ABF75",
+          "count": 18
+        },
+        {
+          "color": "#BEB5D8",
+          "count": 14
+        },
+        {
+          "color": "#BFBDA9",
+          "count": 13
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 12
+        },
+        {
+          "color": "#87D3F4",
+          "count": 9
+        },
+        {
+          "color": "#0B649B",
+          "count": 6
+        },
+        {
+          "color": "#5AC3E9",
+          "count": 2
+        },
+        {
+          "color": "#A4D7DA",
+          "count": 1
+        },
+        {
+          "color": "#888888",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5,
+          "count": 247
+        },
+        {
+          "width": 0.25,
+          "count": 130
+        },
+        {
+          "width": 0.2,
+          "count": 45
+        },
+        {
+          "width": 0.1,
+          "count": 12
+        },
+        {
+          "width": 0.3,
+          "count": 6
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "41_湖南水口山_矿田地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 799,
+      "fills": 517,
+      "strokes": 545,
+      "images": 0,
+      "font_resources": 5,
+      "text_characters": 224,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#EB6619",
+          "count": 112
+        },
+        {
+          "color": "#24B9E6",
+          "count": 70
+        },
+        {
+          "color": "#E9B564",
+          "count": 53
+        },
+        {
+          "color": "#4E74B8",
+          "count": 46
+        },
+        {
+          "color": "#BEBEBE",
+          "count": 42
+        },
+        {
+          "color": "#EFF7F8",
+          "count": 27
+        },
+        {
+          "color": "#CCC7DF",
+          "count": 26
+        },
+        {
+          "color": "#DAEEFA",
+          "count": 23
+        },
+        {
+          "color": "#FBF7F0",
+          "count": 21
+        },
+        {
+          "color": "#A4D7DA",
+          "count": 16
+        },
+        {
+          "color": "#E4EDB9",
+          "count": 15
+        },
+        {
+          "color": "#E5C4B9",
+          "count": 13
+        },
+        {
+          "color": "#FFF000",
+          "count": 11
+        },
+        {
+          "color": "#E6D1AE",
+          "count": 8
+        },
+        {
+          "color": "#D3AF80",
+          "count": 7
+        },
+        {
+          "color": "#A56DAA",
+          "count": 7
+        },
+        {
+          "color": "#E50012",
+          "count": 6
+        },
+        {
+          "color": "#A5D9EB",
+          "count": 4
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 3
+        },
+        {
+          "color": "#EDDDDE",
+          "count": 2
+        },
+        {
+          "color": "#231815",
+          "count": 2
+        },
+        {
+          "color": "#E61F19",
+          "count": 2
+        },
+        {
+          "color": "#1B1B1B",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.1,
+          "count": 255
+        },
+        {
+          "width": 0.5,
+          "count": 180
+        },
+        {
+          "width": 0.1997,
+          "count": 68
+        },
+        {
+          "width": 0.2,
+          "count": 26
+        },
+        {
+          "width": 0.4008,
+          "count": 7
+        },
+        {
+          "width": 0.25,
+          "count": 7
+        },
+        {
+          "width": 0.3,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "42_广西下雷龙邦_研究区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 49336,
+      "fills": 48932,
+      "strokes": 32020,
+      "images": 0,
+      "font_resources": 81,
+      "text_characters": 510,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#000000",
+          "count": 43326
+        },
+        {
+          "color": "#FF0000",
+          "count": 3444
+        },
+        {
+          "color": "#0000FF",
+          "count": 2046
+        },
+        {
+          "color": "#D70066",
+          "count": 68
+        },
+        {
+          "color": "#DFBFBF",
+          "count": 7
+        },
+        {
+          "color": "#F7BFFF",
+          "count": 6
+        },
+        {
+          "color": "#DFDFDF",
+          "count": 4
+        },
+        {
+          "color": "#BFDF00",
+          "count": 4
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 4
+        },
+        {
+          "color": "#BFE7FF",
+          "count": 3
+        },
+        {
+          "color": "#00FFBF",
+          "count": 2
+        },
+        {
+          "color": "#87D7FF",
+          "count": 2
+        },
+        {
+          "color": "#231815",
+          "count": 2
+        },
+        {
+          "color": "#B2CC00",
+          "count": 1
+        },
+        {
+          "color": "#F23F00",
+          "count": 1
+        },
+        {
+          "color": "#F7F7FF",
+          "count": 1
+        },
+        {
+          "color": "#FF3300",
+          "count": 1
+        },
+        {
+          "color": "#0093EF",
+          "count": 1
+        },
+        {
+          "color": "#66D940",
+          "count": 1
+        },
+        {
+          "color": "#B2D900",
+          "count": 1
+        },
+        {
+          "color": "#F2BF00",
+          "count": 1
+        },
+        {
+          "color": "#4CFF66",
+          "count": 1
+        },
+        {
+          "color": "#0000B7",
+          "count": 1
+        },
+        {
+          "color": "#D787FF",
+          "count": 1
+        },
+        {
+          "color": "#BFE5B2",
+          "count": 1
+        },
+        {
+          "color": "#FFFFE5",
+          "count": 1
+        },
+        {
+          "color": "#B2FFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.375,
+          "count": 32018
+        },
+        {
+          "width": 0.5,
+          "count": 2
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "43_广西下雷龙邦_含锰岩系地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 10210,
+      "fills": 9958,
+      "strokes": 5100,
+      "images": 0,
+      "font_resources": 88,
+      "text_characters": 508,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FF0000",
+          "count": 5564
+        },
+        {
+          "color": "#000000",
+          "count": 1896
+        },
+        {
+          "color": "#0000FF",
+          "count": 1679
+        },
+        {
+          "color": "#3F3F3F",
+          "count": 624
+        },
+        {
+          "color": "#FF00FF",
+          "count": 53
+        },
+        {
+          "color": "#FFBFFF",
+          "count": 35
+        },
+        {
+          "color": "#DFDFDF",
+          "count": 32
+        },
+        {
+          "color": "#D70066",
+          "count": 23
+        },
+        {
+          "color": "#F2B24C",
+          "count": 20
+        },
+        {
+          "color": "#FFD933",
+          "count": 16
+        },
+        {
+          "color": "#00FF00",
+          "count": 8
+        },
+        {
+          "color": "#7F0700",
+          "count": 4
+        },
+        {
+          "color": "#FF7F7F",
+          "count": 2
+        },
+        {
+          "color": "#231815",
+          "count": 1
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.375,
+          "count": 5099
+        },
+        {
+          "width": 0.5,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "44_广西下雷_锰矿区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 42013,
+      "fills": 41366,
+      "strokes": 21417,
+      "images": 0,
+      "font_resources": 117,
+      "text_characters": 443,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#000000",
+          "count": 14356
+        },
+        {
+          "color": "#FF0000",
+          "count": 13498
+        },
+        {
+          "color": "#FF00FF",
+          "count": 13294
+        },
+        {
+          "color": "#009FBF",
+          "count": 121
+        },
+        {
+          "color": "#0000FF",
+          "count": 34
+        },
+        {
+          "color": "#E5E5E5",
+          "count": 10
+        },
+        {
+          "color": "#D9D9D9",
+          "count": 6
+        },
+        {
+          "color": "#CCCCCC",
+          "count": 6
+        },
+        {
+          "color": "#00BFFF",
+          "count": 6
+        },
+        {
+          "color": "#FFDF7F",
+          "count": 4
+        },
+        {
+          "color": "#F2F2E5",
+          "count": 4
+        },
+        {
+          "color": "#FFF3CC",
+          "count": 3
+        },
+        {
+          "color": "#FFC619",
+          "count": 3
+        },
+        {
+          "color": "#FFCC33",
+          "count": 3
+        },
+        {
+          "color": "#FFD34C",
+          "count": 3
+        },
+        {
+          "color": "#FFD966",
+          "count": 3
+        },
+        {
+          "color": "#FFE699",
+          "count": 2
+        },
+        {
+          "color": "#FFECB2",
+          "count": 2
+        },
+        {
+          "color": "#FFF6D9",
+          "count": 2
+        },
+        {
+          "color": "#B2B2B2",
+          "count": 2
+        },
+        {
+          "color": "#999999",
+          "count": 2
+        },
+        {
+          "color": "#7F7F7F",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.406,
+          "count": 21417
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "45_山东胶东半岛_地质矿产图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 236,
+      "fills": 106,
+      "strokes": 159,
+      "images": 0,
+      "font_resources": 4,
+      "text_characters": 538,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FF942B",
+          "count": 18
+        },
+        {
+          "color": "#E95569",
+          "count": 18
+        },
+        {
+          "color": "#F4B1B1",
+          "count": 15
+        },
+        {
+          "color": "#F6F5E9",
+          "count": 9
+        },
+        {
+          "color": "#DFF1F0",
+          "count": 9
+        },
+        {
+          "color": "#928978",
+          "count": 6
+        },
+        {
+          "color": "#1E1512",
+          "count": 6
+        },
+        {
+          "color": "#D5BBD6",
+          "count": 5
+        },
+        {
+          "color": "#F18080",
+          "count": 5
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 4
+        },
+        {
+          "color": "#7AC35F",
+          "count": 3
+        },
+        {
+          "color": "#EE847D",
+          "count": 2
+        },
+        {
+          "color": "#231815",
+          "count": 2
+        },
+        {
+          "color": "#B0D2E3",
+          "count": 1
+        },
+        {
+          "color": "#F0BCD1",
+          "count": 1
+        },
+        {
+          "color": "#9D0955",
+          "count": 1
+        },
+        {
+          "color": "#000000",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5,
+          "count": 159
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "46_黑龙江杂岩带_区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 423,
+      "fills": 88,
+      "strokes": 366,
+      "images": 9,
+      "font_resources": 3,
+      "text_characters": 409,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#FFFFFF",
+          "count": 53
+        },
+        {
+          "color": "#000000",
+          "count": 18
+        },
+        {
+          "color": "#FFF100",
+          "count": 5
+        },
+        {
+          "color": "#84CBA8",
+          "count": 4
+        },
+        {
+          "color": "#8CD7F7",
+          "count": 3
+        },
+        {
+          "color": "#E5E6E7",
+          "count": 2
+        },
+        {
+          "color": "#EB008B",
+          "count": 2
+        },
+        {
+          "color": "#F7AAAC",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5,
+          "count": 246
+        },
+        {
+          "width": 0.709,
+          "count": 59
+        },
+        {
+          "width": 0.216,
+          "count": 21
+        },
+        {
+          "width": 0.75,
+          "count": 17
+        },
+        {
+          "width": 1.0,
+          "count": 9
+        },
+        {
+          "width": 1.5,
+          "count": 5
+        },
+        {
+          "width": 0.567,
+          "count": 5
+        },
+        {
+          "width": 1.417,
+          "count": 3
+        },
+        {
+          "width": 2.0,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "47_黑龙江依兰_地区地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 308,
+      "fills": 76,
+      "strokes": 261,
+      "images": 0,
+      "font_resources": 3,
+      "text_characters": 332,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#221E1F",
+          "count": 31
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 20
+        },
+        {
+          "color": "#FFF100",
+          "count": 9
+        },
+        {
+          "color": "#A5CD38",
+          "count": 6
+        },
+        {
+          "color": "#D0D2D3",
+          "count": 5
+        },
+        {
+          "color": "#D6EEE8",
+          "count": 3
+        },
+        {
+          "color": "#A15641",
+          "count": 2
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.5,
+          "count": 261
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "48_南岭中段_构造地质格架图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 305,
+      "fills": 215,
+      "strokes": 212,
+      "images": 0,
+      "font_resources": 3,
+      "text_characters": 333,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#D7261C",
+          "count": 85
+        },
+        {
+          "color": "#5BB5B2",
+          "count": 25
+        },
+        {
+          "color": "#F4E0D1",
+          "count": 13
+        },
+        {
+          "color": "#D8D6D2",
+          "count": 12
+        },
+        {
+          "color": "#EAD0E2",
+          "count": 10
+        },
+        {
+          "color": "#E4E043",
+          "count": 10
+        },
+        {
+          "color": "#8C8FBF",
+          "count": 9
+        },
+        {
+          "color": "#B4D9DA",
+          "count": 8
+        },
+        {
+          "color": "#E6E7EB",
+          "count": 7
+        },
+        {
+          "color": "#A04F90",
+          "count": 7
+        },
+        {
+          "color": "#C23F86",
+          "count": 6
+        },
+        {
+          "color": "#67AD32",
+          "count": 6
+        },
+        {
+          "color": "#E9B83D",
+          "count": 6
+        },
+        {
+          "color": "#95CDEA",
+          "count": 5
+        },
+        {
+          "color": "#1B94D3",
+          "count": 2
+        },
+        {
+          "color": "#FFFFFF",
+          "count": 2
+        },
+        {
+          "color": "#ECAE84",
+          "count": 1
+        },
+        {
+          "color": "#F5BB8A",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.3,
+          "count": 89
+        },
+        {
+          "width": 0.567,
+          "count": 48
+        },
+        {
+          "width": 0.25,
+          "count": 44
+        },
+        {
+          "width": 0.4,
+          "count": 11
+        },
+        {
+          "width": 0.85,
+          "count": 6
+        },
+        {
+          "width": 0.5,
+          "count": 6
+        },
+        {
+          "width": 1.0,
+          "count": 4
+        },
+        {
+          "width": 0.75,
+          "count": 4
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "49_鄂尔多斯北部_铀矿地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 257,
+      "fills": 141,
+      "strokes": 222,
+      "images": 24,
+      "font_resources": 5,
+      "text_characters": 427,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#CCFF1A",
+          "count": 28
+        },
+        {
+          "color": "#3AAC4C",
+          "count": 22
+        },
+        {
+          "color": "#A0D9F6",
+          "count": 22
+        },
+        {
+          "color": "#D9ECF2",
+          "count": 19
+        },
+        {
+          "color": "#F4C5C5",
+          "count": 16
+        },
+        {
+          "color": "#F6B85D",
+          "count": 12
+        },
+        {
+          "color": "#EF9CDD",
+          "count": 5
+        },
+        {
+          "color": "#FEFEFE",
+          "count": 4
+        },
+        {
+          "color": "#000000",
+          "count": 4
+        },
+        {
+          "color": "#FF7FFE",
+          "count": 4
+        },
+        {
+          "color": "#FFF582",
+          "count": 3
+        },
+        {
+          "color": "#E62129",
+          "count": 1
+        },
+        {
+          "color": "#CFFC6F",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.216,
+          "count": 171
+        },
+        {
+          "width": 0.567,
+          "count": 22
+        },
+        {
+          "width": 0.709,
+          "count": 14
+        },
+        {
+          "width": 0.283,
+          "count": 14
+        },
+        {
+          "width": 1.417,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  },
+  {
+    "name": "50_四川川西_断裂带区域地质图.pdf",
+    "pages": 1,
+    "structure": {
+      "paths": 828,
+      "fills": 555,
+      "strokes": 746,
+      "images": 0,
+      "font_resources": 4,
+      "text_characters": 1167,
+      "native_layers": [],
+      "colors": [
+        {
+          "color": "#D688BC",
+          "count": 126
+        },
+        {
+          "color": "#AC34D6",
+          "count": 85
+        },
+        {
+          "color": "#FF0000",
+          "count": 48
+        },
+        {
+          "color": "#00FD00",
+          "count": 37
+        },
+        {
+          "color": "#231815",
+          "count": 35
+        },
+        {
+          "color": "#F6E4D6",
+          "count": 33
+        },
+        {
+          "color": "#A3D670",
+          "count": 30
+        },
+        {
+          "color": "#D3BAE2",
+          "count": 23
+        },
+        {
+          "color": "#08D5FD",
+          "count": 23
+        },
+        {
+          "color": "#66EFB1",
+          "count": 18
+        },
+        {
+          "color": "#FDE466",
+          "count": 18
+        },
+        {
+          "color": "#FFD2A5",
+          "count": 15
+        },
+        {
+          "color": "#9AB7E1",
+          "count": 10
+        },
+        {
+          "color": "#D5A1C8",
+          "count": 10
+        },
+        {
+          "color": "#003CFF",
+          "count": 10
+        },
+        {
+          "color": "#80F6D8",
+          "count": 9
+        },
+        {
+          "color": "#000000",
+          "count": 6
+        },
+        {
+          "color": "#FFF44B",
+          "count": 4
+        },
+        {
+          "color": "#A4A2D4",
+          "count": 4
+        },
+        {
+          "color": "#E8ECF5",
+          "count": 3
+        },
+        {
+          "color": "#E1EEFF",
+          "count": 2
+        },
+        {
+          "color": "#93BAE1",
+          "count": 1
+        },
+        {
+          "color": "#A230CA",
+          "count": 1
+        },
+        {
+          "color": "#00FF01",
+          "count": 1
+        },
+        {
+          "color": "#00D7FF",
+          "count": 1
+        },
+        {
+          "color": "#A4A1D6",
+          "count": 1
+        },
+        {
+          "color": "#FFF44D",
+          "count": 1
+        }
+      ],
+      "stroke_widths": [
+        {
+          "width": 0.216,
+          "count": 437
+        },
+        {
+          "width": 0.028,
+          "count": 161
+        },
+        {
+          "width": 0.057,
+          "count": 58
+        },
+        {
+          "width": 0.142,
+          "count": 31
+        },
+        {
+          "width": 0.283,
+          "count": 26
+        },
+        {
+          "width": 0.567,
+          "count": 24
+        },
+        {
+          "width": 0.85,
+          "count": 8
+        },
+        {
+          "width": 1.417,
+          "count": 1
+        }
+      ],
+      "notes": [
+        "填充、描边、字体文字和图片是按PDF绘图指令分出的显示分类，不等于原作者的语义图层。",
+        "轮廓字和部分符号本身属于填充路径，不能只靠是否填充来区分。",
+        "字体文字可直接读取编码；轮廓字需要识别字形；图片型字符目前需人工补充。"
+      ]
+    }
+  }
+]

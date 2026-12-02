@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="maximum-scale=1.0,minimum-scale=1.0,user-scalable=0,width=device-width,initial-scale=1.0"/>
+<meta name="keywords" content="全国地质资料馆"/>
+<meta name="description" content="全国地质资料馆"/>
+<meta name="SiteName" content="全国地质资料馆">
+<meta name="SiteDomain" content="www.ngac.cn">
+<meta name="SiteIDCode" content="京ICP备12005790号-7 ">
+<meta name="ArticleTitle" content="消息资讯">
+<meta name="CotentSource" content="全国地质资料馆">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"/>
+<title>全国地质资料馆</title>
+<link rel="stylesheet" type="text/css" href="/125cms/res/qggnew/css/bootstrap_min.css">
+<link rel="stylesheet" type="text/css" href="/125cms/res/qggnew/css/indent.css">
+<script type="text/javascript" src="/125cms/js/My97DatePicker/WdatePicker.js"></script>
+<script type="text/javascript" src="/125cms/js/jquery.min.js"></script>
+<style>
+	body{
+		position:relative;
+	}
+	.main{
+		position:absolute;
+		width:100%;
+		height:1746px;
+		/*top:152px;*/
+	}
+	
+	.main_content{
+		width:100%;
+		height:100%;	
+	}
+	iframe{
+		width:100%;
+		height:100%;	
+	    border: none;
+	   
+	}
+	.header{
+		z-index:0;
+	}
+	.main_content{
+		position: relative;
+	}
+	.search-jstabs{
+		position: absolute;
+		left: calc((100% - 1180px) / 2);
+		margin-top: 10px;
+	}
+	.search-jstabs a{
+		display: inline-block;
+		height: 40px;
+		line-height: 40px;
+		padding: 0 20px;
+		border: 1px solid #ccc;
+		cursor: pointer;
+		color: #333;
+		float: left;
+	}
+	.search-jstabs a:first-child{
+		border-top-left-radius: 2px;
+		border-bottom-left-radius: 2px;
+	}
+	.search-jstabs a:last-child{
+		border-top-right-radius: 2px;
+		border-bottom-right-radius: 2px;
+	}
+	.search-jstabs a.tabs-active{
+		background-color: #1b50a0;
+		color: #fff;
+		border: 1px solid #1b50a0;
+	}
+	.search_sum{
+		line-height: 40px;
+	}
+	.sjgl-wlddzt img{
+		width: 100%;
+	}
+</style>
+<script type="text/javascript">
+	$(function(){
+		var searchVal = window.location.search;
+		$("#sjgl-wlddzt").show();
+		$("#search-jstabs").show();
+		$("#tzgg_flex").show();
+		//参数不为空
+		if(searchVal){
+			var val = searchVal.split("=")[1];
+			if(val == 'map'){
+				var url = "/dzzlfw_sjgl/d2d/dme/map.do";
+				window.document.getElementById("myframe").src=url;
+				$("#sjgl-wlddzt").hide(1);
+				$("#search-jstabs").hide(1);
+				$("#tzgg_flex").hide(1);
+			} else {
+				//修改iframe地址
+				var url = "/dzzlfw_sjgl/d2d_blank/dse/category/qwjs.do?keyVal="+val;
+				window.document.getElementById("myframe").src=url;			
+			}
+		}else{
+			var url = "/dzzlfw_sjgl/d2d_blank/dse/category/qwjs.do";
+			window.document.getElementById("myframe").src=url;
+		}
+	});
+	
+	// 动态计算iframe的高度，iframe子页面动态调用
+	function setIframeHeight(iframHeight) {
+		var content = iframHeight + 200;
+		$('#main').height(content);
+		$('#main .main_content').height(content);
+		$('#main iframe').height(content);
+	}
+	
+	//获取参数   即?后面
+	window.onload= function(){
+		
+	}
+	
+	/*window.onload=function(){
+		//获取 窗口高度
+
+		var windowHeight = document.body.scrollHeight;
+		//获取 hearder的高度
+		var headerHeight = document.getElementById("header").clientHeight;
+		//设置 iframe的高度
+		document.getElementById("main").style.height=(windowHeight-headerHeight)+"px";
+	       
+	}*/
+	//统计
+	var _hmt = _hmt || [];
+	(function() {
+	  var hm = document.createElement("script");
+	  hm.src = "https://hm.baidu.com/hm.js?90e8e4756f3e04704f865f3376378e35";
+	  var s = document.getElementsByTagName("script")[0]; 
+	  s.parentNode.insertBefore(hm, s);
+	})();	
+</script>	
+</head>
+
+<body id="bpage">
+<input type="hidden" name="indexUrl"/>
+<script type="text/javascript" src="/125cms/js/jquery.min.js" charset="utf-8"></script>
+<script >
+		//统计
+
+		var _hmt = _hmt || [];
+		(function() {
+		    fetch("/dzzlfw_sjgl/admin_json/core/user/getMyInfoAndRole.do?time=" + Math.random())
+			.then(response => response.json())
+			.then(data => {
+			    var html = '<ul class="nav navbar-nav">';
+			    var logId = data.data.loginId;
+				localStorage.setItem("logi",logId);
+				var loginS = localStorage.getItem(logId+'-status');
+				var sgAdmin=false;
+				var qggAdmin=false;
+				for(var i=0; i<data.data.roles.length; i++) {
+					if(data.data.roles[i] === 'sg_admin') {
+						sgAdmin = true;
+					}
+					if(data.data.roles[i] === 'qgg_admin'){
+						qggAdmin = true;
+					}
+				}
+				if(!loginS && !sgAdmin){
+					getPointCount(logId);
+				}
+				var code = 'HOME_USER_MESSAGE';
+				if(sgAdmin || qggAdmin){
+					code = 'HOME_ADMIN_MESSAGE';
+				}
+				var msgInfo = getMsgCount(code, logId);
+				if(code=='HOME_ADMIN_MESSAGE'){
+					const dhf = msgInfo.dhf?msgInfo.dhf:0;
+					const dsp = msgInfo.dsp?msgInfo.dsp:0;
+					html += '<li><a href="/125cms/../dlm_wz/#/QggOrderCommentList" target="_blank">待回复咨询（'+dhf+'）</a></li>';
+					html += '<li class="nav_operate"><a href="#"  onclick="ddspLink()">待审核订单（'+dsp+'）</a></li>';
+				}
+				if(code=='HOME_USER_MESSAGE'){
+					const dpjdd = msgInfo.dtjcl?msgInfo.dpjdd:0;
+					const dtjcl = msgInfo.dtjcl?msgInfo.dtjcl:0;
+					const dbccl = msgInfo.dbccl?msgInfo.dbccl:0;
+					const dlq = msgInfo.dlq?msgInfo.dlq:0;
+					html += '<li class="nav_operate"><a id="dpjdd" href="#" onclick="openMyOrder(this)" >待评价订单（'+dpjdd+'）</a></li>';
+					html += '<li class="nav_operate"><a id="dtjcl" href="#" onclick="openMyOrder(this)" >待提交材料（'+dtjcl+'）</a></li>';
+					html += '<li class="nav_operate"><a id="dbccl" href="#" onclick="openMyOrder(this)" >待补充材料（'+dbccl+'）</a></li>';
+					html += '<li class="nav_operate"><a id="dlq" href="#" onclick="openMyOrder(this)" >待领取订单（'+dlq+'）</a></li>';
+				}
+				var count = getCount(logId);
+				html += '<li class="nav_operate"><a href="#"  onclick="openCart()">购物车（'+count+'）</a></li>';
+				html += '<li id="my-openOrder"><a href="#" onclick="openOrder(this)" >我的订单</a></li>';
+				var roles = data.data.roles;
+				for (var i=0; i<roles.length; i++) {
+					if (roles[i] == 'root' || roles[i] == 'qgg_shy') {
+						// html += '<li id="downloadMange"><a href="/125cms/../dzzlfw_sjgl/br/download/downloadMange.do" target="_blank">地质云订单审批</a></li>'
+						// html += '<li><a href="/125cms/../dzzlfw_sjgl/admin/core/comment/list.do" target="_blank">评论管理</a></li>'
+						// html += '<li><a href="#" onclick="xqdj()" >需求登记管理</a></li>'
+						html += '<li id="qgg-openOrder" class="nav_dropdown" onmouseover="wlddMouse(this)">';
+						html += '	<a href="javascript:void(0);">网络订单审批</a>';
+						html += '	<div class="tip bc-tip" id="wldd-mytip" onmouseover="outside=false">';
+						html += '		<span class="tip-icon-top"></span>';
+						html += '		<ul class="wldd-list">';
+						html += '			<li><a href="javascript:void(0);" onclick="ddspLink()">网络订单审批</a></li>';
+						html += '			<li><a href="/125cms/../dlm_wz/#/edmk/EdmkList" target="_blank">资料目录管理</a></li>';
+						html += '		</ul>';
+						html += '	</div>';
+						html += '</li>';
+						break;
+					}
+				}
+				// html += '<li><span class="v-line">|</span></li>';
+				// html += '<li class="nav_operate"><a href="/125cms/../cas_wz/blank/core/user/detail_blank.do">个人中心</a></li>';
+				html += '<li><span class="v-line">|</span></li>';
+				if(code=='HOME_ADMIN_MESSAGE'){
+					html += '<li id="zlpj-openOrder" class="nav_dropdown" onmouseover="zlpjMouse(this)">';
+					html += '	<a href="javascript:void(0);">资料评价管理</a>';
+					html += '	<div class="tip bc-tip" id="zlpj-mytip" onmouseover="outside=false">';
+					html += '		<span class="tip-icon-top"></span>';
+					html += '		<ul class="wldd-list">';
+					html += '			<li><a href="/125cms/../mall-wz/#/evaluat/manage" target="_blank">评价管理</a></li>';
+					html += '			<li><a href="/125cms/../mall-wz/#/cboard" target="_blank">资料评价满意度统计</a></li>';
+					html += '			<li><a href="/125cms/../mall-wz/#/feedback/manage" target="_blank">需求反馈管理</a></li>';
+					html += '		</ul>';
+					html += '	</div>';
+					html += '</li>';
+					html += '<li><span class="v-line">|</span></li>';
+				}
+				
+				//html += '<li class="nav_operate" onmouseover="jfdhMouse(this)"><a href="/125cms/../mall-wz/#/exchange/list" id="jfdh">积分兑换&nbsp;<img //src="/125cms/res/qggnew/indent/new-icon-r.gif"></a><div class="tip" id="jf-mytip" onmouseover="outside=false"><span class="tip-icon-top"></span>新功能上线，<a //href="/125cms/../mall-wz/#/exchange/list" target="_blank">查看</a>我的积分</div></li>';
+				
+				html += '<li><a href="javascript:void(0);" onClick="handServiceLine()">服务咨询电话</a></li>';
+				html += '<li><span class="v-line">|</span></li>';
+				html += '<li class="nav_operate login_active nav_dropdown" id="login-openOrder" onmouseover="loginMouse(this)">';
+				html += '	<a>' + data.data.userName + '</a>';
+				html += '	<div class="tip bc-tip" id="login-mytip" onmouseover="outside=false">';
+				html += '		<span class="tip-icon-top"></span>';
+				html += '		<ul class="wldd-list">';
+				html += '			<li><a href="/125cms/../cas_wz/blank/core/user/detail_blank.do" target="_blank">个人中心</a></li>';
+				html += '			<li><a href="/125cms/../mall-wz/#/exchange/list" target="_blank">积分兑换</a></li>';
+				if(code=='HOME_ADMIN_MESSAGE'){
+					html += '			<li id="jfgl-openOrder" class="nav_dropdown_right" onmouseover="jfdhMouse(this)"><a href="/125cms/../dlm_wz/#/edmk/EdmkList" target="_blank">积分管理<i class="jfgl-icon"></i></a>';
+					html += '				<div class="tip bc-tip" id="jf-mytip" onmouseover="outside=false">';
+					html += '					<ul class="wldd-list">';
+					html += '						<li><a href="/125cms/../mall-wz/#/point/activity" target="_blank">积分管理</a></li>';
+					html += '						<li><a href="/125cms/../mall-wz/#/order/list" target="_blank">订单管理</a></li>';
+					html += '					</ul>';
+					html += '				</div>';
+					html += '			</li>';
+				}
+				
+				html += '			<li class="nav_operate"><a href="#" onclick="logout(\'/dzzlfw_sjgl/admin_json/core/user/exit.do\')">退出</a></li>';
+				html += '		</ul>';
+				html += '	</div>';
+				html += '</li>';
+				
+				// html += '<li class="nav_operate"><a href="#" onclick="logout(\'/dzzlfw_sjgl/admin_json/core/user/exit.do\')">退出</a></li>';
+				html += '</ul>';
+			  $("#topLogMsg").append(html);
+			})
+			.catch(error => {
+			    var html = '<ul class="nav navbar-nav">';
+				html += '<li class="nav_operate"  onmouseover="loginMouse(this)">';
+				html += '<a href="javascript:void(0)" id="login_wind" onclick="LoginlClick(this)">登录</a><div class="tip" id="jf-tip" onmouseover="outside=false"><span class="tip-icon-top"></span>欢迎登录，评价资料得<a href="/125cms/../mall-wz/#/exchange/list" target="_blank">积分</a></div>';
+				html += '</li><li><span class="v-line">|</span></li>';
+				html += '<li class="nav_operate"><a href="/125cms/../cas_wz/blank/core/user/register.do">注册</a></li>';
+				localStorage.removeItem("data");
+				var logId = '';
+				logId = localStorage.getItem("logi");
+				localStorage.removeItem(logId+'-status');
+				localStorage.removeItem('logi');
+				html += '</ul>';
+                $("#topLogMsg").append(html);
+			});
+			var hm = document.createElement("script");
+			hm.src = "https://hm.baidu.com/hm.js?81a857fcc1b90902209c58a3a4956ad5";
+			var s = document.getElementsByTagName("script")[0]; 
+			s.parentNode.insertBefore(hm, s);
+		})();
+		// 消息提醒
+		function getMsgCount (code, loginId){
+			var msgInfo = {};
+			var params = encodeURIComponent('[{"field":"login_id","value":"'+loginId+'"}]');
+			var url = "https://"+window.location.host+"/ord-qgg/rest/open/microService.do?serviceCode=" + code + "&params=" + params;
+			$.ajax({
+				type: "POST",
+				async : false,
+				url : url,
+				success : function(data) {
+					debugger
+					if(data.returnCode=="0"){
+						msgInfo = data.data[0];
+					}
+				}
+			});
+			return msgInfo ;
+		}
+		// 根据code跳转我的订单加上过滤条件
+		function openMyOrder (_this){
+			var url = "http://"+window.location.host+"/ord-qgg/#/orders";
+			var zt = '';
+			if(_this.id=='dtjcl'){
+				zt = "?shzt=05";
+			}else if(_this.id=='dbccl'){
+				zt = "?shzt=21,31,41,51";
+			}else if(_this.id=='dlq'){
+				zt = "?shzt=70";
+			}else if(_this.id=='dpjdd'){
+				zt = "?shzt=99&sfpj=N";
+			}
+			url += zt;
+			if(window.localStorage){
+				var storage = window.localStorage;
+				storage.setItem("orderData",zt);						
+			}
+			window.open(url);
+		}
+		// 登录积分
+		function getPointCount (logId){
+			var pointCount = 0;
+			var params = encodeURIComponent('[{"field":"loginId","value":"'+logId+'"}]');
+			var url = "/mall-wz/rest/open/microService.do?serviceCode=GET_ACCUMULATION_POINT&params="+params;
+			$.ajax({
+				type: "POST",
+				async : true,
+				url : url,
+				success : function(data) {
+					if(data.returnCode=="0" && data.data[0].sum != 0){
+						localStorage.setItem("data", data.data[0].sum);
+						localStorage.setItem(logId+'-status', true);
+						$("#point-count").html(data.data[0].sum);
+						$('#point-source-container').show();
+					}
+				}
+			});
+		}
+	    function getCount (logId){
+			var count = 0;
+			var url = "https://"+window.location.host+"/ord-qgg/rest/bpm/ord/getItemsCountInCart.do?sessionId=test&loginId="+logId;
+			$.ajax({
+				type: "POST",
+				async : false,
+				url : url,
+				success : function(data) {
+					if(data.returnCode=="0"){
+						count = data.data[0].count;
+					}
+				}
+			});
+			return count ;
+		}
+		function openCart (){
+			if(window.localStorage){
+				var storage = window.localStorage;
+				storage.setItem("orderData","cartList");						
+		    }
+			window.open("http://"+window.location.host+"/ord-qgg/#/cartList")
+		}
+		function xqdj (){
+			if(window.localStorage){
+				var storage = window.localStorage;
+				storage.setItem("orderData","xqdj");						
+		    }
+			window.open("http://"+window.location.host+"/ord-qgg/#/xqdj")
+		}
+		function ddspLink (){
+			if(window.localStorage){
+				var storage = window.localStorage;
+				storage.setItem("adminOrder","adminOrder");						
+		    }
+			window.open("https://www.ngac.cn/ord-qgg/#/admin/order")
+		}
+		function handServiceLine (){
+			window.open("http://"+window.location.host+"/dlm_wz/admin_blank/core/file/toView.do?id=2098a9f3ff953e4d85725eeeae1b5ad0")
+		}
+    </script>
+	<style>
+		ul li.nav_operate{
+			position: relative;
+		}
+		.tip {
+			position: absolute;
+			top: 28px;
+			left: -20px;
+			min-width: 190px;
+			background: #000;
+			padding: 5px 0;
+			-webkit-border-radius: 5px;
+			-moz-border-radius: 5px;
+			border-radius: 5px;
+			color: #fff;
+		}
+		.tip-icon-top {
+			position: absolute;
+			top: -7px;
+			left: 28px;
+			width: 0;
+			height: 0;
+			border-left: 15px solid transparent;
+			border-right: 15px solid transparent;
+			border-bottom: 15px solid #000;
+		}
+		.login li .tip a{
+			color: #f66;
+		}
+		.tip{
+			display: none;
+		}
+		/*登录积分*/
+		.point-source-container{
+			position: absolute;
+			height: 100%;
+			width: 100%;
+			top: 0;
+			background-color: rgba(0,0,0,0.6);
+			z-index: 10000;
+			display: none;
+		}
+		.point-source-main{
+			background-color: #fff;
+			padding: 20px;
+			position: absolute;
+			left: 50%;
+			top: 50%;
+			transform: translate(-50%, -50%);
+			border-radius: 10px;
+		}
+		.point-source-content{
+			font-size: 14px;
+			text-align: center;
+			color:rgb(72,72,72);
+		}
+		.point-source-content h4{
+			font-size: 16px;
+			color:rgb(151,151,151);
+			font-weight: normal;
+		}
+		.point-source-content p{
+			line-height: 26px;
+			margin: 0;
+		}
+		.order-link{
+			text-decoration: underline;
+			color: rgb(46,140,197);
+			cursor: pointer;
+			margin-bottom: 20px;
+			display: inline-block;
+		}
+		.point-source-close{
+			text-align: center;
+		}
+		.point-source-close button{
+			padding: 3px 42px;
+			border-radius: 100px;
+			height: auto;
+			background-image: linear-gradient(#0d74b5, #0790d5);
+			border: none;
+			color: #fff;
+			line-height: 32px;
+		}
+		.point-source-num{
+			color: #e46340;
+			margin-top: 20px;
+			line-height: 30px;
+			font-size: 18px;
+		}
+		.point-source-num span{
+			font-size: 30px;
+			font-weight: bold;
+			margin-right: 10px;
+		}
+		.point-close{
+			position: absolute;
+			top: 10px;
+			right: 10px;
+		}
+		.header .wldd-list li{
+			display: block;
+			list-style: none;
+			line-height: 30px;
+			width: 100%;
+			margin: 0;
+			padding: 0 5px;
+		}
+		.login .tip .wldd-list li a{
+			color: #333;
+		}
+		div.bc-tip{
+			background-color: #fff;
+			left: 0;
+			min-width: 120px;
+			box-shadow: 0 2px 12px 0 rgba(0, 0, 0, .1);
+		}
+		#jfgl-openOrder{
+			position: relative;
+		}
+		#jf-mytip{
+			left: 100px;
+    		top: 0;
+		}
+		.bc-tip .tip-icon-top {
+			border-bottom: 15px solid #fff;
+		}
+		#zlpj-mytip{
+			min-width: 165px;
+		}
+		#login-mytip{
+			min-width: 100px;
+		}
+		.login .tip .wldd-list li:not(.nav_operate) a:hover,.login .tip .wldd-list li:not(.nav_operate) a:focus{
+			color: #005693;
+			cursor: pointer;
+		}
+		.login_active ul .nav_operate>a:hover,.login_active ul .nav_operate>a:focus{
+			color: #fff;
+		}
+		#qgg-openOrder,#zlpj-openOrder,#login-openOrder{
+			position: relative;
+		}
+		.nav-row {
+			position: relative;
+			box-sizing: border-box;
+		}
+		.nav-row:after, .nav-row:before {
+			display: table;
+			content: "";
+		}
+		.nav-row:after {
+			clear: both;
+		}
+		.login_active a{
+			cursor: pointer;
+		}
+		.header .login_active li.nav_operate{
+			padding-bottom: 0;
+		}
+		.header .login .navbar-nav>.nav_dropdown>a{
+			padding-right: 17px;
+		}
+		.nav_dropdown>a:after{
+			content: "";
+			position: absolute;
+			top: 50%;
+			right: 4px;
+			transform: translateY(-50%);
+			width: 0;
+			height: 0;
+			border-left: 5px solid transparent;
+			border-right: 5px solid transparent;
+			border-top: 5px solid #fff;
+		}
+		#jfgl-openOrder i{
+		    display: inline-block;
+			top: 11px;
+			right: 10px;
+			position: absolute;
+			width: 8px;
+			height: 8px;
+			transform: rotate(45deg);
+			border-right: 2px solid #444;
+			border-top: 2px solid #444;
+		}
+	</style>
+<div class="header" id="header">
+<!--*登录*-->
+<div id="LoginMsg" class="pop-up-container">
+	<div class="zhezhao"></div>
+	  <div class="login-div">
+		<div class="closediv">
+			<button id="close-logon" onclick="closeLogin(this)" class="close" type="button"></button>
+		</div>
+		<h4 style="font-size: 16px;text-align: center;padding-top:30px;margin:0;">全国地质资料馆</h4>
+		<div id="Headerlogin"  style="width:350px;height:390px;overflow: hidden;position: absolute;">
+			<iframe id="ifmlogin"  scrolling="no" width="350px" height="390px" style="border:none;" src="">
+			</iframe>
+		</div>
+	  </div>
+</div>
+
+<script type="text/javascript">
+
+$(function(){
+	$('#ifmlogin').attr('src',"/125cms/ssoLogin.do");
+})
+/*登录*/
+	var login_t=null;
+	function LoginlClick(_this){
+		var login_c=null;
+		login_t=window.setInterval(function(){
+			//修改样式
+			/* var ImgObject=document.getElementById('ifmlogin').contentWindow.document.getElementById('loginImg');
+			
+			var loginmainObject=document.getElementById('ifmlogin').contentWindow.document.getElementById('loginmain');
+			var logonTopObject=document.getElementById('ifmlogin').contentWindow.document.getElementById('logonTop');
+			var fromObject=document.getElementById('ifmlogin').contentWindow.document.getElementById('fm1');
+			var login_c=document.getElementById('ifmlogin').contentWindow.document.getElementById('picVCode');
+			
+			if(fromObject!=null){
+				loginmainObject.style.cssText="width:350px;height:390px;";
+				logonTopObject.style.display='none';
+				ImgObject.style.display='none';
+				
+				fromObject.style.cssText='margin:0;'; 
+// 				if(navigator.userAgent.indexOf("Chrome") > -1){
+// 					//fromObject.style.cssText='margin:100px 0 0;';
+// 				}else{
+// 					fromObject.style.cssText='margin:0;';
+// 				}
+				
+			} */
+			
+			if(login_c==null){
+				$("#LoginMsg").hide();
+				setTimeout(function(){
+					var nowUrl = window.location.href;
+					window.location.href="/125cms/ssoLogin.do?sso_backurl=" + encodeURIComponent(nowUrl);
+				},100);
+				
+				clearInterval(login_t);
+				login_t=null;
+			}else{
+				$("#LoginMsg").show();
+			}
+		}, 300);
+	}
+	function closeLogin(_this){
+		$("#LoginMsg").hide();
+		if(login_t!=null){
+			clearInterval(login_t);
+			login_t=null;
+		}
+	}
+	//订单审批方法
+	function openOrder (_this){
+		if(window.localStorage){
+				var storage = window.localStorage;
+				if(_this.text=='我的订单'){
+				   storage.setItem("orderData","orders");	
+                }else{
+				   storage.setItem("orderData","adminOrder");	
+				}					
+		}
+		window.open("http://"+window.location.host+"/ord-qgg/#/orders")
+	}
+	//退出时调用方法
+	function logout(url){
+		var pUrl=window.location.pathname;
+		if(pUrl.indexOf(";jsessionid")>-1){
+			pUrl=pUrl.substring(0,pUrl.indexOf(";jsessionid"));
+		}
+		$.ajax({
+			type: "POST",
+			async: false,
+			url : url,
+			dataType : "text",
+			success : function(data) {
+				if(data != undefined && data != null && data == "N"){
+					new $.msgbox({
+						type : 'alert',
+						title : '错误提示',
+						content : "<lable>退出失败！</lable>"
+					}).show();
+				}else{
+					var indexUrl = window.location.href;
+					indexUrl = encodeURI(indexUrl);
+					window.location.href="/sso_wz/logout?service=" + indexUrl + "&toIndex=" + indexUrl;
+					//window.location.href=pUrl;
+				}
+			}
+		});
+	}
+</script>	
+	<!--<div class="col-md-12 col-sm-12 col-xs-12 login" style="height:30px;">
+		<div class="container">
+			<div class="row">
+				<ul class="nav navbar-nav">
+					
+                    
+                    <li class="jbwz"><a href="http://www.ngac.cn/Default.aspx" target="_blank">旧版网站</a></li>
+					
+					<li class="nav_operate login_active"  style="display:none;">
+						<a id="login_wind" onclick="LoginlClick(this)" target="_blank" style="cursor:pointer;">
+						 登录
+						</a>
+					</li>
+					/*<li><a href="#">|</a></li>*/
+					<li class="nav_operate">
+						/*<a href="http://test.ngac.cn/cas_wz/blank/core/user/register.do">注册</a>*/
+					</li>
+					
+					
+					/*<li><a href="#">|</a></li>
+					<li class="nav_operate"><a href="#">网站地图</a></li>
+					<li><a href="#">|</a></li>
+					<li class="nav_operate"><a href="#">English</a></li>*/
+				</ul>
+			</div>
+		</div>
+	</div>-->
+	<!--logo-->
+	<div class="el-row nav-row">
+		<div class="col-md-12 col-sm-12 col-xs-12 nav-title">
+			<div class="container" >
+				<!--登录-->
+				<div class="col-md-12 col-sm-12 col-xs-12 login">
+					<!--<div class="container">-->
+						<div id="topLogMsg" class="row">
+							
+						</div>
+					<!--</div>-->
+				</div>
+				<div class="row">
+					<!--<ul class="nav navbar-nav col-md-9 col-sm-12 col-xs-12 navbar-right">-->
+						<!--<li class="col-md-7 col-sm-7 col-xs-7"><a href="http://www.mnr.gov.cn/" target="_blank">
+							<img src="/125cms/res/qggnew/indent/logo_1.png" alt="">
+						</a></li>
+						<li class="col-md-5 col-sm-5 col-xs-5"><a href="http://www.cgs.gov.cn/" target="_blank">
+							<img src="/125cms/res/qggnew/indent/logo_2.png" alt="">
+						</a></li>-->
+					<div class="col-md-4 col-sm-12 col-xs-12 logo">
+						<a href="http://www.ngac.cn/125cms/c/qggnew/index.htm" class="navbar-img" style="display:inline-block;"><img src="/125cms/res/qggnew/sy/new/logo.png" alt=""/></a>
+					</div>
+					<div class="col-md-8">
+						<!--导航栏-->
+						<nav class="nav_menu">
+							<div class="row" style="font-size:0;text-align: center;">
+<!--循环二级菜单-->
+<!--循环三级菜单-->
+<script type="text/javascript">
+/*function tiazhua(_this){
+	//$(_this).parent().parent().prev().attr("href");
+		var url = $(_this).parent().parent().prev().attr("innerhref")+"?id="+$(_this).attr("index")+"&isnull="+$(_this).attr("isnull");
+		window.location.href = url;
+		//	$(_this).css("background-color","red!important");
+}*/
+
+function secCd(_this){
+	//$(_this).parent().parent().prev().attr("href");
+	var url = $(_this).attr("url");
+	window.location.href = url;
+
+}
+
+function nybtz(_this){
+	var url = $(_this).attr("exterUrl");
+	var Expression=/http(s)?:\/\/([\w-]+\.)+[\w-]+(\/[\w- .\/?%&=]*)?/;
+	var objExp=new RegExp(Expression);
+
+	if(objExp.test(url) != true){
+
+		var ht = window.location.host+'/125cms/c/qggnew'+url;
+		window.location.href="http://"+ht;
+	} else {
+	    window.location.href = url;
+	}
+}
+
+
+//获取元素id
+function GetQueryString(name){
+    var reg = new RegExp("(^|&)"+ name +"=([^&]*)(&|$)");
+    var r = decodeURI(window.location.search.substr(1)).match(reg);
+    if(r!=null)return  unescape(r[2]); 
+	return null;
+}
+/*window.onload=function(){
+	var localUrl=window.location.pathname;
+	var dropdownIndex =$('a[innerhref="'+localUrl+'"]').next('ul').find('li:eq('+GetQueryString("id")+')').addClass("liactive");
+	//var dropdownIndex =$('a[innerhref="'+localUrl+'"]').parent('li').addClass("unactive");
+}*/
+</script>
+
+<ul class="nav navbar-nav menu_type" style="padding: 0; margin: 0; ">
+	<!--循环一级菜单1111-->
+				<li class="dropdown" onmouseenter="$(this).find('ul').show()" onmouseleave="$(this).find('ul').hide()" id="/sjyfw_t">
+						<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/sjyfw_t.htm"  href="/125cms/c/qggnew/sjyfw_t.htm" >数据与服务</a>
+						<!--<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/sjyfw_t.htm">数据与服务</a>-->
+	<ul class="dropdown-menu dropdown-menu-second">
+		        	<li class="dropdown" id="/zlfx" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.org.cn/DataSpecial/geodata.html" style="color: black;" >资料发现</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/zljs.htm" style="color: black;" >资料检索</b></a>
+		       </li>
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/dzzlfw_sjgl/#/kq/list" style="color: black;" >矿权检索</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/cxsys" >
+									<a isnull="N"  target="_blank" index="1" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">创新实验室</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="/125cms/c/qggnew/cxsyszt.htm" style="color: black;" >创新实验工具</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/xnzg" >
+									<a isnull="N"  target="_blank" index="2" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">虚拟展馆</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/dxkpsp_index.htm" style="color: black;" >科普视频</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/fwznz" >
+									<a isnull="N"  target="_blank" index="3" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">服务指南</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/fwgl_t.htm?id=0&isnull=N" style="color: black;" >服务办法</b></a>
+		       </li>
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/res/qggnew/video/%E5%85%A8%E5%9B%BD%E9%A6%86%E5%9C%B0%E8%B4%A8%E8%B5%84%E6%96%99%E9%A6%86%E7%BD%91%E7%AB%99%E4%B8%8B%E5%8D%95%E6%B5%81%E7%A8%8B.mp4" style="color: black;" >下单攻略</b></a>
+		       </li>
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/125cms/c/qggnew/fwxz.htm" style="color: black;" >网络订单服务须知</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/dzkckxsjhj" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/dzzlfw_sjgl/client/mineraldata-svc/index.html#/index
+" style="color: black;" >地质矿产科学数据中心</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+    </ul>
+				</li>
+				<li class="dropdown" onmouseenter="$(this).find('ul').show()" onmouseleave="$(this).find('ul').hide()" id="/yjycb_t">
+						<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/yjycb_t.htm"  href="/125cms/c/qggnew/yjycb_t.htm" >研究与传播</a>
+						<!--<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/yjycb_t.htm">研究与传播</a>-->
+	<ul class="dropdown-menu dropdown-menu-second">
+		        	<li class="dropdown" id="/yjcg" >
+									<a isnull="N"  target="_blank" index="0" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">研究成果</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/xs2_t.htm?id=2&isnull=N" style="color: black;" >学术论文集</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/zlzj" >
+									<a isnull="N"  target="_blank" index="1" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">资料征集</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/hjgl_t.htm?id=3&isnull=N" style="color: black;" >资料捐赠申请</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/zgdzxhdzzlfh" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/xs2_t.htm?id=0&isnull=N" style="color: black;" >中国地质学会地质资料研究分会</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/kphd" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/125cms/c/qggnew/dxkpsp_index.htm" style="color: black;" >科普活动</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/zlxt1" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/zlxt_index.htm" style="color: black;" >资料学堂</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+    </ul>
+				</li>
+				<li class="dropdown" onmouseenter="$(this).find('ul').show()" onmouseleave="$(this).find('ul').hide()" id="/ywglnew_t">
+						<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/ywglnew_t.htm"  href="/125cms/c/qggnew/ywglnew_t.htm" >业务管理</a>
+						<!--<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/ywglnew_t.htm">业务管理</a>-->
+	<ul class="dropdown-menu dropdown-menu-second">
+		        	<li class="dropdown" id="/zlhj1" >
+									<a isnull="N"  target="_blank" index="0" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">资料汇交</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/hjgl_t.htm?id=1&isnull=N" style="color: black;" >汇交技术服务</b></a>
+		       </li>
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/hjgl_t.htm?id=1,3" style="color: black;" >EDMAKER</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/smzsgl" >
+									<a isnull="N"  target="_blank" index="1" innerhref="/125cms/c/qggnew.htm" onclick="tiazhua(this)" style="color: black;">涉密证书管理</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/sso_smz/login?service=https%3A%2F%2Fwww.ngac.cn%2Fsmzgl%2Fadmin%2Fcer%2Fcertificate%2Flist.do" style="color: black;" >用户登录</b></a>
+		       </li>
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/125cms/c/qggnew/fwgl_t.htm?id=2&isnull=N" style="color: black;" >涉密证书的管理和使用</b></a>
+		       </li>
+			   <li style="cursor: pointer;display:block!important;color:green;">
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://www.ngac.cn/ord-qgg/#/zsQuery" style="color: black;" >涉密证书查询</b></a>
+		       </li>
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/hjjg1" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="https://dzzl.ngac.cn/NEWFGD/login.jsp" style="color: black;" >汇交预约</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/gtdn" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/da_t.htm" style="color: black;" >国土档案</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/kfgl1" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/hjgl_t.htm?id=2&isnull=N" style="color: black;" >库房管理</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+    </ul>
+				</li>
+				<li id="/flfgui_t">
+						<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/flfgui_t.htm" href="https://www.ngac.cn/125cms/c/qggnew/flfg_t.htm"
+						onmouseover="if($(this).attr('target')=='_blank'){$(this).css('color','#FD5E00')}" onmouseout="if($(this).attr('target')=='_blank'){$(this).css('color','#fff')}">法律法规</b></a>
+				</li>
+				<li class="dropdown" onmouseenter="$(this).find('ul').show()" onmouseleave="$(this).find('ul').hide()" id="/zxxx_t">
+						<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/zxxx_t.htm"  href="/125cms/c/qggnew/zxxx_t.htm" >资讯消息</a>
+						<!--<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/zxxx_t.htm">资讯消息</a>-->
+	<ul class="dropdown-menu dropdown-menu-second">
+		        	<li class="dropdown" id="/gg" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/xwzx2_t.htm?id=1" style="color: black;" >公告</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+		        	<li class="dropdown" id="/xwdt1" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/xwzx2_t.htm?id=0" style="color: black;" >新闻动态</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+					
+    </ul>
+				</li>
+				<li class="dropdown" onmouseenter="$(this).find('ul').show()" onmouseleave="$(this).find('ul').hide()" id="/gywmnew_t">
+						<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/gywmnew_t.htm"  href="/125cms/c/qggnew/gywmnew_t.htm" >关于我们</a>
+						<!--<a style="cursor: pointer;" innerhref="/125cms/c/qggnew/gywmnew_t.htm">关于我们</a>-->
+	<ul class="dropdown-menu dropdown-menu-second">
+		        	<li class="dropdown" id="/qgdzzlgjj" >
+			        	    <a  target="_blank"  innerhref="/125cms/c/qggnew.htm"  href="http://www.ngac.cn/125cms/c/qggnew/gywm2.htm" style="color: black;" >全国地质资料馆简介</b></a>
+	<ul class="dropdown-menu dropdown-menu-three" >
+    </ul>
+		        	</li>
+						<li class="gywm-lx">
+							<div>
+								<h5>服务联系</h5>
+								<p>馆址：北京市西城区阜外大街45号</p>
+								<p>开馆时间：星期一至星期五(8：00-16：30)</p>
+								<p>借阅服务：010-58584100&nbsp;&nbsp;/&nbsp;&nbsp;010-58584101</p>
+								<p>电话传真：010-58584290</p>
+								<p>境外资料服务：010-56315963&nbsp;&nbsp;/&nbsp;&nbsp;010-56315936</p>
+								<p>电子邮件：nga@263.net</p>
+							</div>
+							<div>
+								<!--<dl>
+									<dt><h5>汇交咨询<h5></dt>
+									<dt>非油气资料汇交咨询：010-56315733</dt>
+									<dt>油气资料汇交咨询：010-56315732</dt>
+									<dt>ED-Maker技术支持：010-56315735</dt>
+								</dl>-->
+								<dl>
+									<dt><h5>资料汇交</h5></dt>
+									<dt>汇交咨询：010-56315787</dt>
+									<dt>汇交监管：010-56315789</dt>
+									<dt>报盘软件：010-56315784</dt>
+								</dl>
+								<dl>
+									<dt><h5>监督管理</h5></dt>
+									<dt>监督投诉：010-58584900</dt>
+								</dl>
+							</div>
+						</li>
+					
+    </ul>
+				</li>
+</ul>
+
+
+							</div>
+						</nav>
+					</div>
+					<!--</ul>-->
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="point-source-container" id="point-source-container">
+		<div class="point-source-main" id="point-source-main">
+			<div class="point-source-content">
+				<div class="point-close"><a href="javascript:;" style="visibility: visible;"><img src="/125cms/res/qggnew/sy/delete.png" onclick="closePointSource()"></a></div>
+				<div>
+					<h4>恭喜您获得积分</h4>
+					<div class="point-source-num"><span id="point-count">0</span>积分</div>
+					<img src="/125cms/res/qggnew/sy/jf.png">
+					<p>评价资料攒积分，还可以积分换礼品</p>
+					<a href="javascript:void(0);" style="visibility: visible;" class="order-link" onclick="openOrder()">去我的订单</a></div>
+				</div>
+				<div class="point-source-close">
+					<button type="button" onclick="closePointSource()" class="btn-base btn-cyan btn-cyan">关闭</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+var outside=true;
+// 登录用户
+function loginMouse(e) {
+	outside=false;
+	document.getElementById("login-openOrder").style.paddingBottom ='140px';
+	document.getElementById("login-mytip").style.display = "block";
+}
+// 积分管理
+function jfdhMouse(e) {
+	outside=false;
+	document.getElementById("jf-mytip").style.display = "block";
+}
+// 网络订单
+function wlddMouse(e) {
+	outside=false;
+	document.getElementById("qgg-openOrder").style.paddingBottom ='80px';
+	document.getElementById("wldd-mytip").style.display = "block";
+}
+// 资料评价管理
+function zlpjMouse(e) {
+	outside=false;
+	document.getElementById("zlpj-openOrder").style.paddingBottom ='110px';
+	document.getElementById("zlpj-mytip").style.display = "block";
+}
+// 用户
+function loginIdMouse(e) {
+	outside=false;
+	document.getElementById("login-openOrder").style.paddingBottom ='98px';
+	document.getElementById("login-mytip").style.display = "block";
+}
+document.body.addEventListener('mouseout', function() {
+	outside=true;
+},true)
+document.body.addEventListener('mouseout', function() {
+	if(outside){
+		if(document.getElementById("jf-tip")){
+			document.getElementById("jf-tip").style.display = 'none';
+		}
+		if(document.getElementById("jf-mytip")){
+			document.getElementById("jf-mytip").style.display = "none";
+		}
+		// 网络订单
+		if(document.getElementById("wldd-mytip")){
+			document.getElementById("qgg-openOrder").style.paddingBottom = '0';
+			document.getElementById("wldd-mytip").style.display = "none";
+		}
+		// 资料评价管理
+		if(document.getElementById("zlpj-mytip")){
+			document.getElementById("zlpj-openOrder").style.paddingBottom = '0';
+			document.getElementById("zlpj-mytip").style.display = "none";
+		}
+		// 用户
+		if(document.getElementById("login-mytip")){
+			document.getElementById("login-openOrder").style.paddingBottom = '0';
+			document.getElementById("login-mytip").style.display = "none";
+		}
+	}
+})
+function closePointSource(){
+	sessionStorage.removeItem("data");
+	$("#point-source-container").hide();
+}
+</script>
+
+<main class="main" id="main" role="main">
+    <div class="container main_content">
+		<div id="sjgl-wlddzt" class="sjgl-wlddzt"><a href="/125cms/c/qggnew/wlddzt_index.htm" target="_blank"><img alt="网络订单专题" src="/125cms/res/qggnew/sy/wlddzt.png"></a></div>
+		<div id="search-jstabs" class="search-jstabs">
+			<a href="/125cms/c/qggnew/zljs.htm" class="tabs-active">馆藏地质资料</a>
+			<a href="/dzzlfw_sjgl/#/kq/list">委托保管地质资料</a>
+		</div>
+        <iframe id="myframe" src="" scrolling="no"></iframe>
+		<iframe src="/dzzlfw_sjgl/admin_json/core/user/getMyInfoAndRole.do" style= "display:none " scrolling="no"></iframe>
+    </div>
+	<div id="tzgg_flex" style="z-index: 999;border-radius:4px;position: fixed; bottom: 110px; right: 60px; font-size: 0;">
+		<div style="position: relative;">
+			<a href="javascript:void(0);" class="flowclose" onclick="$('#tzgg_flex').hide();" style="height: 16px; text-decoration: none;position: absolute; top:30px; right: 16px;">
+				<img src="/125cms/res/qggnew/sy/close.png">
+			</a>
+			<a href="https://www.wjx.cn/jq/33594126.aspx" target="_blank" class="item">
+				<img src="/125cms/res/qggnew/sy/wjdc.png">
+			</a> 
+		</div>
+	</div>
+</main>
+</body>
+<script type="text/javascript" src="/125cms/res/qgg/js/jquery_min.js"></script>
+<script type="text/javascript" src="/125cms/res/qgg/js/bootstrap_min.js"></script>
+<script type="text/javascript" src="/125cms/res/qggnew/js/indent.js"></script>	
+<script type="text/javascript">
+var windowHeight = document.body.scrollHeight;
+//获取 hearder的高度
+var headerHeight = document.getElementById("header").clientHeight;
+//设置 iframe的高度
+document.getElementById("main").style.height=(windowHeight-headerHeight)+"px";
+$('#main .main_content').height(windowHeight-headerHeight);
+$('#main iframe').height(windowHeight-headerHeight);
+
+/*function calcPageHeight(doc) {
+	var cHeight = Math.max(doc.body.clientHeight, doc.documentElement.clientHeight);
+	var sHeight = Math.max(doc.body.scrollHeight, doc.documentElement.scrollHeight);
+	var height  = Math.max(cHeight, sHeight);
+	return height;
+}
+//根据ID获取iframe对象  
+var ifr = document.getElementById('myframe');
+ifr.onload = function() {
+	//解决打开高度太高的页面后再打开高度较小页面滚动条不收缩  	  
+	ifr.style.height='0px';
+	var iDoc = ifr.contentDocument || ifr.document;
+	var height = calcPageHeight(iDoc);
+	if(height < 850){
+		height = 850;
+	}
+	$('#main iframe').height(height);
+}
+*/
+</script>
+<!--*涉密证管理*-->
+<div id="smzLoginMsg" class="pop-up-container">
+	<div class="zhezhao"></div>
+	  <div class="msglogin-div">
+		<div class="closediv">
+			<button id="close-smz1"  class="close" type="button"></button>
+		</div>
+		<div id="smzlogin"  style="width: 100%;height:479px;overflow: hidden;">
+			<iframe id="ifmsmzlogin" width="100%" height="100%" style="border:none;" src=""></iframe>
+		</div>
+	  </div>
+</div>
+<script type="text/javascript">
+
+
+	/*涉密证管理*/
+	function smzglClick(_this){
+		$('#ifmsmzlogin').attr('src',"/smzgl/admin/cer/certificate/list.do");
+		$(".input-group .form-control").css("z-index","0");
+		$(".bx-wrapper .bx-controls-direction a").css("z-index","auto");
+		var iframe = document.getElementById("ifmsmzlogin"); 
+		$("#smzLoginMsg").show();
+		if (iframe.attachEvent){
+			iframe.attachEvent("onload", function(){
+				smzlogin();
+			});
+		} else {
+			iframe.onload = function(){
+				smzlogin();
+			};
+		}
+	}
+	function smzlogin(){
+		var cc=null;
+		var ti=window.setInterval(function(){
+			cc=document.getElementById('ifmsmzlogin').contentWindow.document.getElementById('picVCode'); 
+			body=document.getElementById('ifmsmzlogin').contentWindow.document.getElementsByTagName('body').length;
+			if(cc==null && body>0){
+				$("#smzLoginMsg").hide();
+				setTimeout(function(){
+					window.location.href="/smzgl/admin/work/order/list.do";
+				},10);
+				clearInterval(ti);
+				ti=null;
+			}else{
+				$("#smzLoginMsg").show();
+			}
+			$("#close-smz1").click(function(){
+				$("#smzLoginMsg").hide();
+				clearInterval(ti);
+			});
+		}, 300);
+	}
+</script></html>

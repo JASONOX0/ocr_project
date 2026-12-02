@@ -1,0 +1,54 @@
+ 
+引用格式：王炯辉，2026. 陆内伸展全温度域成矿模式及其在水口山地区的找矿突破[J]. 地质力学学报，32（5）：1242−1264. DOI：10.
+12090/j.issn.1006-6616.2026126
+Citation: WANG J H，2026. An intracontinental extensional full-temperature metallogenic model: its application to prospecting breakthroughs in the Shuikoushan
+ore field[J]. Journal of Geomechanics，32（5）：1242−1264. DOI：10.12090/j.issn.1006-6616.2026126
+陆内伸展全温度域成矿模式及其在水口山地区的找矿突破
+王炯辉1,2
+WANG Jionghui1,2
+1.　五矿勘查开发有限公司，北京 100010；
+2.　中国五矿集团有限公司，北京 100010
+1.　Minmetals Exploration and Development Co., Ltd., Beijing 100010, China;
+2.　China Minmetals Corporation, Beijing 100010, China
+An intracontinental extensional full-temperature metallogenic model: its application to prospecting
+breakthroughs in the Shuikoushan ore field
+Abstract:   [Objective] The central Nanling metallogenic belt is a representative region of intracontinental magmatic-
+hydrothermal mineralization in South China. Large Pb–Zn–Fe–Cu–Au–Ag deposits are concentrated in this belt, with the
+Shuikoushan  ore  field  as  a  prominent  example.  However,  after  more  than  a  century  of  mining,  shallow  resources  are
+becoming  increasingly  depleted,  and  the  identification  of  replacement  resources  at  depth  has  become  increasingly
+challenging. [Methods] This study systematically analyzes metal sources, ore-controlling factors, temperature-dependent
+hydrothermal zonation, mineralization styles, and metal associations as well as their spatiotemporal relationships across the
+material, structural, thermal, and metallogenic domains. [Results] The material domain reveals that magmas derived from
+different crustal levels and having undergone different degrees of differentiation carry distinct metal inventories. Highly
+differentiated S- and A-type granites are enriched in W, Sn, Li, Be, Nb, and Ta, whereas weakly differentiated and oxidized
+I-type granodiorites are enriched in Fe, Cu, Au, Pb, and Zn. The structural domain shows that the intersections of deep
+faults and reversed folds, together with the calcareous–siliceous interfaces, serve as the principal conduits and traps for ore-
+forming  fluids.  The  thermal  domain  indicates  that  ore-forming  metals  are  unloaded  sequentially  with  decreasing
+temperature away from the intrusion. W, Sn, Mo, and Bi precipitate in the high-temperature proximal zone, together with
+Fe and Cu in the medium-to-high-temperature zone, Pb, Zn, and Au in the medium-temperature zone, and Au and Ag in the
+low-temperature distal zone. The metallogenic domain integrates these three domains into a coherent framework, which can
+be summarized as one center, two structures, three systems, and multiple metals. This framework explains why distinct
+mineralization  styles  are  superimposed  within  a  single  ore  field.  [Conclusions]  On  this  basis,an  intracontinental
+extensional full-temperature metallogenic model is established. This model emphasizes that magmas from different crustal
+levels and with variable differentiation were collectively emplaced at the intersections of deep faults and reversed folds.
+They successively formed high-temperature Li-Be-Nb-Ta pegmatite-greisen (400～600 °C), medium-to-high temperature
+W–Sn–Fe–Cu  skarn-porphyry  (250～550  °C),  medium-temperature  Pb–Zn  skarn  (200～450  °C),  medium-to-low-
+ 
+ 
+基金项目：国家科技重大专项（2025ZD1008106）；战略性稀有金属矿产高效开发国家技术创新中心稀有金属矿产资源（钨、锑、铋、
+铍）开发全产业链科技攻关重点专项（GC2026KJ010001，GC2026KJ010002）
+The  research  was  financially  supported  by  the  National  Science  and  Technology  Major  Project  (Grant  No.  2025ZD1008106)  and  the  Key  Special  Project  for
+Scientific  and  Technological  Breakthroughs  in  the  Whole-Industry-Chain  Development  of  Rare  Metal  Mineral  Resources  (Tungsten,  Antimony,  Bismuth  and
+Beryllium)  of  the  National  Technology  Innovation  Center  for  Efficient  Development  of  Strategic  Rare  Metal  Minerals  (Grant  Nos.  GC2026KJ010001  and
+GC2026KJ010002).
+第一作者及通信作者：王炯辉（1964—），男，博士，研究员，长期从事资源勘查开发和新技术矿产研究利用等工作。
+Email：wangjh@minmetals.com
+收稿日期：2026−09−01；修回日期：2026−09−24；录用日期：2026−09−24；网络出版日期：2026−09−24；责任编辑：范二平
+Received：2026−09−01；Revised：2026−09−24；Accepted：2026−09−24；Available Online：2026−09−24；Handling Editor：FAN Erping
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

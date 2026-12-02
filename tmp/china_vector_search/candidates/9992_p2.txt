@@ -1,0 +1,77 @@
+王鹤年等：苏州西山震裂锥：太湖冲击坑又一新证据
+1 期
+Features [PFs] and target rock melting indicate the impact metamorphism happened. All of these show that shatter cones in Xishan are
+distinctly different from cone-sharp karst limestone formed by the surface water dissolution or ventifacts formed by eolian erosive action.
+The discovery of Xishan shatter cones and the breccias“Taihu stone” occurring at the bottom of the Taihu Lake has provided the new
+diagnostic evidence for the Taihu impact crater. There are also existed impact ejecta identified in earlier studies which fallen back into
+the silt layers under the Taihu Lake. Numerous evidences show a beautiful prospect for the determination of “Taihu impact crater” or
+“Taihu impact event”. However, there is still much work to be done to determine the detailed locations, size and structural model of the
+impact crater in Taihu Lake.
+Key words: Taihu Lake; shatter cone; impact crater; impact breccias; melt-gasification
+First author: WANG Henian, Professor; E-mail: wanghn@nju.edu.cn
+震裂锥是陨石冲击地表时，冲击波对靶岩作
+用形成的圆锥形产物，一般为厘米级到米级的圆
+锥体。这种圆锥体多见于中型或大型冲击坑，是
+陨石冲击形成的露头级别的标志。震裂锥外表常
+有从锥顶向下辐射的锥纹发育，锥纹具有分叉的
+特征。锥体内部的矿物常有相变及变形等冲击变
+质特征，如方解石等微页理（PDFs）、微裂隙
+（PFs）、及冲击变质双晶等现象。因而震裂锥的研
+究对冲击坑的确定具有重要的、“诊断性”意义。
+震裂锥的提出，据国外文献记载已有110多年
+的历史（Baratoux and Reimold，2016；Dietz，
+1947，1960；Dietz and Butler，1964）。其后在对加
+拿大Sudbury 大型冲击坑（Dietz and Butler，1964；
+Bray and Guy，1966）、南非Veford 大型冲击坑
+（NicolaysenandReimold，1999；WielandandReimold，
+2003；Wieland et al.，2006）和德国Ries （Posges，
+2016）中型冲击坑的研究中，证实了震裂锥与冲
+击坑的关系。早期研究多在震裂锥的形态、分布
+与陨石冲击坑的关系上，锥纹夹角指向与冲击点
+源的关系等。随着研究深入，一些学者开始对震裂
+锥的成因进行了理论探讨、数字模拟及爆破实验
+（Baratoux and Reimold, 2016；Baratoux and Melosh，
+2003；Sagy et al., 2002；Kenkmann et al.，2016；
+Wilk and Kenkmann, 2016），对震裂锥表面的球粒
+等微结构的形成过程中，靶岩的熔融、气化作用
+等问题研究都有了新进展（Gay，1976, Gay et al.，
+1978；Gibson and Spray，1998）。国际著名的陨石
+学杂志“Meteoritics Planetary Science”（2016）出
+版了震裂锥专辑，总结了国际上近百年来震裂锥
+研究的历史及现状，探讨了进一步研究的方向。
+国内对震裂锥的研究极少，尚处起步阶段。
+除了王尔康等（1993）对太湖蕨山震裂锥和Chen
+等（2010）对辽宁岫岩震裂锥作了报道外，国内
+尚无任何较为深入的研究。文章作者自2009 年在
+太湖东侧石湖发现陨石冲击溅射物后（王鹤年
+等，2009），逐步开展对“太湖冲击坑” 的研究。
+2015 年野外地质考察中，作者注意到太湖西山元
+山一带存在石灰岩的熔融现象，太湖陨石爱好者
+王来金还在其中发现小型震裂锥。陶奎元
+（2017）在“走进太湖西山三山旅游指南”中，对
+于西山地质、地貌景观的详细描述等，促进了西
+山震裂锥的发现过程。经过多年的努力，终于在
+太湖西山发现了丰富的震裂锥族群。这些震裂锥
+不仅与国外研究报道的标准有相似之处，还有其
+独特的特点。这一发现不仅对“太湖冲击坑”或
+“太湖冲击事件”的研究提供了关键性证据，而且
+对填补中国震裂锥研究的不足也有重要价值。
+1
+太湖冲击坑的研究史
+太湖位于中国东部，苏浙沪交界地区，面积
+约2500 km
+2，是中国第三大淡水湖。太湖流域是中
+国经济与文化最发达区域之一，因而太湖的成因
+是人们关注的热点问题。以往曾有泻湖说、构造
+沉降说、火山成因说等观点（秦伯强等，2004；
+孙顺才与黄漪平，1993；沈自励，2003）。近年
+来，“太湖冲击成因”的提出引起了人们极大的关
+注与兴趣。由于太湖卫星遥感图像（图1a）西南
+缘为一圆滑的弧形、而向东北抛出的分枝却像伸
+出的手指，使人们很容易联想到太湖是地外陨石
+冲击形成的冲击构造。
+Sharpton等（1988）根据卫星资料，从中国41
+个环形构造中，识别出5个最有可能为冲击坑的地
+区，太湖就是其中之一。自1990 年起，中国学者
+开展了对太湖冲击坑的研究工作。何永年等
+59

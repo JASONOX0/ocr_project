@@ -1,0 +1,109 @@
+要来源于古老变沉积地壳物质的部分熔融，双桥山
+群等新元古代变沉积岩是合理的候选源区。
+朱溪矿区花岗岩锆石微量元素显示其具有较
+低Eu 异常和较低氧逸度，表明成矿岩浆总体处于
+相对还原状态（Zhang et al.，2020b）。朱溪矿区花岗
+岩成矿性突出表现为高分异、还原性和残余熔体中
+挥发分及成矿元素的持续富集。花岗岩磷灰石通
+常富稀土元素（REE），而热液磷灰石REE 含量降
+低、Y/Ho 升高，Eu 负异常明显向弱负异常或Eu 正
+异常转变，并普遍表现出富F、贫Cl 特征（Zhang et
+al.，2021b；Zhang et al.，2023）。这些变化说明，随岩
+浆持续分异和挥发分富集，残余熔体逐步向富F、
+H2O 和W 的岩浆−热液体系演化。Song et al.（2018a，
+2021）报道的含白钨矿钙长岩和钠长岩为这一过程
+提供了特殊岩石学约束：钙长岩中富钙斜长石、磷
+灰石、榍石和白钨矿共生，钠长岩中钠长石可占
+80%～97%，并伴生白钨矿、磷灰石和萤石。这些岩
+石的矿物组合和地球化学特征指示，朱溪矿区深部
+岩浆−热液系统中曾存在富F、富H2O、富W 的残余
+熔体−流体作用。
+朱溪矿区W-Cu 成矿作用可从岩浆热液流体的
+连续演化来认识。已有流体包裹体、H-O-S-Pb 同位
+素和多种热液矿物原位地球化学资料表明，主成矿
+过程大致经历了岩浆晚期流体出溶、进矽卡岩变质
+作用、退矽卡岩白钨矿沉淀和晚期石英−硫化物叠
+加4 个阶段。富F、富W 的岩浆热液流体由深部高
+分异花岗质岩浆释放后，在碳酸盐围岩中发生持续
+反应、冷却、减压和局部混合，最终导致大规模白
+钨矿沉淀及晚期铜多金属矿化叠加（Song et al.，
+2018a，2021；Yang et al.，2025a）。
+围岩性质明显控制矽卡岩矿物组合：灰岩相关
+矽卡岩中更易形成富Fe 的钙铁榴石−钙铁辉石组
+合，白云质灰岩相关矽卡岩中则发育富Mg 的透辉
+石及相关镁质矿物组合（He et al.，2022；Song et al.，
+2024）。石榴子石以钙铝榴石−钙铁榴石固溶体为主，
+其REE 和Eu 异常变化反映了流体组成、pH 值、氧
+ 
+0.71
+0.72
+0.73
+0.74
+0.75
+0.76
+−12
+−10
+−8
+−6
+−4
+−2
+新元古代双桥山群
+大湖塘W-Cu矿
+江南W-Mo矿带
+a
+0
+500
+1000
+1500
+2000
+2500
+3000
+年龄/Ma
+−20
+−15
+−10
+−5
+0
+5
+10
+15
+CHUR
+亏损地幔
+1.0 Ga地壳
+1.5 Ga地壳
+2.0 Ga地壳
+2.5 Ga地壳
+b
+钠长岩
+花岗斑岩
+白云母花岗岩
+黑云母花岗岩
+花岗闪长斑岩
+煌斑岩
+εNd（t）
+εΗf（t）
+初始87Sr/86Sr
+εΗf（t）
+150
+155
+160
+−15
+−10
+−5
+0
+年龄/Ma
+图a 中的虚线区域分别为江南W-Mo 矿带、大湖塘W-Cu 矿带和新元古代双桥山群岩石的数据（Song et al. 2018b）；图b 中Hf 地壳演化线（1.0 Ga、
+1.5 Ga、2.0 Ga、2.5 Ga）据Vervoort et al.（1999）计算；CHUR— 球粒陨石均一储库（Chondritic Uniform Reservoir）；朱溪矿区Sr-Nd-Hf 同位素数据来
+源于Pan et al.（2018）、Song et al.（2018b，2021，2023b）、Zhang et al.（2020b）和Ouyang et al.（2025）
+a—朱溪矿区岩浆岩Sr-Nd 同位素图解；b—朱溪矿区岩浆岩锆石Hf 同位素图解
+图 3    朱溪矿区岩浆岩Sr-Nd-Hf 同位素组成
+Fig. 3    Sr–Nd–Hf isotopic compositions of magmatic rocks from the Zhuxi ore district
+(a) Sr–Nd isotope diagram of magmatic rocks in the Zhuxi ore district; (b) Hf isotope diagram of zircon from magmatic rocks in the Zhuxi ore
+district
+The three regions with dashed outlines in panel a are data for Jiangnan W–Mo and Dahutang W–Cu magmatic rocks and Neoproterozoic strata
+(after Song et al. 2018b and references therein); The Hf crustal evolution lines (e.g., 1.0 Ga, 1.5 Ga, 2.0 Ga, and 2.5 Ga) in panel b are calculated
+after Vervoort et al. (1999), the Zhuxi Sr–Nd–Hf isotopic composition data are sourced from Pan et al. (2018), Song et al. (2018b, 2021, 2023b),
+Zhang et al. (2020b), and Ouyang et al. (2025).
+第 5 期
+蒋少涌，等：江南造山带东段赣北—皖南成矿带钨−锡成矿作用研究
+1167

@@ -1,0 +1,5793 @@
+[
+  {
+    "bbox": [
+      3907,
+      613,
+      3942,
+      642
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3907,
+          616,
+          3911,
+          635
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9341,
+        "shape_matches": [
+          [
+            "ι",
+            0.9341
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3904,
+          617,
+          3909,
+          632
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3917,
+          613,
+          3931,
+          642
+        ],
+        "ink_area": 137,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94853,
+        "shape_matches": [
+          [
+            "l",
+            0.94853
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          3922,
+          615,
+          3926,
+          640
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3937,
+          613,
+          3942,
+          640
+        ],
+        "ink_area": 86,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96089,
+        "shape_matches": [
+          [
+            "l",
+            0.96089
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          3938,
+          615,
+          3940,
+          641
+        ],
+        "context_protected": true,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_001.png"
+    }
+  },
+  {
+    "bbox": [
+      8333,
+      624,
+      8382,
+      646
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8333,
+          624,
+          8339,
+          646
+        ],
+        "component_id": 2,
+        "source": "intact",
+        "ink_area": 56,
+        "shape_score": 0.9974,
+        "shape_matches": [
+          [
+            "1",
+            0.9974
+          ],
+          [
+            "1",
+            0.74411
+          ],
+          [
+            "j",
+            0.70069
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.9974,
+        "prototype_id": 92,
+        "prototype_support": 6,
+        "font_score": 0.74411,
+        "tile_id": 4,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          8352,
+          624,
+          8358,
+          646
+        ],
+        "component_id": 3,
+        "source": "intact",
+        "ink_area": 55,
+        "shape_score": 0.99158,
+        "shape_matches": [
+          [
+            "1",
+            0.99158
+          ],
+          [
+            "1",
+            0.7358
+          ],
+          [
+            "j",
+            0.71093
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.99158,
+        "prototype_id": 92,
+        "prototype_support": 6,
+        "font_score": 0.7358,
+        "tile_id": 4,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          8370,
+          625,
+          8382,
+          646
+        ],
+        "component_id": 4,
+        "source": "intact",
+        "ink_area": 83,
+        "shape_score": 0.90857,
+        "shape_matches": [
+          [
+            "4",
+            0.90857
+          ],
+          [
+            "4",
+            0.71027
+          ],
+          [
+            "1",
+            0.66055
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.90857,
+        "prototype_id": 118,
+        "prototype_support": 5,
+        "font_score": 0.71027,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "114",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_002.png"
+    }
+  },
+  {
+    "bbox": [
+      4381,
+      635,
+      4385,
+      655
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4381,
+          635,
+          4385,
+          655
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92527,
+        "shape_matches": [
+          [
+            "ι",
+            0.92527
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4381,
+          637,
+          4383,
+          650
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_003.png"
+    }
+  },
+  {
+    "bbox": [
+      6447,
+      656,
+      6472,
+      686
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6447,
+          656,
+          6461,
+          686
+        ],
+        "ink_area": 141,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91228,
+        "shape_matches": [
+          [
+            "l",
+            0.91228
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          6453,
+          659,
+          6455,
+          684
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6467,
+          656,
+          6472,
+          683
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96,
+        "shape_matches": [
+          [
+            "l",
+            0.96
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          6468,
+          658,
+          6470,
+          684
+        ],
+        "context_protected": true,
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_004.png"
+    }
+  },
+  {
+    "bbox": [
+      8062,
+      687,
+      8066,
+      706
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8062,
+          687,
+          8066,
+          706
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90124,
+        "shape_matches": [
+          [
+            "ι",
+            0.90124
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          8063,
+          689,
+          8068,
+          704
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_005.png"
+    }
+  },
+  {
+    "bbox": [
+      3107,
+      760,
+      3116,
+      793
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3107,
+          760,
+          3116,
+          793
+        ],
+        "component_id": 201,
+        "source": "intact",
+        "ink_area": 85,
+        "shape_score": 0.62986,
+        "shape_matches": [
+          [
+            "l",
+            0.62986
+          ],
+          [
+            "I",
+            0.61785
+          ],
+          [
+            "1",
+            0.60562
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.6268,
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "l",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_006.png"
+    }
+  },
+  {
+    "bbox": [
+      5551,
+      857,
+      5606,
+      886
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5551,
+          858,
+          5555,
+          878
+        ],
+        "ink_area": 64,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9521,
+        "shape_matches": [
+          [
+            "ι",
+            0.9521
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5552,
+          860,
+          5553,
+          877
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5576,
+          857,
+          5591,
+          886
+        ],
+        "ink_area": 139,
+        "shape_score": 0.95781,
+        "shape_matches": [
+          [
+            "l",
+            0.95781
+          ],
+          [
+            "l",
+            0.80455
+          ],
+          [
+            "I",
+            0.79142
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          5576,
+          857,
+          5606,
+          886
+        ],
+        "component_id": 327,
+        "prototype_score": 0.95781,
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "font_score": 0.80455,
+        "tile_id": 2,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5591,
+          857,
+          5606,
+          886
+        ],
+        "ink_area": 113,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "l",
+            1.0
+          ],
+          [
+            "l",
+            0.85521
+          ],
+          [
+            "1",
+            0.8322
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          5576,
+          857,
+          5606,
+          886
+        ],
+        "component_id": 327,
+        "prototype_score": 1.0,
+        "prototype_id": 113,
+        "prototype_support": 6,
+        "font_score": 0.85521,
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_007.png"
+    }
+  },
+  {
+    "bbox": [
+      5520,
+      858,
+      5524,
+      878
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5520,
+          858,
+          5524,
+          878
+        ],
+        "ink_area": 65,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94459,
+        "shape_matches": [
+          [
+            "ι",
+            0.94459
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5521,
+          860,
+          5524,
+          878
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_008.png"
+    }
+  },
+  {
+    "bbox": [
+      3043,
+      866,
+      3053,
+      885
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3043,
+          866,
+          3047,
+          885
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94183,
+        "shape_matches": [
+          [
+            "ι",
+            0.94183
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3044,
+          868,
+          3045,
+          884
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3049,
+          866,
+          3053,
+          883
+        ],
+        "ink_area": 51,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.88702,
+        "shape_matches": [
+          [
+            "ι",
+            0.88702
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3050,
+          868,
+          3051,
+          882
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_009.png"
+    }
+  },
+  {
+    "bbox": [
+      2995,
+      874,
+      2999,
+      891
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2995,
+          874,
+          2999,
+          891
+        ],
+        "ink_area": 57,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.89032,
+        "shape_matches": [
+          [
+            "ι",
+            0.89032
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          2996,
+          875,
+          2997,
+          890
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_010.png"
+    }
+  },
+  {
+    "bbox": [
+      3675,
+      899,
+      3707,
+      924
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3675,
+          899,
+          3686,
+          924
+        ],
+        "component_id": 358,
+        "source": "intact",
+        "ink_area": 114,
+        "shape_score": 0.96937,
+        "shape_matches": [
+          [
+            "ι",
+            0.96937
+          ],
+          [
+            "ι",
+            0.89927
+          ],
+          [
+            "1",
+            0.87697
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.96937,
+        "prototype_id": 59,
+        "prototype_support": 33,
+        "font_score": 0.89927,
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3691,
+          899,
+          3707,
+          923
+        ],
+        "ink_area": 160,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92426,
+        "shape_matches": [
+          [
+            "4",
+            0.92426
+          ]
+        ],
+        "prototype_id": 122,
+        "prototype_support": 18,
+        "seed_bbox": [
+          3691,
+          900,
+          3706,
+          922
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι4",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_011.png"
+    }
+  },
+  {
+    "bbox": [
+      7678,
+      931,
+      7703,
+      960
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7678,
+          931,
+          7692,
+          960
+        ],
+        "ink_area": 138,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9562,
+        "shape_matches": [
+          [
+            "l",
+            0.9562
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          7683,
+          933,
+          7687,
+          959
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          7698,
+          931,
+          7703,
+          958
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95434,
+        "shape_matches": [
+          [
+            "l",
+            0.95434
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          7699,
+          933,
+          7701,
+          959
+        ],
+        "context_protected": true,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_012.png"
+    }
+  },
+  {
+    "bbox": [
+      6739,
+      948,
+      6775,
+      978
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6739,
+          951,
+          6743,
+          973
+        ],
+        "ink_area": 71,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96453,
+        "shape_matches": [
+          [
+            "ι",
+            0.96453
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6740,
+          951,
+          6741,
+          975
+        ],
+        "context_protected": true,
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6750,
+          948,
+          6764,
+          978
+        ],
+        "ink_area": 136,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97436,
+        "shape_matches": [
+          [
+            "l",
+            0.97436
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          6755,
+          950,
+          6758,
+          976
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6770,
+          948,
+          6775,
+          975
+        ],
+        "ink_area": 85,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94874,
+        "shape_matches": [
+          [
+            "l",
+            0.94874
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          6771,
+          951,
+          6773,
+          976
+        ],
+        "context_protected": true,
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_013.png"
+    }
+  },
+  {
+    "bbox": [
+      6461,
+      1005,
+      6510,
+      1035
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6461,
+          1007,
+          6480,
+          1035
+        ],
+        "component_id": 740,
+        "source": "intact",
+        "ink_area": 128,
+        "shape_score": 0.76948,
+        "shape_matches": [
+          [
+            "l",
+            0.76948
+          ],
+          [
+            "1",
+            0.75092
+          ],
+          [
+            "I",
+            0.74233
+          ]
+        ],
+        "neutral_fraction": 0.25,
+        "prototype_score": 0.77517,
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6480,
+          1005,
+          6495,
+          1035
+        ],
+        "ink_area": 141,
+        "shape_score": 0.90802,
+        "shape_matches": [
+          [
+            "l",
+            0.90802
+          ],
+          [
+            "l",
+            0.78909
+          ],
+          [
+            "t",
+            0.77773
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          6480,
+          1005,
+          6510,
+          1035
+        ],
+        "component_id": 738,
+        "prototype_score": 0.90802,
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "font_score": 0.78909,
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6495,
+          1005,
+          6510,
+          1035
+        ],
+        "ink_area": 136,
+        "shape_score": 0.91085,
+        "shape_matches": [
+          [
+            "l",
+            0.91085
+          ],
+          [
+            "l",
+            0.78498
+          ],
+          [
+            "I",
+            0.76368
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          6480,
+          1005,
+          6510,
+          1035
+        ],
+        "component_id": 738,
+        "prototype_score": 0.91085,
+        "prototype_id": 113,
+        "prototype_support": 6,
+        "font_score": 0.78498,
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "lll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_014.png"
+    }
+  },
+  {
+    "bbox": [
+      8311,
+      1011,
+      8337,
+      1041
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8311,
+          1011,
+          8325,
+          1041
+        ],
+        "ink_area": 137,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.99265,
+        "shape_matches": [
+          [
+            "l",
+            0.99265
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          8316,
+          1013,
+          8320,
+          1039
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          8331,
+          1011,
+          8337,
+          1038
+        ],
+        "ink_area": 88,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94828,
+        "shape_matches": [
+          [
+            "l",
+            0.94828
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          8332,
+          1013,
+          8334,
+          1039
+        ],
+        "context_protected": true,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_015.png"
+    }
+  },
+  {
+    "bbox": [
+      4893,
+      1055,
+      4923,
+      1085
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4893,
+          1055,
+          4907,
+          1085
+        ],
+        "ink_area": 138,
+        "shape_score": 0.9494,
+        "shape_matches": [
+          [
+            "l",
+            0.9494
+          ],
+          [
+            "l",
+            0.79516
+          ],
+          [
+            "I",
+            0.78379
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          4893,
+          1055,
+          4923,
+          1085
+        ],
+        "component_id": 595,
+        "prototype_score": 0.9494,
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "font_score": 0.79516,
+        "tile_id": 2,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4907,
+          1055,
+          4923,
+          1085
+        ],
+        "ink_area": 128,
+        "shape_score": 0.93988,
+        "shape_matches": [
+          [
+            "l",
+            0.93988
+          ],
+          [
+            "l",
+            0.8029
+          ],
+          [
+            "I",
+            0.79022
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          4893,
+          1055,
+          4923,
+          1085
+        ],
+        "component_id": 595,
+        "prototype_score": 0.93988,
+        "prototype_id": 113,
+        "prototype_support": 6,
+        "font_score": 0.8029,
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_016.png"
+    }
+  },
+  {
+    "bbox": [
+      7901,
+      1060,
+      7905,
+      1080
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7901,
+          1060,
+          7905,
+          1080
+        ],
+        "ink_area": 58,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.933,
+        "shape_matches": [
+          [
+            "ι",
+            0.933
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          7902,
+          1062,
+          7903,
+          1075
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_017.png"
+    }
+  },
+  {
+    "bbox": [
+      5408,
+      1068,
+      5412,
+      1088
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5408,
+          1068,
+          5412,
+          1088
+        ],
+        "ink_area": 57,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.89032,
+        "shape_matches": [
+          [
+            "ι",
+            0.89032
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5409,
+          1074,
+          5410,
+          1087
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_018.png"
+    }
+  },
+  {
+    "bbox": [
+      7010,
+      1094,
+      7014,
+      1109
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7010,
+          1094,
+          7014,
+          1109
+        ],
+        "ink_area": 48,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.81754,
+        "shape_matches": [
+          [
+            "ι",
+            0.81754
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          7011,
+          1096,
+          7012,
+          1108
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_019.png"
+    }
+  },
+  {
+    "bbox": [
+      2781,
+      1132,
+      2814,
+      1157
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2781,
+          1132,
+          2797,
+          1157
+        ],
+        "ink_area": 190,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96825,
+        "shape_matches": [
+          [
+            "0",
+            0.96825
+          ]
+        ],
+        "prototype_id": 83,
+        "prototype_support": 19,
+        "seed_bbox": [
+          2782,
+          1136,
+          2785,
+          1153
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          2801,
+          1132,
+          2814,
+          1157
+        ],
+        "component_id": 617,
+        "source": "intact",
+        "ink_area": 130,
+        "shape_score": 0.88832,
+        "shape_matches": [
+          [
+            "3",
+            0.88832
+          ],
+          [
+            "3",
+            0.76092
+          ],
+          [
+            "8",
+            0.61465
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.88832,
+        "prototype_id": 157,
+        "prototype_support": 23,
+        "font_score": 0.76092,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "03",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_020.png"
+    }
+  },
+  {
+    "bbox": [
+      6069,
+      1338,
+      6099,
+      1372
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6069,
+          1338,
+          6084,
+          1368
+        ],
+        "ink_area": 141,
+        "shape_score": 0.93235,
+        "shape_matches": [
+          [
+            "l",
+            0.93235
+          ],
+          [
+            "l",
+            0.79494
+          ],
+          [
+            "I",
+            0.77637
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          6069,
+          1338,
+          6099,
+          1372
+        ],
+        "component_id": 1432,
+        "prototype_score": 0.93235,
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "font_score": 0.79494,
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6084,
+          1338,
+          6099,
+          1372
+        ],
+        "ink_area": 136,
+        "shape_score": 0.78308,
+        "shape_matches": [
+          [
+            "l",
+            0.78308
+          ],
+          [
+            "1",
+            0.7658
+          ],
+          [
+            "I",
+            0.74324
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          6069,
+          1338,
+          6099,
+          1372
+        ],
+        "component_id": 1432,
+        "prototype_score": 0.79125,
+        "prototype_id": 113,
+        "prototype_support": 6,
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_021.png"
+    }
+  },
+  {
+    "bbox": [
+      6554,
+      1340,
+      6558,
+      1360
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6554,
+          1340,
+          6558,
+          1360
+        ],
+        "ink_area": 64,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90438,
+        "shape_matches": [
+          [
+            "ι",
+            0.90438
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6555,
+          1342,
+          6556,
+          1356
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_022.png"
+    }
+  },
+  {
+    "bbox": [
+      7927,
+      1363,
+      7931,
+      1383
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7927,
+          1363,
+          7931,
+          1383
+        ],
+        "ink_area": 54,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87884,
+        "shape_matches": [
+          [
+            "ι",
+            0.87884
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          7927,
+          1369,
+          7929,
+          1382
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_023.png"
+    }
+  },
+  {
+    "bbox": [
+      7180,
+      1463,
+      7246,
+      1493
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7180,
+          1463,
+          7246,
+          1493
+        ],
+        "component_id": 1719,
+        "source": "intact",
+        "ink_area": 676,
+        "shape_score": 0.60447,
+        "shape_matches": [
+          [
+            "-",
+            0.60447
+          ],
+          [
+            "+",
+            0.40121
+          ],
+          [
+            "q",
+            0.37201
+          ]
+        ],
+        "neutral_fraction": 0.3506,
+        "prototype_score": 0.4755,
+        "prototype_id": 127,
+        "prototype_support": 3,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "-",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_024.png"
+    }
+  },
+  {
+    "bbox": [
+      5254,
+      1613,
+      5269,
+      1642
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5254,
+          1613,
+          5259,
+          1640
+        ],
+        "ink_area": 87,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94832,
+        "shape_matches": [
+          [
+            "l",
+            0.94832
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          5254,
+          1615,
+          5257,
+          1640
+        ],
+        "context_protected": true,
+        "tile_id": 2,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5265,
+          1622,
+          5269,
+          1642
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92527,
+        "shape_matches": [
+          [
+            "ι",
+            0.92527
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5266,
+          1624,
+          5267,
+          1638
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "lι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_025.png"
+    }
+  },
+  {
+    "bbox": [
+      7988,
+      1693,
+      7992,
+      1710
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7988,
+          1693,
+          7992,
+          1710
+        ],
+        "ink_area": 57,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.89032,
+        "shape_matches": [
+          [
+            "ι",
+            0.89032
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          7989,
+          1694,
+          7990,
+          1709
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_026.png"
+    }
+  },
+  {
+    "bbox": [
+      7606,
+      1710,
+      7640,
+      1734
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7606,
+          1710,
+          7622,
+          1734
+        ],
+        "ink_area": 156,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93624,
+        "shape_matches": [
+          [
+            "2",
+            0.93624
+          ]
+        ],
+        "prototype_id": 61,
+        "prototype_support": 35,
+        "seed_bbox": [
+          7611,
+          1710,
+          7620,
+          1723
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          7625,
+          1710,
+          7640,
+          1734
+        ],
+        "component_id": 2163,
+        "source": "intact",
+        "ink_area": 106,
+        "shape_score": 0.93727,
+        "shape_matches": [
+          [
+            "7",
+            0.93727
+          ],
+          [
+            "7",
+            0.87357
+          ],
+          [
+            "J",
+            0.69565
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93727,
+        "prototype_id": 224,
+        "prototype_support": 3,
+        "font_score": 0.87357,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "27",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_027.png"
+    }
+  },
+  {
+    "bbox": [
+      4709,
+      1738,
+      4739,
+      1768
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4709,
+          1743,
+          4719,
+          1767
+        ],
+        "component_id": 1600,
+        "source": "intact",
+        "ink_area": 110,
+        "shape_score": 0.93015,
+        "shape_matches": [
+          [
+            "ι",
+            0.93015
+          ],
+          [
+            "1",
+            0.80467
+          ],
+          [
+            "J",
+            0.79868
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93015,
+        "prototype_id": 138,
+        "prototype_support": 3,
+        "font_score": 0.80467,
+        "tile_id": 2,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4723,
+          1738,
+          4739,
+          1768
+        ],
+        "component_id": 1586,
+        "source": "intact",
+        "ink_area": 217,
+        "shape_score": 0.665,
+        "shape_matches": [
+          [
+            "9",
+            0.665
+          ],
+          [
+            "η",
+            0.59008
+          ],
+          [
+            "0",
+            0.58738
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.75768,
+        "prototype_id": 101,
+        "prototype_support": 10,
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι9",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_028.png"
+    }
+  },
+  {
+    "bbox": [
+      5964,
+      1752,
+      5997,
+      1777
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5964,
+          1753,
+          5979,
+          1776
+        ],
+        "ink_area": 142,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93007,
+        "shape_matches": [
+          [
+            "2",
+            0.93007
+          ]
+        ],
+        "prototype_id": 61,
+        "prototype_support": 35,
+        "seed_bbox": [
+          5970,
+          1753,
+          5977,
+          1766
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5981,
+          1752,
+          5997,
+          1777
+        ],
+        "component_id": 2313,
+        "source": "intact",
+        "ink_area": 157,
+        "shape_score": 0.92845,
+        "shape_matches": [
+          [
+            "2",
+            0.92845
+          ],
+          [
+            "2",
+            0.80105
+          ],
+          [
+            "3",
+            0.6867
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92845,
+        "prototype_id": 115,
+        "prototype_support": 14,
+        "font_score": 0.80105,
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "22",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_029.png"
+    }
+  },
+  {
+    "bbox": [
+      3803,
+      1758,
+      3834,
+      1782
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3803,
+          1758,
+          3813,
+          1782
+        ],
+        "component_id": 1280,
+        "source": "intact",
+        "ink_area": 110,
+        "shape_score": 0.93015,
+        "shape_matches": [
+          [
+            "ι",
+            0.93015
+          ],
+          [
+            "1",
+            0.80467
+          ],
+          [
+            "J",
+            0.79868
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93015,
+        "prototype_id": 138,
+        "prototype_support": 3,
+        "font_score": 0.80467,
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3818,
+          1758,
+          3834,
+          1782
+        ],
+        "ink_area": 156,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92279,
+        "shape_matches": [
+          [
+            "5",
+            0.92279
+          ]
+        ],
+        "prototype_id": 77,
+        "prototype_support": 10,
+        "seed_bbox": [
+          3820,
+          1765,
+          3832,
+          1781
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι5",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_030.png"
+    }
+  },
+  {
+    "bbox": [
+      5441,
+      1769,
+      5445,
+      1785
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5441,
+          1769,
+          5445,
+          1785
+        ],
+        "ink_area": 52,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87671,
+        "shape_matches": [
+          [
+            "ι",
+            0.87671
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5442,
+          1770,
+          5443,
+          1784
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_031.png"
+    }
+  },
+  {
+    "bbox": [
+      4444,
+      1870,
+      4474,
+      1900
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4444,
+          1875,
+          4447,
+          1897
+        ],
+        "ink_area": 66,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.98561,
+        "shape_matches": [
+          [
+            "ι",
+            0.98561
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4444,
+          1874,
+          4446,
+          1898
+        ],
+        "context_protected": true,
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4449,
+          1870,
+          4463,
+          1900
+        ],
+        "ink_area": 135,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "l",
+            1.0
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          4454,
+          1872,
+          4457,
+          1898
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4469,
+          1870,
+          4474,
+          1897
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95434,
+        "shape_matches": [
+          [
+            "l",
+            0.95434
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          4469,
+          1872,
+          4472,
+          1899
+        ],
+        "context_protected": true,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_032.png"
+    }
+  },
+  {
+    "bbox": [
+      7384,
+      1885,
+      7428,
+      1921
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7384,
+          1893,
+          7388,
+          1913
+        ],
+        "ink_area": 65,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.86794,
+        "shape_matches": [
+          [
+            "ι",
+            0.86794
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          7383,
+          1897,
+          7386,
+          1909
+        ],
+        "tile_id": 4,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          7398,
+          1885,
+          7428,
+          1921
+        ],
+        "component_id": 2457,
+        "source": "intact",
+        "ink_area": 283,
+        "shape_score": 0.61087,
+        "shape_matches": [
+          [
+            "0",
+            0.61087
+          ],
+          [
+            "h",
+            0.60397
+          ],
+          [
+            "η",
+            0.59117
+          ]
+        ],
+        "neutral_fraction": 0.583,
+        "prototype_score": 0.59151,
+        "prototype_id": 178,
+        "prototype_support": 3,
+        "tile_id": 4,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι0",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_033.png"
+    }
+  },
+  {
+    "bbox": [
+      6949,
+      2020,
+      6978,
+      2045
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6949,
+          2026,
+          6953,
+          2045
+        ],
+        "ink_area": 62,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.88744,
+        "shape_matches": [
+          [
+            "ι",
+            0.88744
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6950,
+          2029,
+          6951,
+          2044
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6966,
+          2020,
+          6970,
+          2040
+        ],
+        "ink_area": 64,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97028,
+        "shape_matches": [
+          [
+            "ι",
+            0.97028
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6967,
+          2021,
+          6968,
+          2040
+        ],
+        "context_protected": true,
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6970,
+          2021,
+          6974,
+          2039
+        ],
+        "ink_area": 58,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91868,
+        "shape_matches": [
+          [
+            "ι",
+            0.91868
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6971,
+          2023,
+          6972,
+          2038
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6974,
+          2020,
+          6978,
+          2040
+        ],
+        "ink_area": 67,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93213,
+        "shape_matches": [
+          [
+            "ι",
+            0.93213
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6975,
+          2022,
+          6977,
+          2039
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιιιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_034.png"
+    }
+  },
+  {
+    "bbox": [
+      2762,
+      2266,
+      2796,
+      2291
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2762,
+          2266,
+          2778,
+          2291
+        ],
+        "ink_area": 187,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95745,
+        "shape_matches": [
+          [
+            "0",
+            0.95745
+          ]
+        ],
+        "prototype_id": 83,
+        "prototype_support": 19,
+        "seed_bbox": [
+          2763,
+          2269,
+          2767,
+          2288
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          2779,
+          2266,
+          2796,
+          2290
+        ],
+        "component_id": 1933,
+        "source": "intact",
+        "ink_area": 171,
+        "shape_score": 0.91352,
+        "shape_matches": [
+          [
+            "4",
+            0.91352
+          ],
+          [
+            "4",
+            0.89295
+          ],
+          [
+            "1",
+            0.64049
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.91352,
+        "prototype_id": 122,
+        "prototype_support": 18,
+        "font_score": 0.89295,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "04",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_035.png"
+    }
+  },
+  {
+    "bbox": [
+      3783,
+      2283,
+      3809,
+      2308
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3783,
+          2284,
+          3786,
+          2304
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.98573,
+        "shape_matches": [
+          [
+            "ι",
+            0.98573
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "recovery_method": "text_context_window",
+        "context_protected": true,
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3793,
+          2283,
+          3809,
+          2308
+        ],
+        "component_id": 1982,
+        "source": "intact",
+        "ink_area": 176,
+        "shape_score": 0.95152,
+        "shape_matches": [
+          [
+            "6",
+            0.95152
+          ],
+          [
+            "6",
+            0.8771
+          ],
+          [
+            "5",
+            0.73754
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95152,
+        "prototype_id": 60,
+        "prototype_support": 11,
+        "font_score": 0.8771,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι6",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_036.png"
+    }
+  },
+  {
+    "bbox": [
+      4613,
+      2452,
+      4650,
+      2482
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4613,
+          2454,
+          4617,
+          2474
+        ],
+        "ink_area": 52,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87671,
+        "shape_matches": [
+          [
+            "ι",
+            0.87671
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4614,
+          2456,
+          4615,
+          2468
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4636,
+          2452,
+          4650,
+          2482
+        ],
+        "ink_area": 145,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9,
+        "shape_matches": [
+          [
+            "l",
+            0.9
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          4641,
+          2454,
+          4645,
+          2480
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιl",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_037.png"
+    }
+  },
+  {
+    "bbox": [
+      3654,
+      2464,
+      3679,
+      2493
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3654,
+          2464,
+          3668,
+          2493
+        ],
+        "ink_area": 138,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9304,
+        "shape_matches": [
+          [
+            "l",
+            0.9304
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          3659,
+          2466,
+          3662,
+          2492
+        ],
+        "tile_id": 1,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3674,
+          2464,
+          3679,
+          2491
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96,
+        "shape_matches": [
+          [
+            "l",
+            0.96
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          3675,
+          2466,
+          3677,
+          2492
+        ],
+        "context_protected": true,
+        "tile_id": 1,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_038.png"
+    }
+  },
+  {
+    "bbox": [
+      6728,
+      2540,
+      6739,
+      2564
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6728,
+          2540,
+          6732,
+          2560
+        ],
+        "ink_area": 64,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92256,
+        "shape_matches": [
+          [
+            "ι",
+            0.92256
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6728,
+          2543,
+          6730,
+          2560
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6735,
+          2544,
+          6739,
+          2564
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90202,
+        "shape_matches": [
+          [
+            "ι",
+            0.90202
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6736,
+          2547,
+          6737,
+          2560
+        ],
+        "tile_id": 3,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_039.png"
+    }
+  },
+  {
+    "bbox": [
+      4946,
+      2556,
+      4971,
+      2586
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4946,
+          2556,
+          4960,
+          2586
+        ],
+        "ink_area": 139,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93431,
+        "shape_matches": [
+          [
+            "l",
+            0.93431
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          4952,
+          2559,
+          4954,
+          2584
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4966,
+          2562,
+          4971,
+          2585
+        ],
+        "ink_area": 75,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91996,
+        "shape_matches": [
+          [
+            "l",
+            0.91996
+          ]
+        ],
+        "prototype_id": 58,
+        "prototype_support": 9,
+        "seed_bbox": [
+          4967,
+          2559,
+          4969,
+          2584
+        ],
+        "context_protected": true,
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_040.png"
+    }
+  },
+  {
+    "bbox": [
+      4900,
+      2570,
+      4904,
+      2586
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4900,
+          2570,
+          4904,
+          2586
+        ],
+        "ink_area": 50,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.83956,
+        "shape_matches": [
+          [
+            "ι",
+            0.83956
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4901,
+          2572,
+          4902,
+          2584
+        ],
+        "tile_id": 2,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_041.png"
+    }
+  },
+  {
+    "bbox": [
+      5945,
+      2750,
+      5978,
+      2774
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5945,
+          2750,
+          5961,
+          2774
+        ],
+        "ink_area": 157,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91438,
+        "shape_matches": [
+          [
+            "2",
+            0.91438
+          ]
+        ],
+        "prototype_id": 61,
+        "prototype_support": 35,
+        "recovery_method": "text_context_window",
+        "tile_id": 7,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5965,
+          2750,
+          5978,
+          2774
+        ],
+        "component_id": 1954,
+        "source": "intact",
+        "ink_area": 126,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "3",
+            1.0
+          ],
+          [
+            "3",
+            0.82122
+          ],
+          [
+            "8",
+            0.65986
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 1.0,
+        "prototype_id": 85,
+        "prototype_support": 17,
+        "font_score": 0.82122,
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "23",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_042.png"
+    }
+  },
+  {
+    "bbox": [
+      3309,
+      2768,
+      3345,
+      2798
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3309,
+          2770,
+          3313,
+          2790
+        ],
+        "ink_area": 61,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94278,
+        "shape_matches": [
+          [
+            "ι",
+            0.94278
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3310,
+          2773,
+          3311,
+          2787
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3320,
+          2768,
+          3334,
+          2798
+        ],
+        "ink_area": 137,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97794,
+        "shape_matches": [
+          [
+            "l",
+            0.97794
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          3325,
+          2770,
+          3329,
+          2796
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3340,
+          2768,
+          3345,
+          2795
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95434,
+        "shape_matches": [
+          [
+            "l",
+            0.95434
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          3341,
+          2771,
+          3343,
+          2796
+        ],
+        "context_protected": true,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_043.png"
+    }
+  },
+  {
+    "bbox": [
+      3277,
+      2771,
+      3281,
+      2788
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3277,
+          2771,
+          3281,
+          2788
+        ],
+        "ink_area": 54,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87884,
+        "shape_matches": [
+          [
+            "ι",
+            0.87884
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3278,
+          2773,
+          3279,
+          2785
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_044.png"
+    }
+  },
+  {
+    "bbox": [
+      3261,
+      2932,
+      3293,
+      2958
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3261,
+          2932,
+          3273,
+          2956
+        ],
+        "ink_area": 110,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92308,
+        "shape_matches": [
+          [
+            "3",
+            0.92308
+          ]
+        ],
+        "prototype_id": 157,
+        "prototype_support": 23,
+        "recovery_method": "text_context_window",
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3277,
+          2932,
+          3293,
+          2958
+        ],
+        "component_id": 1534,
+        "source": "intact",
+        "ink_area": 119,
+        "shape_score": 0.87198,
+        "shape_matches": [
+          [
+            "7",
+            0.87198
+          ],
+          [
+            "7",
+            0.80127
+          ],
+          [
+            "γ",
+            0.72909
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.87198,
+        "prototype_id": 119,
+        "prototype_support": 17,
+        "font_score": 0.80127,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "37",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_045.png"
+    }
+  },
+  {
+    "bbox": [
+      2768,
+      3009,
+      2802,
+      3034
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2768,
+          3010,
+          2784,
+          3034
+        ],
+        "component_id": 1639,
+        "source": "intact",
+        "ink_area": 184,
+        "shape_score": 0.94539,
+        "shape_matches": [
+          [
+            "0",
+            0.94539
+          ],
+          [
+            "0",
+            0.89918
+          ],
+          [
+            "θ",
+            0.84404
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94539,
+        "prototype_id": 123,
+        "prototype_support": 19,
+        "font_score": 0.89918,
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          2786,
+          3009,
+          2802,
+          3034
+        ],
+        "component_id": 1640,
+        "source": "intact",
+        "ink_area": 181,
+        "shape_score": 0.93293,
+        "shape_matches": [
+          [
+            "6",
+            0.93293
+          ],
+          [
+            "6",
+            0.85857
+          ],
+          [
+            "8",
+            0.72593
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.93293,
+        "prototype_id": 60,
+        "prototype_support": 11,
+        "font_score": 0.85857,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "06",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_046.png"
+    }
+  },
+  {
+    "bbox": [
+      4876,
+      3009,
+      4896,
+      3038
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4876,
+          3015,
+          4881,
+          3038
+        ],
+        "ink_area": 82,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90135,
+        "shape_matches": [
+          [
+            "l",
+            0.90135
+          ]
+        ],
+        "prototype_id": 58,
+        "prototype_support": 9,
+        "seed_bbox": [
+          4876,
+          3011,
+          4881,
+          3036
+        ],
+        "tile_id": 6,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4891,
+          3009,
+          4896,
+          3036
+        ],
+        "ink_area": 86,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92781,
+        "shape_matches": [
+          [
+            "l",
+            0.92781
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          4892,
+          3011,
+          4894,
+          3037
+        ],
+        "context_protected": true,
+        "tile_id": 6,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_047.png"
+    }
+  },
+  {
+    "bbox": [
+      6415,
+      3057,
+      6419,
+      3077
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6415,
+          3057,
+          6419,
+          3077
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91107,
+        "shape_matches": [
+          [
+            "ι",
+            0.91107
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6416,
+          3059,
+          6417,
+          3071
+        ],
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_048.png"
+    }
+  },
+  {
+    "bbox": [
+      7589,
+      3104,
+      7617,
+      3129
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7589,
+          3104,
+          7601,
+          3128
+        ],
+        "ink_area": 127,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.89396,
+        "shape_matches": [
+          [
+            "3",
+            0.89396
+          ]
+        ],
+        "prototype_id": 157,
+        "prototype_support": 23,
+        "recovery_method": "text_context_window",
+        "tile_id": 8,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          7607,
+          3104,
+          7617,
+          3129
+        ],
+        "component_id": 2657,
+        "source": "intact",
+        "ink_area": 114,
+        "shape_score": 0.92563,
+        "shape_matches": [
+          [
+            "ι",
+            0.92563
+          ],
+          [
+            "1",
+            0.80688
+          ],
+          [
+            "J",
+            0.80009
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92563,
+        "prototype_id": 138,
+        "prototype_support": 3,
+        "font_score": 0.80688,
+        "tile_id": 8,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "3ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_049.png"
+    }
+  },
+  {
+    "bbox": [
+      6862,
+      3124,
+      6895,
+      3150
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6862,
+          3125,
+          6878,
+          3149
+        ],
+        "ink_area": 150,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.88393,
+        "shape_matches": [
+          [
+            "2",
+            0.88393
+          ]
+        ],
+        "prototype_id": 61,
+        "prototype_support": 35,
+        "recovery_method": "text_context_window",
+        "tile_id": 7,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6882,
+          3124,
+          6895,
+          3150
+        ],
+        "component_id": 2706,
+        "source": "intact",
+        "ink_area": 147,
+        "shape_score": 0.92186,
+        "shape_matches": [
+          [
+            "8",
+            0.92186
+          ],
+          [
+            "8",
+            0.77973
+          ],
+          [
+            "3",
+            0.6889
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.92186,
+        "prototype_id": 190,
+        "prototype_support": 4,
+        "font_score": 0.77973,
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "28",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_050.png"
+    }
+  },
+  {
+    "bbox": [
+      8283,
+      3128,
+      8315,
+      3152
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8283,
+          3128,
+          8296,
+          3152
+        ],
+        "ink_area": 126,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96063,
+        "shape_matches": [
+          [
+            "3",
+            0.96063
+          ]
+        ],
+        "prototype_id": 85,
+        "prototype_support": 17,
+        "recovery_method": "text_context_window",
+        "tile_id": 8,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          8299,
+          3128,
+          8315,
+          3152
+        ],
+        "component_id": 2714,
+        "source": "intact",
+        "ink_area": 156,
+        "shape_score": 0.95257,
+        "shape_matches": [
+          [
+            "4",
+            0.95257
+          ],
+          [
+            "4",
+            0.90165
+          ],
+          [
+            "1",
+            0.65495
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.95257,
+        "prototype_id": 226,
+        "prototype_support": 3,
+        "font_score": 0.90165,
+        "tile_id": 8,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "34",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_051.png"
+    }
+  },
+  {
+    "bbox": [
+      3108,
+      3167,
+      3138,
+      3197
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3108,
+          3167,
+          3122,
+          3197
+        ],
+        "ink_area": 135,
+        "shape_score": 1.0,
+        "shape_matches": [
+          [
+            "l",
+            1.0
+          ],
+          [
+            "l",
+            0.81561
+          ],
+          [
+            "I",
+            0.80501
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          3108,
+          3167,
+          3138,
+          3197
+        ],
+        "component_id": 1898,
+        "prototype_score": 1.0,
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "font_score": 0.81561,
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3122,
+          3167,
+          3138,
+          3197
+        ],
+        "ink_area": 115,
+        "shape_score": 0.94958,
+        "shape_matches": [
+          [
+            "l",
+            0.94958
+          ],
+          [
+            "l",
+            0.83758
+          ],
+          [
+            "I",
+            0.82217
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          3108,
+          3167,
+          3138,
+          3197
+        ],
+        "component_id": 1898,
+        "prototype_score": 0.94958,
+        "prototype_id": 113,
+        "prototype_support": 6,
+        "font_score": 0.83758,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_052.png"
+    }
+  },
+  {
+    "bbox": [
+      3597,
+      3171,
+      3622,
+      3201
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3597,
+          3171,
+          3611,
+          3201
+        ],
+        "ink_area": 143,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92143,
+        "shape_matches": [
+          [
+            "l",
+            0.92143
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          3602,
+          3173,
+          3606,
+          3199
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3617,
+          3171,
+          3622,
+          3198
+        ],
+        "ink_area": 83,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95507,
+        "shape_matches": [
+          [
+            "l",
+            0.95507
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          3618,
+          3173,
+          3620,
+          3199
+        ],
+        "context_protected": true,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_053.png"
+    }
+  },
+  {
+    "bbox": [
+      5720,
+      3215,
+      5732,
+      3239
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5720,
+          3215,
+          5724,
+          3235
+        ],
+        "ink_area": 56,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90031,
+        "shape_matches": [
+          [
+            "ι",
+            0.90031
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5721,
+          3217,
+          5722,
+          3230
+        ],
+        "tile_id": 6,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5728,
+          3217,
+          5732,
+          3239
+        ],
+        "ink_area": 68,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97111,
+        "shape_matches": [
+          [
+            "ι",
+            0.97111
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5728,
+          3216,
+          5730,
+          3240
+        ],
+        "context_protected": true,
+        "tile_id": 6,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_054.png"
+    }
+  },
+  {
+    "bbox": [
+      6060,
+      3307,
+      6085,
+      3337
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6060,
+          3307,
+          6074,
+          3337
+        ],
+        "ink_area": 139,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92029,
+        "shape_matches": [
+          [
+            "l",
+            0.92029
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          6065,
+          3310,
+          6070,
+          3335
+        ],
+        "tile_id": 7,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6081,
+          3310,
+          6085,
+          3332
+        ],
+        "ink_area": 69,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97862,
+        "shape_matches": [
+          [
+            "ι",
+            0.97862
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6082,
+          3310,
+          6083,
+          3328
+        ],
+        "context_protected": true,
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "lι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_055.png"
+    }
+  },
+  {
+    "bbox": [
+      6008,
+      3317,
+      6012,
+      3337
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6008,
+          3317,
+          6012,
+          3337
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91845,
+        "shape_matches": [
+          [
+            "ι",
+            0.91845
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6009,
+          3320,
+          6010,
+          3334
+        ],
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_056.png"
+    }
+  },
+  {
+    "bbox": [
+      4833,
+      3359,
+      4837,
+      3375
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4833,
+          3359,
+          4837,
+          3375
+        ],
+        "ink_area": 53,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.86907,
+        "shape_matches": [
+          [
+            "ι",
+            0.86907
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4834,
+          3360,
+          4835,
+          3372
+        ],
+        "tile_id": 6,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_057.png"
+    }
+  },
+  {
+    "bbox": [
+      4371,
+      3360,
+      4375,
+      3379
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4371,
+          3360,
+          4375,
+          3379
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.84323,
+        "shape_matches": [
+          [
+            "ι",
+            0.84323
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4371,
+          3361,
+          4375,
+          3375
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_058.png"
+    }
+  },
+  {
+    "bbox": [
+      3270,
+      3367,
+      3304,
+      3392
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3270,
+          3367,
+          3287,
+          3392
+        ],
+        "component_id": 2267,
+        "source": "intact",
+        "ink_area": 188,
+        "shape_score": 0.90411,
+        "shape_matches": [
+          [
+            "4",
+            0.90411
+          ],
+          [
+            "4",
+            0.88821
+          ],
+          [
+            "d",
+            0.61849
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.90411,
+        "prototype_id": 122,
+        "prototype_support": 18,
+        "font_score": 0.88821,
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3288,
+          3368,
+          3304,
+          3392
+        ],
+        "component_id": 2268,
+        "source": "intact",
+        "ink_area": 184,
+        "shape_score": 0.94539,
+        "shape_matches": [
+          [
+            "0",
+            0.94539
+          ],
+          [
+            "0",
+            0.89918
+          ],
+          [
+            "θ",
+            0.84404
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94539,
+        "prototype_id": 123,
+        "prototype_support": 19,
+        "font_score": 0.89918,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "40",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_059.png"
+    }
+  },
+  {
+    "bbox": [
+      6656,
+      3370,
+      6671,
+      3392
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6656,
+          3371,
+          6660,
+          3390
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92527,
+        "shape_matches": [
+          [
+            "ι",
+            0.92527
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6657,
+          3373,
+          6659,
+          3388
+        ],
+        "tile_id": 7,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6667,
+          3370,
+          6671,
+          3392
+        ],
+        "ink_area": 70,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97083,
+        "shape_matches": [
+          [
+            "ι",
+            0.97083
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6668,
+          3371,
+          6669,
+          3393
+        ],
+        "context_protected": true,
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_060.png"
+    }
+  },
+  {
+    "bbox": [
+      5115,
+      3379,
+      5119,
+      3397
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5115,
+          3379,
+          5119,
+          3397
+        ],
+        "ink_area": 58,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.89959,
+        "shape_matches": [
+          [
+            "ι",
+            0.89959
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5116,
+          3381,
+          5117,
+          3396
+        ],
+        "tile_id": 6,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_061.png"
+    }
+  },
+  {
+    "bbox": [
+      4324,
+      3388,
+      4328,
+      3408
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4324,
+          3388,
+          4328,
+          3408
+        ],
+        "ink_area": 51,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.85154,
+        "shape_matches": [
+          [
+            "ι",
+            0.85154
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4325,
+          3390,
+          4326,
+          3402
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_062.png"
+    }
+  },
+  {
+    "bbox": [
+      4822,
+      3420,
+      4828,
+      3435
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4822,
+          3420,
+          4828,
+          3435
+        ],
+        "ink_area": 49,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.83627,
+        "shape_matches": [
+          [
+            "ι",
+            0.83627
+          ]
+        ],
+        "prototype_id": 138,
+        "prototype_support": 3,
+        "seed_bbox": [
+          4825,
+          3422,
+          4826,
+          3434
+        ],
+        "tile_id": 6,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_063.png"
+    }
+  },
+  {
+    "bbox": [
+      6751,
+      3631,
+      6766,
+      3655
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6751,
+          3631,
+          6755,
+          3653
+        ],
+        "ink_area": 72,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95968,
+        "shape_matches": [
+          [
+            "ι",
+            0.95968
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6750,
+          3629,
+          6754,
+          3653
+        ],
+        "context_protected": true,
+        "tile_id": 7,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6761,
+          3632,
+          6766,
+          3655
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.89132,
+        "shape_matches": [
+          [
+            "l",
+            0.89132
+          ]
+        ],
+        "prototype_id": 58,
+        "prototype_support": 9,
+        "seed_bbox": [
+          6761,
+          3628,
+          6766,
+          3653
+        ],
+        "tile_id": 7,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιl",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_064.png"
+    }
+  },
+  {
+    "bbox": [
+      3737,
+      3650,
+      3742,
+      3669
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3737,
+          3650,
+          3742,
+          3669
+        ],
+        "ink_area": 67,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87624,
+        "shape_matches": [
+          [
+            "l",
+            0.87624
+          ]
+        ],
+        "prototype_id": 58,
+        "prototype_support": 9,
+        "seed_bbox": [
+          3736,
+          3654,
+          3740,
+          3668
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "l",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_065.png"
+    }
+  },
+  {
+    "bbox": [
+      4513,
+      3686,
+      4517,
+      3703
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4513,
+          3686,
+          4517,
+          3703
+        ],
+        "ink_area": 48,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.85399,
+        "shape_matches": [
+          [
+            "ι",
+            0.85399
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4514,
+          3689,
+          4515,
+          3702
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_066.png"
+    }
+  },
+  {
+    "bbox": [
+      4101,
+      3726,
+      4157,
+      3760
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4101,
+          3738,
+          4105,
+          3757
+        ],
+        "ink_area": 58,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9497,
+        "shape_matches": [
+          [
+            "ι",
+            0.9497
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4102,
+          3740,
+          4103,
+          3755
+        ],
+        "tile_id": 5,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4127,
+          3726,
+          4157,
+          3760
+        ],
+        "component_id": 3014,
+        "source": "intact",
+        "ink_area": 248,
+        "shape_score": 0.60499,
+        "shape_matches": [
+          [
+            "0",
+            0.60499
+          ],
+          [
+            "η",
+            0.60403
+          ],
+          [
+            "d",
+            0.59685
+          ]
+        ],
+        "neutral_fraction": 0.4798,
+        "prototype_score": 0.6772,
+        "prototype_id": 117,
+        "prototype_support": 5,
+        "tile_id": 5,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι0",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_067.png"
+    }
+  },
+  {
+    "bbox": [
+      5270,
+      3818,
+      5274,
+      3834
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5270,
+          3818,
+          5274,
+          3834
+        ],
+        "ink_area": 51,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.86928,
+        "shape_matches": [
+          [
+            "ι",
+            0.86928
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5271,
+          3819,
+          5272,
+          3833
+        ],
+        "tile_id": 6,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_068.png"
+    }
+  },
+  {
+    "bbox": [
+      7569,
+      3846,
+      7585,
+      3870
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7569,
+          3846,
+          7585,
+          3870
+        ],
+        "ink_area": 156,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9172,
+        "shape_matches": [
+          [
+            "2",
+            0.9172
+          ]
+        ],
+        "prototype_id": 61,
+        "prototype_support": 35,
+        "seed_bbox": [
+          7574,
+          3846,
+          7583,
+          3859
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_069.png"
+    }
+  },
+  {
+    "bbox": [
+      8188,
+      3898,
+      8204,
+      3922
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8188,
+          3898,
+          8204,
+          3922
+        ],
+        "ink_area": 165,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9053,
+        "shape_matches": [
+          [
+            "5",
+            0.9053
+          ]
+        ],
+        "prototype_id": 77,
+        "prototype_support": 10,
+        "seed_bbox": [
+          8189,
+          3905,
+          8202,
+          3920
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "5",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_070.png"
+    }
+  },
+  {
+    "bbox": [
+      7282,
+      3905,
+      7286,
+      3925
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7282,
+          3905,
+          7286,
+          3925
+        ],
+        "ink_area": 56,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.81295,
+        "shape_matches": [
+          [
+            "ι",
+            0.81295
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          7282,
+          3907,
+          7285,
+          3920
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_071.png"
+    }
+  },
+  {
+    "bbox": [
+      2855,
+      3928,
+      2891,
+      3958
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2855,
+          3938,
+          2859,
+          3958
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91845,
+        "shape_matches": [
+          [
+            "ι",
+            0.91845
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          2856,
+          3941,
+          2857,
+          3955
+        ],
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          2865,
+          3931,
+          2869,
+          3951
+        ],
+        "ink_area": 56,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91568,
+        "shape_matches": [
+          [
+            "ι",
+            0.91568
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          2866,
+          3932,
+          2870,
+          3945
+        ],
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          2877,
+          3928,
+          2891,
+          3958
+        ],
+        "ink_area": 147,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9021,
+        "shape_matches": [
+          [
+            "l",
+            0.9021
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          2883,
+          3931,
+          2885,
+          3956
+        ],
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιιl",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_072.png"
+    }
+  },
+  {
+    "bbox": [
+      5206,
+      4095,
+      5220,
+      4124
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5206,
+          4095,
+          5220,
+          4124
+        ],
+        "ink_area": 140,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90975,
+        "shape_matches": [
+          [
+            "l",
+            0.90975
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          5211,
+          4097,
+          5215,
+          4122
+        ],
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "l",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_073.png"
+    }
+  },
+  {
+    "bbox": [
+      6068,
+      4099,
+      6077,
+      4123
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6068,
+          4099,
+          6072,
+          4119
+        ],
+        "ink_area": 63,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94599,
+        "shape_matches": [
+          [
+            "ι",
+            0.94599
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6069,
+          4101,
+          6070,
+          4116
+        ],
+        "tile_id": 11,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          6074,
+          4101,
+          6077,
+          4123
+        ],
+        "ink_area": 66,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.98561,
+        "shape_matches": [
+          [
+            "ι",
+            0.98561
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          6075,
+          4101,
+          6076,
+          4124
+        ],
+        "context_protected": true,
+        "tile_id": 11,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_074.png"
+    }
+  },
+  {
+    "bbox": [
+      8110,
+      4242,
+      8120,
+      4266
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8110,
+          4242,
+          8114,
+          4262
+        ],
+        "ink_area": 61,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92882,
+        "shape_matches": [
+          [
+            "ι",
+            0.92882
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          8111,
+          4245,
+          8112,
+          4259
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          8116,
+          4244,
+          8120,
+          4266
+        ],
+        "ink_area": 68,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.97111,
+        "shape_matches": [
+          [
+            "ι",
+            0.97111
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          8117,
+          4244,
+          8118,
+          4267
+        ],
+        "context_protected": true,
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_075.png"
+    }
+  },
+  {
+    "bbox": [
+      8063,
+      4245,
+      8075,
+      4264
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8063,
+          4246,
+          8067,
+          4263
+        ],
+        "ink_area": 53,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.88899,
+        "shape_matches": [
+          [
+            "ι",
+            0.88899
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          8064,
+          4249,
+          8065,
+          4262
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          8071,
+          4245,
+          8075,
+          4264
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.91767,
+        "shape_matches": [
+          [
+            "ι",
+            0.91767
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          8072,
+          4247,
+          8074,
+          4262
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_076.png"
+    }
+  },
+  {
+    "bbox": [
+      3651,
+      4259,
+      3676,
+      4288
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3651,
+          4259,
+          3665,
+          4288
+        ],
+        "ink_area": 136,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95941,
+        "shape_matches": [
+          [
+            "l",
+            0.95941
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          3656,
+          4261,
+          3660,
+          4287
+        ],
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3671,
+          4259,
+          3676,
+          4286
+        ],
+        "ink_area": 84,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.95434,
+        "shape_matches": [
+          [
+            "l",
+            0.95434
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          3672,
+          4261,
+          3674,
+          4287
+        ],
+        "context_protected": true,
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_077.png"
+    }
+  },
+  {
+    "bbox": [
+      3576,
+      4260,
+      3620,
+      4289
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3576,
+          4270,
+          3580,
+          4289
+        ],
+        "ink_area": 59,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.87636,
+        "shape_matches": [
+          [
+            "ι",
+            0.87636
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3575,
+          4275,
+          3579,
+          4287
+        ],
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3594,
+          4260,
+          3603,
+          4288
+        ],
+        "component_id": 2458,
+        "source": "intact",
+        "ink_area": 67,
+        "shape_score": 0.64234,
+        "shape_matches": [
+          [
+            "ι",
+            0.64234
+          ],
+          [
+            "I",
+            0.63918
+          ],
+          [
+            "l",
+            0.62909
+          ]
+        ],
+        "neutral_fraction": 0.4328,
+        "prototype_score": 0.6282,
+        "prototype_id": 35,
+        "prototype_support": 5,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3604,
+          4265,
+          3608,
+          4287
+        ],
+        "ink_area": 71,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.96385,
+        "shape_matches": [
+          [
+            "ι",
+            0.96385
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3605,
+          4266,
+          3606,
+          4287
+        ],
+        "context_protected": true,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3616,
+          4265,
+          3620,
+          4285
+        ],
+        "ink_area": 61,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.994,
+        "shape_matches": [
+          [
+            "ι",
+            0.994
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          3617,
+          4266,
+          3618,
+          4287
+        ],
+        "context_protected": true,
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιιιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_078.png"
+    }
+  },
+  {
+    "bbox": [
+      5173,
+      4285,
+      5177,
+      4303
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5173,
+          4285,
+          5177,
+          4303
+        ],
+        "ink_area": 48,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.85399,
+        "shape_matches": [
+          [
+            "ι",
+            0.85399
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5174,
+          4290,
+          5175,
+          4302
+        ],
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_079.png"
+    }
+  },
+  {
+    "bbox": [
+      3772,
+      4451,
+      3802,
+      4480
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3772,
+          4451,
+          3788,
+          4480
+        ],
+        "ink_area": 143,
+        "shape_score": 0.87535,
+        "shape_matches": [
+          [
+            "l",
+            0.87535
+          ],
+          [
+            "l",
+            0.75924
+          ],
+          [
+            "ι",
+            0.74468
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          3772,
+          4451,
+          3802,
+          4480
+        ],
+        "component_id": 2861,
+        "prototype_score": 0.87535,
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "font_score": 0.75924,
+        "tile_id": 9,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          3788,
+          4451,
+          3802,
+          4480
+        ],
+        "ink_area": 86,
+        "shape_score": 0.92475,
+        "shape_matches": [
+          [
+            "l",
+            0.92475
+          ],
+          [
+            "l",
+            0.74542
+          ],
+          [
+            "1",
+            0.72521
+          ]
+        ],
+        "source": "split_touching",
+        "split_from": [
+          3772,
+          4451,
+          3802,
+          4480
+        ],
+        "component_id": 2861,
+        "prototype_score": 0.92475,
+        "prototype_id": 113,
+        "prototype_support": 6,
+        "font_score": 0.74542,
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_080.png"
+    }
+  },
+  {
+    "bbox": [
+      7564,
+      4547,
+      7594,
+      4572
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7564,
+          4547,
+          7576,
+          4571
+        ],
+        "ink_area": 123,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.92917,
+        "shape_matches": [
+          [
+            "3",
+            0.92917
+          ]
+        ],
+        "prototype_id": 157,
+        "prototype_support": 23,
+        "recovery_method": "text_context_window",
+        "tile_id": 12,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          7581,
+          4547,
+          7594,
+          4572
+        ],
+        "component_id": 2597,
+        "source": "intact",
+        "ink_area": 137,
+        "shape_score": 0.94848,
+        "shape_matches": [
+          [
+            "3",
+            0.94848
+          ],
+          [
+            "3",
+            0.79437
+          ],
+          [
+            "8",
+            0.65632
+          ]
+        ],
+        "neutral_fraction": 1.0,
+        "prototype_score": 0.94848,
+        "prototype_id": 157,
+        "prototype_support": 23,
+        "font_score": 0.79437,
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "33",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_081.png"
+    }
+  },
+  {
+    "bbox": [
+      8147,
+      4562,
+      8162,
+      4586
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8147,
+          4562,
+          8162,
+          4586
+        ],
+        "ink_area": 170,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.90099,
+        "shape_matches": [
+          [
+            "6",
+            0.90099
+          ]
+        ],
+        "prototype_id": 156,
+        "prototype_support": 8,
+        "seed_bbox": [
+          8147,
+          4569,
+          8151,
+          4584
+        ],
+        "tile_id": 12,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "6",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_082.png"
+    }
+  },
+  {
+    "bbox": [
+      4865,
+      4639,
+      4907,
+      4669
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4865,
+          4642,
+          4869,
+          4664
+        ],
+        "ink_area": 67,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9783,
+        "shape_matches": [
+          [
+            "ι",
+            0.9783
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4866,
+          4642,
+          4867,
+          4665
+        ],
+        "context_protected": true,
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4881,
+          4639,
+          4895,
+          4669
+        ],
+        "ink_area": 142,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93993,
+        "shape_matches": [
+          [
+            "l",
+            0.93993
+          ]
+        ],
+        "prototype_id": 112,
+        "prototype_support": 7,
+        "seed_bbox": [
+          4886,
+          4641,
+          4889,
+          4667
+        ],
+        "tile_id": 10,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          4901,
+          4639,
+          4907,
+          4666
+        ],
+        "ink_area": 87,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.94933,
+        "shape_matches": [
+          [
+            "l",
+            0.94933
+          ]
+        ],
+        "prototype_id": 148,
+        "prototype_support": 5,
+        "seed_bbox": [
+          4902,
+          4640,
+          4904,
+          4667
+        ],
+        "context_protected": true,
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιll",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_083.png"
+    }
+  },
+  {
+    "bbox": [
+      4445,
+      4817,
+      4449,
+      4837
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4445,
+          4817,
+          4449,
+          4837
+        ],
+        "ink_area": 57,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.85984,
+        "shape_matches": [
+          [
+            "ι",
+            0.85984
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          4446,
+          4823,
+          4448,
+          4835
+        ],
+        "tile_id": 9,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_084.png"
+    }
+  },
+  {
+    "bbox": [
+      5920,
+      4846,
+      5924,
+      4866
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5920,
+          4846,
+          5924,
+          4866
+        ],
+        "ink_area": 60,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9341,
+        "shape_matches": [
+          [
+            "ι",
+            0.9341
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5921,
+          4848,
+          5922,
+          4862
+        ],
+        "tile_id": 10,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_085.png"
+    }
+  },
+  {
+    "bbox": [
+      5944,
+      4847,
+      5955,
+      4867
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5944,
+          4848,
+          5948,
+          4867
+        ],
+        "ink_area": 63,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.9437,
+        "shape_matches": [
+          [
+            "ι",
+            0.9437
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5944,
+          4849,
+          5946,
+          4866
+        ],
+        "tile_id": 11,
+        "tile_clipped": false
+      },
+      {
+        "bbox": [
+          5951,
+          4847,
+          5955,
+          4866
+        ],
+        "ink_area": 55,
+        "source": "raster_prototype",
+        "component_id": null,
+        "shape_score": 0.93984,
+        "shape_matches": [
+          [
+            "ι",
+            0.93984
+          ]
+        ],
+        "prototype_id": 16,
+        "prototype_support": 20,
+        "seed_bbox": [
+          5952,
+          4849,
+          5953,
+          4864
+        ],
+        "context_protected": true,
+        "tile_id": 11,
+        "tile_clipped": false
+      }
+    ],
+    "shape_hint": "ιι",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_086.png"
+    }
+  }
+]

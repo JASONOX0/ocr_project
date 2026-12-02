@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      3224,
+      852,
+      3237,
+      877
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3224,
+          852,
+          3237,
+          877
+        ],
+        "ink_area": 124,
+        "pdf_bbox": [
+          772.5669555664062,
+          205.2200164794922,
+          778.657958984375,
+          212.16900634765625
+        ],
+        "pdf_path_indices": [
+          36742
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.834,
+        "shape_matches": [
+          [
+            "8",
+            0.834
+          ],
+          [
+            "3",
+            0.72829
+          ],
+          [
+            "δ",
+            0.69585
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "8",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_001.png"
+    }
+  },
+  {
+    "bbox": [
+      3750,
+      2999,
+      3762,
+      3025
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3750,
+          2999,
+          3762,
+          3025
+        ],
+        "ink_area": 126,
+        "pdf_bbox": [
+          898.7689819335938,
+          720.699951171875,
+          904.781982421875,
+          727.6480102539062
+        ],
+        "pdf_path_indices": [
+          36810
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.77139,
+        "shape_matches": [
+          [
+            "8",
+            0.77139
+          ],
+          [
+            "3",
+            0.67805
+          ],
+          [
+            "θ",
+            0.6589
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "8",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_002.png"
+    }
+  },
+  {
+    "bbox": [
+      6880,
+      3122,
+      6893,
+      3147
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6880,
+          3122,
+          6893,
+          3147
+        ],
+        "ink_area": 116,
+        "pdf_bbox": [
+          1650.10693359375,
+          750.1499633789062,
+          1656.1319580078125,
+          757.0789794921875
+        ],
+        "pdf_path_indices": [
+          36866
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79972,
+        "shape_matches": [
+          [
+            "8",
+            0.79972
+          ],
+          [
+            "3",
+            0.69932
+          ],
+          [
+            "θ",
+            0.64064
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "8",
+    "reason": "numeric_or_thin_line_annotation",
+    "files": {
+      "original": "other/aux_003.png"
+    }
+  }
+]

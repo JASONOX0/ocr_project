@@ -1,0 +1,4928 @@
+{
+  "version": "endpoint-ownership-6/dark-color-v2",
+  "sha256": "0811e684b38d11683a2b0f966a64f8390d731e1f7a57cd22a41edb63b13aab4d",
+  "strokes": [
+    {
+      "id": "P00002-0",
+      "pdf_path_indices": [
+        2
+      ],
+      "alias_ids": [
+        "P00002-0"
+      ],
+      "component_keys": [
+        [
+          2,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          137.11428833007812
+        ],
+        [
+          13.891311645507812,
+          137.11428833007812
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00003-0",
+      "pdf_path_indices": [
+        3
+      ],
+      "alias_ids": [
+        "P00003-0"
+      ],
+      "component_keys": [
+        [
+          3,
+          0
+        ]
+      ],
+      "points": [
+        [
+          27.055206298828125,
+          401.7132873535156
+        ],
+        [
+          27.055206298828125,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.69,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00004-0",
+      "pdf_path_indices": [
+        4
+      ],
+      "alias_ids": [
+        "P00004-0"
+      ],
+      "component_keys": [
+        [
+          4,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          188.24928283691406
+        ],
+        [
+          13.891311645507812,
+          188.24928283691406
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00005-0",
+      "pdf_path_indices": [
+        5
+      ],
+      "alias_ids": [
+        "P00005-0"
+      ],
+      "component_keys": [
+        [
+          5,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          92.55929565429688
+        ],
+        [
+          13.891311645507812,
+          92.55929565429688
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00006-0",
+      "pdf_path_indices": [
+        6
+      ],
+      "alias_ids": [
+        "P00006-0"
+      ],
+      "component_keys": [
+        [
+          6,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          46.61328125
+        ],
+        [
+          13.891311645507812,
+          46.61328125
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00007-0",
+      "pdf_path_indices": [
+        7
+      ],
+      "alias_ids": [
+        "P00007-0"
+      ],
+      "component_keys": [
+        [
+          7,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          236.2552947998047
+        ],
+        [
+          13.891311645507812,
+          236.2552947998047
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00008-0",
+      "pdf_path_indices": [
+        8
+      ],
+      "alias_ids": [
+        "P00008-0"
+      ],
+      "component_keys": [
+        [
+          8,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          285.96929931640625
+        ],
+        [
+          13.891311645507812,
+          285.96929931640625
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00009-0",
+      "pdf_path_indices": [
+        9
+      ],
+      "alias_ids": [
+        "P00009-0"
+      ],
+      "component_keys": [
+        [
+          9,
+          0
+        ]
+      ],
+      "points": [
+        [
+          13.891311645507812,
+          335.5252990722656
+        ],
+        [
+          25.10303497314453,
+          335.5252990722656
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00010-0",
+      "pdf_path_indices": [
+        10
+      ],
+      "alias_ids": [
+        "P00010-0"
+      ],
+      "component_keys": [
+        [
+          10,
+          0
+        ]
+      ],
+      "points": [
+        [
+          25.10303497314453,
+          388.9162902832031
+        ],
+        [
+          13.891311645507812,
+          388.9162902832031
+        ]
+      ],
+      "length": 11.21172,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00011-0",
+      "pdf_path_indices": [
+        11
+      ],
+      "alias_ids": [
+        "P00011-0"
+      ],
+      "component_keys": [
+        [
+          11,
+          0
+        ]
+      ],
+      "points": [
+        [
+          81.6239242553711,
+          17.10528564453125
+        ],
+        [
+          81.6239242553711,
+          6.114288330078125
+        ]
+      ],
+      "length": 10.991,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00012-0",
+      "pdf_path_indices": [
+        12
+      ],
+      "alias_ids": [
+        "P00012-0"
+      ],
+      "component_keys": [
+        [
+          12,
+          0
+        ]
+      ],
+      "points": [
+        [
+          138.81121826171875,
+          16.491302490234375
+        ],
+        [
+          138.81121826171875,
+          6.114288330078125
+        ]
+      ],
+      "length": 10.37701,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00013-0",
+      "pdf_path_indices": [
+        13
+      ],
+      "alias_ids": [
+        "P00013-0"
+      ],
+      "component_keys": [
+        [
+          13,
+          0
+        ]
+      ],
+      "points": [
+        [
+          196.59786987304688,
+          16.491302490234375
+        ],
+        [
+          196.59786987304688,
+          6.114288330078125
+        ]
+      ],
+      "length": 10.37701,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00014-0",
+      "pdf_path_indices": [
+        14
+      ],
+      "alias_ids": [
+        "P00014-0"
+      ],
+      "component_keys": [
+        [
+          14,
+          0
+        ]
+      ],
+      "points": [
+        [
+          253.93423461914062,
+          16.491302490234375
+        ],
+        [
+          253.93423461914062,
+          6.114288330078125
+        ]
+      ],
+      "length": 10.37701,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00015-0",
+      "pdf_path_indices": [
+        15
+      ],
+      "alias_ids": [
+        "P00015-0"
+      ],
+      "component_keys": [
+        [
+          15,
+          0
+        ]
+      ],
+      "points": [
+        [
+          312.1721496582031,
+          16.491302490234375
+        ],
+        [
+          312.1721496582031,
+          6.114288330078125
+        ]
+      ],
+      "length": 10.37701,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00016-0",
+      "pdf_path_indices": [
+        16
+      ],
+      "alias_ids": [
+        "P00016-0"
+      ],
+      "component_keys": [
+        [
+          16,
+          0
+        ]
+      ],
+      "points": [
+        [
+          369.9598083496094,
+          16.491302490234375
+        ],
+        [
+          369.9598083496094,
+          6.114288330078125
+        ]
+      ],
+      "length": 10.37701,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00017-0",
+      "pdf_path_indices": [
+        17
+      ],
+      "alias_ids": [
+        "P00017-0"
+      ],
+      "component_keys": [
+        [
+          17,
+          0
+        ]
+      ],
+      "points": [
+        [
+          84.59870910644531,
+          401.7132873535156
+        ],
+        [
+          84.59870910644531,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.69,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00018-0",
+      "pdf_path_indices": [
+        18
+      ],
+      "alias_ids": [
+        "P00018-0"
+      ],
+      "component_keys": [
+        [
+          18,
+          0
+        ]
+      ],
+      "points": [
+        [
+          142.08517456054688,
+          401.7132873535156
+        ],
+        [
+          142.08517456054688,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.69,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00019-0",
+      "pdf_path_indices": [
+        19
+      ],
+      "alias_ids": [
+        "P00019-0"
+      ],
+      "component_keys": [
+        [
+          19,
+          0
+        ]
+      ],
+      "points": [
+        [
+          198.97027587890625,
+          401.8122863769531
+        ],
+        [
+          198.97027587890625,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.591,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00020-0",
+      "pdf_path_indices": [
+        20
+      ],
+      "alias_ids": [
+        "P00020-0"
+      ],
+      "component_keys": [
+        [
+          20,
+          0
+        ]
+      ],
+      "points": [
+        [
+          256.3046569824219,
+          401.7132873535156
+        ],
+        [
+          256.3046569824219,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.69,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00021-0",
+      "pdf_path_indices": [
+        21
+      ],
+      "alias_ids": [
+        "P00021-0"
+      ],
+      "component_keys": [
+        [
+          21,
+          0
+        ]
+      ],
+      "points": [
+        [
+          313.6400451660156,
+          401.7132873535156
+        ],
+        [
+          313.6400451660156,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.69,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00022-0",
+      "pdf_path_indices": [
+        22
+      ],
+      "alias_ids": [
+        "P00022-0"
+      ],
+      "component_keys": [
+        [
+          22,
+          0
+        ]
+      ],
+      "points": [
+        [
+          370.6752624511719,
+          401.7132873535156
+        ],
+        [
+          370.6752624511719,
+          411.4032897949219
+        ]
+      ],
+      "length": 9.69,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00037-0",
+      "pdf_path_indices": [
+        37
+      ],
+      "alias_ids": [
+        "P00037-0"
+      ],
+      "component_keys": [
+        [
+          37,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.3492431640625,
+          46.463287353515625
+        ],
+        [
+          392.4833068847656,
+          46.463287353515625
+        ]
+      ],
+      "length": 9.86594,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00038-0",
+      "pdf_path_indices": [
+        38
+      ],
+      "alias_ids": [
+        "P00038-0"
+      ],
+      "component_keys": [
+        [
+          38,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.3492431640625,
+          92.63528442382812
+        ],
+        [
+          392.4833068847656,
+          92.63528442382812
+        ]
+      ],
+      "length": 9.86594,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00039-0",
+      "pdf_path_indices": [
+        39
+      ],
+      "alias_ids": [
+        "P00039-0"
+      ],
+      "component_keys": [
+        [
+          39,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.3492431640625,
+          137.00228881835938
+        ],
+        [
+          392.4833068847656,
+          137.00228881835938
+        ]
+      ],
+      "length": 9.86594,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00040-0",
+      "pdf_path_indices": [
+        40
+      ],
+      "alias_ids": [
+        "P00040-0"
+      ],
+      "component_keys": [
+        [
+          40,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.3492431640625,
+          188.43829345703125
+        ],
+        [
+          392.4833068847656,
+          188.43829345703125
+        ]
+      ],
+      "length": 9.86594,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00041-0",
+      "pdf_path_indices": [
+        41
+      ],
+      "alias_ids": [
+        "P00041-0"
+      ],
+      "component_keys": [
+        [
+          41,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.4712829589844,
+          236.415283203125
+        ],
+        [
+          392.4833068847656,
+          236.415283203125
+        ]
+      ],
+      "length": 9.98798,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00042-0",
+      "pdf_path_indices": [
+        42
+      ],
+      "alias_ids": [
+        "P00042-0"
+      ],
+      "component_keys": [
+        [
+          42,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.4712829589844,
+          285.74530029296875
+        ],
+        [
+          392.4833068847656,
+          285.74530029296875
+        ]
+      ],
+      "length": 9.98798,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00043-0",
+      "pdf_path_indices": [
+        43
+      ],
+      "alias_ids": [
+        "P00043-0"
+      ],
+      "component_keys": [
+        [
+          43,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.4712829589844,
+          335.52630615234375
+        ],
+        [
+          392.4833068847656,
+          335.52630615234375
+        ]
+      ],
+      "length": 9.98798,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00044-0",
+      "pdf_path_indices": [
+        44
+      ],
+      "alias_ids": [
+        "P00044-0"
+      ],
+      "component_keys": [
+        [
+          44,
+          0
+        ]
+      ],
+      "points": [
+        [
+          402.4712829589844,
+          389.2182922363281
+        ],
+        [
+          392.4833068847656,
+          389.2182922363281
+        ]
+      ],
+      "length": 9.98798,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00128-0",
+      "pdf_path_indices": [
+        128
+      ],
+      "alias_ids": [
+        "P00128-0"
+      ],
+      "component_keys": [
+        [
+          128,
+          0
+        ]
+      ],
+      "points": [
+        [
+          27.85568618774414,
+          6.114288330078125
+        ],
+        [
+          27.85568618774414,
+          16.491302490234375
+        ]
+      ],
+      "length": 10.37701,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00228-0",
+      "pdf_path_indices": [
+        228
+      ],
+      "alias_ids": [
+        "P00228-0"
+      ],
+      "component_keys": [
+        [
+          228,
+          0
+        ]
+      ],
+      "points": [
+        [
+          139.32553100585938,
+          268.3992919921875
+        ],
+        [
+          139.19143676757812,
+          269.039306640625
+        ]
+      ],
+      "length": 0.65391,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00260-0",
+      "pdf_path_indices": [
+        260
+      ],
+      "alias_ids": [
+        "P00260-0"
+      ],
+      "component_keys": [
+        [
+          260,
+          0
+        ]
+      ],
+      "points": [
+        [
+          180.41717529296875,
+          223.98629760742188
+        ],
+        [
+          180.15399169921875,
+          225.82029724121094
+        ]
+      ],
+      "length": 1.85279,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00261-0",
+      "pdf_path_indices": [
+        261
+      ],
+      "alias_ids": [
+        "P00261-0"
+      ],
+      "component_keys": [
+        [
+          261,
+          0
+        ]
+      ],
+      "points": [
+        [
+          184.03433227539062,
+          224.0312957763672
+        ],
+        [
+          184.6627197265625,
+          225.70028686523438
+        ]
+      ],
+      "length": 1.78337,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00262-0",
+      "pdf_path_indices": [
+        262
+      ],
+      "alias_ids": [
+        "P00262-0"
+      ],
+      "component_keys": [
+        [
+          262,
+          0
+        ]
+      ],
+      "points": [
+        [
+          196.40673828125,
+          215.8762969970703
+        ],
+        [
+          197.7935791015625,
+          215.0472869873047
+        ]
+      ],
+      "length": 1.61573,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00270-0",
+      "pdf_path_indices": [
+        270
+      ],
+      "alias_ids": [
+        "P00270-0"
+      ],
+      "component_keys": [
+        [
+          270,
+          0
+        ]
+      ],
+      "points": [
+        [
+          148.91629028320312,
+          246.70529174804688
+        ],
+        [
+          150.09197998046875,
+          247.8762969970703
+        ]
+      ],
+      "length": 1.65937,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00270-1",
+      "pdf_path_indices": [
+        270
+      ],
+      "alias_ids": [
+        "P00270-1"
+      ],
+      "component_keys": [
+        [
+          270,
+          1
+        ]
+      ],
+      "points": [
+        [
+          149.1243896484375,
+          247.6562957763672
+        ],
+        [
+          150.03695678710938,
+          247.8662872314453
+        ],
+        [
+          149.85385131835938,
+          246.8872833251953
+        ]
+      ],
+      "length": 1.9324,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5485,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00270-2",
+      "pdf_path_indices": [
+        270
+      ],
+      "alias_ids": [
+        "P00270-2"
+      ],
+      "component_keys": [
+        [
+          270,
+          2
+        ]
+      ],
+      "points": [
+        [
+          151.54885864257812,
+          249.21029663085938
+        ],
+        [
+          150.25909423828125,
+          248.1682891845703
+        ]
+      ],
+      "length": 1.65809,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00270-3",
+      "pdf_path_indices": [
+        270
+      ],
+      "alias_ids": [
+        "P00270-3"
+      ],
+      "component_keys": [
+        [
+          270,
+          3
+        ]
+      ],
+      "points": [
+        [
+          151.24267578125,
+          248.28529357910156
+        ],
+        [
+          150.31411743164062,
+          248.17129516601562
+        ],
+        [
+          150.59628295898438,
+          249.12728881835938
+        ]
+      ],
+      "length": 1.9323,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5493,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00272-0",
+      "pdf_path_indices": [
+        272
+      ],
+      "alias_ids": [
+        "P00272-0"
+      ],
+      "component_keys": [
+        [
+          272,
+          0
+        ]
+      ],
+      "points": [
+        [
+          143.01873779296875,
+          242.269287109375
+        ],
+        [
+          144.8758544921875,
+          243.73928833007812
+        ]
+      ],
+      "length": 2.3685,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00272-1",
+      "pdf_path_indices": [
+        272
+      ],
+      "alias_ids": [
+        "P00272-1"
+      ],
+      "component_keys": [
+        [
+          272,
+          1
+        ]
+      ],
+      "points": [
+        [
+          143.10980224609375,
+          242.95928955078125
+        ],
+        [
+          142.94070434570312,
+          242.19229125976562
+        ],
+        [
+          143.82723999023438,
+          242.24928283691406
+        ]
+      ],
+      "length": 1.67378,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.603,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00272-2",
+      "pdf_path_indices": [
+        272
+      ],
+      "alias_ids": [
+        "P00272-2"
+      ],
+      "component_keys": [
+        [
+          272,
+          2
+        ]
+      ],
+      "points": [
+        [
+          144.56668090820312,
+          242.88829040527344
+        ],
+        [
+          144.95291137695312,
+          243.8162841796875
+        ],
+        [
+          144.10238647460938,
+          243.60629272460938
+        ]
+      ],
+      "length": 1.88122,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.4545,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00274-0",
+      "pdf_path_indices": [
+        274
+      ],
+      "alias_ids": [
+        "P00274-0"
+      ],
+      "component_keys": [
+        [
+          274,
+          0
+        ]
+      ],
+      "points": [
+        [
+          133.5870819091797,
+          241.48629760742188
+        ],
+        [
+          134.6997528076172,
+          242.5952911376953
+        ]
+      ],
+      "length": 1.57096,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00274-1",
+      "pdf_path_indices": [
+        274
+      ],
+      "alias_ids": [
+        "P00274-1"
+      ],
+      "component_keys": [
+        [
+          274,
+          1
+        ]
+      ],
+      "points": [
+        [
+          133.78421020507812,
+          242.3872833251953
+        ],
+        [
+          134.647705078125,
+          242.58628845214844
+        ],
+        [
+          134.474609375,
+          241.65829467773438
+        ]
+      ],
+      "length": 1.83013,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5486,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00274-2",
+      "pdf_path_indices": [
+        274
+      ],
+      "alias_ids": [
+        "P00274-2"
+      ],
+      "component_keys": [
+        [
+          274,
+          2
+        ]
+      ],
+      "points": [
+        [
+          136.07958984375,
+          243.85829162597656
+        ],
+        [
+          134.85784912109375,
+          242.8712921142578
+        ]
+      ],
+      "length": 1.57061,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00274-3",
+      "pdf_path_indices": [
+        274
+      ],
+      "alias_ids": [
+        "P00274-3"
+      ],
+      "component_keys": [
+        [
+          274,
+          3
+        ]
+      ],
+      "points": [
+        [
+          135.78939819335938,
+          242.98228454589844
+        ],
+        [
+          134.90988159179688,
+          242.8752899169922
+        ],
+        [
+          135.17803955078125,
+          243.78028869628906
+        ]
+      ],
+      "length": 1.82989,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5494,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00276-0",
+      "pdf_path_indices": [
+        276
+      ],
+      "alias_ids": [
+        "P00276-0"
+      ],
+      "component_keys": [
+        [
+          276,
+          0
+        ]
+      ],
+      "points": [
+        [
+          127.15823364257812,
+          241.9482879638672
+        ],
+        [
+          128.93528747558594,
+          243.3542938232422
+        ]
+      ],
+      "length": 2.266,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00276-1",
+      "pdf_path_indices": [
+        276
+      ],
+      "alias_ids": [
+        "P00276-1"
+      ],
+      "component_keys": [
+        [
+          276,
+          1
+        ]
+      ],
+      "points": [
+        [
+          127.24628448486328,
+          242.60728454589844
+        ],
+        [
+          127.08418273925781,
+          241.87428283691406
+        ],
+        [
+          127.93269348144531,
+          241.92828369140625
+        ]
+      ],
+      "length": 1.60094,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.6031,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00276-2",
+      "pdf_path_indices": [
+        276
+      ],
+      "alias_ids": [
+        "P00276-2"
+      ],
+      "component_keys": [
+        [
+          276,
+          2
+        ]
+      ],
+      "points": [
+        [
+          128.64010620117188,
+          242.540283203125
+        ],
+        [
+          129.01034545898438,
+          243.42828369140625
+        ],
+        [
+          128.1958465576172,
+          243.22628784179688
+        ]
+      ],
+      "length": 1.80127,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.4537,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00278-0",
+      "pdf_path_indices": [
+        278
+      ],
+      "alias_ids": [
+        "P00278-0"
+      ],
+      "component_keys": [
+        [
+          278,
+          0
+        ]
+      ],
+      "points": [
+        [
+          120.72236633300781,
+          241.55128479003906
+        ],
+        [
+          121.63591766357422,
+          242.46229553222656
+        ]
+      ],
+      "length": 1.29016,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00278-1",
+      "pdf_path_indices": [
+        278
+      ],
+      "alias_ids": [
+        "P00278-1"
+      ],
+      "component_keys": [
+        [
+          278,
+          1
+        ]
+      ],
+      "points": [
+        [
+          120.88446807861328,
+          242.290283203125
+        ],
+        [
+          121.59288787841797,
+          242.45428466796875
+        ],
+        [
+          121.4508056640625,
+          241.69229125976562
+        ]
+      ],
+      "length": 1.50228,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5482,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00278-2",
+      "pdf_path_indices": [
+        278
+      ],
+      "alias_ids": [
+        "P00278-2"
+      ],
+      "component_keys": [
+        [
+          278,
+          2
+        ]
+      ],
+      "points": [
+        [
+          122.76860046386719,
+          243.49928283691406
+        ],
+        [
+          121.76599884033203,
+          242.68829345703125
+        ]
+      ],
+      "length": 1.28954,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00278-3",
+      "pdf_path_indices": [
+        278
+      ],
+      "alias_ids": [
+        "P00278-3"
+      ],
+      "component_keys": [
+        [
+          278,
+          3
+        ]
+      ],
+      "points": [
+        [
+          122.53045654296875,
+          242.78028869628906
+        ],
+        [
+          121.80902099609375,
+          242.6912841796875
+        ],
+        [
+          122.0291519165039,
+          243.43429565429688
+        ]
+      ],
+      "length": 1.50184,
+      "width": 0.1430428922176361,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5487,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00283-0",
+      "pdf_path_indices": [
+        283,
+        325
+      ],
+      "alias_ids": [
+        "P00283-0",
+        "P00325-0"
+      ],
+      "component_keys": [
+        [
+          283,
+          0
+        ],
+        [
+          325,
+          0
+        ]
+      ],
+      "points": [
+        [
+          165.9835205078125,
+          199.26329040527344
+        ],
+        [
+          167.51943969726562,
+          199.43328857421875
+        ]
+      ],
+      "length": 1.5453,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00284-0",
+      "pdf_path_indices": [
+        284
+      ],
+      "alias_ids": [
+        "P00284-0"
+      ],
+      "component_keys": [
+        [
+          284,
+          0
+        ]
+      ],
+      "points": [
+        [
+          150.06195068359375,
+          261.1383056640625
+        ],
+        [
+          152.4373779296875,
+          267.5962829589844
+        ]
+      ],
+      "length": 6.881,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00288-0",
+      "pdf_path_indices": [
+        288
+      ],
+      "alias_ids": [
+        "P00288-0"
+      ],
+      "component_keys": [
+        [
+          288,
+          0
+        ]
+      ],
+      "points": [
+        [
+          177.216064453125,
+          193.39663696289062
+        ],
+        [
+          177.15228271484375,
+          192.15467834472656
+        ]
+      ],
+      "length": 1.2436,
+      "width": 0.2006855458021164,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00289-0",
+      "pdf_path_indices": [
+        289
+      ],
+      "alias_ids": [
+        "P00289-0"
+      ],
+      "component_keys": [
+        [
+          289,
+          0
+        ]
+      ],
+      "points": [
+        [
+          176.67291259765625,
+          192.68328857421875
+        ],
+        [
+          177.12118530273438,
+          191.78929138183594
+        ],
+        [
+          177.75955200195312,
+          192.42828369140625
+        ]
+      ],
+      "length": 1.90332,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.5864,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00290-0",
+      "pdf_path_indices": [
+        290
+      ],
+      "alias_ids": [
+        "P00290-0"
+      ],
+      "component_keys": [
+        [
+          290,
+          0
+        ]
+      ],
+      "points": [
+        [
+          175.35214233398438,
+          193.97128295898438
+        ],
+        [
+          175.35214233398438,
+          194.6632843017578
+        ]
+      ],
+      "length": 0.692,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00291-0",
+      "pdf_path_indices": [
+        291
+      ],
+      "alias_ids": [
+        "P00291-0"
+      ],
+      "component_keys": [
+        [
+          291,
+          0
+        ]
+      ],
+      "points": [
+        [
+          179.4967041015625,
+          193.38758850097656
+        ],
+        [
+          179.52572631835938,
+          194.10977172851562
+        ]
+      ],
+      "length": 0.72277,
+      "width": 0.200363427400589,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00292-0",
+      "pdf_path_indices": [
+        292
+      ],
+      "alias_ids": [
+        "P00292-0"
+      ],
+      "component_keys": [
+        [
+          292,
+          0
+        ]
+      ],
+      "points": [
+        [
+          174.810791015625,
+          193.90328979492188
+        ],
+        [
+          174.81680297851562,
+          194.72828674316406
+        ]
+      ],
+      "length": 0.82502,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00293-0",
+      "pdf_path_indices": [
+        293
+      ],
+      "alias_ids": [
+        "P00293-0"
+      ],
+      "component_keys": [
+        [
+          293,
+          0
+        ]
+      ],
+      "points": [
+        [
+          178.99832153320312,
+          193.52029418945312
+        ],
+        [
+          179.04232788085938,
+          194.12928771972656
+        ]
+      ],
+      "length": 0.61058,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00294-0",
+      "pdf_path_indices": [
+        294
+      ],
+      "alias_ids": [
+        "P00294-0"
+      ],
+      "component_keys": [
+        [
+          294,
+          0
+        ]
+      ],
+      "points": [
+        [
+          144.37353515625,
+          217.3542938232422
+        ],
+        [
+          144.87185668945312,
+          218.4132843017578
+        ]
+      ],
+      "length": 1.17038,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00295-0",
+      "pdf_path_indices": [
+        295
+      ],
+      "alias_ids": [
+        "P00295-0"
+      ],
+      "component_keys": [
+        [
+          295,
+          0
+        ]
+      ],
+      "points": [
+        [
+          144.241455078125,
+          218.0262908935547
+        ],
+        [
+          144.3265380859375,
+          217.3262939453125
+        ],
+        [
+          144.992919921875,
+          217.56028747558594
+        ]
+      ],
+      "length": 1.41142,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.6265,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00296-0",
+      "pdf_path_indices": [
+        296
+      ],
+      "alias_ids": [
+        "P00296-0"
+      ],
+      "component_keys": [
+        [
+          296,
+          0
+        ]
+      ],
+      "points": [
+        [
+          142.51544189453125,
+          219.2502899169922
+        ],
+        [
+          142.67755126953125,
+          219.84228515625
+        ]
+      ],
+      "length": 0.61379,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00297-0",
+      "pdf_path_indices": [
+        297
+      ],
+      "alias_ids": [
+        "P00297-0"
+      ],
+      "component_keys": [
+        [
+          297,
+          0
+        ]
+      ],
+      "points": [
+        [
+          146.93508911132812,
+          216.93328857421875
+        ],
+        [
+          147.31231689453125,
+          217.25729370117188
+        ]
+      ],
+      "length": 0.49727,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00298-0",
+      "pdf_path_indices": [
+        298
+      ],
+      "alias_ids": [
+        "P00298-0"
+      ],
+      "component_keys": [
+        [
+          298,
+          0
+        ]
+      ],
+      "points": [
+        [
+          143.07077026367188,
+          218.998291015625
+        ],
+        [
+          143.23287963867188,
+          219.59129333496094
+        ]
+      ],
+      "length": 0.61476,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00299-0",
+      "pdf_path_indices": [
+        299
+      ],
+      "alias_ids": [
+        "P00299-0"
+      ],
+      "component_keys": [
+        [
+          299,
+          0
+        ]
+      ],
+      "points": [
+        [
+          147.27828979492188,
+          216.38528442382812
+        ],
+        [
+          147.65652465820312,
+          216.70828247070312
+        ]
+      ],
+      "length": 0.49738,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00300-0",
+      "pdf_path_indices": [
+        300
+      ],
+      "alias_ids": [
+        "P00300-0"
+      ],
+      "component_keys": [
+        [
+          300,
+          0
+        ]
+      ],
+      "points": [
+        [
+          133.15081787109375,
+          224.394287109375
+        ],
+        [
+          134.20245361328125,
+          224.90728759765625
+        ]
+      ],
+      "length": 1.17009,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00301-0",
+      "pdf_path_indices": [
+        301
+      ],
+      "alias_ids": [
+        "P00301-0"
+      ],
+      "component_keys": [
+        [
+          301,
+          0
+        ]
+      ],
+      "points": [
+        [
+          133.46902465820312,
+          225.0002899169922
+        ],
+        [
+          133.0968017578125,
+          224.4012908935547
+        ],
+        [
+          133.76318359375,
+          224.16729736328125
+        ]
+      ],
+      "length": 1.4115,
+      "width": 0.20005999505519867,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.6259,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00302-0",
+      "pdf_path_indices": [
+        302
+      ],
+      "alias_ids": [
+        "P00302-0"
+      ],
+      "component_keys": [
+        [
+          302,
+          0
+        ]
+      ],
+      "points": [
+        [
+          132.0981903076172,
+          227.38429260253906
+        ],
+        [
+          132.5214385986328,
+          227.82928466796875
+        ]
+      ],
+      "length": 0.61413,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00303-0",
+      "pdf_path_indices": [
+        303
+      ],
+      "alias_ids": [
+        "P00303-0"
+      ],
+      "component_keys": [
+        [
+          303,
+          0
+        ]
+      ],
+      "points": [
+        [
+          134.87484741210938,
+          223.98928833007812
+        ],
+        [
+          135.29910278320312,
+          224.248291015625
+        ]
+      ],
+      "length": 0.49707,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00304-0",
+      "pdf_path_indices": [
+        304
+      ],
+      "alias_ids": [
+        "P00304-0"
+      ],
+      "component_keys": [
+        [
+          304,
+          0
+        ]
+      ],
+      "points": [
+        [
+          132.47640991210938,
+          227.18629455566406
+        ],
+        [
+          132.89967346191406,
+          227.63128662109375
+        ]
+      ],
+      "length": 0.61414,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00305-0",
+      "pdf_path_indices": [
+        305
+      ],
+      "alias_ids": [
+        "P00305-0"
+      ],
+      "component_keys": [
+        [
+          305,
+          0
+        ]
+      ],
+      "points": [
+        [
+          135.0179443359375,
+          223.53628540039062
+        ],
+        [
+          135.4722137451172,
+          223.73728942871094
+        ]
+      ],
+      "length": 0.49675,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00320-0",
+      "pdf_path_indices": [
+        320
+      ],
+      "alias_ids": [
+        "P00320-0"
+      ],
+      "component_keys": [
+        [
+          320,
+          0
+        ]
+      ],
+      "points": [
+        [
+          170.61630249023438,
+          213.74229431152344
+        ],
+        [
+          170.75137329101562,
+          216.84628295898438
+        ]
+      ],
+      "length": 3.10693,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00339-0",
+      "pdf_path_indices": [
+        339
+      ],
+      "alias_ids": [
+        "P00339-0"
+      ],
+      "component_keys": [
+        [
+          339,
+          0
+        ]
+      ],
+      "points": [
+        [
+          149.301513671875,
+          264.39630126953125
+        ],
+        [
+          148.88005590438843,
+          263.3187036514282
+        ],
+        [
+          148.56769180297852,
+          262.28629302978516
+        ],
+        [
+          148.50117081403732,
+          261.76025545597076
+        ],
+        [
+          148.52042436599731,
+          261.21338176727295
+        ],
+        [
+          148.6449528336525,
+          260.6349610090256
+        ],
+        [
+          148.89425659179688,
+          260.0142822265625
+        ],
+        [
+          149.05541563034058,
+          259.79932165145874
+        ],
+        [
+          149.24396896362305,
+          259.66779708862305
+        ],
+        [
+          149.44077920913696,
+          259.5302700996399
+        ],
+        [
+          149.626708984375,
+          259.29730224609375
+        ],
+        [
+          149.83806705474854,
+          258.81296825408936
+        ],
+        [
+          150.02306365966797,
+          258.2306671142578
+        ],
+        [
+          150.33010864257812,
+          257.13629150390625
+        ],
+        [
+          150.57013702392578,
+          256.25553703308105
+        ],
+        [
+          150.71918773651123,
+          255.82060360908508
+        ],
+        [
+          150.89947509765625,
+          255.5262908935547
+        ],
+        [
+          151.2653865814209,
+          255.31617903709412
+        ],
+        [
+          151.64378356933594,
+          255.24266242980957
+        ],
+        [
+          151.98672676086426,
+          255.1554615497589
+        ],
+        [
+          152.12992215156555,
+          255.05976715683937
+        ],
+        [
+          152.24627685546875,
+          254.904296875
+        ],
+        [
+          152.2934998869896,
+          254.7167995274067
+        ],
+        [
+          152.27419233322144,
+          254.49915146827698
+        ],
+        [
+          152.14170455932617,
+          254.0084171295166
+        ],
+        [
+          152.06025171279907,
+          253.50212168693542
+        ],
+        [
+          152.10473781824112,
+          253.2650222480297
+        ],
+        [
+          152.24127197265625,
+          253.05029296875
+        ],
+        [
+          153.10240936279297,
+          252.18491744995117
+        ],
+        [
+          153.76620483398438,
+          251.4492950439453
+        ],
+        [
+          154.43334579467773,
+          250.17228889465332
+        ],
+        [
+          154.91287231445312,
+          249.19229125976562
+        ],
+        [
+          155.26763051748276,
+          248.7343144416809
+        ],
+        [
+          155.71348905563354,
+          248.2594289779663
+        ],
+        [
+          156.80613327026367,
+          247.28466415405273
+        ],
+        [
+          158.04605722427368,
+          246.31946086883545
+        ],
+        [
+          159.28851318359375,
+          245.415283203125
+        ],
+        [
+          160.10480737686157,
+          244.91448998451233
+        ],
+        [
+          161.0340461730957,
+          244.42166328430176
+        ],
+        [
+          161.79593229293823,
+          244.01789736747742
+        ],
+        [
+          162.11016845703125,
+          243.78428649902344
+        ],
+        [
+          162.0829200744629,
+          242.37928771972656
+        ],
+        [
+          162.17491483688354,
+          241.45385026931763
+        ],
+        [
+          162.2804781794548,
+          241.02021831274033
+        ],
+        [
+          162.43838500976562,
+          240.63829040527344
+        ],
+        [
+          163.7165231704712,
+          238.39879155158997
+        ],
+        [
+          164.94738006591797,
+          236.55079078674316
+        ],
+        [
+          166.35009288787842,
+          234.72978949546814
+        ],
+        [
+          168.143798828125,
+          232.5712890625
+        ],
+        [
+          168.61191594600677,
+          232.07681328058243
+        ],
+        [
+          169.15540599822998,
+          231.59917783737183
+        ],
+        [
+          170.4364242553711,
+          230.63616180419922
+        ],
+        [
+          171.92269229888916,
+          229.56570863723755
+        ],
+        [
+          173.550048828125,
+          228.2712860107422
+        ]
+      ],
+      "length": 46.88733,
+      "width": 0.5691706538200378,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9279,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P00340-0",
+      "pdf_path_indices": [
+        340
+      ],
+      "alias_ids": [
+        "P00340-0"
+      ],
+      "component_keys": [
+        [
+          340,
+          0
+        ]
+      ],
+      "points": [
+        [
+          122.39837646484375,
+          231.23428344726562
+        ],
+        [
+          124.57208442687988,
+          230.87354969978333
+        ],
+        [
+          126.2979621887207,
+          230.6336612701416
+        ],
+        [
+          127.03101456165314,
+          230.49613311886787
+        ],
+        [
+          127.69776916503906,
+          230.3133351802826
+        ],
+        [
+          128.31344592571259,
+          230.06010708212852
+        ],
+        [
+          128.8932647705078,
+          229.71128845214844
+        ],
+        [
+          130.11540532112122,
+          228.94342803955078
+        ],
+        [
+          131.22741508483887,
+          228.31366348266602
+        ],
+        [
+          131.72810950875282,
+          227.98930728435516
+        ],
+        [
+          132.18445754051208,
+          227.62596321105957
+        ],
+        [
+          132.59085461497307,
+          227.19912731647491
+        ],
+        [
+          132.9416961669922,
+          226.68429565429688
+        ],
+        [
+          133.32289963960648,
+          225.9127544760704
+        ],
+        [
+          133.66248846054077,
+          225.0734667778015
+        ],
+        [
+          134.32315063476562,
+          223.35416793823242
+        ],
+        [
+          134.6973882317543,
+          222.5554148554802
+        ],
+        [
+          135.13633966445923,
+          221.8514313697815
+        ],
+        [
+          135.66658705472946,
+          221.2828465104103
+        ],
+        [
+          135.9742536470294,
+          221.06202513724566
+        ],
+        [
+          136.31471252441406,
+          220.89028930664062
+        ]
+      ],
+      "length": 18.69608,
+      "width": 0.5691706538200378,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9274,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P00365-0",
+      "pdf_path_indices": [
+        365
+      ],
+      "alias_ids": [
+        "P00365-0"
+      ],
+      "component_keys": [
+        [
+          365,
+          0
+        ]
+      ],
+      "points": [
+        [
+          194.2264404296875,
+          200.6252899169922
+        ],
+        [
+          197.11117553710938,
+          203.35728454589844
+        ]
+      ],
+      "length": 3.9731,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00369-0",
+      "pdf_path_indices": [
+        369
+      ],
+      "alias_ids": [
+        "P00369-0"
+      ],
+      "component_keys": [
+        [
+          369,
+          0
+        ]
+      ],
+      "points": [
+        [
+          116.88807678222656,
+          244.53929138183594
+        ],
+        [
+          117.33734130859375,
+          244.58428955078125
+        ],
+        [
+          118.01987552642822,
+          244.66578674316406
+        ],
+        [
+          118.54251682758331,
+          244.76737928390503
+        ],
+        [
+          118.89227294921875,
+          244.90928649902344
+        ],
+        [
+          119.06976854801178,
+          245.1460418701172
+        ],
+        [
+          119.25411128997803,
+          245.47429275512695
+        ],
+        [
+          119.4926747083664,
+          245.80928993225098
+        ],
+        [
+          119.83283233642578,
+          246.0662841796875
+        ],
+        [
+          120.54251098632812,
+          246.32378959655762
+        ],
+        [
+          120.76348805427551,
+          246.4372594356537
+        ],
+        [
+          120.84544372558594,
+          246.60829162597656
+        ],
+        [
+          120.93416857719421,
+          246.8319330215454
+        ],
+        [
+          121.17551612854004,
+          247.04216766357422
+        ],
+        [
+          121.53224587440491,
+          247.19821453094482
+        ],
+        [
+          121.96711730957031,
+          247.25929260253906
+        ],
+        [
+          122.49082088470459,
+          247.34565234184265
+        ],
+        [
+          123.0656509399414,
+          247.51666831970215
+        ],
+        [
+          123.57950687408447,
+          247.64024567604065
+        ],
+        [
+          123.77853810787201,
+          247.6429652273655
+        ],
+        [
+          123.9202880859375,
+          247.58428955078125
+        ],
+        [
+          124.42208671569824,
+          247.21841621398926
+        ],
+        [
+          124.70854210853577,
+          247.09140467643738
+        ],
+        [
+          125.00494384765625,
+          247.04229736328125
+        ],
+        [
+          125.27871298789978,
+          246.98860883712769
+        ],
+        [
+          125.56589889526367,
+          246.93829345703125
+        ],
+        [
+          125.9613401889801,
+          247.05747652053833
+        ],
+        [
+          126.55987548828125,
+          247.5122833251953
+        ]
+      ],
+      "length": 11.12249,
+      "width": 0.20106029510498047,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.9097,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00790-0",
+      "pdf_path_indices": [
+        790
+      ],
+      "alias_ids": [
+        "P00790-0"
+      ],
+      "component_keys": [
+        [
+          790,
+          0
+        ]
+      ],
+      "points": [
+        [
+          158.45599365234375,
+          242.4012908935547
+        ],
+        [
+          164.32449340820312,
+          252.6282958984375
+        ],
+        [
+          181.02853393554688,
+          252.6282958984375
+        ]
+      ],
+      "length": 28.49518,
+      "width": 0.22706808149814606,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.8697,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00791-0",
+      "pdf_path_indices": [
+        791
+      ],
+      "alias_ids": [
+        "P00791-0"
+      ],
+      "component_keys": [
+        [
+          791,
+          0
+        ]
+      ],
+      "points": [
+        [
+          97.79562377929688,
+          239.7762908935547
+        ],
+        [
+          114.46261596679688,
+          239.7762908935547
+        ],
+        [
+          117.92369079589844,
+          244.20628356933594
+        ]
+      ],
+      "length": 22.28872,
+      "width": 0.22706808149814606,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9247,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00879-0",
+      "pdf_path_indices": [
+        879
+      ],
+      "alias_ids": [
+        "P00879-0"
+      ],
+      "component_keys": [
+        [
+          879,
+          0
+        ]
+      ],
+      "points": [
+        [
+          257.17718505859375,
+          154.21029663085938
+        ],
+        [
+          255.126953125,
+          154.060302734375
+        ]
+      ],
+      "length": 2.05571,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00881-0",
+      "pdf_path_indices": [
+        881
+      ],
+      "alias_ids": [
+        "P00881-0"
+      ],
+      "component_keys": [
+        [
+          881,
+          0
+        ]
+      ],
+      "points": [
+        [
+          248.09173583984375,
+          120.95428466796875
+        ],
+        [
+          251.32669067382812,
+          124.41329956054688
+        ],
+        [
+          247.4893798828125,
+          129.37628173828125
+        ]
+      ],
+      "length": 11.00945,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.7669,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00882-0",
+      "pdf_path_indices": [
+        882
+      ],
+      "alias_ids": [
+        "P00882-0"
+      ],
+      "component_keys": [
+        [
+          882,
+          0
+        ]
+      ],
+      "points": [
+        [
+          254.232421875,
+          147.95928955078125
+        ],
+        [
+          255.8233642578125,
+          146.6962890625
+        ]
+      ],
+      "length": 2.03132,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P00894-0",
+      "pdf_path_indices": [
+        894
+      ],
+      "alias_ids": [
+        "P00894-0"
+      ],
+      "component_keys": [
+        [
+          894,
+          0
+        ]
+      ],
+      "points": [
+        [
+          86.84789276123047,
+          425.2347106933594
+        ],
+        [
+          87.7118890285492,
+          425.3794732093811
+        ],
+        [
+          88.63660082221031,
+          425.4714247584343
+        ],
+        [
+          89.75175857543945,
+          425.49731063842773
+        ],
+        [
+          90.95383992791176,
+          425.39779645204544
+        ],
+        [
+          92.13932251930237,
+          425.11354780197144
+        ],
+        [
+          92.69348854199052,
+          424.8836060538888
+        ],
+        [
+          93.20468398928642,
+          424.58523029088974
+        ],
+        [
+          93.65996856614947,
+          424.21100371330976
+        ],
+        [
+          94.04640197753906,
+          423.7535095214844
+        ],
+        [
+          94.42478054575622,
+          423.3014910072088
+        ],
+        [
+          94.85786078870296,
+          422.9425400495529
+        ],
+        [
+          95.33596456982195,
+          422.6678388863802
+        ],
+        [
+          95.84941375255585,
+          422.4685697555542
+        ],
+        [
+          96.3885302003473,
+          422.33591489493847
+        ],
+        [
+          96.94363577663898,
+          422.26105654239655
+        ],
+        [
+          98.06310176849365,
+          422.2494583129883
+        ],
+        [
+          99.13038663566113,
+          422.36323297023773
+        ],
+        [
+          100.06806528568268,
+          422.5318384170532
+        ],
+        [
+          101.24490356445312,
+          422.7513732910156
+        ]
+      ],
+      "length": 15.43832,
+      "width": 0.5699189305305481,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9463,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P00895-0",
+      "pdf_path_indices": [
+        895
+      ],
+      "alias_ids": [
+        "P00895-0"
+      ],
+      "component_keys": [
+        [
+          895,
+          0
+        ]
+      ],
+      "points": [
+        [
+          117.17320251464844,
+          422.0010681152344
+        ],
+        [
+          118.22534465789795,
+          421.81305408477783
+        ],
+        [
+          119.35657268762589,
+          421.653547167778
+        ],
+        [
+          120.72772789001465,
+          421.51749420166016
+        ],
+        [
+          122.21617716550827,
+          421.4552356004715
+        ],
+        [
+          123.69928741455078,
+          421.5171117782593
+        ],
+        [
+          124.40051756054163,
+          421.6103317886591
+        ],
+        [
+          125.05442553758621,
+          421.75346314907074
+        ],
+        [
+          125.64568220824003,
+          421.9527984112501
+        ],
+        [
+          126.1589584350586,
+          422.2146301269531
+        ],
+        [
+          127.05636961758137,
+          422.88130301237106
+        ],
+        [
+          127.86546432971954,
+          423.65908193588257
+        ],
+        [
+          128.57658348977566,
+          424.4863243699074
+        ],
+        [
+          129.18006801605225,
+          425.30138778686523
+        ],
+        [
+          130.025496840477,
+          426.64840745925903
+        ],
+        [
+          130.32447814941406,
+          427.2070007324219
+        ]
+      ],
+      "length": 15.70943,
+      "width": 0.5699189305305481,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.9004,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P00896-0",
+      "pdf_path_indices": [
+        896
+      ],
+      "alias_ids": [
+        "P00896-0"
+      ],
+      "component_keys": [
+        [
+          896,
+          0
+        ]
+      ],
+      "points": [
+        [
+          146.58837890625,
+          421.2598876953125
+        ],
+        [
+          147.649347782135,
+          420.9949731826782
+        ],
+        [
+          148.74466413259506,
+          420.8125435113907
+        ],
+        [
+          150.01129531860352,
+          420.72898864746094
+        ],
+        [
+          150.66075090318918,
+          420.75527124106884
+        ],
+        [
+          151.2953115105629,
+          420.8434509038925
+        ],
+        [
+          151.89573591202497,
+          421.0059204250574
+        ],
+        [
+          152.44278287887573,
+          421.25507259368896
+        ],
+        [
+          152.91721118241549,
+          421.6033001989126
+        ],
+        [
+          153.29977959394455,
+          422.0629960298538
+        ],
+        [
+          153.57124688476324,
+          422.646552875638
+        ],
+        [
+          153.71237182617188,
+          423.3663635253906
+        ],
+        [
+          153.85368436574936,
+          424.0914522334933
+        ],
+        [
+          154.12643766403198,
+          424.6901244521141
+        ],
+        [
+          154.51247531175613,
+          425.1733686104417
+        ],
+        [
+          154.9936408996582,
+          425.5521731376648
+        ],
+        [
+          155.55177801847458,
+          425.83752646297216
+        ],
+        [
+          156.16873025894165,
+          426.0404170155525
+        ],
+        [
+          156.8263412117958,
+          426.1718332245946
+        ],
+        [
+          157.50645446777344,
+          426.2427635192871
+        ],
+        [
+          158.86156225204468,
+          426.2471200823784
+        ],
+        [
+          160.08880233764648,
+          426.1413941383362
+        ],
+        [
+          161.57867431640625,
+          425.9513244628906
+        ]
+      ],
+      "length": 17.89787,
+      "width": 0.5699189305305481,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 0.8776,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01010-0",
+      "pdf_path_indices": [
+        1010
+      ],
+      "alias_ids": [
+        "P01010-0"
+      ],
+      "component_keys": [
+        [
+          1010,
+          0
+        ]
+      ],
+      "points": [
+        [
+          252.41653442382812,
+          108.96688842773438
+        ],
+        [
+          252.2053428888321,
+          110.93983221054077
+        ],
+        [
+          251.93526935577393,
+          112.99734497070312
+        ],
+        [
+          251.68959033489227,
+          115.22815561294556
+        ],
+        [
+          251.55158233642578,
+          117.72099304199219
+        ],
+        [
+          251.6045218706131,
+          120.56458616256714
+        ],
+        [
+          251.7286208719015,
+          122.14564388990402
+        ],
+        [
+          251.93168544769287,
+          123.84766387939453
+        ],
+        [
+          252.224125161767,
+          125.68173724412918
+        ],
+        [
+          252.61634957790375,
+          127.65895509719849
+        ],
+        [
+          253.11876825988293,
+          129.79040855169296
+        ],
+        [
+          253.74179077148438,
+          132.08718872070312
+        ],
+        [
+          254.57371386140585,
+          134.8577764481306
+        ],
+        [
+          255.39886540174484,
+          137.3920682668686
+        ],
+        [
+          257.015202999115,
+          141.82879543304443
+        ],
+        [
+          258.56350189447403,
+          145.5514327287674
+        ],
+        [
+          260.0164604187012,
+          148.71404266357422
+        ],
+        [
+          262.5271496772766,
+          153.97543048858643
+        ],
+        [
+          263.53027707338333,
+          156.3823333978653
+        ],
+        [
+          263.9568419829011,
+          157.59723944962025
+        ],
+        [
+          264.328857421875,
+          158.845458984375
+        ],
+        [
+          264.99682652950287,
+          161.6270306110382
+        ],
+        [
+          265.56993198394775,
+          164.58339500427246
+        ],
+        [
+          266.06603729724884,
+          167.64346289634705
+        ],
+        [
+          266.5030059814453,
+          170.73614501953125
+        ],
+        [
+          267.27098751068115,
+          176.73499488830566
+        ],
+        [
+          268.01678466796875,
+          182.01123046875
+        ],
+        [
+          268.5100396871567,
+          184.78791427612305
+        ],
+        [
+          268.9930200576782,
+          187.1747922897339
+        ],
+        [
+          269.8597412109375,
+          190.80327224731445
+        ],
+        [
+          270.48011684417725,
+          192.94495296478271
+        ],
+        [
+          270.7173156738281,
+          193.6481170654297
+        ]
+      ],
+      "length": 87.63641,
+      "width": 1.137200117111206,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9886,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01013-0",
+      "pdf_path_indices": [
+        1013
+      ],
+      "alias_ids": [
+        "P01013-0"
+      ],
+      "component_keys": [
+        [
+          1013,
+          0
+        ]
+      ],
+      "points": [
+        [
+          264.8316650390625,
+          194.95663452148438
+        ],
+        [
+          264.33525228500366,
+          197.56947469711304
+        ],
+        [
+          262.84907150268555,
+          204.58057403564453
+        ],
+        [
+          261.7362512946129,
+          209.34761720895767
+        ],
+        [
+          260.37770891189575,
+          214.74880075454712
+        ],
+        [
+          258.7740176320076,
+          220.6289831995964
+        ],
+        [
+          256.9257507324219,
+          226.83302307128906
+        ],
+        [
+          254.29454642534256,
+          235.145396143198
+        ],
+        [
+          251.44152307510376,
+          243.96262764930725
+        ],
+        [
+          245.6390724182129,
+          261.4911632537842
+        ],
+        [
+          240.65650510787964,
+          276.17762446403503
+        ],
+        [
+          237.63192749023438,
+          284.781005859375
+        ]
+      ],
+      "length": 93.9379,
+      "width": 1.137200117111206,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9991,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01014-0",
+      "pdf_path_indices": [
+        1014
+      ],
+      "alias_ids": [
+        "P01014-0"
+      ],
+      "component_keys": [
+        [
+          1014,
+          0
+        ]
+      ],
+      "points": [
+        [
+          111.2590560913086,
+          371.14703369140625
+        ],
+        [
+          119.70303344726562,
+          389.26629638671875
+        ],
+        [
+          122.83596134185791,
+          395.4900360107422
+        ],
+        [
+          125.08511006832123,
+          399.7688570022583
+        ],
+        [
+          125.89414404332638,
+          401.1789230108261
+        ],
+        [
+          126.15899948589504,
+          401.57398460805416
+        ],
+        [
+          126.3075942993164,
+          401.7137756347656
+        ]
+      ],
+      "length": 34.09726,
+      "width": 1.137200117111206,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9992,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01015-0",
+      "pdf_path_indices": [
+        1015
+      ],
+      "alias_ids": [
+        "P01015-0"
+      ],
+      "component_keys": [
+        [
+          1015,
+          0
+        ]
+      ],
+      "points": [
+        [
+          167.80508422851562,
+          395.8487243652344
+        ],
+        [
+          167.7852704450488,
+          395.90691214054823
+        ],
+        [
+          167.94842332601547,
+          396.08735889196396
+        ],
+        [
+          168.72335004806519,
+          396.7454791069031
+        ],
+        [
+          171.3657341003418,
+          398.7637748718262
+        ],
+        [
+          175.40499877929688,
+          401.7137756347656
+        ]
+      ],
+      "length": 9.64824,
+      "width": 1.137200117111206,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.995,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01016-0",
+      "pdf_path_indices": [
+        1016
+      ],
+      "alias_ids": [
+        "P01016-0"
+      ],
+      "component_keys": [
+        [
+          1016,
+          0
+        ]
+      ],
+      "points": [
+        [
+          261.17901611328125,
+          45.01971435546875
+        ],
+        [
+          272.5623779296875,
+          103.53384399414062
+        ]
+      ],
+      "length": 59.61111,
+      "width": 1.137200117111206,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01019-0",
+      "pdf_path_indices": [
+        1019
+      ],
+      "alias_ids": [
+        "P01019-0"
+      ],
+      "component_keys": [
+        [
+          1019,
+          0
+        ]
+      ],
+      "points": [
+        [
+          234.91775512695312,
+          111.73287963867188
+        ],
+        [
+          234.47013986110687,
+          114.75150430202484
+        ],
+        [
+          233.87329006195068,
+          117.93481159210205
+        ],
+        [
+          233.16353142261505,
+          121.23613178730011
+        ],
+        [
+          232.37718963623047,
+          124.60879516601562
+        ],
+        [
+          230.72005939483643,
+          131.38147258758545
+        ],
+        [
+          229.1925048828125,
+          137.87948608398438
+        ],
+        [
+          228.26711654663086,
+          142.39495086669922
+        ],
+        [
+          227.94860792160034,
+          144.45449447631836
+        ],
+        [
+          227.74783325195312,
+          146.50369262695312
+        ],
+        [
+          227.76276296377182,
+          147.41276836395264
+        ],
+        [
+          227.90804052352905,
+          148.3344554901123
+        ],
+        [
+          228.15521842241287,
+          149.27956008911133
+        ],
+        [
+          228.47584915161133,
+          150.2588882446289
+        ],
+        [
+          229.22367906570435,
+          152.36343955993652
+        ],
+        [
+          229.593983232975,
+          153.51027488708496
+        ],
+        [
+          229.9239501953125,
+          154.73455810546875
+        ],
+        [
+          230.4584813117981,
+          157.0189914703369
+        ],
+        [
+          230.89255905151367,
+          159.34296417236328
+        ],
+        [
+          231.0340023636818,
+          160.54772281646729
+        ],
+        [
+          231.10482168197632,
+          161.79590034484863
+        ],
+        [
+          231.08984678983688,
+          163.09867477416992
+        ],
+        [
+          230.97390747070312,
+          164.46722412109375
+        ],
+        [
+          230.86957824230194,
+          165.92027068138123
+        ],
+        [
+          230.86704349517822,
+          167.5154800415039
+        ],
+        [
+          231.02850341796875,
+          170.90937042236328
+        ],
+        [
+          231.18057918548584,
+          174.20286178588867
+        ],
+        [
+          231.16631424427032,
+          175.67257237434387
+        ],
+        [
+          231.04556274414062,
+          176.94992065429688
+        ],
+        [
+          230.54423558712006,
+          179.47745341062546
+        ],
+        [
+          229.91264247894287,
+          181.7865767478943
+        ],
+        [
+          229.1796303987503,
+          183.96828371286392
+        ],
+        [
+          228.3740463256836,
+          186.11356735229492
+        ],
+        [
+          226.66055011749268,
+          190.65883684158325
+        ],
+        [
+          225.81033194065094,
+          193.2408087849617
+        ],
+        [
+          225.0029296875,
+          196.15032958984375
+        ]
+      ],
+      "length": 86.59501,
+      "width": 1.137200117111206,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.9816,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01020-0",
+      "pdf_path_indices": [
+        1020
+      ],
+      "alias_ids": [
+        "P01020-0"
+      ],
+      "component_keys": [
+        [
+          1020,
+          0
+        ]
+      ],
+      "points": [
+        [
+          246.15158081054688,
+          106.61727905273438
+        ],
+        [
+          263.6080627441406,
+          103.9102783203125
+        ],
+        [
+          258.6420593261719,
+          103.00830078125
+        ]
+      ],
+      "length": 22.71238,
+      "width": 0.5681703686714172,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.5724,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01021-0",
+      "pdf_path_indices": [
+        1021
+      ],
+      "alias_ids": [
+        "P01021-0"
+      ],
+      "component_keys": [
+        [
+          1021,
+          0
+        ]
+      ],
+      "points": [
+        [
+          283.4719543457031,
+          106.3162841796875
+        ],
+        [
+          269.0252990722656,
+          108.72329711914062
+        ],
+        [
+          274.44354248046875,
+          109.77627563476562
+        ]
+      ],
+      "length": 20.16542,
+      "width": 0.5681703686714172,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.4795,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01022-0",
+      "pdf_path_indices": [
+        1022
+      ],
+      "alias_ids": [
+        "P01022-0"
+      ],
+      "component_keys": [
+        [
+          1022,
+          0
+        ]
+      ],
+      "points": [
+        [
+          242.46435546875,
+          191.81729125976562
+        ],
+        [
+          257.6634826660156,
+          191.51629638671875
+        ],
+        [
+          252.99868774414062,
+          189.56129455566406
+        ]
+      ],
+      "length": 20.26001,
+      "width": 0.5681703686714172,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.5317,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01023-0",
+      "pdf_path_indices": [
+        1023
+      ],
+      "alias_ids": [
+        "P01023-0"
+      ],
+      "component_keys": [
+        [
+          1023,
+          0
+        ]
+      ],
+      "points": [
+        [
+          133.21786499023438,
+          201.50929260253906
+        ],
+        [
+          115.1600341796875,
+          202.11029052734375
+        ],
+        [
+          121.17964172363281,
+          204.5172882080078
+        ]
+      ],
+      "length": 24.55083,
+      "width": 0.5681703686714172,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.5054,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": true
+    },
+    {
+      "id": "P01035-0",
+      "pdf_path_indices": [
+        1035
+      ],
+      "alias_ids": [
+        "P01035-0"
+      ],
+      "component_keys": [
+        [
+          1035,
+          0
+        ]
+      ],
+      "points": [
+        [
+          272.5103759765625,
+          162.9613037109375
+        ],
+        [
+          260.0198974609375,
+          162.9613037109375
+        ],
+        [
+          256.5588073730469,
+          156.68130493164062
+        ]
+      ],
+      "length": 19.66108,
+      "width": 0.22706808149814606,
+      "color": [
+        0.930418848991394,
+        0.1109025701880455,
+        0.1414511352777481
+      ],
+      "straightness": 0.8719,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P01221-0",
+      "pdf_path_indices": [
+        1221
+      ],
+      "alias_ids": [
+        "P01221-0"
+      ],
+      "component_keys": [
+        [
+          1221,
+          0
+        ]
+      ],
+      "points": [
+        [
+          139.8178253173828,
+          265.6693115234375
+        ],
+        [
+          143.28790283203125,
+          270.1693115234375
+        ]
+      ],
+      "length": 5.68256,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P01235-0",
+      "pdf_path_indices": [
+        1235
+      ],
+      "alias_ids": [
+        "P01235-0"
+      ],
+      "component_keys": [
+        [
+          1235,
+          0
+        ]
+      ],
+      "points": [
+        [
+          117.15523529052734,
+          234.56228637695312
+        ],
+        [
+          119.48863220214844,
+          241.35829162597656
+        ]
+      ],
+      "length": 7.18543,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P01236-0",
+      "pdf_path_indices": [
+        1236
+      ],
+      "alias_ids": [
+        "P01236-0"
+      ],
+      "component_keys": [
+        [
+          1236,
+          0
+        ]
+      ],
+      "points": [
+        [
+          122.19725799560547,
+          226.3972930908203
+        ],
+        [
+          126.18464660644531,
+          232.48529052734375
+        ]
+      ],
+      "length": 7.27757,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    },
+    {
+      "id": "P01237-0",
+      "pdf_path_indices": [
+        1237
+      ],
+      "alias_ids": [
+        "P01237-0"
+      ],
+      "component_keys": [
+        [
+          1237,
+          0
+        ]
+      ],
+      "points": [
+        [
+          113.0047378540039,
+          258.2862854003906
+        ],
+        [
+          121.74497985839844,
+          258.57928466796875
+        ]
+      ],
+      "length": 8.74515,
+      "width": 0.22706808149814606,
+      "color": [
+        0.13669031858444214,
+        0.12195010483264923,
+        0.1252918243408203
+      ],
+      "straightness": 1.0,
+      "network_like": false,
+      "endpoint_connections": [
+        0,
+        0
+      ],
+      "wider_than_common_thin_stroke": false
+    }
+  ]
+}

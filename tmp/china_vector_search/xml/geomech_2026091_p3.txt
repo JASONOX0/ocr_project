@@ -1,0 +1,40 @@
+metallogenic events coincided with periods of geomagnetic field reversal. During the Early-Middle Ordovician, Early
+Devonian, and Early-Late Carboniferous–Early Permian, the paleogeographic positions of the Kunlun-Altyn Tagh-
+Tianshan orogenic belt were situated near the equator, between 20°N and 20°S. According to the principles of rotational
+Earth dynamics, when the crust migrates poleward, angular momentum of the crust decreases while that of the mantle
+and solid inner core increases; the mantle, due to its rheological characteristics, undergoes extensional upwelling near the
+equator, facilitating the upward migration of magmatic hydrothermal fluids and intensifying magmatic activity. The
+positively charged solid inner core undergoes super-rotation, and when the velocity difference between the positively
+charged inner core and the negatively charged liquid outer core exceeds a critical threshold—at which point the observed
+surface geomagnetic field intensity drops to zero—a geomagnetic reversal is triggered. Conversely, when the crust
+migrates equatorward, angular momentum of the crust increases while that of the mantle and solid inner core decreases;
+the positively charged solid inner core decelerates, and the geomagnetic field recovers to its normal state, during which
+extensional upwelling in the mantle occurs at mid-to-high latitudes. [Conclusions] The formation of manganese deposits
+in the East-West Kunlun, East-West Tianshan, and Altyn Tagh regions is closely related to mantle extensional upwelling
+near the equator during geomagnetic reversal periods. This mineralization is the product of crust-mantle-inner core
+coupling within the Earth's rotational system, rather than a result of isolated shallow geological processes. [Significance]
+This study establishes, for the first time, a linkage between regional manganese mineralization and the crust-mantle-inner
+core angular momentum exchange mechanism within the framework of rotational Earth dynamics, providing a novel
+geodynamic perspective for understanding deep-time metallogenic events. It reveals the genetic association between
+geomagnetic reversal periods and mantle-derived mineralization, offering a theoretical basis for predicting concealed
+manganese deposits using paleomagnetic and paleogeographic data, and provides a representative case for the scientific
+proposition that deep Earth processes control shallow crustal mineralization, contributing significantly to the refinement
+of the global manganese metallogenic theory.
+Keywords: Manganese deposit; Metallogenesis; Rotational Geodynamics; Sedimentary-hydrothermal manganese
+deposit; Geomagnetic polarity reversal
+摘要：塔里木盆地周边昆仑−阿尔金−天山−准噶尔地区是我国锰矿重要产地。锰矿成矿主要发生在早—中奥陶
+世、早泥盆世、早—晚石炭世和早二叠世，成矿物质主要来源于含锰岩浆热液或热水。锰矿成矿作用均出现在
+地球磁场负极性期，昆仑−阿尔金−天山早—中奥陶世、早泥盆世和石炭纪—早二叠世古地理位置位于赤道附近
+的低纬度地区。按照旋转地球动力学原理，在地球旋转体制下，固体内地核、地幔、地壳三者角动量守恒，相
+对较重的地壳向两极运动时，地壳的总角动量减小，地幔和固体内地核角动量增加，地幔因具有流变特征而在
+赤道附近发生引张上涌，岩浆热液易向上运移，岩浆活动强，带正电荷的固体内地核超速旋转，当带正电荷的
+内地核与带负电荷的液体外地核速度差超过临界值（地表观测磁场强度为零）时，地磁场反转。地壳向赤道运
+动时角动量增大，地幔和固体内地核角动量减少，带正电荷的固体内地核减速旋转，地磁场恢复正常，地磁场
+正常期中高纬度地幔存在引张上涌作用。研究区古生代锰矿成矿事件在时空上与地磁场反转期赤道附近地幔引
+张上涌存在耦合关系，可能受地球旋转体制下壳-幔-核耦合过程影响。
+关键词：锰矿；成矿作用；旋转地球动力学；沉积热液锰矿；地磁极性反转
+0
+引言
+中国锰矿床主要分布于泛扬子古陆、昆仑、天山、阿尔金、准噶尔和祁连山等地区，成矿时代集中在中元
+古代晚期、新元古代、晚古生代和早中生代。古生代是西昆仑、天山、阿尔金、准噶尔主要成矿期，为伸展构
+《地质力学学报》预出版

@@ -1,0 +1,120 @@
+√
+N
+可近似为平面波，具有良好的空间相关性；而地表
+随机噪声、短波长面波具有空间不相关或弱相关特
+征。对于N 个检波器的组合接收，在组内距大于随
+机干扰相关半径前提下，信噪比理论上可提升
+倍。通过控制组合基距小于面波波长的1/3，可
+有效压制短波长面波干扰，同时避免对有效信号产
+生明显的滤波效应。在电性域，检波器组合的电性
+连接方式直接影响信号增益与抗电磁干扰能力。
+N 个检波器全串联组合输出电压为N×E（E 为单支
+检波器输出电压），但阻抗为N×Z（Z 为单支检波器
+阻抗），易受电磁干扰；N 个检波器全并联组合阻抗
+为Z/N，抗干扰能力强，但输出电压仅为E，信号增益
+不足。小面积方阵组合接收技术采用对称串并联
+混合连接方式，使用3 串3 并或者4 串4 并小组内
+距面积型组合，检波器组合响应的方向特征最佳，
+即可实现信噪保真采样，又能压制高频随机噪音，
+ 
+R0（地表）
+R1 （潜水面）
+R2 （地层反射界面）
+V1=1700 m/s
+ρ1=1.991 g/cm
+V2=560 m/s
+ρ2=1.534/cm3
+虚反射（S1）
+激发点距界面的深度=dH
+一次下行波（S0）
+激发点
+（a）潜水面虚反射传播
+（b）地震信号雷克子波模拟分析
+接收点
+时间/ms
+深度/m
+0
+−50
+0
+50
+100
+150
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+潜水面下不同深度激发的地震信号模（S0+S1）
+T/4
+T/8
+V1—第一层的地震波速度；V2—第二层的地震波速度；ρ1—第一层介质的密度；ρ2—第二层介质的密度；R0、R1 和R2—地表、潜水面和地层反射
+界面；T—激发子波周期
+图 2    潜水面虚反射传播示意图和潜水面下不同深度激发的地震信号雷克子波模拟分析
+Fig. 2    Schematic diagram of seismic ghost reflection propagation at the water table and simulation analysis of Ricker wavelets for seismic
+signals excited at different depths below the water table
+(a) Seismic ghost reflection propagation at water table; (b) Simulation analysis of Ricker wavelets for seismic signals
+V1–seismic-wave velocity of the first layer; V2 – seismic-wave velocity of the second layer; ρ1 – density of the first layer; ρ2 – density of the
+second layer; R0, R1, and R2 –the ground surface, water table, and subsurface reflection interface, respectively; T–the period of the source wavelet
+ 
+潜水面下3 m激发
+潜水面下9 m激发
+潜水面下3 m激发
+潜水面下9 m激发
+时间/ms
+道号
+11039
+11079
+11119
+时间/ms
+道号11039
+11079
+11119
+时间/ms
+道号11039
+11079
+11119
+时间/ms
+道号11039
+11079
+11119
+0
+2000
+4000
+6000
+8000
+10000
+0
+2000
+4000
+6000
+8000
+10000
+0
+2000
+4000
+6000
+8000
+10000
+0
+2000
+4000
+6000
+8000
+10000
+（a）BP30-60 Hz激发单炮对比
+（b）BP40-80 Hz激发单炮对比
+图 3    沙漠区井炮潜水面下3 m 和9 m 的虚反射聚能激发单炮和虚反射未聚能激发单炮地震记录对比
+Fig. 3    Comparison of single-shot seismic records generated by ghost-reflection-focusing and non-focusing excitation at 3 m and 9 m below the
+water table in the desert area
+(a)  Single-shot  seismic  record  generated  by  ghost-reflection-focusing  excitation  using  a  downhole  source  in  the  desert  area;  (b)  Single-shot
+seismic record generated by non-focusing excitation using a downhole source in the desert area
+第 5 期
+李亚林，等：塔里木盆地台盆区超深油气地震技术及应用
+1105

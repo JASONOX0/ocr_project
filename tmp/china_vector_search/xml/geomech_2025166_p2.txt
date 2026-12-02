@@ -1,0 +1,58 @@
+ 
+引用格式：高兆龙，李天军，杜涛，等，2026. 四川盆地蜀南地区中二叠统茅口组天然气地球化学特征及成因来源判识[J]. 地质力学学
+报，32（6）：1464−1481. DOI：10.12090/j.issn.1006-6616.2025166
+Citation: GAO Z L，LI T J，DU T，et al.，2026. Geochemical characteristics and origin of natural gas in the Middle Permian Maokou Formation, Southern
+Sichuan Basin[J]. Journal of Geomechanics，32（6）：1464−1481. DOI：10.12090/j.issn.1006-6616.2025166
+四川盆地蜀南地区中二叠统茅口组天然气地球化学特征及成因
+来源判识
+高兆龙1， 李天军1， 杜　涛2,3， 彭瀚霖1， 姜福杰2,3， 陈　聪1， 李平平2,3，
+曹　华1， 谢静平1
+GAO Zhaolong1，
+LI Tianjun1，
+DU Tao2,3，
+PENG Hanlin1，
+JIANG Fujie2,3，
+CHEN Cong1，
+LI Pingping2,3，
+CAO Hua1，XIE Jingping1
+1.　中国石油西南油气田分公司勘探开发研究院，四川 成都 610041；
+2.　中国石油大学（北京）油气资源与工程全国重点实验室，北京 102249；
+3.　中国石油大学（北京）地球科学学院，北京 102249
+1.　Exploration and Development Research Institute, PetroChina Southwest Oil & Gasfield Company, Chengdu 610041, Sichuan, China;
+2.　State Key Laboratory of Petroleum Resources and Engineering, China University of Petroleum (Beijing), Beijing 102249, China;
+3.　College of Geoscience, China University of Petroleum (Beijing), Beijing 102249, China
+Geochemical characteristics and origin of natural gas in the Middle Permian Maokou Formation,
+Southern Sichuan Basin
+Abstract:   [Objective] Recent years have seen continuous breakthroughs in natural gas exploration within the Middle
+Permian Maokou Formation of the southern Sichuan Basin, pointing to immense resource potential. Yet, significant debates
+concerning the specific origins of these gases, the extent of mixed-source contributions, and their genetic history—factors
+that currently hinder precise planning for future petroleum exploration—remain unresolved. To move forward, we must
+clarify the genetic types of these natural gases and quantitatively determine how much each source rock contributes; doing
+so  is  essential  to  settling  these  disputes  and  guiding  deep-gas  exploration  strategies  in  this  hydrocarbon  province.
+[Methods] This study took a systematic approach by collecting natural gas samples from the Maokou Formation across
+the southern Sichuan Basin and analyzing their chemical composition. We employed high-precision carbon and hydrogen
+stable isotope analyses using isotope ratio mass spectrometry to obtain detailed gas signatures. Building on this data, we
+integrated the regional geological context with fault development patterns. By applying gas geochemical tracing alongside a
+mathematical binary mixing model, we aimed to unravel the evolutionary path of these gases and quantitatively estimate
+the proportion of hydrocarbons contributed by distinct deep source rocks to the Maokou reservoirs. [Results] Our analyses
+show  that  the  natural  gases  from  the  Middle  Permian  Maokou  Formation  are  characteristically  high-to-overmature  dry
+gases. Methane (CH4) dominates the hydrocarbon fraction, while heavy hydrocarbons (C2+) are virtually absent, resulting in
+dryness  coefficients  (C1/C1-5)  that  consistently  exceed  0.99.  This  confirms  that  the  gas  reservoirs  have  undergone  an
+advanced stage of thermal evolution. Non-hydrocarbon components are primarily nitrogen (N2) and carbon dioxide (CO2),
+with trace amounts of hydrogen sulfide (H2S). Geochemical tracing reveals a multi-source origin for CO2. In most areas,
+ 
+ 
+基金项目：中国石油西南油气田分公司科技项目（XNS 勘研院JS2023-096）
+This research was financially supported by PetroChina Southwest Oil and Gasfield Company Project（Grant No. JS2023-096）
+第一作者：高兆龙（1990—），男，硕士，工程师，主要从事碳酸盐岩油气勘探研究。Email：gaozhaolong@petrochina.com.cn
+通信作者：杜涛（1997—），男，在读博士，主要从事天然气与氦气成藏机理研究。Email：Dutaochn@163.com
+收稿日期：2025−11−11；修回日期：2026−06−29；录用日期：2026−07−06；网络出版日期：；责任编辑：范二平
+Received：2025−11−11；Revised：2026−06−29；Accepted：2026−07−06；Available Online：；Handling Editor：FAN Erping
+ 
+第 32 卷第 6 期
+地   质   力   学   学   报
+Vol. 32 No. 6
+2026 年 12 月
+JOURNAL OF GEOMECHANICS
+Dec.  2026
+《地质力学学报》预出版

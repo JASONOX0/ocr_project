@@ -1,0 +1,102 @@
+[
+  {
+    "file": "usgs_perris_03270.pdf",
+    "bytes": 3178632,
+    "pages": 1,
+    "page1_vector_paths": 1292,
+    "page1_filled_paths": 1028,
+    "page1_text_characters": 23513,
+    "page1_images": 1,
+    "page1_size": [
+      0.0,
+      0.0,
+      2592.0,
+      3456.0
+    ],
+    "title": "Perris（美国加州）",
+    "source_url": "https://pubs.usgs.gov/of/2003/0270/pdf/per_map.pdf",
+    "scale": "1:24000",
+    "experiment_note": "色块相对集中，适合先做区域提取与地质代号检测；原图内容有旋转，预览已转正。",
+    "sha256": "7247ed3f70534d0628fff003a76d475eb7b912cd18e817bd28d32d66cb2b32c8"
+  },
+  {
+    "file": "usgs_lower_valley_3215.pdf",
+    "bytes": 8611693,
+    "pages": 1,
+    "page1_vector_paths": 9600,
+    "page1_filled_paths": 3820,
+    "page1_text_characters": 11759,
+    "page1_images": 1,
+    "page1_size": [
+      0.0,
+      0.0,
+      2572.169921875,
+      2255.139892578125
+    ],
+    "title": "Lower Valley（美国爱达荷州）",
+    "source_url": "https://pubs.usgs.gov/sim/3215/sim3215_mapsheet.pdf",
+    "scale": "1:24000",
+    "experiment_note": "狭长地层、断层与密集结构符号，适合测试细小区域、标注与符号的区分。",
+    "sha256": "1de5b126db30eb6bfc999d82c29491bb83533f07d4a4ebb85ea7b065380b0fef"
+  },
+  {
+    "file": "usgs_castle_rock_3411.pdf",
+    "bytes": 6542360,
+    "pages": 1,
+    "page1_vector_paths": 12269,
+    "page1_filled_paths": 833,
+    "page1_text_characters": 12707,
+    "page1_images": 158,
+    "page1_size": [
+      0.0,
+      0.0,
+      2952.0,
+      2160.0
+    ],
+    "title": "Castle Rock（美国亚利桑那州、加州）",
+    "source_url": "https://pubs.usgs.gov/sim/3411/sim3411_map.pdf",
+    "scale": "1:24000",
+    "experiment_note": "彩色区域破碎、代号密集，适合测试复杂区域对应与密集标注。",
+    "sha256": "54873a46a0292340664935d1e6722b7229507edcf1a527b442261f383f6461c9"
+  },
+  {
+    "file": "usgs_eaton_reservoir_3029.pdf",
+    "bytes": 11862170,
+    "pages": 1,
+    "page1_vector_paths": 3887,
+    "page1_filled_paths": 883,
+    "page1_text_characters": 34182,
+    "page1_images": 7059,
+    "page1_size": [
+      0.0,
+      0.0,
+      3064.919921875,
+      2059.6298828125
+    ],
+    "title": "Eaton Reservoir（美国科罗拉多州、怀俄明州）",
+    "source_url": "https://pubs.usgs.gov/sim/3029/downloads/pdf/SIM_3029.pdf",
+    "scale": "1:24000",
+    "experiment_note": "基岩图，线条和底图较密，适合测试线条干扰；底图包含大量图片对象。",
+    "sha256": "7d5e50f641a8ff7603db20fc8be0bc78f8692fd4825845c93eda7e2e8add1612"
+  },
+  {
+    "file": "idaho_DWM214.pdf",
+    "bytes": 15658536,
+    "pages": 1,
+    "page1_vector_paths": 11257,
+    "page1_filled_paths": 823,
+    "page1_text_characters": 31253,
+    "page1_images": 257,
+    "page1_size": [
+      0.0,
+      0.0,
+      3456.0,
+      2592.0
+    ],
+    "title": "Weiser South（美国爱达荷州、俄勒冈州）",
+    "source_url": "https://www.idahogeology.org/pub/Digital_Data/Digital_Web_Maps/DWM-214.pdf",
+    "scale": "1:24000",
+    "experiment_note": "点状纹理、矢量地质区域、照片与剖面混排，适合测试纹理和布局干扰。",
+    "sha256": "4c4ace6e936f8eca567c96aca91b0275938f559abc882a2f3b65dfafbb4eaae2"
+  }
+]

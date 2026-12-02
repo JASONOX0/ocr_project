@@ -1,0 +1,89 @@
+高
+校
+地
+质
+学
+报
+2 5 卷1 期
+1
+引言
+在华北克拉通北缘广泛发育着一期早白垩世
+（130~110 Ma）A 型花岗岩及与之伴生的碱性岩，
+虽然前人对这期A 型花岗岩及与之相伴生的碱性
+岩开展了大量的年代学、岩石学和地球化学研究
+工作，并取得了丰硕的成果（许保良等，1994，
+1998；阎国翰等，2000，2001；孙金凤和杨进
+辉，2009；梁清玲等，2013；文霞等，2013；陈
+春良等，2014；刘源等，2015），但关于A 型花岗
+岩成因及地球动力学方面还存在一定的争议（汪
+洋，2009；梁清玲等，2013；文霞等，2013；陈
+春良等，2014；刘源等，2015），如雾灵山杂岩体
+岩性主要为石英正长岩和碱长正长岩，碱长正长
+岩的形成时代为128.0~126.8 Ma，可能是由地壳重
+熔形成的花岗质岩浆、岩石圈富集地幔以及亏损
+地幔岩浆混合形成（陈春良等，2014）；后石湖山
+碱性环状杂岩体岩性主要为石英正长岩、石英正
+长斑岩和花岗斑岩，侵位年龄分别为119±3 Ma，
+121±2 Ma 和121±2 Ma，其中石英正长岩是下地壳
+部分熔融产生的熔体与幔源玄武质岩浆混合，单
+斜辉石分离结晶的产物，碱长花岗岩源于上地壳
+部分熔融产生的熔体与幔源玄武质岩浆混合，随
+后经历长石的分离结晶作用而成，花岗斑岩是幔
+源岩浆底侵，上地壳部分熔融产生的熔体经历长
+石的分离结晶作用而产生（文霞等，2013）；甲山
+岩体侵位时代为111~108 Ma，可能起源于下地壳
+与亏损地幔的混合源区，是华北克拉通北缘岩石
+圈强烈减薄和地壳伸展作用的结果（刘源等，
+2015）；东猴顶岩体岩性主要为钾长花岗斑岩，侵
+位时代为129.5±0.7 Ma 和129.3±0.6 Ma，岩浆来源
+于部分亏损地幔物质和太古代地壳物质的混合源
+区，由于中生代华北克拉通北缘岩石圈强烈减
+薄、地壳伸展作用（梁清玲等，2013）；响山岩体
+和千层背岩体分别为117±1 Ma 和129±1 Ma （Yang
+et al., 2008；曾令君，2016）；白查岩体侵位时代
+为127.03±0.69 Ma，起源于下地壳铁镁质源岩在低
+氧逸度、高温、相对贫水条件下的低程度部分熔
+the Guyuan-Honshanzi uranium belts, which occur between the Chifeng-Kaiyuan fault zone and Shangyi-Pinquan fault zone. The
+Kulongshan complex pluton consists of medium-fine alkali-feldspar granite in the middle and medium-coarse alkali-feldspar granite in
+the rim, both displaying intrusive contacts and a exposed area of 120 km
+2. SHRIMP zircon U-Pb dating indicates that the zircon
+206Pb/
+238U age of medium-coarse alkali-feldspar granite is 129.4±1.5 Ma (MSWD=1.2), and medium-fine alkali-feldspar granite is 134.0±1.7 Ma
+(MSWD=1.8). These ages suggest that the granites were formed in the late stage of Early Cretaceous and in the early stage of Early
+Cretaceous. Kulonghsan granites show high differentiation features of enrichment in Si, K, Na and high ratios of FeO
+T/MgO, low
+contents of Al, Mg, Ca, P, belonging to the peraluminous-weak high potassium calcium alkaline series rocks. In the SiO2 vs (Na2O+
+K2O)-CaO and SiO2 vs FeO
+T/(FeO
+T+MgO) diagrams, allthese rocks fall into the Atype granite area. They have low rare earth elements
+(REE) contents and display swallow type chondrite-normalized distribution patterns with a distinct negative Eu anomaly. These rocks are
+enriched in Rb, Th, U, Nb, Ta, Zr, Hf, Y, and other elements, and are depleted in Sr, Ba, P, Ti, and other elements. These rocks also
+display 10000 Ga/Al ratios of 4.63~5.66(＞2.6) and Zr+Nb+Ce+Y values of 402×10
+-6~713×10
+-6(＞350×10
+-6), showing trace element
+features of A-typegranite. The Kulongshna granites with abnormal initial ratios of Sr: (
+87Sr/
+86Sr)i=0.750562~0.839814, relatively low
+Nd: εNd(t)=-14.3~-13.2 and young Nd mode age: TDM2=2084~1996 Ma, they exhibit low radiogenic Pb isotopic compositions: (
+206Pb/
+204Pb)t=16.797~17.010, (
+207Pb/
+204Pb)t=15.406~15.434, (
+208Pb/
+204Pb)t=37.477~37.540. δ
+18OV-SMOW in medium-coarse alkali-feldspar granites
+and medium-fine alkali-feldspar granites were 5.3‰~6.2‰ and 0.1‰~3.1‰, the latter is lower than the normal values of granite (6‰~
+10‰) and mantle (5.7‰±0.3‰). The Kulongshan granites have fingerprint of lower crust and enriched mantle in Pb isotope diagrams.
+In the tectonic setting discrimination diagrams, the Kulongshan granites belong to the intraplate post orogenic granites, which were
+formed in the extensional tectonic setting. Compared with the A type granite of the same age, the Kulongsahn granites were likely the
+product of an extensional tectonic system related to the Early Cretaceous and craton destruction in the northern margin of the North
+China Craton. This tectonic setting may be related to the subduction of the Pacific Plate. In conclusion, petrogenesis of the Kulongshan
+granites can be explained by EM I enriched mantle magma mixed with a small amount of younger crust that were fractionated from
+ancient crust material in the Palaeoproterozoic. The genesis of these granites was also likely related to the subducted oceanic slab which
+experienced high temperature hydrothermal alteration. However, because the source area was mixed unevenly leading to different
+oxygen isotope values of granites, by the Early Cretaceous, the magma formed by partial melting intruded in an intraplate extensional
+environment, producing the Kulongshan granites.
+Key words: granite petrogenesis; geochemistry; Sr-Nd-Pb-O istopes; Early Cretaceous; Kulongshan
+Corresponding author: WU Jianhua, Professor; E-mail: jhwu@ecit.cn
+34

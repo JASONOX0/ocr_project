@@ -1,0 +1,56 @@
+{
+  "provenance": "Assistant visual annotations of native raster crops, not independent human ground truth. Development boxes were visually reviewed alongside outputs; the two spatial holdout regions were reserved before inspecting their predictions. Holdout character boxes below are approximate manual boxes read from raster images, not PDF path boxes. A later check found 23 of 29 string-box appearances exactly coincide with boxes from the older PDF-vector output; this does not prove copying, but independent provenance is not established. Treat these references as exploratory consistency checks, not a benchmark. All crops come from ONE map. Do not infer whole-map accuracy or OCR accuracy.",
+  "scope": "Only complete visible geological labels in each listed region. Boundary-clipped strings are excluded from complete-label metrics but retained and flagged in the actual outputs. Numeric structure/age annotations and Chinese place names are not targets. A range dash and each superscript/subscript count as separate characters.",
+  "images": [
+    {"id":"regression_stacked_indices","labels":[{"id":"stacked","text":"πγδPt₃²","bbox":[222,309,606,464],"characters":7}]},
+    {"id":"regression_latin_italic_l","labels":[{"id":"latin_l","text":"Pt₁l","bbox":[256,70,457,198],"characters":4}]},
+    {"id":"regression_beta_mu","labels":[{"id":"beta_mu","text":"βμ","bbox":[120,22,256,145],"characters":2}]},
+    {"id":"regression_enclosed_label","labels":[{"id":"enclosed","text":"δoPt₃","bbox":[329,164,629,298],"characters":5}]},
+    {"id":"regression_delta_mu_near_line","labels":[{"id":"delta_mu","text":"δμ","bbox":[118,67,243,187],"characters":2}]},
+    {"id":"regression_long_descender","labels":[{"id":"descender","text":"δoβPt₃","bbox":[166,127,557,268],"characters":6}]},
+    {"id":"regression_range_and_superscript","labels":[{"id":"range","text":"Z₁₋₂d³","bbox":[268,99,645,259],"characters":6}]},
+    {"id":"regression_numeric_subscript","labels":[{"id":"numeric_script","text":"Pt₁h","bbox":[310,109,538,236],"characters":4}]},
+    {"id":"regression_label_above_boundary","labels":[],"partial_only":true,"note":"Visible label is cut at the right edge; only this incomplete fragment can be checked, not a complete-label test."},
+    {"id":"northwest","labels":[
+      {"id":"nw_beta_1","text":"βμ","bbox":[502,212,630,347],"characters":2},
+      {"id":"nw_abl_right","text":"abl","bbox":[1333,401,1491,504],"characters":3},
+      {"id":"nw_abl_middle","text":"abl","bbox":[704,569,863,672],"characters":3},
+      {"id":"nw_beta_2","text":"βμ","bbox":[580,712,716,835],"characters":2}
+    ]},
+    {"id":"northcentral","labels":[
+      {"id":"nc_gamma","text":"γδPt₃⁰","bbox":[1353,22,1593,136],"characters":6},
+      {"id":"nc_beta_1","text":"βμ","bbox":[174,25,310,149],"characters":2},
+      {"id":"nc_beta_2","text":"βμ","bbox":[88,537,225,661],"characters":2},
+      {"id":"nc_nu","text":"ν","bbox":[1215,1338,1263,1402],"characters":1}
+    ]},
+    {"id":"centerwest","labels":[
+      {"id":"cw_nu","text":"ν","bbox":[729,85,777,149],"characters":1},
+      {"id":"cw_stacked","text":"πγδPt₃¹","bbox":[885,261,1274,415],"characters":7},
+      {"id":"cw_N","text":"N","bbox":[1189,1192,1297,1286],"characters":1}
+    ]},
+    {"id":"center","labels":[],"note":"Negative region contains map lines and numeric annotation, but no target string."},
+    {"id":"centereast","labels":[
+      {"id":"ce_Nh","text":"Nh₃n","bbox":[1061,659,1325,787],"characters":4},
+      {"id":"ce_delta_mu","text":"δμ","bbox":[606,1104,729,1236],"characters":2}
+    ]},
+    {"id":"southwest","labels":[],"partial_only":true,"note":"Only the right part of a label is visible on the left edge; excluded from complete-label metrics."},
+    {"id":"southcentral","labels":[
+      {"id":"sc_beta_1","text":"βμ","bbox":[1607,361,1732,495],"characters":2},
+      {"id":"sc_beta_2","text":"βμ","bbox":[774,978,900,1112],"characters":2},
+      {"id":"sc_delta","text":"δ","bbox":[1461,1257,1516,1360],"characters":1}
+    ]},
+    {"id":"southeast","labels":[{"id":"se_range","text":"Z₁₋₂d³","bbox":[492,800,869,960],"characters":6}],"note":"Second label is cut at the right edge."},
+    {"id":"holdout_northeast","labels":[
+      {"id":"hne_Ar","text":"Ar₃Sᵍⁿ","bbox":[760,283,1107,421],"characters":6,
+       "character_boxes":[[760,292,855,392],[859,323,905,391],[909,358,942,421],[953,291,1018,395],[1018,283,1063,344],[1062,283,1107,330]]}
+    ],"note":"Top label and a tiny left-edge fragment are clipped, excluded from complete-label metrics."},
+    {"id":"holdout_southeast","labels":[
+      {"id":"hse_beta","text":"βμ","bbox":[1157,474,1287,612],"characters":2,
+       "character_boxes":[[1157,474,1228,599],[1217,524,1287,612]]},
+      {"id":"hse_stacked","text":"πγδPt₃¹","bbox":[68,802,437,958],"characters":7,
+       "character_boxes":[[68,854,135,917],[137,853,185,940],[210,812,266,917],[286,831,359,926],[363,839,402,929],[411,802,432,864],[404,893,438,958]]},
+      {"id":"hse_delta_mu","text":"δμ","bbox":[518,1411,642,1533],"characters":2,
+       "character_boxes":[[518,1411,575,1518],[572,1446,642,1533]]}
+    ]}
+  ]
+}

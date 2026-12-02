@@ -1,0 +1,53 @@
+ 
+引用格式：吴珍汉，赵珍，季长军，等，2026. 青藏高原腹地长距离推覆及构造样式[J]. 地质力学学报，32（5）：1004−1012. DOI：10.
+12090/j.issn.1006-6616.2026083
+Citation: WU  Z  H，ZHAO  Z，JI  C  J，et  al.，2026.  Long  displacement  of  thrusts  and  tectonic  patterns  in  the  central  Tibetan  Plateau[J].  Journal  of
+Geomechanics，32（5）：1004−1012. DOI：10.12090/j.issn.1006-6616.2026083
+青藏高原腹地长距离推覆及构造样式
+吴珍汉1， 赵　珍1， 季长军1， 吴　艳2， 刘志伟1， 李英烈1， 陈　云1
+WU Zhenhan1，ZHAO Zhen1，JI Changjun1，WU Yan2，LIU Zhiwei1，LI Yinglie1，CHEN Yun1
+1.　中国地质科学院，北京 100037；
+2.　陕西煤田地质集团，陕西 西安 710021
+1.　Chinese Academy of Geological Sciences, Beijing 100037, China;
+2.　Shaanxi Coal Geology Group, Xi'an 710021, Shannxi, China
+Long displacement of thrusts and tectonic patterns in the central Tibetan Plateau
+Abstract:   [Objective] Thrust nappe structures are widely developed in the Qiangtang Basin. Clarifying the episodes and
+structural  styles  of  this  tectonic  movement  is  of  great  significance  for  oil  and  gas  exploration  in  the  Qiangtang  Basin.
+[Methods] Detailed field observations combined with integrated interpretation of 2D seismic data reveal two episodes of
+long-distance southward thrusting in the Shuanghu area of the central Tibetan Plateau, one in the Late Cretaceous and the
+other  in  the  Paleogene.  [Results]  Late  Cretaceous  southward  thrusting  formed  a  huge  nappe  of  the  Bilogco–Andarco
+Paleo-petroliferous  System  (BAPS)  overlying  the  Upper  Cretaceous  Abushan  Formation  (Fm),  and  rooted  in  the
+Dirangbico–South  Yaqu  Thrust  (DST).  The  minimal  displacement  of  the  BAPS–DST  thrust  system  is  116  km,
+corresponding to more than 54% crustal shortening in the Late Cretaceous. The Paleogene southward thrusting occurring
+north  of  the  DST  formed  the  Dawoco–Tuco  Thrust  (DTT)  in  the  Northern  Qiangtang  Depression.  The  minimal
+displacement  of  the  DTT  is  38  km,  corresponding  to  more  than  53%  crustal  shortening.  [Conclusions]  Both  the
+DST–BAPS and the DTT are thin-skinned thrusts, and thick gypsum layers in the Lower–Middle Jurassic formations act as
+favorable detachment layers for the long-displacement thrust. The foreland basins and molasse formations of the Abushan
+and  Kangtuo  Fms.  formed  along  the  BAPS-–DST  and  DTT  thrust  fronts  in  the  Late  Cretaceous  and  Paleogene,
+respectively. [Significance] Long-displacement thrusting in the Shuanghu area is key to the accumulation and preservation
+of oil and gas in the central Qiangtang Basin.
+Keywords: thin-skinned thrust；thrust displacement；Paleogene；Late Cretaceous；central Qiangtang Basin
+摘     要：羌塘盆地广泛发育逆冲推覆构造，厘清该构造运动期次和样式对于羌塘盆地油气勘查具有重大
+意义。通过野外详细观测，结合二维地震综合解释表明，青藏高原腹地双湖地区晚白垩世和古近纪分别
+发育自北向南长距离逆冲推覆构造运动。晚白垩世形成比洛错−昂达尔错古油藏推覆体（BAPS），根部为
+蒂让碧错−雅曲南逆冲断裂（DST），构成DST-BAPS 推覆构造，最小推覆距离为116 km，对应地壳缩短
+ 
+ 
+基金项目：国家科技重大专项（2025ZD1004600，2024ZD1001005）；中国地质调查局地质调查项目（DD2026022104，DD20230315）；陕西
+省煤田地质集团项目（SMDZ-2022ZD-8，SMDZ-2021-1）；国家自然科学基金项目（U24A20597）；西藏自治区科技计划项目
+（XZ202403ZY0040）
+This research was financially supported by the National Science and Technology Major Project (Grant Nos. 2025ZD1004600 and 2024ZD1001005), the Geological
+Survey  Project  of  China  Geological  Survey  (Grant  Nos.  DD2026022104  and  DD20230315),  the  Project  of  Shaanxi  Coal  Geology  Group  (Grant  Nos.  SMDZ-
+2022ZD-8 and SMDZ-2021-1), the National Natural Science Foundation of China (Grant No. U24A20597), and the Science and Technology Plan Project of Xizang
+Autonomous Region (Grant No. XZ202403ZY0040).
+第一作者及通信作者：吴珍汉（1965—），男，博士，研究员，构造地质与矿产地质专业，长期从事青藏高原区域地质调查、羌塘盆地
+油气地质调查、构造地质及应用研究。Email：zhenhanwu@cags.ac.cn
+收稿日期：2026−06−30；修回日期：2026−10−04；录用日期：2026−10−05；网络出版日期：2026−10−10；责任编辑：范二平
+Received：2026−06−30；Revised：2026−10−04；Accepted：2026−10−05；Available Online：2026−10−10；Handling Editor：FAN Erping
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

@@ -1,0 +1,56 @@
+第46卷第3期
+中
+国
+地
+质
+Vol.46, No.3
+2019年6月
+GEOLOGY IN CHINA
+Jun. , 2019
+http://geochina.cgs.gov.cn 中国地质, 2019, 46(3)
+doi: 10.12029/gc20190313
+柯贤忠, 王晶, 钟石玉, 高旭. 2019. 西藏则学地区热液脉型铅锌矿S、Pb同位素组成及其对成矿物质来源的启示[J]. 中国地质, 46(3): 629-641.
+Ke Xianzhong, Wang Jing, Zhong Shiyu, Gao Xu. 2019. Sulfur and lead isotope composition of hydrothermal vein type lead−zinc deposits in Zexue
+area of Tibet and its implications for the origin of ore-forming materials[J]. Geology in China, 46(3): 629-641(in Chinese with English abstract).
+西藏则学地区热液脉型铅锌矿S、Pb同位素组成及其
+对成矿物质来源的启示
+柯贤忠
+1,2，王晶
+1 ，钟石玉
+3，高旭
+4
+（1. 中国地质调查局武汉地质调查中心，湖北武汉430205；2. 中国地质调查局花岗岩成岩成矿地质研究中心，湖北武汉
+430205；3. 湖北省地质调查院，湖北武汉430034；4. 中陕核工业集团地质调查院有限公司，陕西西安710199）
+提要：德新和轧轧龙铅锌矿是冈底斯西段银铅锌多金属成矿带典型的热液脉型铅锌矿床，关于其成矿物质来源及与
+纳如松多铅锌矿成因联系的研究鲜有开展。本研究利用单矿物和全岩稳定同位素方法对德新和轧轧龙铅锌矿的主
+要金属硫化物和含矿花岗斑岩进行了S、Pb 同位素组成分析和示踪，结果显示德新铅锌矿硫化物δ
+34SVCDT为3.5‰~
+7.4‰，平均值为6.1‰；含矿花岗斑岩δ
+334SVCDT为4.4‰~6.2‰，平均值为5.7‰；轧轧龙铅锌矿金属硫化物δ
+334SVCDT为
+2.7‰~8.3‰，平均值为5.1‰；德新和轧轧龙铅锌矿铅同位素比值比较稳定，变化范围基本一致；铅同位素μ 值为
+9.48~9.82，平均值为9.64；△β、△γ变化范围基本一致，均值相差较小，表明则学地区热液脉型铅锌矿金属硫化物和
+斑岩具有一致的S、Pb同位素组成，铅同位素具正常铅特征；暗示硫源可能主要由花岗岩类提供，铅源则可能主要来
+自上地壳物质。综合前人研究认为，德新、轧轧龙热液脉型铅锌矿和纳如松多铅锌矿具有一致的硫、铅同位素组成，
+三者应存在成因上的联系，可能属于同一成矿系统产物；花岗斑岩为则学地区热液脉状铅锌矿化提供了成矿物质。
+关
+键
+词：硫同位素；铅同位素；铅锌矿；则学地区；西藏
+中图分类号：P611
+文献标志码：A
+文章编号：1000−3657(2019)03−0629−13
+收稿日期：2017-09-15；改回日期：2018-01-12
+基金项目：中国地质调查局地质矿产调查项目（DD20160031）资助。
+作者简介：柯贤忠，男，1984年生，博士，助理研究员，主要从事区域地质矿产调查及研究；E-mail: xzhke208@163.com。
+Sulfur and lead isotope composition of hydrothermal vein type lead-zinc
+deposits in Zexue area，Tibet and its implications for the origin of ore-forming
+materials
+KE Xianzhong
+1,2, WANG Jing
+1, ZHONG Shiyu
+3, GAO Xu
+4
+(1. Wuhan Center of China Geological Survey, Wuhan 430205, Hubei, China; 2. Research Center of Granitic Diagenesis and
+Mineralization, China Geological Survey, Wuhan 430205, Hubei, China; 3. Hubei Geological Survey, Wuhan 430034, Hubei,
+China; 4. Geological Survey Co., Ltd., of Shaanxi Nuclear Industry Group, Xi’an 710799, Shaanxi, China)
+Abstract: The Dexin and Zhazhalong Pb- Zn deposits are the representative hydrothermal vein type lead- zinc deposits in the

@@ -1,0 +1,29 @@
+{
+  "source_size": [23501, 18367],
+  "note": "Raster-only experiment manifest. Boxes are crop coordinates only; no expected labels or character boxes are used by fitting or detection. Prototype collection excludes the two reserved spatial holdout regions.",
+  "fit_exclusions": [
+    [17000, 2600, 19000, 4300],
+    [15000, 12800, 17300, 14700]
+  ],
+  "samples": [
+    {"id":"regression_stacked_indices","bbox":[6000,3800,7400,4700],"split":"previous_development"},
+    {"id":"regression_latin_italic_l","bbox":[17000,1600,18400,2500],"split":"previous_development"},
+    {"id":"regression_beta_mu","bbox":[3460,3490,3890,3750],"split":"previous_development"},
+    {"id":"regression_enclosed_label","bbox":[14354,3892,15154,4292],"split":"previous_development"},
+    {"id":"regression_delta_mu_near_line","bbox":[8080,5600,8420,5840],"split":"previous_development"},
+    {"id":"regression_long_descender","bbox":[15941,8364,16741,8764],"split":"previous_development"},
+    {"id":"regression_range_and_superscript","bbox":[20124,13701,20924,14101],"split":"previous_development"},
+    {"id":"regression_numeric_subscript","bbox":[11757,548,12557,948],"split":"previous_development"},
+    {"id":"regression_label_above_boundary","bbox":[18734,10292,19534,10692],"split":"previous_development_clipped_example"},
+    {"id":"northwest","bbox":[3000,2800,4800,4400],"split":"development"},
+    {"id":"northcentral","bbox":[9000,2400,10800,4000],"split":"development"},
+    {"id":"centerwest","bbox":[6000,7000,7800,8600],"split":"development"},
+    {"id":"center","bbox":[11000,7500,12800,9100],"split":"negative_development"},
+    {"id":"centereast","bbox":[16300,10000,18100,11600],"split":"development"},
+    {"id":"southwest","bbox":[3800,13300,5600,14900],"split":"development_clipped_example"},
+    {"id":"southcentral","bbox":[12500,14500,14300,16100],"split":"development"},
+    {"id":"southeast","bbox":[19900,13000,21700,14600],"split":"development"},
+    {"id":"holdout_northeast","bbox":[17000,2600,19000,4300],"split":"spatial_holdout_v4"},
+    {"id":"holdout_southeast","bbox":[15000,12800,17300,14700],"split":"spatial_holdout_v4"}
+  ]
+}

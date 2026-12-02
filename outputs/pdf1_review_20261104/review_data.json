@@ -1,0 +1,6737 @@
+[
+  {
+    "id": "S0001",
+    "category": "target",
+    "bbox": [
+      9200,
+      5,
+      9231,
+      42
+    ],
+    "text": "B",
+    "suggestion": "B",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0001/raw.png"
+  },
+  {
+    "id": "S0002",
+    "category": "target",
+    "bbox": [
+      8092,
+      34,
+      8242,
+      110
+    ],
+    "text": "Ar_{□}y",
+    "suggestion": "Ar₂y",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0002/raw.png"
+  },
+  {
+    "id": "S0003",
+    "category": "target",
+    "bbox": [
+      9578,
+      42,
+      9731,
+      118
+    ],
+    "text": "Ar_{□}y",
+    "suggestion": "Ar₂y",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0003/raw.png"
+  },
+  {
+    "id": "S0004",
+    "category": "target",
+    "bbox": [
+      11660,
+      47,
+      11796,
+      124
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0004/raw.png"
+  },
+  {
+    "id": "S0005",
+    "category": "target",
+    "bbox": [
+      10408,
+      51,
+      10574,
+      126
+    ],
+    "text": "ηγPt₁",
+    "suggestion": "ηγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0005/raw.png"
+  },
+  {
+    "id": "S0006",
+    "category": "target",
+    "bbox": [
+      9104,
+      87,
+      9310,
+      169
+    ],
+    "text": "Ar_{□}S^{□}^{□}",
+    "suggestion": "Ar₃Sᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0006/raw.png"
+  },
+  {
+    "id": "S0007",
+    "category": "target",
+    "bbox": [
+      10951,
+      88,
+      11015,
+      145
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0007/raw.png"
+  },
+  {
+    "id": "S0008",
+    "category": "target",
+    "bbox": [
+      6949,
+      134,
+      7086,
+      211
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0008/raw.png"
+  },
+  {
+    "id": "S0009",
+    "category": "target",
+    "bbox": [
+      4933,
+      137,
+      5066,
+      212
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0009/raw.png"
+  },
+  {
+    "id": "S0010",
+    "category": "target",
+    "bbox": [
+      10252,
+      194,
+      10473,
+      275
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0010/raw.png"
+  },
+  {
+    "id": "S0011",
+    "category": "target",
+    "bbox": [
+      7350,
+      228,
+      7556,
+      310
+    ],
+    "text": "Ar_{□}S^{□}^{□}",
+    "suggestion": "Ar₃Sᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0011/raw.png"
+  },
+  {
+    "id": "S0012",
+    "category": "target",
+    "bbox": [
+      579,
+      285,
+      712,
+      360
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0012/raw.png"
+  },
+  {
+    "id": "S0013",
+    "category": "target",
+    "bbox": [
+      12888,
+      291,
+      13024,
+      367
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0013/raw.png"
+  },
+  {
+    "id": "S0014",
+    "category": "target",
+    "bbox": [
+      8173,
+      302,
+      8245,
+      356
+    ],
+    "text": "χ□",
+    "suggestion": "χC",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0014/raw.png"
+  },
+  {
+    "id": "S0015",
+    "category": "target",
+    "bbox": [
+      11612,
+      320,
+      11707,
+      382
+    ],
+    "text": "□b□",
+    "suggestion": "ab1",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0015/raw.png"
+  },
+  {
+    "id": "S0016",
+    "category": "target",
+    "bbox": [
+      2335,
+      330,
+      2522,
+      405
+    ],
+    "text": "γOPt_{□}",
+    "suggestion": "γOPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0016/raw.png"
+  },
+  {
+    "id": "S0017",
+    "category": "target",
+    "bbox": [
+      8653,
+      352,
+      8873,
+      434
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0017/raw.png"
+  },
+  {
+    "id": "S0018",
+    "category": "target",
+    "bbox": [
+      11902,
+      362,
+      11984,
+      437
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0018/raw.png"
+  },
+  {
+    "id": "S0019",
+    "category": "target",
+    "bbox": [
+      10925,
+      368,
+      11043,
+      445
+    ],
+    "text": "Pt₁l",
+    "suggestion": "Pt₁l",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0019/raw.png"
+  },
+  {
+    "id": "S0020",
+    "category": "target",
+    "bbox": [
+      72,
+      385,
+      258,
+      460
+    ],
+    "text": "□OPt_{□}",
+    "suggestion": "γOPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0020/raw.png"
+  },
+  {
+    "id": "S0021",
+    "category": "target",
+    "bbox": [
+      10065,
+      429,
+      10129,
+      486
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0021/raw.png"
+  },
+  {
+    "id": "S0022",
+    "category": "target",
+    "bbox": [
+      8076,
+      470,
+      8282,
+      550
+    ],
+    "text": "Ar₁Ё^{□}^{□}",
+    "suggestion": "Ar₁Ёᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0022/raw.png"
+  },
+  {
+    "id": "S0023",
+    "category": "target",
+    "bbox": [
+      6989,
+      497,
+      7156,
+      571
+    ],
+    "text": "□□Pt₁",
+    "suggestion": "ηγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0023/raw.png"
+  },
+  {
+    "id": "S0024",
+    "category": "target",
+    "bbox": [
+      9320,
+      507,
+      9353,
+      568
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0024/raw.png"
+  },
+  {
+    "id": "S0025",
+    "category": "target",
+    "bbox": [
+      11584,
+      530,
+      11789,
+      612
+    ],
+    "text": "Ar_{□}S^{□}^{□}",
+    "suggestion": "Ar₃Sᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0025/raw.png"
+  },
+  {
+    "id": "S0026",
+    "category": "target",
+    "bbox": [
+      12436,
+      532,
+      12558,
+      606
+    ],
+    "text": "□Pt₁",
+    "suggestion": "vPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0026/raw.png"
+  },
+  {
+    "id": "S0027",
+    "category": "target",
+    "bbox": [
+      8739,
+      556,
+      8888,
+      632
+    ],
+    "text": "Ar_{□}y",
+    "suggestion": "Ar₂y",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0027/raw.png"
+  },
+  {
+    "id": "S0028",
+    "category": "target",
+    "bbox": [
+      9715,
+      578,
+      9851,
+      655
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0028/raw.png"
+  },
+  {
+    "id": "S0029",
+    "category": "target",
+    "bbox": [
+      5715,
+      596,
+      5779,
+      652
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0029/raw.png"
+  },
+  {
+    "id": "S0030",
+    "category": "target",
+    "bbox": [
+      12137,
+      619,
+      12166,
+      657
+    ],
+    "text": "v",
+    "suggestion": "v",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0030/raw.png"
+  },
+  {
+    "id": "S0031",
+    "category": "target",
+    "bbox": [
+      8848,
+      669,
+      8984,
+      746
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0031/raw.png"
+  },
+  {
+    "id": "S0032",
+    "category": "target",
+    "bbox": [
+      5984,
+      737,
+      6066,
+      812
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0032/raw.png"
+  },
+  {
+    "id": "S0033",
+    "category": "target",
+    "bbox": [
+      10062,
+      742,
+      10183,
+      819
+    ],
+    "text": "Pt₁l",
+    "suggestion": "Pt₁l",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0033/raw.png"
+  },
+  {
+    "id": "S0034",
+    "category": "target",
+    "bbox": [
+      8546,
+      745,
+      8667,
+      820
+    ],
+    "text": "vPt₁",
+    "suggestion": "vPt₁",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0034/raw.png"
+  },
+  {
+    "id": "S0035",
+    "category": "target",
+    "bbox": [
+      12006,
+      749,
+      12036,
+      801
+    ],
+    "text": "□",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0035/raw.png"
+  },
+  {
+    "id": "S0036",
+    "category": "target",
+    "bbox": [
+      13282,
+      838,
+      13422,
+      935
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0036/raw.png"
+  },
+  {
+    "id": "S0037",
+    "category": "target",
+    "bbox": [
+      11563,
+      854,
+      11593,
+      906
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0037/raw.png"
+  },
+  {
+    "id": "S0038",
+    "category": "target",
+    "bbox": [
+      4283,
+      867,
+      4463,
+      949
+    ],
+    "text": "□δPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0038/raw.png"
+  },
+  {
+    "id": "S0039",
+    "category": "target",
+    "bbox": [
+      13016,
+      883,
+      13160,
+      983
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0039/raw.png"
+  },
+  {
+    "id": "S0040",
+    "category": "target",
+    "bbox": [
+      1710,
+      891,
+      1786,
+      971
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0040/raw.png"
+  },
+  {
+    "id": "S0041",
+    "category": "target",
+    "bbox": [
+      8336,
+      893,
+      8556,
+      975
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0041/raw.png"
+  },
+  {
+    "id": "S0042",
+    "category": "target",
+    "bbox": [
+      12227,
+      979,
+      12390,
+      1056
+    ],
+    "text": "Ar_{□}Z",
+    "suggestion": "Ar₃Z",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0042/raw.png"
+  },
+  {
+    "id": "S0043",
+    "category": "target",
+    "bbox": [
+      9685,
+      983,
+      9780,
+      1044
+    ],
+    "text": "ab□",
+    "suggestion": "ab1",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0043/raw.png"
+  },
+  {
+    "id": "S0044",
+    "category": "target",
+    "bbox": [
+      7616,
+      992,
+      7753,
+      1068
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0044/raw.png"
+  },
+  {
+    "id": "S0045",
+    "category": "target",
+    "bbox": [
+      8909,
+      1020,
+      8990,
+      1095
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0045/raw.png"
+  },
+  {
+    "id": "S0046",
+    "category": "target",
+    "bbox": [
+      5010,
+      1024,
+      5080,
+      1097
+    ],
+    "text": "ζγ",
+    "suggestion": "ζγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0046/raw.png"
+  },
+  {
+    "id": "S0047",
+    "category": "target",
+    "bbox": [
+      8648,
+      1026,
+      8798,
+      1102
+    ],
+    "text": "Ar_{□}y",
+    "suggestion": "Ar₂y",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0047/raw.png"
+  },
+  {
+    "id": "S0048",
+    "category": "target",
+    "bbox": [
+      1997,
+      1033,
+      2161,
+      1109
+    ],
+    "text": "Ar_{□}У",
+    "suggestion": "Ar₂У",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0048/raw.png"
+  },
+  {
+    "id": "S0049",
+    "category": "target",
+    "bbox": [
+      5866,
+      1049,
+      5999,
+      1124
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0049/raw.png"
+  },
+  {
+    "id": "S0050",
+    "category": "target",
+    "bbox": [
+      11386,
+      1062,
+      11591,
+      1144
+    ],
+    "text": "Ar_{□}S^{□}^{□}",
+    "suggestion": "Ar₃Sᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0050/raw.png"
+  },
+  {
+    "id": "S0051",
+    "category": "target",
+    "bbox": [
+      13308,
+      1063,
+      13460,
+      1140
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0051/raw.png"
+  },
+  {
+    "id": "S0052",
+    "category": "target",
+    "bbox": [
+      6295,
+      1121,
+      6358,
+      1178
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0052/raw.png"
+  },
+  {
+    "id": "S0053",
+    "category": "target",
+    "bbox": [
+      2297,
+      1180,
+      2527,
+      1273
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0053/raw.png"
+  },
+  {
+    "id": "S0054",
+    "category": "target",
+    "bbox": [
+      6580,
+      1184,
+      6652,
+      1261
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0054/raw.png"
+  },
+  {
+    "id": "S0055",
+    "category": "target",
+    "bbox": [
+      13319,
+      1184,
+      13482,
+      1261
+    ],
+    "text": "Ar_{□}Z",
+    "suggestion": "Ar₃Z",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0055/raw.png"
+  },
+  {
+    "id": "S0056",
+    "category": "target",
+    "bbox": [
+      5921,
+      1193,
+      6065,
+      1262
+    ],
+    "text": "γδPt_{□}^{□}",
+    "suggestion": "γδPt₃ᵒ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0056/raw.png"
+  },
+  {
+    "id": "S0057",
+    "category": "target",
+    "bbox": [
+      5213,
+      1195,
+      5295,
+      1269
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0057/raw.png"
+  },
+  {
+    "id": "S0058",
+    "category": "target",
+    "bbox": [
+      9079,
+      1196,
+      9200,
+      1273
+    ],
+    "text": "Pt₁l",
+    "suggestion": "Pt₁l",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0058/raw.png"
+  },
+  {
+    "id": "S0059",
+    "category": "target",
+    "bbox": [
+      8804,
+      1229,
+      8970,
+      1304
+    ],
+    "text": "ηγPt₁",
+    "suggestion": "ηγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0059/raw.png"
+  },
+  {
+    "id": "S0060",
+    "category": "target",
+    "bbox": [
+      10160,
+      1237,
+      10190,
+      1288
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0060/raw.png"
+  },
+  {
+    "id": "S0061",
+    "category": "target",
+    "bbox": [
+      9628,
+      1244,
+      9801,
+      1319
+    ],
+    "text": "□γPt₁",
+    "suggestion": "φγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0061/raw.png"
+  },
+  {
+    "id": "S0062",
+    "category": "target",
+    "bbox": [
+      9286,
+      1249,
+      9455,
+      1324
+    ],
+    "text": "ηγPt₁",
+    "suggestion": "ηγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0062/raw.png"
+  },
+  {
+    "id": "S0063",
+    "category": "target",
+    "bbox": [
+      10467,
+      1293,
+      10639,
+      1367
+    ],
+    "text": "γOPt₁",
+    "suggestion": "γOPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0063/raw.png"
+  },
+  {
+    "id": "S0064",
+    "category": "target",
+    "bbox": [
+      281,
+      1298,
+      363,
+      1373
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0064/raw.png"
+  },
+  {
+    "id": "S0065",
+    "category": "target",
+    "bbox": [
+      8884,
+      1407,
+      9020,
+      1483
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0065/raw.png"
+  },
+  {
+    "id": "S0066",
+    "category": "target",
+    "bbox": [
+      659,
+      1412,
+      688,
+      1464
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0066/raw.png"
+  },
+  {
+    "id": "S0067",
+    "category": "target",
+    "bbox": [
+      13399,
+      1469,
+      13432,
+      1531
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0067/raw.png"
+  },
+  {
+    "id": "S0068",
+    "category": "target",
+    "bbox": [
+      10366,
+      1470,
+      10572,
+      1553
+    ],
+    "text": "Ar_{□}S^{□}^{□}",
+    "suggestion": "Ar₃Sᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0068/raw.png"
+  },
+  {
+    "id": "S0069",
+    "category": "target",
+    "bbox": [
+      5162,
+      1502,
+      5244,
+      1577
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0069/raw.png"
+  },
+  {
+    "id": "S0070",
+    "category": "target",
+    "bbox": [
+      1811,
+      1547,
+      1886,
+      1627
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0070/raw.png"
+  },
+  {
+    "id": "S0071",
+    "category": "target",
+    "bbox": [
+      8927,
+      1568,
+      9053,
+      1643
+    ],
+    "text": "□Pt₁",
+    "suggestion": "γPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0071/raw.png"
+  },
+  {
+    "id": "S0072",
+    "category": "target",
+    "bbox": [
+      9690,
+      1569,
+      9911,
+      1650
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0072/raw.png"
+  },
+  {
+    "id": "S0073",
+    "category": "target",
+    "bbox": [
+      7705,
+      1589,
+      7883,
+      1672
+    ],
+    "text": "γδPt₁",
+    "suggestion": "γδPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0073/raw.png"
+  },
+  {
+    "id": "S0074",
+    "category": "target",
+    "bbox": [
+      12803,
+      1599,
+      13009,
+      1681
+    ],
+    "text": "Ar_{□}S^{□}^{□}",
+    "suggestion": "Ar₃Sᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0074/raw.png"
+  },
+  {
+    "id": "S0075",
+    "category": "target",
+    "bbox": [
+      2308,
+      1661,
+      2403,
+      1723
+    ],
+    "text": "ab□",
+    "suggestion": "abl",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0075/raw.png"
+  },
+  {
+    "id": "S0076",
+    "category": "target",
+    "bbox": [
+      7896,
+      1710,
+      7929,
+      1771
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0076/raw.png"
+  },
+  {
+    "id": "S0077",
+    "category": "target",
+    "bbox": [
+      8183,
+      1712,
+      8320,
+      1788
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0077/raw.png"
+  },
+  {
+    "id": "S0078",
+    "category": "target",
+    "bbox": [
+      1254,
+      1757,
+      1291,
+      1809
+    ],
+    "text": "q",
+    "suggestion": "q",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0078/raw.png"
+  },
+  {
+    "id": "S0079",
+    "category": "target",
+    "bbox": [
+      1931,
+      1761,
+      2026,
+      1823
+    ],
+    "text": "ab□",
+    "suggestion": "ab1",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0079/raw.png"
+  },
+  {
+    "id": "S0080",
+    "category": "target",
+    "bbox": [
+      13063,
+      1816,
+      13269,
+      1913
+    ],
+    "text": "Z₁_{□}_{□}d^{□}",
+    "suggestion": "Z₁₋₂d³",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0080/raw.png"
+  },
+  {
+    "id": "S0081",
+    "category": "target",
+    "bbox": [
+      13311,
+      1817,
+      13493,
+      1915
+    ],
+    "text": "Z_{□}dиʰ",
+    "suggestion": "Z₂dиʰ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0081/raw.png"
+  },
+  {
+    "id": "S0082",
+    "category": "target",
+    "bbox": [
+      9383,
+      1823,
+      9478,
+      1884
+    ],
+    "text": "ab□",
+    "suggestion": "ab]",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0082/raw.png"
+  },
+  {
+    "id": "S0083",
+    "category": "target",
+    "bbox": [
+      1857,
+      1847,
+      1938,
+      1921
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0083/raw.png"
+  },
+  {
+    "id": "S0084",
+    "category": "target",
+    "bbox": [
+      8040,
+      1854,
+      8070,
+      1906
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0084/raw.png"
+  },
+  {
+    "id": "S0085",
+    "category": "target",
+    "bbox": [
+      4359,
+      1859,
+      4441,
+      1933
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0085/raw.png"
+  },
+  {
+    "id": "S0086",
+    "category": "target",
+    "bbox": [
+      5838,
+      1983,
+      5867,
+      2021
+    ],
+    "text": "v",
+    "suggestion": "v",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0086/raw.png"
+  },
+  {
+    "id": "S0087",
+    "category": "target",
+    "bbox": [
+      8324,
+      2006,
+      8357,
+      2068
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0087/raw.png"
+  },
+  {
+    "id": "S0088",
+    "category": "target",
+    "bbox": [
+      12719,
+      2083,
+      12876,
+      2180
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0088/raw.png"
+  },
+  {
+    "id": "S0089",
+    "category": "target",
+    "bbox": [
+      13328,
+      2090,
+      13480,
+      2167
+    ],
+    "text": "Z_{□}dи",
+    "suggestion": "Z₂dи",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0089/raw.png"
+  },
+  {
+    "id": "S0090",
+    "category": "target",
+    "bbox": [
+      5970,
+      2103,
+      6004,
+      2165
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0090/raw.png"
+  },
+  {
+    "id": "S0091",
+    "category": "target",
+    "bbox": [
+      8518,
+      2174,
+      8699,
+      2254
+    ],
+    "text": "δoPt_{□}",
+    "suggestion": "δoPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0091/raw.png"
+  },
+  {
+    "id": "S0092",
+    "category": "target",
+    "bbox": [
+      3442,
+      2205,
+      3673,
+      2299
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0092/raw.png"
+  },
+  {
+    "id": "S0093",
+    "category": "target",
+    "bbox": [
+      7526,
+      2213,
+      7753,
+      2309
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0093/raw.png"
+  },
+  {
+    "id": "S0094",
+    "category": "target",
+    "bbox": [
+      5871,
+      2237,
+      5901,
+      2289
+    ],
+    "text": "□",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0094/raw.png"
+  },
+  {
+    "id": "S0095",
+    "category": "target",
+    "bbox": [
+      13008,
+      2237,
+      13170,
+      2335
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0095/raw.png"
+  },
+  {
+    "id": "S0096",
+    "category": "target",
+    "bbox": [
+      13216,
+      2288,
+      13369,
+      2385
+    ],
+    "text": "Z_{□}d⁴",
+    "suggestion": "Z₂d⁴",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0096/raw.png"
+  },
+  {
+    "id": "S0097",
+    "category": "target",
+    "bbox": [
+      4440,
+      2304,
+      4473,
+      2366
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0097/raw.png"
+  },
+  {
+    "id": "S0098",
+    "category": "target",
+    "bbox": [
+      9795,
+      2364,
+      9922,
+      2439
+    ],
+    "text": "γPt₁",
+    "suggestion": "γPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0098/raw.png"
+  },
+  {
+    "id": "S0099",
+    "category": "target",
+    "bbox": [
+      12275,
+      2366,
+      12438,
+      2443
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0099/raw.png"
+  },
+  {
+    "id": "S0100",
+    "category": "target",
+    "bbox": [
+      11386,
+      2402,
+      11416,
+      2454
+    ],
+    "text": "□",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0100/raw.png"
+  },
+  {
+    "id": "S0101",
+    "category": "target",
+    "bbox": [
+      8621,
+      2409,
+      8654,
+      2470
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0101/raw.png"
+  },
+  {
+    "id": "S0102",
+    "category": "target",
+    "bbox": [
+      13027,
+      2466,
+      13208,
+      2565
+    ],
+    "text": "Z_{□}d□ʰ",
+    "suggestion": "Z₂dиʰ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0102/raw.png"
+  },
+  {
+    "id": "S0103",
+    "category": "target",
+    "bbox": [
+      11154,
+      2473,
+      11236,
+      2548
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0103/raw.png"
+  },
+  {
+    "id": "S0104",
+    "category": "target",
+    "bbox": [
+      5974,
+      2521,
+      6049,
+      2593
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0104/raw.png"
+  },
+  {
+    "id": "S0105",
+    "category": "target",
+    "bbox": [
+      11470,
+      2536,
+      11553,
+      2603
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0105/raw.png"
+  },
+  {
+    "id": "S0106",
+    "category": "target",
+    "bbox": [
+      12084,
+      2563,
+      12148,
+      2620
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0106/raw.png"
+  },
+  {
+    "id": "S0107",
+    "category": "target",
+    "bbox": [
+      13182,
+      2575,
+      13347,
+      2660
+    ],
+    "text": "Z_{□}d□^{□}",
+    "suggestion": "Z₂dи^{S}",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0107/raw.png"
+  },
+  {
+    "id": "S0108",
+    "category": "target",
+    "bbox": [
+      5481,
+      2655,
+      5514,
+      2717
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0108/raw.png"
+  },
+  {
+    "id": "S0109",
+    "category": "target",
+    "bbox": [
+      11346,
+      2690,
+      11428,
+      2750
+    ],
+    "text": "λπ",
+    "suggestion": "λπ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0109/raw.png"
+  },
+  {
+    "id": "S0110",
+    "category": "target",
+    "bbox": [
+      5119,
+      2701,
+      5186,
+      2773
+    ],
+    "text": "ξ□",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0110/raw.png"
+  },
+  {
+    "id": "S0111",
+    "category": "target",
+    "bbox": [
+      11698,
+      2787,
+      11780,
+      2854
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0111/raw.png"
+  },
+  {
+    "id": "S0112",
+    "category": "target",
+    "bbox": [
+      13135,
+      2794,
+      13318,
+      2894
+    ],
+    "text": "Z_{□}dиᵇ",
+    "suggestion": "Z₂dиᵇ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0112/raw.png"
+  },
+  {
+    "id": "S0113",
+    "category": "target",
+    "bbox": [
+      10499,
+      2820,
+      10719,
+      2901
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0113/raw.png"
+  },
+  {
+    "id": "S0114",
+    "category": "target",
+    "bbox": [
+      11262,
+      2822,
+      11338,
+      2897
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0114/raw.png"
+  },
+  {
+    "id": "S0115",
+    "category": "target",
+    "bbox": [
+      5966,
+      2837,
+      5997,
+      2874
+    ],
+    "text": "τ",
+    "suggestion": "τ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0115/raw.png"
+  },
+  {
+    "id": "S0116",
+    "category": "target",
+    "bbox": [
+      2340,
+      2850,
+      2569,
+      2950
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0116/raw.png"
+  },
+  {
+    "id": "S0117",
+    "category": "target",
+    "bbox": [
+      3887,
+      2881,
+      3969,
+      2956
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0117/raw.png"
+  },
+  {
+    "id": "S0118",
+    "category": "target",
+    "bbox": [
+      5132,
+      2909,
+      5162,
+      2960
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0118/raw.png"
+  },
+  {
+    "id": "S0119",
+    "category": "target",
+    "bbox": [
+      10098,
+      2938,
+      10202,
+      2998
+    ],
+    "text": "abl",
+    "suggestion": "abl",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0119/raw.png"
+  },
+  {
+    "id": "S0120",
+    "category": "target",
+    "bbox": [
+      12275,
+      2943,
+      12435,
+      3020
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0120/raw.png"
+  },
+  {
+    "id": "S0121",
+    "category": "target",
+    "bbox": [
+      6424,
+      2946,
+      6655,
+      3040
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0121/raw.png"
+  },
+  {
+    "id": "S0122",
+    "category": "target",
+    "bbox": [
+      12962,
+      2982,
+      13138,
+      3068
+    ],
+    "text": "Z_{□}d□^{□}",
+    "suggestion": "Z₂dи^{S}",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0122/raw.png"
+  },
+  {
+    "id": "S0123",
+    "category": "target",
+    "bbox": [
+      12271,
+      3080,
+      12427,
+      3177
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0123/raw.png"
+  },
+  {
+    "id": "S0124",
+    "category": "target",
+    "bbox": [
+      9303,
+      3090,
+      9336,
+      3152
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0124/raw.png"
+  },
+  {
+    "id": "S0125",
+    "category": "target",
+    "bbox": [
+      4034,
+      3123,
+      4263,
+      3224
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0125/raw.png"
+  },
+  {
+    "id": "S0126",
+    "category": "target",
+    "bbox": [
+      4627,
+      3140,
+      4702,
+      3213
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0126/raw.png"
+  },
+  {
+    "id": "S0127",
+    "category": "target",
+    "bbox": [
+      10145,
+      3157,
+      10366,
+      3238
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍⁿ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0127/raw.png"
+  },
+  {
+    "id": "S0128",
+    "category": "target",
+    "bbox": [
+      12690,
+      3167,
+      12873,
+      3259
+    ],
+    "text": "Z_{□}dиʰ",
+    "suggestion": "Z₂dиʰ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0128/raw.png"
+  },
+  {
+    "id": "S0129",
+    "category": "target",
+    "bbox": [
+      5246,
+      3177,
+      5322,
+      3250
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0129/raw.png"
+  },
+  {
+    "id": "S0130",
+    "category": "target",
+    "bbox": [
+      7721,
+      3182,
+      7951,
+      3283
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0130/raw.png"
+  },
+  {
+    "id": "S0131",
+    "category": "target",
+    "bbox": [
+      11959,
+      3219,
+      12023,
+      3275
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0131/raw.png"
+  },
+  {
+    "id": "S0132",
+    "category": "target",
+    "bbox": [
+      11080,
+      3223,
+      11143,
+      3279
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0132/raw.png"
+  },
+  {
+    "id": "S0133",
+    "category": "target",
+    "bbox": [
+      9652,
+      3234,
+      9755,
+      3293
+    ],
+    "text": "abl",
+    "suggestion": "abl",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0133/raw.png"
+  },
+  {
+    "id": "S0134",
+    "category": "target",
+    "bbox": [
+      1737,
+      3244,
+      1919,
+      3328
+    ],
+    "text": "□δPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0134/raw.png"
+  },
+  {
+    "id": "S0135",
+    "category": "target",
+    "bbox": [
+      2073,
+      3269,
+      2137,
+      3325
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0135/raw.png"
+  },
+  {
+    "id": "S0136",
+    "category": "target",
+    "bbox": [
+      7990,
+      3315,
+      8072,
+      3389
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0136/raw.png"
+  },
+  {
+    "id": "S0137",
+    "category": "target",
+    "bbox": [
+      452,
+      3358,
+      683,
+      3451
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0137/raw.png"
+  },
+  {
+    "id": "S0138",
+    "category": "target",
+    "bbox": [
+      2295,
+      3358,
+      2370,
+      3439
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0138/raw.png"
+  },
+  {
+    "id": "S0139",
+    "category": "target",
+    "bbox": [
+      11604,
+      3385,
+      11641,
+      3423
+    ],
+    "text": "D",
+    "suggestion": "D",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0139/raw.png"
+  },
+  {
+    "id": "S0140",
+    "category": "target",
+    "bbox": [
+      7551,
+      3396,
+      7584,
+      3458
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0140/raw.png"
+  },
+  {
+    "id": "S0141",
+    "category": "target",
+    "bbox": [
+      10484,
+      3425,
+      10566,
+      3477
+    ],
+    "text": "□π",
+    "suggestion": "γπ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0141/raw.png"
+  },
+  {
+    "id": "S0142",
+    "category": "target",
+    "bbox": [
+      2576,
+      3432,
+      2657,
+      3508
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0142/raw.png"
+  },
+  {
+    "id": "S0143",
+    "category": "target",
+    "bbox": [
+      11859,
+      3444,
+      11892,
+      3506
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0143/raw.png"
+  },
+  {
+    "id": "S0144",
+    "category": "target",
+    "bbox": [
+      12617,
+      3488,
+      12780,
+      3585
+    ],
+    "text": "Z_{□}d⁴",
+    "suggestion": "Z₂d⁴",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0144/raw.png"
+  },
+  {
+    "id": "S0145",
+    "category": "target",
+    "bbox": [
+      3539,
+      3516,
+      3770,
+      3610
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0145/raw.png"
+  },
+  {
+    "id": "S0146",
+    "category": "target",
+    "bbox": [
+      13229,
+      3546,
+      13377,
+      3643
+    ],
+    "text": "Z_{□}d⁴",
+    "suggestion": "Z₂d⁴",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0146/raw.png"
+  },
+  {
+    "id": "S0147",
+    "category": "target",
+    "bbox": [
+      1908,
+      3556,
+      2138,
+      3649
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0147/raw.png"
+  },
+  {
+    "id": "S0148",
+    "category": "target",
+    "bbox": [
+      5862,
+      3590,
+      6092,
+      3686
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0148/raw.png"
+  },
+  {
+    "id": "S0149",
+    "category": "target",
+    "bbox": [
+      7509,
+      3595,
+      7591,
+      3669
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0149/raw.png"
+  },
+  {
+    "id": "S0150",
+    "category": "target",
+    "bbox": [
+      3276,
+      3678,
+      3309,
+      3739
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0150/raw.png"
+  },
+  {
+    "id": "S0151",
+    "category": "target",
+    "bbox": [
+      2602,
+      3681,
+      2633,
+      3719
+    ],
+    "text": "τ",
+    "suggestion": "τ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0151/raw.png"
+  },
+  {
+    "id": "S0152",
+    "category": "target",
+    "bbox": [
+      11956,
+      3687,
+      12093,
+      3764
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0152/raw.png"
+  },
+  {
+    "id": "S0153",
+    "category": "target",
+    "bbox": [
+      4054,
+      3690,
+      4136,
+      3741
+    ],
+    "text": "γπ",
+    "suggestion": "γπ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0153/raw.png"
+  },
+  {
+    "id": "S0154",
+    "category": "target",
+    "bbox": [
+      11076,
+      3744,
+      11174,
+      3817
+    ],
+    "text": "Qh",
+    "suggestion": "Qh",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0154/raw.png"
+  },
+  {
+    "id": "S0155",
+    "category": "target",
+    "bbox": [
+      13164,
+      3776,
+      13267,
+      3868
+    ],
+    "text": "_{□}d^{□}",
+    "suggestion": "₂d³",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0155/raw.png"
+  },
+  {
+    "id": "S0156",
+    "category": "target",
+    "bbox": [
+      13061,
+      3792,
+      13127,
+      3867
+    ],
+    "text": "Z₁",
+    "suggestion": "Z₁",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0156/raw.png"
+  },
+  {
+    "id": "S0157",
+    "category": "target",
+    "bbox": [
+      10552,
+      3802,
+      10689,
+      3879
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0157/raw.png"
+  },
+  {
+    "id": "S0158",
+    "category": "target",
+    "bbox": [
+      4573,
+      3830,
+      4648,
+      3902
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0158/raw.png"
+  },
+  {
+    "id": "S0159",
+    "category": "target",
+    "bbox": [
+      12887,
+      3910,
+      13048,
+      4008
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0159/raw.png"
+  },
+  {
+    "id": "S0160",
+    "category": "target",
+    "bbox": [
+      8559,
+      3914,
+      8623,
+      3970
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0160/raw.png"
+  },
+  {
+    "id": "S0161",
+    "category": "target",
+    "bbox": [
+      6086,
+      3931,
+      6156,
+      4011
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0161/raw.png"
+  },
+  {
+    "id": "S0162",
+    "category": "target",
+    "bbox": [
+      2287,
+      3938,
+      2316,
+      3990
+    ],
+    "text": "□",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0162/raw.png"
+  },
+  {
+    "id": "S0163",
+    "category": "target",
+    "bbox": [
+      5053,
+      3952,
+      5128,
+      4024
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0163/raw.png"
+  },
+  {
+    "id": "S0164",
+    "category": "target",
+    "bbox": [
+      9508,
+      3969,
+      9573,
+      4026
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0164/raw.png"
+  },
+  {
+    "id": "S0165",
+    "category": "target",
+    "bbox": [
+      12687,
+      3973,
+      12873,
+      4048
+    ],
+    "text": "ηγPt₁",
+    "suggestion": "ηγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0165/raw.png"
+  },
+  {
+    "id": "S0166",
+    "category": "target",
+    "bbox": [
+      3746,
+      3991,
+      3775,
+      4029
+    ],
+    "text": "v",
+    "suggestion": "v",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0166/raw.png"
+  },
+  {
+    "id": "S0167",
+    "category": "target",
+    "bbox": [
+      7353,
+      4075,
+      7417,
+      4132
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0167/raw.png"
+  },
+  {
+    "id": "S0168",
+    "category": "target",
+    "bbox": [
+      3840,
+      4097,
+      4073,
+      4189
+    ],
+    "text": "π□δPt_{□}^{□}",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0168/raw.png"
+  },
+  {
+    "id": "S0169",
+    "category": "target",
+    "bbox": [
+      12638,
+      4183,
+      12789,
+      4260
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh_{z}и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0169/raw.png"
+  },
+  {
+    "id": "S0170",
+    "category": "target",
+    "bbox": [
+      796,
+      4199,
+      859,
+      4274
+    ],
+    "text": "□γ",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0170/raw.png"
+  },
+  {
+    "id": "S0171",
+    "category": "target",
+    "bbox": [
+      3073,
+      4245,
+      3106,
+      4307
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0171/raw.png"
+  },
+  {
+    "id": "S0172",
+    "category": "target",
+    "bbox": [
+      5501,
+      4249,
+      5576,
+      4321
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0172/raw.png"
+  },
+  {
+    "id": "S0173",
+    "category": "target",
+    "bbox": [
+      12171,
+      4261,
+      12357,
+      4347
+    ],
+    "text": "□γPt₁",
+    "suggestion": "ξγPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0173/raw.png"
+  },
+  {
+    "id": "S0174",
+    "category": "target",
+    "bbox": [
+      8131,
+      4264,
+      8195,
+      4321
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0174/raw.png"
+  },
+  {
+    "id": "S0175",
+    "category": "target",
+    "bbox": [
+      13078,
+      4265,
+      13234,
+      4357
+    ],
+    "text": "Z_{□}d⁴",
+    "suggestion": "Z₂d⁴",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0175/raw.png"
+  },
+  {
+    "id": "S0176",
+    "category": "target",
+    "bbox": [
+      10086,
+      4294,
+      10161,
+      4367
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0176/raw.png"
+  },
+  {
+    "id": "S0177",
+    "category": "target",
+    "bbox": [
+      577,
+      4378,
+      607,
+      4430
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0177/raw.png"
+  },
+  {
+    "id": "S0178",
+    "category": "target",
+    "bbox": [
+      5726,
+      4378,
+      5801,
+      4450
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0178/raw.png"
+  },
+  {
+    "id": "S0179",
+    "category": "target",
+    "bbox": [
+      1000,
+      4381,
+      1029,
+      4432
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0179/raw.png"
+  },
+  {
+    "id": "S0180",
+    "category": "target",
+    "bbox": [
+      4574,
+      4382,
+      4649,
+      4455
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0180/raw.png"
+  },
+  {
+    "id": "S0181",
+    "category": "target",
+    "bbox": [
+      10484,
+      4383,
+      10668,
+      4463
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0181/raw.png"
+  },
+  {
+    "id": "S0182",
+    "category": "target",
+    "bbox": [
+      1924,
+      4384,
+      1998,
+      4436
+    ],
+    "text": "γπ",
+    "suggestion": "γπ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0182/raw.png"
+  },
+  {
+    "id": "S0183",
+    "category": "target",
+    "bbox": [
+      12643,
+      4422,
+      12799,
+      4519
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0183/raw.png"
+  },
+  {
+    "id": "S0184",
+    "category": "target",
+    "bbox": [
+      4329,
+      4485,
+      4394,
+      4542
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0184/raw.png"
+  },
+  {
+    "id": "S0185",
+    "category": "target",
+    "bbox": [
+      13072,
+      4515,
+      13273,
+      4614
+    ],
+    "text": "Z₁_{□}_{□}d^{□}",
+    "suggestion": "Z₁₋₂d³",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0185/raw.png"
+  },
+  {
+    "id": "S0186",
+    "category": "target",
+    "bbox": [
+      11838,
+      4534,
+      12000,
+      4610
+    ],
+    "text": "Ar_{□}У",
+    "suggestion": "Ar₂У",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0186/raw.png"
+  },
+  {
+    "id": "S0187",
+    "category": "target",
+    "bbox": [
+      893,
+      4542,
+      961,
+      4615
+    ],
+    "text": "□γ",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0187/raw.png"
+  },
+  {
+    "id": "S0188",
+    "category": "target",
+    "bbox": [
+      1551,
+      4545,
+      1726,
+      4626
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0188/raw.png"
+  },
+  {
+    "id": "S0189",
+    "category": "target",
+    "bbox": [
+      1807,
+      4655,
+      1877,
+      4733
+    ],
+    "text": "□γ",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0189/raw.png"
+  },
+  {
+    "id": "S0190",
+    "category": "target",
+    "bbox": [
+      4023,
+      4655,
+      4087,
+      4711
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0190/raw.png"
+  },
+  {
+    "id": "S0191",
+    "category": "target",
+    "bbox": [
+      5598,
+      4737,
+      5661,
+      4794
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0191/raw.png"
+  },
+  {
+    "id": "S0192",
+    "category": "target",
+    "bbox": [
+      8378,
+      4738,
+      8612,
+      4831
+    ],
+    "text": "π□δPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0192/raw.png"
+  },
+  {
+    "id": "S0193",
+    "category": "target",
+    "bbox": [
+      889,
+      4743,
+      956,
+      4816
+    ],
+    "text": "ξγ",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0193/raw.png"
+  },
+  {
+    "id": "S0194",
+    "category": "target",
+    "bbox": [
+      11840,
+      4757,
+      12019,
+      4841
+    ],
+    "text": "□δPt₁",
+    "suggestion": "γδPt₁",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0194/raw.png"
+  },
+  {
+    "id": "S0195",
+    "category": "target",
+    "bbox": [
+      190,
+      4769,
+      370,
+      4850
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0195/raw.png"
+  },
+  {
+    "id": "S0196",
+    "category": "target",
+    "bbox": [
+      4690,
+      4789,
+      4754,
+      4846
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0196/raw.png"
+  },
+  {
+    "id": "S0197",
+    "category": "target",
+    "bbox": [
+      13057,
+      4813,
+      13219,
+      4911
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0197/raw.png"
+  },
+  {
+    "id": "S0198",
+    "category": "target",
+    "bbox": [
+      9373,
+      4834,
+      9608,
+      4919
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0198/raw.png"
+  },
+  {
+    "id": "S0199",
+    "category": "target",
+    "bbox": [
+      11851,
+      4854,
+      12013,
+      4930
+    ],
+    "text": "Ar_{□}У",
+    "suggestion": "Ar₂У",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0199/raw.png"
+  },
+  {
+    "id": "S0200",
+    "category": "target",
+    "bbox": [
+      4093,
+      4954,
+      4158,
+      5011
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0200/raw.png"
+  },
+  {
+    "id": "S0201",
+    "category": "target",
+    "bbox": [
+      8989,
+      5005,
+      9059,
+      5086
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0201/raw.png"
+  },
+  {
+    "id": "S0202",
+    "category": "target",
+    "bbox": [
+      12800,
+      5060,
+      12937,
+      5137
+    ],
+    "text": "Pt₁h",
+    "suggestion": "Pt₁h",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0202/raw.png"
+  },
+  {
+    "id": "S0203",
+    "category": "target",
+    "bbox": [
+      8255,
+      5115,
+      8319,
+      5172
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0203/raw.png"
+  },
+  {
+    "id": "S0204",
+    "category": "target",
+    "bbox": [
+      11140,
+      5153,
+      11303,
+      5229
+    ],
+    "text": "Ar_{□}У",
+    "suggestion": "Ar₂У",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0204/raw.png"
+  },
+  {
+    "id": "S0205",
+    "category": "target",
+    "bbox": [
+      5232,
+      5163,
+      5302,
+      5244
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0205/raw.png"
+  },
+  {
+    "id": "S0206",
+    "category": "target",
+    "bbox": [
+      11964,
+      5168,
+      12184,
+      5249
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍ^{п}",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0206/raw.png"
+  },
+  {
+    "id": "S0207",
+    "category": "target",
+    "bbox": [
+      5571,
+      5287,
+      5646,
+      5359
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0207/raw.png"
+  },
+  {
+    "id": "S0208",
+    "category": "target",
+    "bbox": [
+      2263,
+      5317,
+      2296,
+      5378
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0208/raw.png"
+  },
+  {
+    "id": "S0209",
+    "category": "target",
+    "bbox": [
+      5976,
+      5409,
+      6196,
+      5502
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0209/raw.png"
+  },
+  {
+    "id": "S0210",
+    "category": "target",
+    "bbox": [
+      4318,
+      5415,
+      4394,
+      5487
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0210/raw.png"
+  },
+  {
+    "id": "S0211",
+    "category": "target",
+    "bbox": [
+      1611,
+      5466,
+      1644,
+      5528
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0211/raw.png"
+  },
+  {
+    "id": "S0212",
+    "category": "target",
+    "bbox": [
+      5001,
+      5476,
+      5071,
+      5557
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0212/raw.png"
+  },
+  {
+    "id": "S0213",
+    "category": "target",
+    "bbox": [
+      8695,
+      5504,
+      8770,
+      5577
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0213/raw.png"
+  },
+  {
+    "id": "S0214",
+    "category": "target",
+    "bbox": [
+      1948,
+      5563,
+      2029,
+      5638
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0214/raw.png"
+  },
+  {
+    "id": "S0215",
+    "category": "target",
+    "bbox": [
+      12914,
+      5570,
+      13134,
+      5650
+    ],
+    "text": "Ar_{□}D^{□}^{□}",
+    "suggestion": "Ar₂Dᵍ^{п}",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0215/raw.png"
+  },
+  {
+    "id": "S0216",
+    "category": "target",
+    "bbox": [
+      13335,
+      5576,
+      13497,
+      5674
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0216/raw.png"
+  },
+  {
+    "id": "S0217",
+    "category": "target",
+    "bbox": [
+      626,
+      5604,
+      659,
+      5665
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0217/raw.png"
+  },
+  {
+    "id": "S0218",
+    "category": "target",
+    "bbox": [
+      11162,
+      5622,
+      11324,
+      5720
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0218/raw.png"
+  },
+  {
+    "id": "S0219",
+    "category": "target",
+    "bbox": [
+      3968,
+      5650,
+      4196,
+      5743
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0219/raw.png"
+  },
+  {
+    "id": "S0220",
+    "category": "target",
+    "bbox": [
+      2124,
+      5682,
+      2358,
+      5775
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0220/raw.png"
+  },
+  {
+    "id": "S0221",
+    "category": "target",
+    "bbox": [
+      7909,
+      5807,
+      7973,
+      5864
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0221/raw.png"
+  },
+  {
+    "id": "S0222",
+    "category": "target",
+    "bbox": [
+      3785,
+      5851,
+      3865,
+      5933
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0222/raw.png"
+  },
+  {
+    "id": "S0223",
+    "category": "target",
+    "bbox": [
+      2758,
+      5902,
+      2980,
+      6000
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0223/raw.png"
+  },
+  {
+    "id": "S0224",
+    "category": "target",
+    "bbox": [
+      11284,
+      5930,
+      11441,
+      6027
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0224/raw.png"
+  },
+  {
+    "id": "S0225",
+    "category": "target",
+    "bbox": [
+      1995,
+      5937,
+      2076,
+      6011
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0225/raw.png"
+  },
+  {
+    "id": "S0226",
+    "category": "target",
+    "bbox": [
+      627,
+      5941,
+      804,
+      6024
+    ],
+    "text": "δoPt_{□}",
+    "suggestion": "δoPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0226/raw.png"
+  },
+  {
+    "id": "S0227",
+    "category": "target",
+    "bbox": [
+      4685,
+      5941,
+      4761,
+      6014
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0227/raw.png"
+  },
+  {
+    "id": "S0228",
+    "category": "target",
+    "bbox": [
+      6581,
+      6003,
+      6651,
+      6084
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0228/raw.png"
+  },
+  {
+    "id": "S0229",
+    "category": "target",
+    "bbox": [
+      11977,
+      6006,
+      12199,
+      6099
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0229/raw.png"
+  },
+  {
+    "id": "S0230",
+    "category": "target",
+    "bbox": [
+      11543,
+      6018,
+      11703,
+      6095
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0230/raw.png"
+  },
+  {
+    "id": "S0231",
+    "category": "target",
+    "bbox": [
+      2040,
+      6077,
+      2118,
+      6149
+    ],
+    "text": "□π",
+    "suggestion": "ξπ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0231/raw.png"
+  },
+  {
+    "id": "S0232",
+    "category": "target",
+    "bbox": [
+      1274,
+      6088,
+      1311,
+      6140
+    ],
+    "text": "q",
+    "suggestion": "q",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0232/raw.png"
+  },
+  {
+    "id": "S0233",
+    "category": "target",
+    "bbox": [
+      61,
+      6129,
+      240,
+      6205
+    ],
+    "text": "δoPt_{□}",
+    "suggestion": "δoPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0233/raw.png"
+  },
+  {
+    "id": "S0234",
+    "category": "target",
+    "bbox": [
+      954,
+      6131,
+      987,
+      6193
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0234/raw.png"
+  },
+  {
+    "id": "S0235",
+    "category": "target",
+    "bbox": [
+      10125,
+      6135,
+      10284,
+      6213
+    ],
+    "text": "Nh_{□}и",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0235/raw.png"
+  },
+  {
+    "id": "S0236",
+    "category": "target",
+    "bbox": [
+      10585,
+      6161,
+      10747,
+      6258
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0236/raw.png"
+  },
+  {
+    "id": "S0237",
+    "category": "target",
+    "bbox": [
+      7411,
+      6228,
+      7475,
+      6284
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0237/raw.png"
+  },
+  {
+    "id": "S0238",
+    "category": "target",
+    "bbox": [
+      1574,
+      6252,
+      1607,
+      6314
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0238/raw.png"
+  },
+  {
+    "id": "S0239",
+    "category": "target",
+    "bbox": [
+      12598,
+      6299,
+      12818,
+      6393
+    ],
+    "text": "π□δPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0239/raw.png"
+  },
+  {
+    "id": "S0240",
+    "category": "target",
+    "bbox": [
+      188,
+      6379,
+      410,
+      6474
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0240/raw.png"
+  },
+  {
+    "id": "S0241",
+    "category": "target",
+    "bbox": [
+      9852,
+      6403,
+      9926,
+      6481
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0241/raw.png"
+  },
+  {
+    "id": "S0242",
+    "category": "target",
+    "bbox": [
+      1256,
+      6482,
+      1489,
+      6575
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0242/raw.png"
+  },
+  {
+    "id": "S0243",
+    "category": "target",
+    "bbox": [
+      5191,
+      6519,
+      5414,
+      6619
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0243/raw.png"
+  },
+  {
+    "id": "S0244",
+    "category": "target",
+    "bbox": [
+      935,
+      6537,
+      968,
+      6599
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0244/raw.png"
+  },
+  {
+    "id": "S0245",
+    "category": "target",
+    "bbox": [
+      305,
+      6586,
+      539,
+      6671
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0245/raw.png"
+  },
+  {
+    "id": "S0246",
+    "category": "target",
+    "bbox": [
+      3672,
+      6613,
+      3753,
+      6688
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0246/raw.png"
+  },
+  {
+    "id": "S0247",
+    "category": "target",
+    "bbox": [
+      4420,
+      6651,
+      4501,
+      6726
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0247/raw.png"
+  },
+  {
+    "id": "S0248",
+    "category": "target",
+    "bbox": [
+      2622,
+      6656,
+      2802,
+      6737
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0248/raw.png"
+  },
+  {
+    "id": "S0249",
+    "category": "target",
+    "bbox": [
+      1239,
+      6683,
+      1272,
+      6745
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0249/raw.png"
+  },
+  {
+    "id": "S0250",
+    "category": "target",
+    "bbox": [
+      9229,
+      6751,
+      9449,
+      6844
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0250/raw.png"
+  },
+  {
+    "id": "S0251",
+    "category": "target",
+    "bbox": [
+      1147,
+      6766,
+      1381,
+      6852
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0251/raw.png"
+  },
+  {
+    "id": "S0252",
+    "category": "target",
+    "bbox": [
+      6325,
+      6797,
+      6401,
+      6877
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0252/raw.png"
+  },
+  {
+    "id": "S0253",
+    "category": "target",
+    "bbox": [
+      230,
+      6833,
+      407,
+      6915
+    ],
+    "text": "δoPt_{□}",
+    "suggestion": "δoPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0253/raw.png"
+  },
+  {
+    "id": "S0254",
+    "category": "target",
+    "bbox": [
+      13154,
+      6842,
+      13316,
+      6919
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃п",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0254/raw.png"
+  },
+  {
+    "id": "S0255",
+    "category": "target",
+    "bbox": [
+      12570,
+      6867,
+      12732,
+      6964
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0255/raw.png"
+  },
+  {
+    "id": "S0256",
+    "category": "target",
+    "bbox": [
+      13342,
+      6904,
+      13498,
+      7001
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0256/raw.png"
+  },
+  {
+    "id": "S0257",
+    "category": "target",
+    "bbox": [
+      4215,
+      6926,
+      4293,
+      7004
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0257/raw.png"
+  },
+  {
+    "id": "S0258",
+    "category": "target",
+    "bbox": [
+      26,
+      6986,
+      213,
+      7068
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0258/raw.png"
+  },
+  {
+    "id": "S0259",
+    "category": "target",
+    "bbox": [
+      1434,
+      7008,
+      1467,
+      7070
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0259/raw.png"
+  },
+  {
+    "id": "S0260",
+    "category": "target",
+    "bbox": [
+      491,
+      7085,
+      524,
+      7147
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0260/raw.png"
+  },
+  {
+    "id": "S0261",
+    "category": "target",
+    "bbox": [
+      13227,
+      7109,
+      13388,
+      7206
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0261/raw.png"
+  },
+  {
+    "id": "S0262",
+    "category": "target",
+    "bbox": [
+      11923,
+      7111,
+      12079,
+      7208
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0262/raw.png"
+  },
+  {
+    "id": "S0263",
+    "category": "target",
+    "bbox": [
+      10209,
+      7119,
+      10372,
+      7196
+    ],
+    "text": "Nh_{□}и",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0263/raw.png"
+  },
+  {
+    "id": "S0264",
+    "category": "target",
+    "bbox": [
+      8518,
+      7132,
+      8582,
+      7189
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0264/raw.png"
+  },
+  {
+    "id": "S0265",
+    "category": "target",
+    "bbox": [
+      550,
+      7177,
+      737,
+      7252
+    ],
+    "text": "□OPt_{□}",
+    "suggestion": "γOPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0265/raw.png"
+  },
+  {
+    "id": "S0266",
+    "category": "target",
+    "bbox": [
+      5837,
+      7260,
+      5908,
+      7340
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0266/raw.png"
+  },
+  {
+    "id": "S0267",
+    "category": "target",
+    "bbox": [
+      10702,
+      7266,
+      10864,
+      7363
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0267/raw.png"
+  },
+  {
+    "id": "S0268",
+    "category": "target",
+    "bbox": [
+      9614,
+      7268,
+      9689,
+      7340
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0268/raw.png"
+  },
+  {
+    "id": "S0269",
+    "category": "target",
+    "bbox": [
+      7,
+      7278,
+      241,
+      7362
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0269/raw.png"
+  },
+  {
+    "id": "S0270",
+    "category": "target",
+    "bbox": [
+      480,
+      7306,
+      544,
+      7363
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0270/raw.png"
+  },
+  {
+    "id": "S0271",
+    "category": "target",
+    "bbox": [
+      834,
+      7356,
+      1068,
+      7450
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0271/raw.png"
+  },
+  {
+    "id": "S0272",
+    "category": "target",
+    "bbox": [
+      2067,
+      7378,
+      2149,
+      7452
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0272/raw.png"
+  },
+  {
+    "id": "S0273",
+    "category": "target",
+    "bbox": [
+      7327,
+      7381,
+      7397,
+      7461
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0273/raw.png"
+  },
+  {
+    "id": "S0274",
+    "category": "target",
+    "bbox": [
+      1367,
+      7384,
+      1400,
+      7446
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0274/raw.png"
+  },
+  {
+    "id": "S0275",
+    "category": "target",
+    "bbox": [
+      162,
+      7429,
+      192,
+      7481
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0275/raw.png"
+  },
+  {
+    "id": "S0276",
+    "category": "target",
+    "bbox": [
+      5057,
+      7441,
+      5133,
+      7521
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0276/raw.png"
+  },
+  {
+    "id": "S0277",
+    "category": "target",
+    "bbox": [
+      10293,
+      7568,
+      10449,
+      7665
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0277/raw.png"
+  },
+  {
+    "id": "S0278",
+    "category": "target",
+    "bbox": [
+      7642,
+      7628,
+      7712,
+      7709
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0278/raw.png"
+  },
+  {
+    "id": "S0279",
+    "category": "target",
+    "bbox": [
+      965,
+      7643,
+      1046,
+      7717
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0279/raw.png"
+  },
+  {
+    "id": "S0280",
+    "category": "target",
+    "bbox": [
+      4860,
+      7650,
+      4893,
+      7711
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0280/raw.png"
+  },
+  {
+    "id": "S0281",
+    "category": "target",
+    "bbox": [
+      180,
+      7660,
+      262,
+      7735
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0281/raw.png"
+  },
+  {
+    "id": "S0282",
+    "category": "target",
+    "bbox": [
+      9404,
+      7705,
+      9479,
+      7785
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0282/raw.png"
+  },
+  {
+    "id": "S0283",
+    "category": "target",
+    "bbox": [
+      1073,
+      7777,
+      1307,
+      7862
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0283/raw.png"
+  },
+  {
+    "id": "S0284",
+    "category": "target",
+    "bbox": [
+      1498,
+      7791,
+      1685,
+      7874
+    ],
+    "text": "□δPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0284/raw.png"
+  },
+  {
+    "id": "S0285",
+    "category": "target",
+    "bbox": [
+      5553,
+      7809,
+      5583,
+      7861
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0285/raw.png"
+  },
+  {
+    "id": "S0286",
+    "category": "target",
+    "bbox": [
+      351,
+      7838,
+      415,
+      7895
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0286/raw.png"
+  },
+  {
+    "id": "S0287",
+    "category": "target",
+    "bbox": [
+      8750,
+      7901,
+      8972,
+      7993
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0287/raw.png"
+  },
+  {
+    "id": "S0288",
+    "category": "target",
+    "bbox": [
+      6190,
+      7943,
+      6265,
+      8015
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0288/raw.png"
+  },
+  {
+    "id": "S0289",
+    "category": "target",
+    "bbox": [
+      11944,
+      8020,
+      12170,
+      8116
+    ],
+    "text": "Z₁_{□}_{□}d^{□}",
+    "suggestion": "Z₁₋₂d³",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0289/raw.png"
+  },
+  {
+    "id": "S0290",
+    "category": "target",
+    "bbox": [
+      4600,
+      8149,
+      4834,
+      8242
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0290/raw.png"
+  },
+  {
+    "id": "S0291",
+    "category": "target",
+    "bbox": [
+      325,
+      8152,
+      354,
+      8203
+    ],
+    "text": "□",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0291/raw.png"
+  },
+  {
+    "id": "S0292",
+    "category": "target",
+    "bbox": [
+      8,
+      8191,
+      196,
+      8274
+    ],
+    "text": "□δPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0292/raw.png"
+  },
+  {
+    "id": "S0293",
+    "category": "target",
+    "bbox": [
+      7768,
+      8218,
+      7844,
+      8306
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0293/raw.png"
+  },
+  {
+    "id": "S0294",
+    "category": "target",
+    "bbox": [
+      9019,
+      8267,
+      9094,
+      8339
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0294/raw.png"
+  },
+  {
+    "id": "S0295",
+    "category": "target",
+    "bbox": [
+      1863,
+      8303,
+      2096,
+      8395
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0295/raw.png"
+  },
+  {
+    "id": "S0296",
+    "category": "target",
+    "bbox": [
+      883,
+      8311,
+      947,
+      8367
+    ],
+    "text": "N",
+    "suggestion": "N",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0296/raw.png"
+  },
+  {
+    "id": "S0297",
+    "category": "target",
+    "bbox": [
+      10574,
+      8377,
+      10735,
+      8475
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0297/raw.png"
+  },
+  {
+    "id": "S0298",
+    "category": "target",
+    "bbox": [
+      12636,
+      8387,
+      12797,
+      8485
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0298/raw.png"
+  },
+  {
+    "id": "S0299",
+    "category": "target",
+    "bbox": [
+      10585,
+      8574,
+      10775,
+      8652
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0299/raw.png"
+  },
+  {
+    "id": "S0300",
+    "category": "target",
+    "bbox": [
+      8173,
+      8657,
+      8248,
+      8737
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0300/raw.png"
+  },
+  {
+    "id": "S0301",
+    "category": "target",
+    "bbox": [
+      8342,
+      8941,
+      8417,
+      9021
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0301/raw.png"
+  },
+  {
+    "id": "S0302",
+    "category": "target",
+    "bbox": [
+      509,
+      8976,
+      583,
+      9050
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0302/raw.png"
+  },
+  {
+    "id": "S0303",
+    "category": "target",
+    "bbox": [
+      2404,
+      9002,
+      2486,
+      9077
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0303/raw.png"
+  },
+  {
+    "id": "S0304",
+    "category": "target",
+    "bbox": [
+      7008,
+      9004,
+      7083,
+      9085
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0304/raw.png"
+  },
+  {
+    "id": "S0305",
+    "category": "target",
+    "bbox": [
+      12510,
+      9021,
+      12672,
+      9119
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0305/raw.png"
+  },
+  {
+    "id": "S0306",
+    "category": "target",
+    "bbox": [
+      7673,
+      9027,
+      7749,
+      9107
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0306/raw.png"
+  },
+  {
+    "id": "S0307",
+    "category": "target",
+    "bbox": [
+      960,
+      9050,
+      1018,
+      9125
+    ],
+    "text": "ξ□",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0307/raw.png"
+  },
+  {
+    "id": "S0308",
+    "category": "target",
+    "bbox": [
+      10089,
+      9095,
+      10256,
+      9172
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃п",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0308/raw.png"
+  },
+  {
+    "id": "S0309",
+    "category": "target",
+    "bbox": [
+      9740,
+      9103,
+      9897,
+      9200
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0309/raw.png"
+  },
+  {
+    "id": "S0310",
+    "category": "target",
+    "bbox": [
+      12730,
+      9156,
+      12887,
+      9253
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0310/raw.png"
+  },
+  {
+    "id": "S0311",
+    "category": "target",
+    "bbox": [
+      3554,
+      9176,
+      3630,
+      9251
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0311/raw.png"
+  },
+  {
+    "id": "S0312",
+    "category": "target",
+    "bbox": [
+      8085,
+      9194,
+      8118,
+      9256
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0312/raw.png"
+  },
+  {
+    "id": "S0313",
+    "category": "target",
+    "bbox": [
+      8631,
+      9210,
+      8795,
+      9287
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0313/raw.png"
+  },
+  {
+    "id": "S0314",
+    "category": "target",
+    "bbox": [
+      8959,
+      9220,
+      9115,
+      9317
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0314/raw.png"
+  },
+  {
+    "id": "S0315",
+    "category": "target",
+    "bbox": [
+      762,
+      9297,
+      792,
+      9349
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0315/raw.png"
+  },
+  {
+    "id": "S0316",
+    "category": "target",
+    "bbox": [
+      5783,
+      9305,
+      5816,
+      9367
+    ],
+    "text": "δ",
+    "suggestion": "δ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0316/raw.png"
+  },
+  {
+    "id": "S0317",
+    "category": "target",
+    "bbox": [
+      6569,
+      9375,
+      6732,
+      9452
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0317/raw.png"
+  },
+  {
+    "id": "S0318",
+    "category": "target",
+    "bbox": [
+      2819,
+      9390,
+      2877,
+      9466
+    ],
+    "text": "□γ",
+    "suggestion": "ξγ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0318/raw.png"
+  },
+  {
+    "id": "S0319",
+    "category": "target",
+    "bbox": [
+      12574,
+      9395,
+      12729,
+      9472
+    ],
+    "text": "Nh_{□}и",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0319/raw.png"
+  },
+  {
+    "id": "S0320",
+    "category": "target",
+    "bbox": [
+      4133,
+      9494,
+      4214,
+      9568
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0320/raw.png"
+  },
+  {
+    "id": "S0321",
+    "category": "target",
+    "bbox": [
+      8044,
+      9513,
+      8119,
+      9593
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0321/raw.png"
+  },
+  {
+    "id": "S0322",
+    "category": "target",
+    "bbox": [
+      7453,
+      9560,
+      7596,
+      9660
+    ],
+    "text": "Zₗd^{□}",
+    "suggestion": "Zₗd²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0322/raw.png"
+  },
+  {
+    "id": "S0323",
+    "category": "target",
+    "bbox": [
+      4483,
+      9650,
+      4714,
+      9731
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0323/raw.png"
+  },
+  {
+    "id": "S0324",
+    "category": "target",
+    "bbox": [
+      6277,
+      9747,
+      6444,
+      9824
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0324/raw.png"
+  },
+  {
+    "id": "S0325",
+    "category": "target",
+    "bbox": [
+      12682,
+      9772,
+      12872,
+      9850
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0325/raw.png"
+  },
+  {
+    "id": "S0326",
+    "category": "target",
+    "bbox": [
+      654,
+      9814,
+      882,
+      9907
+    ],
+    "text": "πγδPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0326/raw.png"
+  },
+  {
+    "id": "S0327",
+    "category": "target",
+    "bbox": [
+      2504,
+      9818,
+      2533,
+      9869
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0327/raw.png"
+  },
+  {
+    "id": "S0328",
+    "category": "target",
+    "bbox": [
+      4732,
+      9846,
+      4813,
+      9920
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0328/raw.png"
+  },
+  {
+    "id": "S0329",
+    "category": "target",
+    "bbox": [
+      9683,
+      9877,
+      9874,
+      9954
+    ],
+    "text": "γδPt_{□}",
+    "suggestion": "γδPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0329/raw.png"
+  },
+  {
+    "id": "S0330",
+    "category": "target",
+    "bbox": [
+      1163,
+      9881,
+      1193,
+      9933
+    ],
+    "text": "γ",
+    "suggestion": "γ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0330/raw.png"
+  },
+  {
+    "id": "S0331",
+    "category": "target",
+    "bbox": [
+      6754,
+      9916,
+      6918,
+      9993
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0331/raw.png"
+  },
+  {
+    "id": "S0332",
+    "category": "target",
+    "bbox": [
+      10277,
+      10001,
+      10433,
+      10098
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0332/raw.png"
+  },
+  {
+    "id": "S0333",
+    "category": "target",
+    "bbox": [
+      5969,
+      10007,
+      6114,
+      10107
+    ],
+    "text": "Zₗd^{□}",
+    "suggestion": "Zₗd²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0333/raw.png"
+  },
+  {
+    "id": "S0334",
+    "category": "target",
+    "bbox": [
+      4640,
+      10045,
+      4872,
+      10126
+    ],
+    "text": "δoβPt_{□}",
+    "suggestion": "δoβPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0334/raw.png"
+  },
+  {
+    "id": "S0335",
+    "category": "target",
+    "bbox": [
+      13377,
+      10050,
+      13459,
+      10102
+    ],
+    "text": "□π",
+    "suggestion": "γπ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0335/raw.png"
+  },
+  {
+    "id": "S0336",
+    "category": "target",
+    "bbox": [
+      6226,
+      10058,
+      6431,
+      10156
+    ],
+    "text": "Zₗ₋_{□}d^{□}",
+    "suggestion": "Zₗ₋₂dᶻ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0336/raw.png"
+  },
+  {
+    "id": "S0337",
+    "category": "target",
+    "bbox": [
+      7534,
+      10072,
+      7745,
+      10161
+    ],
+    "text": "Zₗ_{□}_{□}d^{□}",
+    "suggestion": "Zₗ₋₂d³",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0337/raw.png"
+  },
+  {
+    "id": "S0338",
+    "category": "target",
+    "bbox": [
+      1186,
+      10121,
+      1267,
+      10196
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0338/raw.png"
+  },
+  {
+    "id": "S0339",
+    "category": "target",
+    "bbox": [
+      13136,
+      10125,
+      13301,
+      10201
+    ],
+    "text": "ηγPt_{□}",
+    "suggestion": "ηγPt₃",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0339/raw.png"
+  },
+  {
+    "id": "S0340",
+    "category": "target",
+    "bbox": [
+      11067,
+      10136,
+      11224,
+      10213
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0340/raw.png"
+  },
+  {
+    "id": "S0341",
+    "category": "target",
+    "bbox": [
+      12263,
+      10136,
+      12422,
+      10213
+    ],
+    "text": "Nh_{□}и",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0341/raw.png"
+  },
+  {
+    "id": "S0342",
+    "category": "target",
+    "bbox": [
+      4619,
+      10149,
+      4701,
+      10223
+    ],
+    "text": "βμ",
+    "suggestion": "βμ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0342/raw.png"
+  },
+  {
+    "id": "S0343",
+    "category": "target",
+    "bbox": [
+      12899,
+      10151,
+      13058,
+      10228
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0343/raw.png"
+  },
+  {
+    "id": "S0344",
+    "category": "target",
+    "bbox": [
+      6513,
+      10213,
+      6737,
+      10306
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0344/raw.png"
+  },
+  {
+    "id": "S0345",
+    "category": "target",
+    "bbox": [
+      6805,
+      10238,
+      6944,
+      10338
+    ],
+    "text": "Z_{□}d¹",
+    "suggestion": "Zₗd¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0345/raw.png"
+  },
+  {
+    "id": "S0346",
+    "category": "target",
+    "bbox": [
+      13369,
+      10245,
+      13528,
+      10322
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0346/raw.png"
+  },
+  {
+    "id": "S0347",
+    "category": "target",
+    "bbox": [
+      8399,
+      10256,
+      8481,
+      10331
+    ],
+    "text": "δμ",
+    "suggestion": "δμ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0347/raw.png"
+  },
+  {
+    "id": "S0348",
+    "category": "target",
+    "bbox": [
+      7452,
+      10260,
+      7585,
+      10360
+    ],
+    "text": "Z_{□}d¹",
+    "suggestion": "Zₗd¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0348/raw.png"
+  },
+  {
+    "id": "S0349",
+    "category": "target",
+    "bbox": [
+      4119,
+      10271,
+      4347,
+      10364
+    ],
+    "text": "π□δPt_{□}¹",
+    "suggestion": "πγδPt₃¹",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0349/raw.png"
+  },
+  {
+    "id": "S0350",
+    "category": "target",
+    "bbox": [
+      10923,
+      10272,
+      11080,
+      10369
+    ],
+    "text": "Z₁d¹",
+    "suggestion": "Z₁d¹",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0350/raw.png"
+  },
+  {
+    "id": "S0351",
+    "category": "target",
+    "bbox": [
+      5406,
+      10278,
+      5629,
+      10372
+    ],
+    "text": "πγδPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0351/raw.png"
+  },
+  {
+    "id": "S0352",
+    "category": "target",
+    "bbox": [
+      9895,
+      10281,
+      10046,
+      10357
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh_{z}и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0352/raw.png"
+  },
+  {
+    "id": "S0353",
+    "category": "target",
+    "bbox": [
+      12757,
+      10325,
+      12962,
+      10423
+    ],
+    "text": "Z₁d¹^{□}^{□}",
+    "suggestion": "Z₁d¹⁺²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0353/raw.png"
+  },
+  {
+    "id": "S0354",
+    "category": "target",
+    "bbox": [
+      6377,
+      10346,
+      6538,
+      10423
+    ],
+    "text": "Nh_{□}и",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0354/raw.png"
+  },
+  {
+    "id": "S0355",
+    "category": "target",
+    "bbox": [
+      6099,
+      10359,
+      6243,
+      10455
+    ],
+    "text": "Z₁dˡ",
+    "suggestion": "Z₁dˡ",
+    "review": false,
+    "reason": "",
+    "crop": "detection/strings/S0355/raw.png"
+  },
+  {
+    "id": "S0356",
+    "category": "target",
+    "bbox": [
+      13382,
+      10368,
+      13526,
+      10468
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁d²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0356/raw.png"
+  },
+  {
+    "id": "S0357",
+    "category": "target",
+    "bbox": [
+      12981,
+      10369,
+      13138,
+      10466
+    ],
+    "text": "Z₁d^{□}",
+    "suggestion": "Z₁dˡ",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0357/raw.png"
+  },
+  {
+    "id": "S0358",
+    "category": "target",
+    "bbox": [
+      7080,
+      10379,
+      7301,
+      10473
+    ],
+    "text": "π□δPt_{□}^{□}",
+    "suggestion": "πγδPt₃²",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0358/raw.png"
+  },
+  {
+    "id": "S0359",
+    "category": "target",
+    "bbox": [
+      7590,
+      10397,
+      7748,
+      10475
+    ],
+    "text": "Nh_{□}□",
+    "suggestion": "Nh₃и",
+    "review": true,
+    "reason": "",
+    "crop": "detection/strings/S0359/raw.png"
+  },
+  {
+    "id": "U0001",
+    "category": "uncertain",
+    "bbox": [
+      13497,
+      2081,
+      13516,
+      2106
+    ],
+    "text": "□",
+    "suggestion": "S",
+    "review": true,
+    "reason": "ambiguous_latin_singleton",
+    "crop": "uncertain/strings/S0001/raw.png"
+  },
+  {
+    "id": "U0002",
+    "category": "uncertain",
+    "bbox": [
+      11130,
+      3454,
+      11297,
+      3537
+    ],
+    "text": "□≢",
+    "suggestion": "∛≢",
+    "review": true,
+    "reason": "low_font_evidence_group",
+    "crop": "uncertain/strings/S0002/raw.png"
+  },
+  {
+    "id": "U0003",
+    "category": "uncertain",
+    "bbox": [
+      11631,
+      5376,
+      11661,
+      5414
+    ],
+    "text": "E",
+    "suggestion": "E",
+    "review": false,
+    "reason": "ambiguous_latin_singleton",
+    "crop": "uncertain/strings/S0003/raw.png"
+  },
+  {
+    "id": "A0001",
+    "category": "auxiliary",
+    "bbox": [
+      13268,
+      13,
+      13306,
+      42
+    ],
+    "text": "",
+    "suggestion": "30",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_001.png"
+  },
+  {
+    "id": "A0002",
+    "category": "auxiliary",
+    "bbox": [
+      10575,
+      564,
+      10613,
+      593
+    ],
+    "text": "",
+    "suggestion": "30",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_002.png"
+  },
+  {
+    "id": "A0003",
+    "category": "auxiliary",
+    "bbox": [
+      12364,
+      694,
+      12401,
+      723
+    ],
+    "text": "",
+    "suggestion": "30",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_003.png"
+  },
+  {
+    "id": "A0004",
+    "category": "auxiliary",
+    "bbox": [
+      7277,
+      839,
+      7314,
+      868
+    ],
+    "text": "",
+    "suggestion": "35",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_004.png"
+  },
+  {
+    "id": "A0005",
+    "category": "auxiliary",
+    "bbox": [
+      9887,
+      1278,
+      9924,
+      1308
+    ],
+    "text": "",
+    "suggestion": "85",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_005.png"
+  },
+  {
+    "id": "A0006",
+    "category": "auxiliary",
+    "bbox": [
+      1834,
+      1336,
+      1866,
+      1365
+    ],
+    "text": "",
+    "suggestion": "3I",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_006.png"
+  },
+  {
+    "id": "A0007",
+    "category": "auxiliary",
+    "bbox": [
+      10842,
+      1417,
+      10881,
+      1447
+    ],
+    "text": "",
+    "suggestion": "60",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_007.png"
+  },
+  {
+    "id": "A0008",
+    "category": "auxiliary",
+    "bbox": [
+      7999,
+      1581,
+      8039,
+      1609
+    ],
+    "text": "",
+    "suggestion": "45",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_008.png"
+  },
+  {
+    "id": "A0009",
+    "category": "auxiliary",
+    "bbox": [
+      11563,
+      1631,
+      11601,
+      1660
+    ],
+    "text": "",
+    "suggestion": "70",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_009.png"
+  },
+  {
+    "id": "A0010",
+    "category": "auxiliary",
+    "bbox": [
+      13311,
+      1698,
+      13348,
+      1726
+    ],
+    "text": "",
+    "suggestion": "30",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_010.png"
+  },
+  {
+    "id": "A0011",
+    "category": "auxiliary",
+    "bbox": [
+      9235,
+      2314,
+      9274,
+      2343
+    ],
+    "text": "",
+    "suggestion": "52",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_011.png"
+  },
+  {
+    "id": "A0012",
+    "category": "auxiliary",
+    "bbox": [
+      12965,
+      2830,
+      12999,
+      2861
+    ],
+    "text": "",
+    "suggestion": "I9",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_012.png"
+  },
+  {
+    "id": "A0013",
+    "category": "auxiliary",
+    "bbox": [
+      11488,
+      3229,
+      11528,
+      3258
+    ],
+    "text": "",
+    "suggestion": "40",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_013.png"
+  },
+  {
+    "id": "A0014",
+    "category": "auxiliary",
+    "bbox": [
+      13051,
+      3312,
+      13090,
+      3341
+    ],
+    "text": "",
+    "suggestion": "20",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_014.png"
+  },
+  {
+    "id": "A0015",
+    "category": "auxiliary",
+    "bbox": [
+      10209,
+      3649,
+      10243,
+      3677
+    ],
+    "text": "",
+    "suggestion": "7ι",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_015.png"
+  },
+  {
+    "id": "A0016",
+    "category": "auxiliary",
+    "bbox": [
+      1562,
+      3750,
+      1601,
+      3778
+    ],
+    "text": "",
+    "suggestion": "55",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_016.png"
+  },
+  {
+    "id": "A0017",
+    "category": "auxiliary",
+    "bbox": [
+      6730,
+      4358,
+      6761,
+      4387
+    ],
+    "text": "",
+    "suggestion": "4",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_017.png"
+  },
+  {
+    "id": "A0018",
+    "category": "auxiliary",
+    "bbox": [
+      6740,
+      4390,
+      6777,
+      4421
+    ],
+    "text": "",
+    "suggestion": "78",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_018.png"
+  },
+  {
+    "id": "A0019",
+    "category": "auxiliary",
+    "bbox": [
+      13234,
+      5142,
+      13270,
+      5171
+    ],
+    "text": "",
+    "suggestion": "14",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_019.png"
+  },
+  {
+    "id": "A0020",
+    "category": "auxiliary",
+    "bbox": [
+      13139,
+      5302,
+      13179,
+      5331
+    ],
+    "text": "",
+    "suggestion": "25",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_020.png"
+  },
+  {
+    "id": "A0021",
+    "category": "auxiliary",
+    "bbox": [
+      770,
+      5387,
+      809,
+      5415
+    ],
+    "text": "",
+    "suggestion": "25",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_021.png"
+  },
+  {
+    "id": "A0022",
+    "category": "auxiliary",
+    "bbox": [
+      13313,
+      5961,
+      13350,
+      5991
+    ],
+    "text": "",
+    "suggestion": "85",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_022.png"
+  },
+  {
+    "id": "A0023",
+    "category": "auxiliary",
+    "bbox": [
+      10940,
+      6196,
+      10955,
+      6227
+    ],
+    "text": "",
+    "suggestion": "8",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_023.png"
+  },
+  {
+    "id": "A0024",
+    "category": "auxiliary",
+    "bbox": [
+      618,
+      7029,
+      656,
+      7059
+    ],
+    "text": "",
+    "suggestion": "80",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_024.png"
+  },
+  {
+    "id": "A0025",
+    "category": "auxiliary",
+    "bbox": [
+      12537,
+      7153,
+      12577,
+      7182
+    ],
+    "text": "",
+    "suggestion": "40",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_025.png"
+  },
+  {
+    "id": "A0026",
+    "category": "auxiliary",
+    "bbox": [
+      11054,
+      7172,
+      11089,
+      7201
+    ],
+    "text": "",
+    "suggestion": "10",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_026.png"
+  },
+  {
+    "id": "A0027",
+    "category": "auxiliary",
+    "bbox": [
+      4458,
+      7434,
+      4495,
+      7464
+    ],
+    "text": "",
+    "suggestion": "82",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_027.png"
+  },
+  {
+    "id": "A0028",
+    "category": "auxiliary",
+    "bbox": [
+      387,
+      7705,
+      424,
+      7735
+    ],
+    "text": "",
+    "suggestion": "78",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_028.png"
+  },
+  {
+    "id": "A0029",
+    "category": "auxiliary",
+    "bbox": [
+      10504,
+      8264,
+      10523,
+      8292
+    ],
+    "text": "",
+    "suggestion": "5",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_029.png"
+  },
+  {
+    "id": "A0030",
+    "category": "auxiliary",
+    "bbox": [
+      11866,
+      8833,
+      11884,
+      8864
+    ],
+    "text": "",
+    "suggestion": "9",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_030.png"
+  },
+  {
+    "id": "A0031",
+    "category": "auxiliary",
+    "bbox": [
+      2735,
+      9159,
+      2774,
+      9187
+    ],
+    "text": "",
+    "suggestion": "75",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_031.png"
+  },
+  {
+    "id": "A0032",
+    "category": "auxiliary",
+    "bbox": [
+      9506,
+      9224,
+      9542,
+      9252
+    ],
+    "text": "",
+    "suggestion": "ι4",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_032.png"
+  },
+  {
+    "id": "A0033",
+    "category": "auxiliary",
+    "bbox": [
+      8841,
+      9511,
+      8880,
+      9541
+    ],
+    "text": "",
+    "suggestion": "20",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_033.png"
+  },
+  {
+    "id": "A0034",
+    "category": "auxiliary",
+    "bbox": [
+      6720,
+      9776,
+      6737,
+      9805
+    ],
+    "text": "",
+    "suggestion": "2",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_034.png"
+  },
+  {
+    "id": "A0035",
+    "category": "auxiliary",
+    "bbox": [
+      10278,
+      9809,
+      10313,
+      9837
+    ],
+    "text": "",
+    "suggestion": "I4",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_035.png"
+  },
+  {
+    "id": "A0036",
+    "category": "auxiliary",
+    "bbox": [
+      11408,
+      9933,
+      11443,
+      9961
+    ],
+    "text": "",
+    "suggestion": "I5",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_036.png"
+  },
+  {
+    "id": "A0037",
+    "category": "auxiliary",
+    "bbox": [
+      6149,
+      9970,
+      6167,
+      9999
+    ],
+    "text": "",
+    "suggestion": "6",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_037.png"
+  },
+  {
+    "id": "A0038",
+    "category": "auxiliary",
+    "bbox": [
+      10580,
+      10014,
+      10617,
+      10043
+    ],
+    "text": "",
+    "suggestion": "35",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_038.png"
+  },
+  {
+    "id": "A0039",
+    "category": "auxiliary",
+    "bbox": [
+      6741,
+      10045,
+      6776,
+      10074
+    ],
+    "text": "",
+    "suggestion": "21",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_039.png"
+  },
+  {
+    "id": "A0040",
+    "category": "auxiliary",
+    "bbox": [
+      9161,
+      10210,
+      9180,
+      10239
+    ],
+    "text": "",
+    "suggestion": "4",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_040.png"
+  },
+  {
+    "id": "A0041",
+    "category": "auxiliary",
+    "bbox": [
+      7805,
+      10253,
+      7823,
+      10282
+    ],
+    "text": "",
+    "suggestion": "6",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_041.png"
+  },
+  {
+    "id": "A0042",
+    "category": "auxiliary",
+    "bbox": [
+      6312,
+      10326,
+      6351,
+      10354
+    ],
+    "text": "",
+    "suggestion": "45",
+    "review": false,
+    "reason": "numeric_or_thin_line_annotation",
+    "crop": "detection/other/aux_042.png"
+  },
+  {
+    "id": "A0043",
+    "category": "auxiliary",
+    "bbox": [
+      8405,
+      159,
+      8511,
+      189
+    ],
+    "text": "",
+    "suggestion": "J2Ma",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_043.png"
+  },
+  {
+    "id": "A0044",
+    "category": "auxiliary",
+    "bbox": [
+      8246,
+      160,
+      8375,
+      189
+    ],
+    "text": "",
+    "suggestion": "2644±",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_044.png"
+  },
+  {
+    "id": "A0045",
+    "category": "auxiliary",
+    "bbox": [
+      7772,
+      196,
+      7901,
+      226
+    ],
+    "text": "",
+    "suggestion": "2644±",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_045.png"
+  },
+  {
+    "id": "A0046",
+    "category": "auxiliary",
+    "bbox": [
+      7931,
+      196,
+      8037,
+      226
+    ],
+    "text": "",
+    "suggestion": "12Ma",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_046.png"
+  },
+  {
+    "id": "A0047",
+    "category": "auxiliary",
+    "bbox": [
+      8385,
+      212,
+      8435,
+      243
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_047.png"
+  },
+  {
+    "id": "A0048",
+    "category": "auxiliary",
+    "bbox": [
+      8322,
+      213,
+      8352,
+      242
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_048.png"
+  },
+  {
+    "id": "A0049",
+    "category": "auxiliary",
+    "bbox": [
+      7912,
+      249,
+      7961,
+      280
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_049.png"
+  },
+  {
+    "id": "A0050",
+    "category": "auxiliary",
+    "bbox": [
+      7848,
+      250,
+      7878,
+      279
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_050.png"
+  },
+  {
+    "id": "A0051",
+    "category": "auxiliary",
+    "bbox": [
+      8457,
+      273,
+      8584,
+      304
+    ],
+    "text": "",
+    "suggestion": "3299±",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_051.png"
+  },
+  {
+    "id": "A0052",
+    "category": "auxiliary",
+    "bbox": [
+      8610,
+      273,
+      8720,
+      304
+    ],
+    "text": "",
+    "suggestion": "29Ma",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_052.png"
+  },
+  {
+    "id": "A0053",
+    "category": "auxiliary",
+    "bbox": [
+      8594,
+      326,
+      8644,
+      357
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_053.png"
+  },
+  {
+    "id": "A0054",
+    "category": "auxiliary",
+    "bbox": [
+      8531,
+      327,
+      8561,
+      356
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_054.png"
+  },
+  {
+    "id": "A0055",
+    "category": "auxiliary",
+    "bbox": [
+      12833,
+      666,
+      12996,
+      743
+    ],
+    "text": "",
+    "suggestion": "Ar3z",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_055.png"
+  },
+  {
+    "id": "A0056",
+    "category": "auxiliary",
+    "bbox": [
+      12504,
+      681,
+      12681,
+      760
+    ],
+    "text": "",
+    "suggestion": "φτPtl",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_056.png"
+  },
+  {
+    "id": "A0057",
+    "category": "auxiliary",
+    "bbox": [
+      12695,
+      763,
+      12792,
+      801
+    ],
+    "text": "",
+    "suggestion": "0Ga)",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_057.png"
+  },
+  {
+    "id": "A0058",
+    "category": "auxiliary",
+    "bbox": [
+      12953,
+      763,
+      13050,
+      801
+    ],
+    "text": "",
+    "suggestion": "0Ga)",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_058.png"
+  },
+  {
+    "id": "A0059",
+    "category": "auxiliary",
+    "bbox": [
+      12449,
+      765,
+      12671,
+      803
+    ],
+    "text": "",
+    "suggestion": "2ι50Ma(2",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_059.png"
+  },
+  {
+    "id": "A0060",
+    "category": "auxiliary",
+    "bbox": [
+      12883,
+      765,
+      12928,
+      801
+    ],
+    "text": "",
+    "suggestion": "(2",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_060.png"
+  },
+  {
+    "id": "A0061",
+    "category": "auxiliary",
+    "bbox": [
+      12979,
+      817,
+      13028,
+      848
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_061.png"
+  },
+  {
+    "id": "A0062",
+    "category": "auxiliary",
+    "bbox": [
+      12722,
+      818,
+      12770,
+      848
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_062.png"
+  },
+  {
+    "id": "A0063",
+    "category": "auxiliary",
+    "bbox": [
+      12657,
+      819,
+      12686,
+      848
+    ],
+    "text": "",
+    "suggestion": "υ",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_063.png"
+  },
+  {
+    "id": "A0064",
+    "category": "auxiliary",
+    "bbox": [
+      12915,
+      819,
+      12943,
+      848
+    ],
+    "text": "",
+    "suggestion": "υ",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_064.png"
+  },
+  {
+    "id": "A0065",
+    "category": "auxiliary",
+    "bbox": [
+      12538,
+      826,
+      12587,
+      856
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_065.png"
+  },
+  {
+    "id": "A0066",
+    "category": "auxiliary",
+    "bbox": [
+      12474,
+      827,
+      12504,
+      856
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_066.png"
+  },
+  {
+    "id": "A0067",
+    "category": "auxiliary",
+    "bbox": [
+      12674,
+      1047,
+      12828,
+      1085
+    ],
+    "text": "",
+    "suggestion": "I5Ga(2",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_067.png"
+  },
+  {
+    "id": "A0068",
+    "category": "auxiliary",
+    "bbox": [
+      12853,
+      1047,
+      12949,
+      1085
+    ],
+    "text": "",
+    "suggestion": "0Ga)",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_068.png"
+  },
+  {
+    "id": "A0069",
+    "category": "auxiliary",
+    "bbox": [
+      12627,
+      1049,
+      12644,
+      1078
+    ],
+    "text": "",
+    "suggestion": "2",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_069.png"
+  },
+  {
+    "id": "A0070",
+    "category": "auxiliary",
+    "bbox": [
+      12800,
+      1102,
+      12849,
+      1132
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_070.png"
+  },
+  {
+    "id": "A0071",
+    "category": "auxiliary",
+    "bbox": [
+      12737,
+      1103,
+      12767,
+      1132
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_071.png"
+  },
+  {
+    "id": "A0072",
+    "category": "auxiliary",
+    "bbox": [
+      12021,
+      1658,
+      12126,
+      1690
+    ],
+    "text": "",
+    "suggestion": "67Ga",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_072.png"
+  },
+  {
+    "id": "A0073",
+    "category": "auxiliary",
+    "bbox": [
+      11978,
+      1660,
+      11996,
+      1689
+    ],
+    "text": "",
+    "suggestion": "2",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_073.png"
+  },
+  {
+    "id": "A0074",
+    "category": "auxiliary",
+    "bbox": [
+      12059,
+      1713,
+      12108,
+      1743
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_074.png"
+  },
+  {
+    "id": "A0075",
+    "category": "auxiliary",
+    "bbox": [
+      11996,
+      1714,
+      12025,
+      1743
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_075.png"
+  },
+  {
+    "id": "A0076",
+    "category": "auxiliary",
+    "bbox": [
+      11740,
+      2492,
+      11845,
+      2524
+    ],
+    "text": "",
+    "suggestion": "94Ga",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_076.png"
+  },
+  {
+    "id": "A0077",
+    "category": "auxiliary",
+    "bbox": [
+      11697,
+      2494,
+      11715,
+      2523
+    ],
+    "text": "",
+    "suggestion": "2",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_077.png"
+  },
+  {
+    "id": "A0078",
+    "category": "auxiliary",
+    "bbox": [
+      11778,
+      2546,
+      11828,
+      2577
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_078.png"
+  },
+  {
+    "id": "A0079",
+    "category": "auxiliary",
+    "bbox": [
+      11715,
+      2547,
+      11745,
+      2576
+    ],
+    "text": "",
+    "suggestion": "U",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_079.png"
+  },
+  {
+    "id": "A0080",
+    "category": "auxiliary",
+    "bbox": [
+      12732,
+      4621,
+      12859,
+      4650
+    ],
+    "text": "",
+    "suggestion": "3302±",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_080.png"
+  },
+  {
+    "id": "A0081",
+    "category": "auxiliary",
+    "bbox": [
+      12889,
+      4621,
+      12995,
+      4650
+    ],
+    "text": "",
+    "suggestion": "12Ma",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_081.png"
+  },
+  {
+    "id": "A0082",
+    "category": "auxiliary",
+    "bbox": [
+      12870,
+      4673,
+      12919,
+      4704
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_082.png"
+  },
+  {
+    "id": "A0083",
+    "category": "auxiliary",
+    "bbox": [
+      12807,
+      4675,
+      12834,
+      4704
+    ],
+    "text": "",
+    "suggestion": "υ",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_083.png"
+  },
+  {
+    "id": "A0084",
+    "category": "auxiliary",
+    "bbox": [
+      674,
+      6854,
+      775,
+      6884
+    ],
+    "text": "",
+    "suggestion": "854±",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_084.png"
+  },
+  {
+    "id": "A0085",
+    "category": "auxiliary",
+    "bbox": [
+      801,
+      6854,
+      884,
+      6883
+    ],
+    "text": "",
+    "suggestion": "4Ma",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_085.png"
+  },
+  {
+    "id": "A0086",
+    "category": "auxiliary",
+    "bbox": [
+      786,
+      6906,
+      834,
+      6937
+    ],
+    "text": "",
+    "suggestion": "Pb",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_086.png"
+  },
+  {
+    "id": "A0087",
+    "category": "auxiliary",
+    "bbox": [
+      723,
+      6908,
+      750,
+      6937
+    ],
+    "text": "",
+    "suggestion": "υ",
+    "review": false,
+    "reason": "dating_fraction_context",
+    "crop": "detection/other/aux_087.png"
+  }
+]

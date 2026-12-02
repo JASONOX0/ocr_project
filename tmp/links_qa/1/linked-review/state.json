@@ -1,0 +1,117 @@
+{
+  "revision": 4,
+  "reviews": {
+    "S0066": {
+      "signature": "2a1a04fa542f6682515ca98869175e56e4316c29dfc2edc49b375758e8802acd",
+      "choices": {
+        "P15092-0": "F00096-001"
+      },
+      "issues": [],
+      "note": "待检查区域对应",
+      "status": "confirmed",
+      "updated_at": "2026-11-16T08:05:46.322+00:00"
+    },
+    "S0203": {
+      "signature": "1be773eb2d55d2c7b72094ff6e5301c320834ba2cf45d4cddaedb4a51ad2e108",
+      "choices": {
+        "J-P15127-0-P15237-0": "F00268-001",
+        "P15236-0": "F00267-001"
+      },
+      "issues": [],
+      "note": "",
+      "status": "pending",
+      "updated_at": "2026-11-16T08:05:47.133+00:00"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-11-16T08:05:45.956+00:00",
+      "label_id": "S0066",
+      "action": "problem",
+      "before": null,
+      "after": {
+        "signature": "2a1a04fa542f6682515ca98869175e56e4316c29dfc2edc49b375758e8802acd",
+        "choices": {
+          "P15092-0": "F00096-001"
+        },
+        "issues": [
+          "region_wrong"
+        ],
+        "note": "待检查区域对应",
+        "status": "problem",
+        "updated_at": "2026-11-16T08:05:45.956+00:00"
+      }
+    },
+    {
+      "at": "2026-11-16T08:05:46.322+00:00",
+      "label_id": "S0066",
+      "action": "confirm",
+      "before": {
+        "signature": "2a1a04fa542f6682515ca98869175e56e4316c29dfc2edc49b375758e8802acd",
+        "choices": {
+          "P15092-0": "F00096-001"
+        },
+        "issues": [
+          "region_wrong"
+        ],
+        "note": "待检查区域对应",
+        "status": "problem",
+        "updated_at": "2026-11-16T08:05:45.956+00:00"
+      },
+      "after": {
+        "signature": "2a1a04fa542f6682515ca98869175e56e4316c29dfc2edc49b375758e8802acd",
+        "choices": {
+          "P15092-0": "F00096-001"
+        },
+        "issues": [],
+        "note": "待检查区域对应",
+        "status": "confirmed",
+        "updated_at": "2026-11-16T08:05:46.322+00:00"
+      }
+    },
+    {
+      "at": "2026-11-16T08:05:46.708+00:00",
+      "label_id": "S0203",
+      "action": "draft",
+      "before": null,
+      "after": {
+        "signature": "1be773eb2d55d2c7b72094ff6e5301c320834ba2cf45d4cddaedb4a51ad2e108",
+        "choices": {
+          "J-P15127-0-P15237-0": "F00268-001",
+          "P15236-0": null
+        },
+        "issues": [],
+        "note": "",
+        "status": "pending",
+        "updated_at": "2026-11-16T08:05:46.708+00:00"
+      }
+    },
+    {
+      "at": "2026-11-16T08:05:47.133+00:00",
+      "label_id": "S0203",
+      "action": "draft",
+      "before": {
+        "signature": "1be773eb2d55d2c7b72094ff6e5301c320834ba2cf45d4cddaedb4a51ad2e108",
+        "choices": {
+          "J-P15127-0-P15237-0": "F00268-001",
+          "P15236-0": null
+        },
+        "issues": [],
+        "note": "",
+        "status": "pending",
+        "updated_at": "2026-11-16T08:05:46.708+00:00"
+      },
+      "after": {
+        "signature": "1be773eb2d55d2c7b72094ff6e5301c320834ba2cf45d4cddaedb4a51ad2e108",
+        "choices": {
+          "J-P15127-0-P15237-0": "F00268-001",
+          "P15236-0": "F00267-001"
+        },
+        "issues": [],
+        "note": "",
+        "status": "pending",
+        "updated_at": "2026-11-16T08:05:47.133+00:00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+（1.  College of Earth and Planetary Sciences, Chengdu University of Technology, Chengdu 610059, Sichuan, China；2.  School of Earth
+Sciences and Resources, China University of Geosciences (Beijing), Beijing 100083, China；3.  National 305 Project Office of Xinjiang
+Uygur Autonomous Region /Xinjiang Natural Resources and Ecological Environment Research Center, Urumqi 830000, Xinjiang, China；
+4.  The Third Institute of Qinghai Geological Prospecting, Xining 810029, Qinghai, China）
+Abstract：The Hongshuihe manganese deposit is located in the transitional zone between the northern margin
+of the East Kunlun Orogen and the southern margin of the Qaidam Basin. The orebodies are hosted in a weakly
+metamorphosed siliciclastic-carbonate succession of the Langyashan Formation, yet the depositional environ-
+ment, sources of manganese, and ore-forming processes remain poorly constrained. This study integrates mea-
+sured stratigraphic sections, mineralogical observations, and whole-rock geochemical data to investigate the de-
+positional evolution of the Mn-bearing succession, the sources of ore-forming materials, the redox conditions of
+the water column, and the processes of Mn mineralization. The ores consist mainly of rhodochrosite, calcian
+rhodochrosite, manganoan calcite, rhodonite, and Mn oxides, recording three principal stages: formation of Mn
+carbonates during sedimentation and diagenesis, tectono-hydrothermal recrystallization of Mn silicates, and near-
+surface oxidation. The Mn-bearing succession was deposited in a shallow-marine platform-restricted basin sys-
+tem and is composed mainly of carbonate rocks and mixed siliciclastic–carbonate assemblages. Mn mineraliza-
+tion is concentrated at key stratigraphic intervals marking the transition from siliciclastic-dominated to carbonate-
+dominated sedimentation, indicating that facies migration and reorganization of the depositional system exerted
+an important control on the localization of the Mn-rich horizons. V/Cr, Ni/Co, V/(V+Ni), Ce anomalies, and Mo-
+U enrichment patterns collectively indicate that the water column during Mn deposition was generally oxic to
+suboxic rather than persistently strongly reducing or euxinic. The weak correlations of MnO with Al2O3 and
+TiO2, together with the (Fe+Mn)/Ti and Al/(Al+Fe+Mn) discrimination diagrams, suggest a significant volcanic-
+hydrothermal contribution of Mn- and Si-bearing components to the basin, with additional terrigenous detrital
+input and subsequent redistribution within seawater. Overall, the Hongshuihe manganese deposit records a mul-
+tistage evolutionary history comprising sedimentary-early diagenetic mineralization, subsequent tectono-hy-
+drothermal modification, and supergene oxidation. The deposit is therefore interpreted as a sedimentary man-
+ganese deposit influenced by volcanic–hydrothermal input and subsequently modified by tectono-hydrothermal
+and supergene processes.
+Keywords：East Kunlun, Qinghai；Hongshuihe manganese deposit；sources of ore-forming materials；depo-
+sitional environment of Mn mineralization；Manganese transport and enrichment
+沉积型锰矿床是全球最重要的锰矿床类型之一，
+其形成与分布往往受盆地构造演化、海洋氧化还原状
+态和物质供给方式等因素共同控制（Calvert et al., 1996；
+Johnson et al., 2016；Liu et al., 2025）。因此，沉积型锰
+矿床不仅具有重要的资源意义，也是认识地球表层氧
+化还原演化、海洋化学变化及构造−沉积环境耦合过
+程的重要地质载体（Calvert et al., 1996；Mücke et al.,
+1999；Chisonga et al., 2012；Johnson et al., 2016；Liu et
+al., 2025）。然而，对于经历长期埋藏、成岩和构造演
+化的古老沉积型锰矿床，其原始沉积矿物组合和地球
+化学记录常受到成岩矿物转化、变质重结晶、构造−
+流体作用及表生氧化等不同程度的叠加改造，部分元
+素还可能发生迁移和再分配。仅依据矿物组合、元素
+比值或同位素中的单一指标，往往难以有效区分原生
+沉积信号与后期改造效应（Dasgupta et al., 1990, 1992；
+Brusnitsyn et al., 2017；Xu et al., 2025）。如何在识别后
+期改造的基础上恢复原始沉积环境、厘定锰质来源并
+重建锰质迁移−富集−固定过程，对于构建古老沉积型
+锰矿床的成矿模式具有重要意义（Roy, 2006；Johnson
+et al., 2016；Wittkop et al., 2020；Chen et al., 2023；Xu et
+al., 2024, 2025）。
+近年来，青海东昆仑地区相继发现哈莉哈德、三
+通沟北和洪水河等层控锰矿床，显示出良好的沉积型
+锰成矿潜力（赵保青等，2013a，2013b；刘世宝等，2016；
+李杰等，2023；刘永乐等，2023）。其中，洪水河锰矿床
+位于东昆仑造山带北缘与柴达木地块南缘的构造过
+第 5 期
+刘洪等：东昆仑洪水河锰矿床成矿过程：来自地层学、矿物学和地球化学的证据
+61
+ 

@@ -1,0 +1,42 @@
+// Full browser flow on a new project: select map, detect, edit box, leader, region, reload, evaluation, back.
+const fs=require('fs');
+const {chromium}=require('/Users/shiqichen/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const base=process.argv[2]||'http://127.0.0.1:8770',root='/Users/shiqichen/Desktop/ocr_project/tmp';
+(async()=>{
+ const browser=await chromium.launch({channel:'chrome',headless:true});
+ const page=await browser.newPage({viewport:{width:1510,height:1000}});page.setDefaultTimeout(90000);
+ const errors=[],checks=[];page.on('pageerror',e=>errors.push(e.message));
+ const ok=c=>{checks.push(c);console.log('OK',c)};
+ const current=()=>new URL(page.url()).searchParams.get('project');
+ const payload=()=>page.evaluate(async()=>{const q=new URLSearchParams(location.search);return await(await fetch('/api/project?project='+q.get('project'))).json()});
+ const saved=()=>page.waitForFunction(()=>document.getElementById('save-status').textContent.startsWith('已保存'));
+ await page.goto(base+'/studio.html');await page.waitForFunction(()=>document.querySelectorAll('#library-list button').length>=50);ok('library listed');
+ await page.locator('#library-search').fill('巴音珠日和');await page.locator('#library-list button').first().click();
+ await page.waitForFunction(()=>document.querySelector('#vector-page svg'));const intake=current();ok('opened structure '+intake);
+ await page.locator('#detect').click();await page.waitForFunction(()=>document.querySelector('#stages [data-stage=labels]').classList.contains('active')&&document.querySelectorAll('#label-list .row').length>0);
+ const proj=current();if(proj===intake)throw Error('detection overwrote intake');ok('detected '+proj);
+ await page.locator('#label-list .row').first().click();await page.locator('#text').fill('J2x');await page.locator('#text').press('Tab');await saved();
+ await page.locator('#confirm-box').click();await page.waitForFunction(()=>document.getElementById('confirm-box').textContent==='框已确认');
+ const lid=(await payload()).state.annotations.find(r=>r.box_status==='confirmed').id;ok('box confirmed '+lid);
+ await page.locator('#stages [data-stage=leaders]').click();await page.waitForFunction(()=>!document.getElementById('leader-summary').textContent.includes('正在'));
+ await page.locator('#no-leader').click();await page.waitForFunction(()=>document.getElementById('leader-summary').textContent.includes('没有引导线'));ok('marked no leader');
+ await page.locator('#stages [data-stage=regions]').click();await page.waitForFunction(()=>document.querySelectorAll('#link-select option').length>0&&document.querySelectorAll('#region-hit path').length>0);
+ const opts=await page.locator('#region-select option').allInnerTexts();ok('region options: '+opts.slice(0,3).join(' | '));
+ const faces=await page.evaluate(()=>[...document.querySelectorAll('#region-hit path')].filter(n=>n.dataset.region.startsWith('B')).length);if(!faces)throw Error('no boundary faces offered');ok('boundary faces pickable: '+faces);
+ await page.locator('#region-structure summary').click();const st=await page.locator('#region-structure-text').innerText();if(!st.includes('边界'))throw Error('structure text missing');ok('structure note: '+st.slice(0,40));
+ if(!(await page.locator('#region-select').inputValue())){await page.locator('#fit').click();await page.locator('#pick-region').click();
+   const pick=await page.locator('#region-hit path').evaluateAll(ns=>{for(const n of ns){const b=n.getBBox();const p=new DOMPoint(b.x+b.width/2,b.y+b.height/2);if(n.isPointInFill(p)){const s=p.matrixTransform(n.getScreenCTM());return {id:n.dataset.region,x:s.x,y:s.y}}}});await page.mouse.click(pick.x,pick.y);await page.waitForFunction(id=>document.getElementById('region-select').value===id,pick.id)}
+ await page.waitForTimeout(400);await page.locator('#confirm-region').click();await page.waitForFunction(()=>document.getElementById('save-status').textContent==='已保存区域对应');ok('region confirmed');
+ await page.screenshot({path:root+'/cline_e2e_regions.png'});
+ await page.reload();await page.waitForFunction(()=>document.querySelectorAll('#label-list .row').length>0);await page.waitForFunction(()=>document.querySelectorAll('#link-select option').length>0);
+ const status=await page.evaluate(id=>[...document.querySelectorAll('#label-list .row')].find(n=>n.dataset.row===id)?.innerText,lid);if(!status||!status.includes('对应已确认'))throw Error('reload lost region confirmation: '+status);ok('reload restored: '+status.replace(/\\n/g,' '));
+ await page.locator('.more summary').click();await page.locator('#show-evaluation').click();await page.waitForFunction(()=>document.getElementById('evaluation-body').innerText.includes('整条链路'));
+ const ev=await page.locator('#evaluation-body').innerText();if(!ev.includes('框、引导线、区域都已确认：1'))throw Error('evaluation chain count wrong: '+ev.slice(0,300));ok('evaluation shows 1 complete chain');
+ await page.screenshot({path:root+'/cline_e2e_evaluation.png'});await page.locator('#evaluation-dialog .close').click();
+ await page.locator('#back-to-library').click();await page.waitForFunction(()=>!document.getElementById('welcome').hidden);ok('back to library');
+ const listed=await page.locator('#project-list').innerText();if(!listed.includes('巴音珠日和'))throw Error('project not listed');ok('project listed for continue');
+ await page.evaluate(()=>document.querySelector('.more').open=true);await page.locator('#show-evaluation-all').click();await page.waitForFunction(()=>document.getElementById('evaluation-body').innerText.includes('错误分类汇总'),{timeout:180000});
+ await page.screenshot({path:root+'/cline_e2e_evaluation_all.png'});ok('all-map evaluation');
+ fs.writeFileSync(root+'/cline_e2e_result.json',JSON.stringify({pass:!errors.length,project:proj,checks,errors},null,1));
+ console.log(JSON.stringify({pass:!errors.length,errors}));await browser.close();
+})().catch(async e=>{console.log('FAIL',e.message);process.exit(1)});

@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "detectedProject": "map-20261122-153529-db0909",
+  "manualLabel": "M-90ed40b3-5fa",
+  "layerPathsHidden": 374,
+  "errors": [],
+  "checks": [
+    "local library",
+    "vector layers",
+    "new detection project",
+    "text and box confirmation",
+    "separate grid coverage",
+    "add/delete/restore box",
+    "manual polyline",
+    "leader confirmation",
+    "region extraction and picking",
+    "region issue note",
+    "feedback ZIP",
+    "reload persistence",
+    "switch project"
+  ]
+}

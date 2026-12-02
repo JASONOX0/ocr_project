@@ -1,0 +1,35 @@
+{
+  "unit_and_regression_tests_passed": 55,
+  "browser_tests": "passed on independent project copy",
+  "browser_verified": [
+    "label selection",
+    "region highlighting",
+    "leader overlay",
+    "isolate region",
+    "confirmation and notes",
+    "map click correction",
+    "reload persistence",
+    "ignore and reset",
+    "GeoJSON export",
+    "recompute preserves unchanged manual choices",
+    "stale text/box detection",
+    "mobile layout"
+  ],
+  "production_source_review_revision": 56,
+  "production_association_revision": 1,
+  "stale_count": 0,
+  "summary": {
+    "labels": 364,
+    "methods": {
+      "direct": 129,
+      "leader": 235
+    },
+    "statuses": {
+      "needs_review": 95,
+      "auto": 269
+    },
+    "regions": 585
+  },
+  "human_association_confirmations": 0,
+  "note": "Automatic categories are rule-based proposals, not measured accuracy."
+}

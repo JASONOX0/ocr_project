@@ -1,0 +1,237 @@
+{
+  "project": "map-20261128-143321-84d60b",
+  "name": "14_秦岭中部_区域地质图.pdf",
+  "sha256": "79762852633da489676686d9daf33648352f9d45a5ec4670a389536500d4cccb",
+  "created_at": "2026-11-28T07:14:38.928+00:00",
+  "versions": "endpoint-ownership-7__endpoint-evidence-3__regions-2.1",
+  "region_diagnostics": {
+    "version": "regions-2.1",
+    "raw_fill_objects": 55,
+    "visible_fill_regions": 50,
+    "unsupported_translucent_fills": 0,
+    "coloured_glyph_fills_excluded": 0,
+    "fill_source": "regions-2 fill extraction",
+    "stroke_lines": 113,
+    "faces_total": 133,
+    "faces_kept": 48,
+    "fill_regions": 50,
+    "face_regions": 48,
+    "fill_cover": 0.0785,
+    "face_cover": 0.9201,
+    "uncovered": 0.0013,
+    "image_fraction": 0.0,
+    "structure_type": "boundary_lines",
+    "notes": [
+      "相当部分区域没有独立填充，已按描边闭合围成的“边界面”补充；断层、经纬线或纹理可能把一个地质单元切成多块。"
+    ]
+  },
+  "leader_diagnostics": {
+    "short_strokes": 24,
+    "labels": 28,
+    "overprinted_paths_merged": 0,
+    "without_candidates": 26,
+    "labels_with_primary_candidates": 1
+  },
+  "rows": {
+    "S0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7f9b0b0bff"
+      ]
+    },
+    "S0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7f9b0b0bff"
+      ]
+    },
+    "S0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B35d255983c"
+      ]
+    },
+    "S0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B35d255983c"
+      ]
+    },
+    "S0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B8f9e426075"
+      ]
+    },
+    "S0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Be533bb6ebb"
+      ]
+    },
+    "S0007": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "U0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B28143f99aa"
+      ]
+    },
+    "U0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "U0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "U0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bf397c29bbb"
+      ]
+    },
+    "U0005": {
+      "primary_lines": [
+        [
+          107
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "X0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7f9b0b0bff"
+      ]
+    },
+    "X0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B35d255983c"
+      ]
+    },
+    "X0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7f9b0b0bff"
+      ]
+    },
+    "X0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7f9b0b0bff"
+      ]
+    },
+    "X0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7f9b0b0bff"
+      ]
+    },
+    "X0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B8f9e426075"
+      ]
+    },
+    "X0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Be533bb6ebb"
+      ]
+    },
+    "X0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B28143f99aa"
+      ]
+    },
+    "X0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "X0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "X0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B28143f99aa"
+      ]
+    },
+    "X0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B28143f99aa"
+      ]
+    },
+    "X0013": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B28143f99aa"
+      ]
+    },
+    "X0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B28143f99aa"
+      ]
+    },
+    "X0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B07171118f4"
+      ]
+    },
+    "X0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bf397c29bbb"
+      ]
+    }
+  }
+}

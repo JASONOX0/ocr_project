@@ -1,0 +1,53 @@
+ 
+引用格式：周尚国，龙涛，江沙，等，2026. 桂西南下雷−龙邦地区沉积型锰矿找矿模型研究与应用[J]. 地质力学学报，32（5）：
+1265−1283. DOI：10.12090/j.issn.1006-6616.2026087
+Citation: ZHOU  S  G，LONG  T，JIANG  S，et  al.，2026.  Research  and  application  of  a  prospecting  model  for  sedimentary  manganese  deposits  in  the
+Xialei–Longbang area, southwestern Guangxi[J]. Journal of Geomechanics，32（5）：1265−1283. DOI：10.12090/j.issn.1006-6616.2026087
+桂西南下雷−龙邦地区沉积型锰矿找矿模型研究与应用
+周尚国1， 龙　涛2， 江　沙2,3， 黄　钦4， 王华青1， 李荣志2， 和平贤5， 席振铢6
+ZHOU Shangguo1，LONG Tao2，JIANG Sha2,3，HUANG Qin4，WANG Huaqing1，LI Rongzhi2，HE Pingxian5，
+XI Zhenzhu6
+1.　中国冶金地质总局，北京 100025；
+2.　中国冶金地质总局广西地质勘查院，广西 南宁 530022；
+3.　中国冶金地质总局矿产资源研究院，北京 101300；
+4.　广西大学珊瑚礁研究中心，广西 南宁 530004；
+5.　南方锰业集团有限责任公司大新锰矿分公司，广西 崇左 532315；
+6.　中南大学地球科学与信息物理学院，湖南 长沙 410083
+1.　China Metallurgical Geology Bureau, Beijing 100025, China;
+2.　Geological Prospecting Institute of Guangxi, China Metallurgical Geology Bureau, Nanning 530022, Guangxi, China;
+3.　Institute of Mineral Resources Research, China Metallurgical Geology Bureau, Beijing 101300, China;
+4.　Coral Reef Research Center, Guangxi University, Nanning 530004, Guangxi, China;
+5.　Daxin Manganese Mine Branch of South Manganese Group Co., Ltd., Chongzuo 532315, Guangxi, China;
+6.　School of Geosciences and Info-Physics, Central South University, Changsha 410083, Hu’nan, China
+Research and application of a prospecting model for sedimentary manganese deposits in the
+Xialei–Longbang area, southwestern Guangxi
+Abstract:   [Objective] The Xialei–Longbang area in southwestern Guangxi hosts a critical manganese ore concentration
+district in China. Current exploration is hindered by an incomplete understanding of the occurrence patterns of sedimentary
+manganese  deposits  and  a  lack  of  a  sound  basis  for  selecting  effective  exploration  methods.  [Methods]  Based  on  an
+analysis of the metallogenic geological settings, this study compares the geological characteristics of typical deposits and
+the geochemical characteristics of manganese-bearing rock series, and evaluates the results of exploration tests using the
+multi-polarization  magnetotelluric  (MPMT)  method  in  the  ore  concentration  district.  [Results]  The  study  area  can  be
+divided  into  two  secondary  manganese-forming  basins,  namely  the  Xialei–Shangying  Basin  and  the  Longbang–Dizhou
+Basin. Three sedimentary microfacies types are identified in the Xialei–Shangying manganese-forming basin: calcareous
+siliceous rock, calcareous siliceous rock–siliceous limestone, and siliceous limestone–argillaceous banded limestone. Only
+the  siliceous  limestone–argillaceous  banded  limestone  microfacies  occurs  in  the  Longbang–Dizhou  manganese-forming
+basin.  Among  these  microfacies,  the  calcareous  siliceous  rock  microfacies  is  the  most  favorable  for  mineralization,
+followed by the calcareous siliceous rock–siliceous limestone microfacies, whereas the siliceous limestone–argillaceous
+ 
+ 
+基金项目：国家重点研发计划项目（2022YFC2903404）；中国冶金地质总局地质综合研究项目（中冶地[2023]CMGBDZYJ003 号）；全国
+常态化成矿远景区划项目（DD2026021102）；广西向海经济人才培养支持专项（2025XHRC12）
+This  research  was  financially  supported  by  the  National  Key  Research  and  Development  Program  of  China  (Grant  No.  2022YFC2903404),  the  Geological
+Comprehensive Research Project of China Metallurgical Geology Bureau (Grant No. [2023]CMGBDZYJ003), the National Routine Mineral Prospectivity Zoning
+(Grant No. DD2026021102), and the Guangxi Special Support Program for Talent Cultivation for the Marine-Oriented Economy (Grant No. 2025XHRC12).
+第一作者：周尚国（1962—），男，正高级工程师，主要从事黑色金属勘查与研究。Email：dzsg@vip.163.com
+通信作者：江沙（1986—），男，高级工程师，主要从事地质矿产勘查及成矿规律研究。Email：1542595614@qq.com
+收稿日期：2026−07−03；修回日期：2026−09−20；录用日期：2026−09−20；网络出版日期：2026−09−22；责任编辑：王婧
+Received：2026−07−03；Revised：2026−09−20；Accepted：2026−09−20；Available Online：2026−09−22；Handling Editor：WANG Jing
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

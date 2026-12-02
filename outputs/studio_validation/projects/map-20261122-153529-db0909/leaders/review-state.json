@@ -1,0 +1,142 @@
+{
+  "revision": 3,
+  "reviews": {
+    "M-90ed40b3-5fa": {
+      "selected": [
+        {
+          "id": "manual",
+          "points": [
+            [
+              21.10000142288836,
+              11.999999718516209
+            ],
+            [
+              24.99999867325836,
+              14.000000466876683
+            ]
+          ],
+          "pdf_path_indices": [],
+          "origin": "manual"
+        }
+      ],
+      "rejected": [],
+      "status": "confirmed",
+      "bbox": [
+        9.0,
+        9.0,
+        21.0,
+        16.0
+      ],
+      "updated_at": "2026-11-22T07:35:34.323+00:00"
+    }
+  },
+  "events": [
+    {
+      "revision": 1,
+      "at": "2026-11-22T07:35:34.261+00:00",
+      "label_id": "M-90ed40b3-5fa",
+      "action": "manual",
+      "before": null,
+      "after": {
+        "selected": [
+          {
+            "id": "manual",
+            "points": [
+              [
+                21.10000142288836,
+                11.999999718516209
+              ],
+              [
+                24.99999867325836,
+                14.000000466876683
+              ]
+            ],
+            "pdf_path_indices": [],
+            "origin": "manual"
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          9.0,
+          9.0,
+          21.0,
+          16.0
+        ],
+        "updated_at": "2026-11-22T07:35:34.261+00:00"
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-11-22T07:35:34.323+00:00",
+      "label_id": "M-90ed40b3-5fa",
+      "action": "confirm",
+      "before": {
+        "selected": [
+          {
+            "id": "manual",
+            "points": [
+              [
+                21.10000142288836,
+                11.999999718516209
+              ],
+              [
+                24.99999867325836,
+                14.000000466876683
+              ]
+            ],
+            "pdf_path_indices": [],
+            "origin": "manual"
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          9.0,
+          9.0,
+          21.0,
+          16.0
+        ],
+        "updated_at": "2026-11-22T07:35:34.261+00:00"
+      },
+      "after": {
+        "selected": [
+          {
+            "id": "manual",
+            "points": [
+              [
+                21.10000142288836,
+                11.999999718516209
+              ],
+              [
+                24.99999867325836,
+                14.000000466876683
+              ]
+            ],
+            "pdf_path_indices": [],
+            "origin": "manual"
+          }
+        ],
+        "rejected": [],
+        "status": "confirmed",
+        "bbox": [
+          9.0,
+          9.0,
+          21.0,
+          16.0
+        ],
+        "updated_at": "2026-11-22T07:35:34.323+00:00"
+      }
+    },
+    {
+      "revision": 3,
+      "at": "2026-11-22T07:35:34.390+00:00",
+      "action": "grid",
+      "cell_id": "R1C1",
+      "checked": true
+    }
+  ],
+  "grid_coverage": [
+    "R1C1"
+  ]
+}

@@ -1,0 +1,64 @@
+第43 卷第4期
+中
+国
+地
+质
+Vol.43, No.4
+2016年8月
+GEOLOGY IN CHINA
+Aug. , 2016
+http://geochina.cgs.gov.cn 中国地质, 2016, 43(4)
+doi: 10.12029/gc20160403
+毕政家, 曾忠诚, 张昆昆, 等.阿尔金南缘帕夏拉依档沟斜长角闪岩年代学、地球化学及其构造意义[J]. 中国地质, 2016, 43(4): 1149-1164.
+Bi Zhengjia, Zeng Zhongcheng, Zhang Kunkun, et al. Geochronology, geochemical characteristics and tectonic implications of the amphibolite from
+Paxialayidang area on the southern margin of Altun terrain[J]. Geology in China, 2016, 43(4): 1149-1164 (in Chinese with English abstract).
+阿尔金南缘帕夏拉依档沟斜长角闪岩年代学、
+地球化学及其构造意义
+毕政家
+1,2,3 曾忠诚
+2 张昆昆
+1 曹同礼
+1 刘德民
+1 陈宁
+2 赵江林
+2 李琦
+2 李德威
+1
+（1. 中国地质大学（武汉）地球科学学院，湖北武汉430074；2. 陕西省地质调查中心，陕西西安710068;
+3. 中铁工程设计咨询集团有限公司济南设计院，山东济南250022）
+提要：阿尔金造山带南缘帕夏拉依档沟零星发育一些斜长角闪岩，主要呈透镜状或豆荚状产于阿尔金岩群大理岩
+中。文章对这些斜长角闪岩开展了岩相学、年代学以及地球化学方面的研究，获得斜长角闪岩LA-ICP-MS 锆石
+U-Pb年龄为(857.4±7.1) Ma和(432.5±5) Ma，前者代表其形成年龄，后者代表其变质年龄。地球化学特征显示斜长
+角闪岩轻稀土微弱富集，轻重稀土分异不显著，并有部分消减带玄武岩地球化学特征，源区为古俯冲带再循环的富
+集地幔源区，并受到流体或熔体的改造。结合判别图解和区域构造演化，分析得出斜长角闪岩原岩形成于初始裂谷
+环境，是大陆拉张向裂谷转换机制下形成的过渡岩石类型，较新年龄(432.5±5）Ma为早志留世陆壳伸展和软流圈底
+辟作用引起的变质年龄。本次研究为新元古代中晚期阿尔金南缘基性岩浆活动提供了新的年代学和地球化学方面
+的证据，这期基性岩浆活动可能为Rodinia超大陆初始裂解事件在阿尔金南缘的响应。
+关
+键词：斜长角闪岩；帕夏拉依档；初始裂谷；Rodinia超大陆；阿尔金南缘
+中图分类号：P588.12
++5；P597
+文献标志码：A
+文章编号：1000-3657（2016）04-1149-16
+收稿日期：2015-05-11；改回日期：2015-06-02
+基金项目：中国地质调查局项目（12120114081901）和油气资源与探测国家重点实验室开放基金（KFKT2010-5）联合资助。
+作者简介：毕政家，男，1988年生，硕士生，构造地质学专业；E-mail：bizhengjia@163.com。
+通讯作者：刘德民，男，1975年生，博士，副教授，主要从事构造地质学方面的教学与科研工作；E-mail：metmo2014@163.com。
+Geochronology, geochemical characteristics and tectonic implications of the
+amphibolite from Paxialayidang area on the southern margin of Altun terrain
+BI Zheng-jia
+1,2,3, ZENG Zhong-cheng
+2, ZHANG Kun-kun
+1, CAO Tong-li
+1, LIU De-min
+1,
+CHEN Ning
+2, ZHAO Jiang-lin
+2, LI Qi
+2, LI De-wei
+1
+(1. School of Earth Sciences, China University of Geosciences, Wuhan 430074, Hubei, China; 2. Shaanxi Center of Geological
+Survey, Xi’an 710068, Shaanxi, China; 3. China Railway Engineering Consulting Group Co. Ltd. Jinan Design Institute, Jinan
+250022, Shandong, China)
+Abstract: Amphibolite is distributed sporadically in Paxialayidang area on the southern margin of Altun terrain. The amphibolite is
+ellipsoidal or lenticular in shape and is wrapped by marble of Altun terrain. In this paper, the authors studied petrology,

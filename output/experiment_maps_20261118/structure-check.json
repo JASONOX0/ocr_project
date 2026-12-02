@@ -1,0 +1,77 @@
+[
+  {
+    "file": "usgs_castle_rock_3411.pdf",
+    "bytes": 6542360,
+    "pages": 1,
+    "page1_vector_paths": 12269,
+    "page1_filled_paths": 833,
+    "page1_text_characters": 12707,
+    "page1_images": 158,
+    "page1_size": [
+      0.0,
+      0.0,
+      2952.0,
+      2160.0
+    ]
+  },
+  {
+    "file": "usgs_eaton_reservoir_3029.pdf",
+    "bytes": 11862170,
+    "pages": 1,
+    "page1_vector_paths": 3887,
+    "page1_filled_paths": 883,
+    "page1_text_characters": 34182,
+    "page1_images": 7059,
+    "page1_size": [
+      0.0,
+      0.0,
+      3064.919921875,
+      2059.6298828125
+    ]
+  },
+  {
+    "file": "usgs_perris_03270.pdf",
+    "bytes": 3178632,
+    "pages": 1,
+    "page1_vector_paths": 1292,
+    "page1_filled_paths": 1028,
+    "page1_text_characters": 23513,
+    "page1_images": 1,
+    "page1_size": [
+      0.0,
+      0.0,
+      2592.0,
+      3456.0
+    ]
+  },
+  {
+    "file": "usgs_lower_valley_3215.pdf",
+    "bytes": 8611693,
+    "pages": 1,
+    "page1_vector_paths": 9600,
+    "page1_filled_paths": 3820,
+    "page1_text_characters": 11759,
+    "page1_images": 1,
+    "page1_size": [
+      0.0,
+      0.0,
+      2572.169921875,
+      2255.139892578125
+    ]
+  },
+  {
+    "file": "idaho_DWM214.pdf",
+    "bytes": 15658536,
+    "pages": 1,
+    "page1_vector_paths": 11257,
+    "page1_filled_paths": 823,
+    "page1_text_characters": 31253,
+    "page1_images": 257,
+    "page1_size": [
+      0.0,
+      0.0,
+      3456.0,
+      2592.0
+    ]
+  }
+]

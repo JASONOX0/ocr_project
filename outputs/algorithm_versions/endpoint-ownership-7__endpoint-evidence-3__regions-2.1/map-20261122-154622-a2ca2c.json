@@ -1,0 +1,731 @@
+{
+  "project": "map-20261122-154622-a2ca2c",
+  "name": "09_江西画子山_地质图.pdf",
+  "sha256": "590fda1977d8cd6c52f00c346cf6f864edb8b517ad7d6c7b7e1727354beffc12",
+  "created_at": "2026-11-28T07:14:35.374+00:00",
+  "versions": "endpoint-ownership-7__endpoint-evidence-3__regions-2.1",
+  "region_diagnostics": {
+    "version": "regions-2.1",
+    "raw_fill_objects": 135,
+    "visible_fill_regions": 171,
+    "unsupported_translucent_fills": 0,
+    "coloured_glyph_fills_excluded": 0,
+    "fill_source": "regions-2 fill extraction",
+    "stroke_lines": 147,
+    "faces_total": 332,
+    "faces_kept": 112,
+    "fill_regions": 171,
+    "face_regions": 112,
+    "fill_cover": 0.7533,
+    "face_cover": 0.2466,
+    "uncovered": 0.0001,
+    "image_fraction": 0.0,
+    "structure_type": "colored_fill",
+    "notes": [
+      "主要由彩色/灰色填充面组成，区域按可见填充提取。"
+    ]
+  },
+  "leader_diagnostics": {
+    "short_strokes": 10,
+    "labels": 98,
+    "overprinted_paths_merged": 0,
+    "without_candidates": 93,
+    "labels_with_primary_candidates": 2
+  },
+  "rows": {
+    "S0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00003-001"
+      ]
+    },
+    "S0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00019-001"
+      ]
+    },
+    "S0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "S0004": {
+      "primary_lines": [
+        [
+          346
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00019-001"
+      ]
+    },
+    "S0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00005-001"
+      ]
+    },
+    "S0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00019-001"
+      ]
+    },
+    "S0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00021-001"
+      ]
+    },
+    "S0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00053-001"
+      ]
+    },
+    "S0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00027-001"
+      ]
+    },
+    "S0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00037-001"
+      ]
+    },
+    "S0013": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "S0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00025-001"
+      ]
+    },
+    "S0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0018": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0019": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0020": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0021": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0022": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-004"
+      ]
+    },
+    "S0023": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0024": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-004"
+      ]
+    },
+    "S0025": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0026": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00045-002"
+      ]
+    },
+    "S0027": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-004"
+      ]
+    },
+    "S0028": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-001"
+      ]
+    },
+    "S0029": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00045-002"
+      ]
+    },
+    "S0030": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "S0031": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0032": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00039-003"
+      ]
+    },
+    "S0033": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B97cf9d2502"
+      ]
+    },
+    "S0034": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bb67dde0dcb"
+      ]
+    },
+    "S0035": {
+      "primary_lines": [
+        [
+          475
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "Bf51bbd1d64"
+      ]
+    },
+    "S0036": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B2305a3453e"
+      ]
+    },
+    "S0037": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00047-001"
+      ]
+    },
+    "S0038": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00039-004"
+      ]
+    },
+    "S0039": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bf51bbd1d64"
+      ]
+    },
+    "S0040": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B9ed46e069d"
+      ]
+    },
+    "S0041": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bc51a94e5b1"
+      ]
+    },
+    "S0042": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0043": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0044": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00174-001"
+      ]
+    },
+    "S0045": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00168-001"
+      ]
+    },
+    "S0046": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00170-001"
+      ]
+    },
+    "S0047": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00172-001"
+      ]
+    },
+    "S0048": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        null
+      ]
+    },
+    "S0049": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0050": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7bd47545b8"
+      ]
+    },
+    "S0051": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B1b0f647b9c"
+      ]
+    },
+    "U0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "U0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "U0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "U0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "U0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "U0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-004"
+      ]
+    },
+    "U0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-004"
+      ]
+    },
+    "U0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "U0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00045-001"
+      ]
+    },
+    "U0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B0a6795427e"
+      ]
+    },
+    "U0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B0a6795427e"
+      ]
+    },
+    "U0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bca6e1fdf72"
+      ]
+    },
+    "U0013": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B0a6795427e"
+      ]
+    },
+    "U0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bab9d422e19"
+      ]
+    },
+    "U0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bab9d422e19"
+      ]
+    },
+    "U0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B0a6795427e"
+      ]
+    },
+    "U0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B97cf9d2502"
+      ]
+    },
+    "U0018": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "U0019": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bcf8da549f4"
+      ]
+    },
+    "U0020": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bd9f200112f"
+      ]
+    },
+    "U0021": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "U0022": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "U0023": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B97cf9d2502"
+      ]
+    },
+    "U0024": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B97cf9d2502"
+      ]
+    },
+    "U0025": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00001-001"
+      ]
+    },
+    "U0026": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "U0027": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "U0028": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B1d8d1dc243"
+      ]
+    },
+    "U0029": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "Bdc240b0f5d"
+      ]
+    },
+    "U0030": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B1d8d1dc243"
+      ]
+    },
+    "U0031": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bf51bbd1d64"
+      ]
+    },
+    "U0032": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "U0033": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B548bd764d8"
+      ]
+    },
+    "U0034": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00166-001"
+      ]
+    },
+    "X0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00019-001"
+      ]
+    },
+    "X0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00025-001"
+      ]
+    },
+    "X0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00025-001"
+      ]
+    },
+    "X0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-004"
+      ]
+    },
+    "X0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "X0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B0a6795427e"
+      ]
+    },
+    "X0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bcf8da549f4"
+      ]
+    },
+    "X0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7e94ea97b7"
+      ]
+    },
+    "X0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7e94ea97b7"
+      ]
+    },
+    "X0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B3b7fee58a7"
+      ]
+    },
+    "X0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bdc240b0f5d"
+      ]
+    },
+    "X0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B07aa4aeda0"
+      ]
+    },
+    "X0013": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "Bdc240b0f5d"
+      ]
+    }
+  }
+}

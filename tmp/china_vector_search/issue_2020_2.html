@@ -1,0 +1,991 @@
+<!doctype html>
+<HTML xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!--<meta name="viewport" content="width=device-width, initial-scale=1">-->
+<!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
+
+<TITLE>高校地质学报</TITLE>
+
+<SCRIPT language=javascript src="https://geology.nju.edu.cn/images/OPENWIN.JS"></SCRIPT>
+<script type="text/JavaScript" src="https://geology.nju.edu.cn/js/prototype.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/jquery/jquery.min.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/modelDialog1.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/layer2.1/layer.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/drag.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/store.js"></script>
+<script language="javascript" src="https://geology.nju.edu.cn/js/download.js"></script>
+<LINK rel=stylesheet type=text/css href="https://geology.nju.edu.cn/js/manu/lrtk.css">
+<script language="javascript" src="https://geology.nju.edu.cn/js/manu/manu.js"></script>
+
+<script>
+MathJax = {
+tex: {
+inlineMath: [['$', '$'], ['\\(', '\\)']]
+},
+svg: {
+fontCache: 'global'
+}
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async src="https://geology.nju.edu.cn/js/mathJax3.0/tex-mml-chtml.js"></script>
+<script language="javascript">
+function collectArticle(id) {
+	var url = window.location.href;
+	jQuery.ajax({
+		url: "https://geology.nju.edu.cn/CN/user/addCollectArticle.do",
+		data: {
+			"articleId": id,
+			"url": url
+		},
+		type: "post",
+		success: function(res) {
+			if (res == "true") {
+				alert("收藏成功！");
+			} else if (res == "false") {
+				alert("您已经收藏过该篇文章啦！");
+			} else if (res.length > 5) {
+				window.location.href = "https://geology.nju.edu.cn/CN/user/userInfo_cn.jsp?url=" + res;
+			} else {
+				alert("收藏失败！");
+				window.location.reload();
+			}
+		},
+		error: function() {
+			alert("收藏失败！");
+		}
+	});
+}
+
+//可视化开始
+$(document).ready(function(){
+    var arrSpan=$("[id^='span_visual_article_']");
+    if(arrSpan && arrSpan.length && arrSpan.length>0 ){
+        for(var i=0;i<arrSpan.length;i++){
+            var articleID=arrSpan[i].id.toString().replace("span_visual_article_","");
+            jQuery.getJSON("https://geology.nju.edu.cn/CN/lexeme/existsCnctstInArticle.do?articleID="+articleID, null, function(json){
+                if(json.result){
+                    $("#span_visual_article_"+json.articleID).show();
+                }
+            });
+        }
+    }
+});
+//可视化结束
+
+$(document).ready(function(){
+	$(".figureClass").colorbox({rel:'figureClass', transition:"none", width:"80%", height:"80%"});
+	
+});
+//选中文章  文章块  变色
+function hightlightrowaction(rowid) {
+	var thisrow = $("#"+rowid);
+	if ($(thisrow).hasClass("selectedrow")) {
+		$(thisrow).removeClass("selectedrow");
+		$(thisrow).addClass("noselectrow");
+	} else {
+		$(thisrow).addClass("selectedrow");
+		$(thisrow).removeClass("noselectrow");
+	}
+}
+
+function lsdy2(attachType,articleId,qiKanWangZhi,nian,issn){
+	var pars = "attachType="+attachType+"&id="+articleId;
+		if(attachType == "RICH_HTML"){
+			jQuery.post(qiKanWangZhi+"/CN/article/downloadArticleFileFee.do?" + new Date(), pars, function(data){
+				window.location.href = qiKanWangZhi+"/article/"+nian+"/"+issn+"/"+articleId;
+			});			
+		}else{
+			window.location.href = qiKanWangZhi+"/CN/article/downloadArticleFile.do?attachType="+attachType+"&id="+articleId;	
+		}	
+			$('.layui-layer').hide();
+	$('.layui-layer-shade').hide();
+}
+function getScroll() {
+    var t, l, w, h; 11.     
+    if (document.documentElement && document.documentElement.scrollTop) { 
+        t = document.documentElement.scrollTop; 
+        l = document.documentElement.scrollLeft; 
+        w = document.documentElement.scrollWidth; 
+        h = document.documentElement.scrollHeight; 
+    } else if (document.body) { 
+        t = document.body.scrollTop; 
+        l = document.body.scrollLeft; 
+        w = document.body.scrollWidth; 
+        h = document.body.scrollHeight; 
+    } 
+    return { t: t, l: l, w: w, h: h }; 
+}
+function isready1(){
+	var flag=0;
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			break;
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	var form = document.getElementById("AbstractList");
+	form.action="../article/uniteZhaiYao.do";
+	form.submit();
+}
+function selectall(argu,checkBoxName){
+	var obj = document.getElementsByName(checkBoxName);
+    for(var i= 0;i<obj.length;i++){
+		obj[i].checked = argu.checked;
+        //hightlightrowaction('art'+obj[i].value);
+        var thisrow = $("#art"+obj[i].value);
+        if(obj[i].checked){
+        	if (!$(thisrow).hasClass("selectedrow")) {
+				$(thisrow).addClass("selectedrow");
+				$(thisrow).removeClass("noselectrow");
+			}
+        }else{
+        	if ($(thisrow).hasClass("selectedrow")) {
+				$(thisrow).removeClass("selectedrow");
+				$(thisrow).addClass("noselectrow");
+			}
+        }
+    }
+}
+//文章图片显示隐藏用
+function togthumb() {
+	$(".apwrap").toggleClass("hiden");
+	if($('.apwrap').hasClass('hiden'))
+		$("#thumbtn").attr("src", "https://geology.nju.edu.cn/images/sele_pic2.png");
+	else
+		$("#thumbtn").attr("src", "https://geology.nju.edu.cn/images/sele_pic1.png");
+}
+//导出
+function downloadCitations(type){
+	var flag=0;
+	var ids="";
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			ids+=obj[i].value+",";
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	window.location.href="https://geology.nju.edu.cn/CN/article/getTxtFiles.do?fileType="+type+"&articleIds="+ids;
+}
+function DrawImage(ImgD,FitWidth,FitHeight){
+	var image=new Image();
+	image.src=ImgD.src;
+	if(image.width>0 && image.height>0){
+		if(image.width/image.height>= FitWidth/FitHeight){
+			if(image.width>FitWidth){
+				ImgD.width=FitWidth;
+				ImgD.height=(image.height*FitWidth)/image.width;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		} else{
+			if(image.height>FitHeight){
+				ImgD.height=FitHeight;
+				ImgD.width=(image.width*FitHeight)/image.height;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		}
+	}
+}
+</SCRIPT>
+
+
+<link href="https://geology.nju.edu.cn/js/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://geology.nju.edu.cn/images/1006-7493/css/css.css">
+
+<script src="https://geology.nju.edu.cn/js/bootstrap/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="https://geology.nju.edu.cn/js/bootstrap/css/font-awesome.min.css">
+
+<!--兼容性问题-->
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+<script src="https://cdn.bootcss.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+<script src="https://cdn.bootcss.com/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+<link rel="stylesheet" href="https://geology.nju.edu.cn/images/1006-7493/css/item.css"><!--二级页面用到-->
+</HEAD>
+
+<!--本页所执行的功能已经写入过滤器，但很多vm调用此页，因本此页暂不能删除 -->
+	
+	 
+
+<body>
+
+<!--头部-->
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('b6a07b9c8a52405e934bad305af588de')</script>
+<!--头部-->
+<div class="ding">
+	<div class="ding2">
+						<span class="fl">
+						欢迎访问《高校地质学报》官方网站，今天是<script language="JavaScript" type="text/javascript">today=new Date();
+						function initArray(){
+						this.length=initArray.arguments.length
+						for(var i=0;i<this.length;i++)
+						this[i+1]=initArray.arguments[i]  }
+						var d=new initArray(
+						" 星期日",
+						" 星期一",
+						" 星期二",
+						" 星期三",
+						" 星期四",
+						" 星期五",
+						" 星期六");
+						document.write(
+						"<font color=ffffff style='font-size:11pt;font-family: 微软雅黑;'> ",
+						today.getFullYear(),"年",
+						today.getMonth()+1,"月",
+						today.getDate(),"日",
+						d[today.getDay()+1],
+						"</font>" );
+					   </script>
+					   </span>
+					   <span class="fengxiang fr">
+						   <div class="fl">分享到：</div>
+						   <div class="fxfx">
+						   <div class="bshare-custom"><div class="bsPromo bsPromo2"></div><a title="分享到微信" class="bshare-weixin" href="javascript:void(0);"></a><a title="分享到QQ好友" class="bshare-qqim" href="javascript:void(0);"></a><a title="分享到新浪微博" class="bshare-sinaminiblog"></a><a title="分享到QQ空间" class="bshare-qzone" href="javascript:void(0);"></a><a title="分享到电子邮件" class="bshare-email" href="javascript:void(0);"></a><a title="分享到一键通" class="bshare-bsharesync" href="javascript:void(0);"></a></div><script type="text/javascript" charset="utf-8" src="https://geology.nju.edu.cn/images/1006-7493/js/buttonLite.js#style=-1&amp;uuid=&amp;pophcol=2&amp;lang=zh"></script><script type="text/javascript" charset="utf-8" src="https://geology.nju.edu.cn/images/1006-7493/js/bshareC0.js"></script>
+							</div>
+					   </span>
+	</div>
+</div>
+
+<div class="header">
+	<div class="banner">
+		<div class="zuoc">
+			<img src="https://geology.nju.edu.cn/images/1006-7493/images/banner.png">
+		</div>
+		<div class="youc">
+				<div class="rssemail">
+				中文核心期刊<br>中国科技核心期刊<br>中国科学引文数据库(CSCD)来源期刊<br>美国化学文摘社（CAS）来源期刊
+				</div>
+		</div>
+	</div>	
+</div>
+
+<div class="daohang">
+	
+		<div class="navbar site-nav">
+				<div class="navbar-header">
+					<button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target=".navbar-collapse">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<a class="navbar-brand visible-xs" href=""></a>
+				</div>
+				<div class="navbar-collapse collapse" role="navigation">
+					<ul class="nav navbar-nav">
+					<li><a href="https://geology.nju.edu.cn/CN/1006-7493/home.shtml">首页</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column1.shtml">期刊介绍</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column2.shtml">编委会</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column3.shtml">投稿指南</a></li>
+					<li role="presentation" class="dropdown">
+					   <a href="#" class="dropdown-toggle" data-toggle="dropdown">在线期刊<b class="caret"></b></a>
+					   <ul class="dropdown-menu">
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showNewArticle.do">最新录用</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/1006-7493/current.shtml">当期目录</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showOldVolumn.do">过刊浏览</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showBrowseTopList.do?year=0">阅读排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showDownloadTopList.do">下载排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/article/showBeiyincishuTop.do">引用排行</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/alert/showAlertInfo.do">E-mail Alert</a></li>
+					   <li role="presentation"><a role="menuitem" tabindex="-1" href="https://geology.nju.edu.cn/CN/rss/showRssInfo.do">RSS</a></li>
+						</ul>
+					</li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column4.shtml">期刊订阅</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column8.shtml">新闻公告</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column6.shtml">下载中心</a></li>
+					<li><a href="https://geology.nju.edu.cn/CN/column/column5.shtml">联系我们</a></li>
+					<li><a href="https://geology.nju.edu.cn/EN/1006-7493/home.shtml" target="_blank">English</a></li>
+					</ul>
+			   </div>
+		</div>
+		
+</div>
+
+
+
+<!--中间-->
+<div class="container whitebg">
+<div class="row">
+	
+	<!--左-->
+	<div class="ej col-lg-9 col-md-9 col-sm-9">
+		<div class="content_nr">
+			<h4 class="item_title">当期目录</h4>
+			<ul>
+		 <!--目录-->
+           <div class="articles">
+				<div class="dqtab">
+					<div class="njq">2020年 第26卷 第2期 &nbsp;&nbsp; 刊出日期：2020-04-20</div>
+					<div class="syq">
+							 <a  href='../volumn/volumn_1238.shtml'>上一期</a>							&nbsp;&nbsp;
+							<a href='../volumn/volumn_1240.shtml'>下一期</a>					</div>
+					
+				</div>	
+				<form id="AbstractList" action="../article/uniteZhaiYao.do" method=post target=_blank>
+				
+                      					  					  					                     <div class="wenzhanglanmu">
+                    <A name="矿床.岩石.矿物.地球化学"></A>矿床.岩石.矿物.地球化学
+                    </DIV>
+                                                              
+                   
+					<DIV id='art10091' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019033" class="biaoti">中国金矿资源特征及勘查方向概述</a>
+																
+								</dd>
+								<dd class="zuozhe">王斌,李景朝,王成锡,郑啸,孙克峰</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			121.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019033" target="_blank">10.16108/j.issn1006-7493.2019033</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10091').style.display=='block') document.getElementById('Abstract10091').style.display='none'; else document.getElementById('Abstract10091').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+2889</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10091','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (2571KB)
+										(<FONT color=red>
+
+
+
+
+10987
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019033#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019033#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10091" class="white_content zhaiyao">基于金矿成矿地球动力学环境以及矿床基本地质特征等，将中国金矿床类型归纳为11 类，其中以构造破碎带蚀变岩型、中深成侵入岩体内及其外接触带型、卡林&mdash;似卡林型、浅变质碎屑岩中热液型、陆相火山岩型等为主要找矿类型；成矿年代以中生代、新生代为主。在中国Ⅲ级成矿区带划分基础上，总结研究大地构造单元、地质演化、成矿地质条件、空间分布特征、金矿类型、区域成矿要素、资源量等，初步厘定42 个金矿集区，其空间呈集中分布特征。根据金矿勘查单位面积的钻探数量，初步将中国金矿集区划分为高、中、低工作程度区，高程度区主要分布在中东部地区；除砂金矿外，中国88.12%的岩金（伴生金） 矿探矿深度在500 m 以上，说明探矿钻探验证偏少、偏浅。文章还探讨了中国金矿集区资源找矿潜力，提出了勘查找矿方向和建议，指出中东部老矿山深部、外围和西部金矿集区特别是位于新疆、青海、西藏等地区的，是未来找矿潜力重点区域，未查明资源储量巨大。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10092' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019031" class="biaoti">大别山造山带新县二长花岗岩体地球化学与岩石成因</a>
+																
+								</dd>
+								<dd class="zuozhe">杨春玥，何俊，杨一增，陈福坤</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			132.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019031" target="_blank">10.16108/j.issn1006-7493.2019031</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10092').style.display=='block') document.getElementById('Abstract10092').style.display='none'; else document.getElementById('Abstract10092').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1634</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10092','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (4038KB)
+										(<FONT color=red>
+
+
+
+
+2087
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019031#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019031#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10092" class="white_content zhaiyao">大别造山带位于华北板块与扬子板块交界，出露众多中生代中酸性岩体。文章选取新县花岗岩体为研究对象，通过详细的野外地质调查、锆石U-Pb 同位素定年，以及元素和同位素地球化学测试，研究其地质和地球化学组成特征。结果表明，新县岩体主体为二长花岗岩，按照其结晶粒度可分为三个岩石单元，形成于133~129 Ma 之间，并保存有古元古代继承锆石。岩石具有富硅和富碱特征，属于（弱） 过铝质高钾钙碱性系列，亏损Ba、Sr 等大离子亲石元素和P、Ti 等高场强元素，无显著的Nb-Ta 亏损。在稀土元素配分模式图中，具有富集轻稀土、亏损中稀土、弱富集重稀土元素等特征，并具有明显的Eu 负异常，表明岩浆源区可能为角闪石稳定区域，而非加厚下地壳的石榴子石稳定区，推测岩浆形成于加厚地壳的伸展减薄环境。其全岩&epsilon;Nd(t)值为-20.8~-18.4，二阶段模式年龄值为2.61~2.43 Ga，表明岩浆源区主要由古老的地壳物质构成，如崆岭群和陡岭群。对比新县岩体与邻区千鹅冲、宝安寨等Mo 矿床赋矿岩石可以看出，两者具有相似的地球化学组成特征，暗示着存在密切的成因联系，或属于同源岩浆不同演化阶段的产物。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10093' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019035" class="biaoti">浙北大银山金矿石英闪长岩体的年代学、地球化学特征及其地质意义</a>
+																
+								</dd>
+								<dd class="zuozhe">姜辛，倪培，丁俊英，陈焕元，范明森，李文生，贾飞</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			147.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019035" target="_blank">10.16108/j.issn1006-7493.2019035</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10093').style.display=='block') document.getElementById('Abstract10093').style.display='none'; else document.getElementById('Abstract10093').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1667</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10093','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (4059KB)
+										(<FONT color=red>
+
+
+
+
+2331
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019035#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019035#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10093" class="white_content zhaiyao"><p>浙北大银山金矿位于下扬子被动陆缘与江南古岛弧的接触带附近，为一矽卡岩相关的金矿床。文章对矿区内与矿化密切相关的石英闪长岩开展了主量与微量元素、锆石U-Pb 测年以及Lu-Hf 同位素地球化学研究。研究表明，该岩体为一套高钾钙碱性&mdash;钙碱性、准铝质向过铝质过渡的岩石系列，富集大离子亲石元素（Ba、Rb、K、Sr 等）、亏损高场强元素（Nb、Ta、Ti 等），亏损重稀土元素，Eu 异常不明显，具有类似俯冲带岛弧岩石的特征。同时，该岩体具有较低的Sr/Y值，高Y和Yb含量，表明其岩浆源区的大陆地壳较薄。锆石U-Pb年龄表明，石英闪长岩的206Pb/238U加权平均年龄为144&plusmn;1 Ma。锆石Lu-Hf 同位素数据表明，&epsilon;Hf(t)值为-5.0~-9.9，二阶段Hf 同位素模式年龄在1507~1815 Ma 之间，显示该岩体的源区物质以扬子板块下地壳为主，与长江中下游成矿带多数金矿成矿岩体具有相似的物质来源。大银山金矿与长江中下游地区的金矿化时间相近，其成矿可能受晚中生代古太平洋板块俯冲作用影响，是在陆内断裂坳陷带中不同构造环境下的响应。</p></div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10094' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019042" class="biaoti">越南中部Kontum地块前寒武纪地壳组成和构造演化</a>
+																
+								</dd>
+								<dd class="zuozhe">王方芊，于津海，NGUYEN DinhLuyen，蒋威</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			161.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019042" target="_blank">10.16108/j.issn1006-7493.2019042</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10094').style.display=='block') document.getElementById('Abstract10094').style.display='none'; else document.getElementById('Abstract10094').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1363</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10094','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (10746KB)
+										(<FONT color=red>
+
+
+
+
+1434
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019042#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019042#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10094" class="white_content zhaiyao">越南中部的Kontum 地块是印支地块中前寒武纪变质岩最重要的出露地区之一。该地块由不同时代不同变质程度的岩石组成。该研究通过对该地区主要变质岩的岩石学、地球化学和锆石U-Pb 年代学分析，探讨了Kontum 地块的物质组成以及其形成的构造背景。岩相学和化学成分分析结果表明，这些基底变质岩主要由变质沉积岩和少量的变质火成岩组成。变质沉积岩的原岩主要是硬砂岩和页岩。锆石U-Pb 定年结果显示，这些沉积岩形成于古元古代晚期到新元古代晚期，并大致可以划分为五期沉积盆地的形成和演化，分别对应岛弧环境、被动大陆边缘环境、活动大陆边缘或大陆弧环境、活动大陆边缘&mdash;被动大陆边缘过渡环境和活动大陆边缘的构造背景。二个变质火成岩的原岩分别是拉斑玄武岩和S 型花岗岩，它们分别形成于1424 Ma 和1485 Ma。拉斑玄武岩显示富集Rb、Ba、Sr 等大离子亲石元素，亏损Nb、Ta、Zr、Ti 等高场强元素,符合典型岛弧玄武质岩石的地球化学特征。其锆石的&epsilon;Hf(t)值主要为正值（-1.68~+14.2）， 表明其岩浆起源于亏损的岩石圈地幔。地球化学特征表明其形成于岛弧环境，与第三期沉积沉积作用环境相符。S 型花岗岩具有较高的SiO2、ALK和A/CNK（&gt;1.1），以及中等的稀土含量和中等的Eu 负异常。其原岩岩浆锆石的&epsilon;Hf (t)值变化于+5.97~+12.1，表明源区沉积岩的碎屑主要来自新生地壳。对比显示Kontum 地块与海南岛在中元古代时期很可能曾经相连，在Columbia 超大陆裂解时期处于超大陆的边缘。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                     <div class="wenzhanglanmu">
+                    <A name="地球物理学"></A>地球物理学
+                    </DIV>
+                                                              
+                   
+					<DIV id='art10095' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019070" class="biaoti">赣东北塔前&mdash;赋春成矿带画子山地区地球物理特征及找矿启示</a>
+																
+								</dd>
+								<dd class="zuozhe">林建勇，罗凡，陈辉</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			175.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019070" target="_blank">10.16108/j.issn1006-7493.2019070</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10095').style.display=='block') document.getElementById('Abstract10095').style.display='none'; else document.getElementById('Abstract10095').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+915</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10095','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (2632KB)
+										(<FONT color=red>
+
+
+
+
+1637
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019070#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019070#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10095" class="white_content zhaiyao">画子山地区隶属于赣东北塔前&mdash;赋春成矿带，其具有地质条件复杂，深部成矿条件优越等特点。在复杂的地质条件情况下，对多种地球物理方法进行有机的结合，可较为客观的反映地下深部信息。而物性差异是地球物理方法的应用研究前提，首先对画子山地区的岩石标本进行物性分析。基于物性分析结果，在画子山地区针对性的布设两条（8 线和11 线）重力、磁法及可控源音频大地电磁法综合地球物理剖面，然后结合地质、物性、钻孔等资料对综合剖面进行解译，解译得到重力高值和低阻异常区是由矿化引起，磁异常带由蚀变所引起。最后通过分析综合剖面反映出地下的高密度体、高磁性体和低阻高极化体的分布规律，圈定出找矿的重点区域为万年群牛头岭组上段地层的西南方向，为画子山地区的下一步工作指明方向。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10096' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019065" class="biaoti">注采参数对松辽盆地干热岩物理力学及波动特征的影响</a>
+																
+								</dd>
+								<dd class="zuozhe">崔翰博，唐巨鹏，姜昕彤，邱于曼</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			185.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019065" target="_blank">10.16108/j.issn1006-7493.2019065</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10096').style.display=='block') document.getElementById('Abstract10096').style.display='none'; else document.getElementById('Abstract10096').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+889</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10096','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (5697KB)
+										(<FONT color=red>
+
+
+
+
+907
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019065#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019065#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10096" class="white_content zhaiyao">为探究注采参数对松辽盆地干热岩物理力学及波动特征的影响，对不同注采参数下高温遇水冷却后花岗岩进行纵、横波波速测试试验和抗压强度试验。分别考虑注采参数（岩样温度、水温、高温遇水循环次数） 与岩样物理力学特征（外观形态、峰值强度、弹性模量、泊松比）、波动特征（纵、横波波速） 的关联性，建立不同注采参数下力学特征与波动特征拟合曲线，并研究搁置过程中不同岩样温度、不同水温条件下岩体物理力学及波动特征变化规律。研究发现：（1） 搁置初期，岩样温度越高，质量、纵、横波波速、弹性模量降幅越大；水温升高，质量、纵、横波波速、弹性模量降幅先增大后减小。（2） 对采热过程中岩体物理力学及波动特征影响由大到小的注采参数依次为靶区温度、注水循环次数、注水温度。提升岩样温度、增加注水循环次数，岩样力学与波动特征均逐渐下降，提高注水温度变化规律与其相反；经历600℃高温，岩样纵波波速、横波波速、峰值强度、弹性模量降幅分别达到53.44%、58.02%、66.56%、79.84%，高温遇水循环5 次<br>
+后降幅依次达到33.61%、33.63%、34.22%、56%。（3） 影响岩样力学与波动特征关联性的注采参数由大到小依次为岩样温度、高温遇水循环次数、水温。此研究能够为松辽盆地热采注采参数的选取提供一定参考。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10097' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019039" class="biaoti">白云石有序度与流变特征的研究进展</a>
+																
+								</dd>
+								<dd class="zuozhe">郑重，王勤</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			197.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019039" target="_blank">10.16108/j.issn1006-7493.2019039</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10097').style.display=='block') document.getElementById('Abstract10097').style.display='none'; else document.getElementById('Abstract10097').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1800</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10097','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (1094KB)
+										(<FONT color=red>
+
+
+
+
+2002
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019039#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019039#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10097" class="white_content zhaiyao">白云石CaMg(CO3)2常见于白云岩、灰岩及大理岩中，其稳定的温压范围很广，是研究俯冲隧道变形、全球碳循环和地幔交代作用的重要矿物。白云石的有序度可能与重结晶过程相关，温度是影响白云石有序度的关键因素，压力对白云石有序度的影响较弱。在1~3 GPa 下白云石完全无序的转变温度为1150~1200℃，Fe、Mn、Cd 离子含量的增高可显著降低白云石结构无序化的转变温度。天然变形的白云石常发育由底面c 滑移控制的晶格优选定向。根据白云石的流变律，在天然<br>
+应变速率下（10-15~10-12 s-1），&gt;400℃细粒白云石以扩散蠕变为主；而粗粒白云石以位错蠕变为主，只有在高温下（&gt;600~700℃） 扩散蠕变才成为主控变形机制。分解反应或者动态重结晶可导致白云石流变强度的显著下降，应变集中。白云石c滑移的临界剪应力随温度升高而增大的现象可能与白云石有序度的变化有关，而围压、水逸度和成分对白云石流变的影响尚不清楚，定量研究白云石的有序度与流变学性质的相关性将为追踪碳酸盐岩和大理岩的成岩和变形历史提供新的信息。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                     <div class="wenzhanglanmu">
+                    <A name="其他学科"></A>其他学科
+                    </DIV>
+                                                              
+                   
+					<DIV id='art10098' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019029" class="biaoti">浙江下王渡遗址中晚全新世古环境演变及人类活动初步研究</a>
+																
+								</dd>
+								<dd class="zuozhe">孙珏，马春梅，李永宁，邓云凯，尚广春，黄振辉</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			209.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019029" target="_blank">10.16108/j.issn1006-7493.2019029</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10098').style.display=='block') document.getElementById('Abstract10098').style.display='none'; else document.getElementById('Abstract10098').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1084</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10098','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (3123KB)
+										(<FONT color=red>
+
+
+
+
+1235
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019029#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019029#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10098" class="white_content zhaiyao">通过对浙江宁奉平原下王渡遗址剖面样品的孢粉以及地化元素分析，结合5个AMS14C年代数据及考古学文化分层，揭示了河姆渡晚期文化时期及良渚时期该遗址所在区域环境变化及人类活动响应。研究表明：该遗址区温暖湿润的气候条件为河姆渡先民的定居创造了条件，植被面貌以常绿落叶阔叶混交林为主。孢粉及地化元素等证据表明中全新世的海侵使得该遗址区发生了一次文化中断，海洋的影响从河姆渡文化第四期开始逐渐消退。从这一时期开始，草本植物花粉占比很大程度地超过乔灌木植物花粉，特别是粒径不小于37 &mu;m禾本科花粉含量的增加，推测为栽培作物类型。花粉信号揭示了人类活动对自然环境的改造开始逐渐加强，在下王渡遗址区附近可能出现有一定规模的水稻种植区。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10099' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019058" class="biaoti">鄂尔多斯盆地北部巴音青格利&mdash;苏台庙地区中侏罗统直罗组下段沉积特征及其铀成矿意义</a>
+																
+								</dd>
+								<dd class="zuozhe">张宾，刘红旭，丁波，易超，张艳</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			218.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019058" target="_blank">10.16108/j.issn1006-7493.2019058</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10099').style.display=='block') document.getElementById('Abstract10099').style.display='none'; else document.getElementById('Abstract10099').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+1237</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10099','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (3512KB)
+										(<FONT color=red>
+
+
+
+
+1409
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019058#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019058#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10099" class="white_content zhaiyao">鄂尔多斯盆地北部中侏罗统直罗组下段是砂岩型铀矿的主要赋矿层位，含矿层砂体的成因类型、几何形态和物性特征约束着砂岩型铀矿矿体的规模和空间分布。前人对盆地北东部赋矿砂体的成因、三维几何形态、沉积成岩作用控制下的砂体物性特征等作了深入细致的研究，有效支撑了北东部砂岩型铀矿的高效勘探。可是陆相沉积具有相变快、地区沉积差异显著的特征，盆地北部西侧的巴音青格利&mdash;苏台庙地区J2z1的沉积环境、砂体成因和空间展布尚不明确。为了扩大找矿空间，文章基于35 口钻井5300 m 直罗组下段的岩心、测井资料，在盆地北部西侧外围地区开展了钻孔岩心观察、镜下鉴定、单井分析、连井剖面分析以及含砂率等值线分析工作。研究认为：（1） 巴音青格利&mdash;苏台庙地区直罗组下段的砂岩类型主要为中&mdash;粗粒岩屑长石砂岩和长石岩屑砂岩；（2） 研究区内主要发育三角洲平原亚相，可进一步细分为分支河道、决口扇、分流间湾以及沼泽和泥沼微相；（3） 从含矿建造、铀源特征以及构造特征分析认为研究区东部成矿潜力较大，有必要<br>
+进一步开展勘查工作。上述认识为西部外围地区的砂岩型铀矿勘探提供了地质支撑。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+												  					  					                      
+                   
+					<DIV id='art10100' class=noselectrow>
+						<div class="wenzhang">
+							<dl>
+							<dd>
+																	<a target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019034" class="biaoti">城市地下多种地质资源开发的相互影响模式研究</a>
+																
+								</dd>
+								<dd class="zuozhe">周丹坤，李晓昭，马岩，葛伟亚</dd>
+								<dd class="kmnjq">
+									2020, 26(2):&nbsp;
+																			231.&nbsp;
+																		DOI: <a href="https://doi.org/10.16108/j.issn1006-7493.2019034" target="_blank">10.16108/j.issn1006-7493.2019034</a>								</dd>
+								<dd class="zhaiyao">
+									<img src="https://geology.nju.edu.cn/images/1006-7493/abstract2.png" width="16" height="16" /> 
+										<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract10100').style.display=='block') document.getElementById('Abstract10100').style.display='none'; else document.getElementById('Abstract10100').style.display='block'">摘要</a> 
+										( <FONT color=red>
+
+
+
+
+724</FONT> )&nbsp;&nbsp;
+																														<img src="https://geology.nju.edu.cn/images/1006-7493/pdf.png" width="16" height="16" />
+										<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','10100','https://geology.nju.edu.cn','2020','1239');return false;">PDF</a> (2728KB)
+										(<FONT color=red>
+
+
+
+
+1486
+
+</FONT>)&nbsp;&nbsp; 
+										
+																				
+								</dd>
+								<dd class="doih">
+																																																	<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019034#RelatedCitationTab">相关文章</a> | 
+										<a class="txt_zhaiyao3" target="_blank" href="https://geology.nju.edu.cn/CN/10.16108/j.issn1006-7493.2019034#MetricsTab">计量指标</a>
+																		
+									
+								</dd>
+								
+								<div id="Abstract10100" class="white_content zhaiyao">城市地下普遍蕴藏着地下空间、地下水、浅层地热能和地质材料4 种地质资源。它们共生共存于同一地质环境系统中，彼此之间相互联系，一种资源的开发可能会对其它资源的开发潜力产生显著影响。为充分发挥地下各种资源对城市可持续发展的支撑作用，减少资源开发之间的冲突，城市地下开发的观念需要从片面的满足&ldquo;一时一己&rdquo;之需的单一资源开发转变为全局的多资源兼顾的协同开发。本文通过国内外文献调研，识别和概化出了9 种城市地下开发过程中地质资源相互影响的典型模式，总结出其相互影响具有互馈性、连锁性和动态变化性的特征，并列举了一些多种地质资源协同开发的典型案例，以期为城市地下开发效益的最大化提供支撑。</div>
+																
+								
+							</dl>
+						</div>
+					</DIV>
+
+																	</form>
+				</div>	
+			<!--目录end-->	
+			</ul>
+		</div>
+	</div>
+	<!--左end-->
+	
+	<script language="javascript">
+			$(document).ready(function () {
+			$("#lw").load("../../CN/model/gyx.htm");
+			});
+</script>
+
+
+<div class="right-sidebar">
+<!--办公-->
+<div class="office_list border border-radius">
+	<div class="title_1">在线办公</div>
+	<ul>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zztg.jpg"></a></li>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zzcg.jpg"></a></li>
+		<li><a href="http://gxdzxbauthor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zjsg.jpg"></a></li>
+		<li><a href="http://gxdzxbeditor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/bjbg.jpg"></a></li>
+		<li><a href="http://gxdzxbeditor.manuscriptcloud.com" target="_blank"><img src="https://geology.nju.edu.cn/images/1006-7493/images/zbbg.jpg"></a></li>
+	</ul>		
+</div>
+<!--办公end-->
+<div class="tab_list2 border border-radius">
+	<div class="title_1">信息公告</div>
+		<ul style="height:245px;">
+		<div id="lw"></div>
+		</ul>
+	<div class="gd"><a href="../news/folder.do?folderId=1">更多&gt;&gt;</a></div>
+</div>
+
+<div class="tab_list border border-radius">
+		<div class="title_1"><i class="glyphicon glyphicon-link"></i> 友情链接</div>
+		<ul style="height:290px;">
+		 													<li class="icon_list1">
+			<a href="https://www.nju.edu.cn/" target="_blank" title="南京大学">
+			南京大学
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geojournals.cn/default.aspx" target="_blank" title="中国地学期刊门户网">
+			中国地学期刊门户网
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://earth.scichina.com/" target="_blank" title=" 中国科学D辑">
+			 中国科学D辑
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.annualreviews.org/journal/earth" target="_blank" title=" Annual Review of Earth and Planetary Sciences">
+			 Annual Review of Earth and Planetary Sciences
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.journals.elsevier.com/earth-science-reviews/" target="_blank" title="Earth-Science Reviews">
+			Earth-Science Reviews
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="https://pubs.geoscienceworld.org/geology" target="_blank" title=" Geology">
+			 Geology
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geojournals.cn/dzxben/ch/index.aspx" target="_blank" title="Acta Geologica Sinica (English Edition)">
+			Acta Geologica Sinica (English Edition)
+			</a>
+			</li>
+																		<li class="icon_list1">
+			<a href="http://www.geosociety.org.cn/" target="_blank" title=" 中国地质学会">
+			 中国地质学会
+			</a>
+			</li>
+																																																																																			</ul>
+		<div class="gd"><a href="../column/column7.shtml">更多...</a></div>
+</div>
+
+
+</div>	
+	
+</div>
+</div>
+<!--中间end-->
+
+<!--底部-->
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('82703b9c22ab44e5b835ad1b9dac88fb')</script>
+<!--底部-->
+<div class="footer">
+<div class="banquan">
+		版权所有 &copy; 《高校地质学报》编辑部<br>
+	地址：南京市栖霞区仙林大道163号， 南京大学朱共山楼317室　邮编：210023　<br>	电话：025-83594340　  Email：gxdzh@nju.edu.cn<br>	技术支持：<a href="http://www.magtech.com.cn" target="_blank" class="baise">北京玛格泰克科技发展有限公司</a><br>
+	<script>record('82703b9c22ab44e5b835ad1b9dac88fb')</script>   
+				总访问量 <label id="ipVisitsSum"></label>, 
+				今日访问 <label id="ipDaySum"></label>, 
+				在线人数 <label id="currentOnLine"></label>
+</div>	
+</div>
+<!--底部end-->
+
+<!--返回顶部-->
+<div class="top_web" id="backtop" style="display:block;">
+    <span class="glyphicon glyphicon-menu-up" aria-hidden="true" ></span>
+</div>
+<script type="text/javascript">
+    $(document).ready(function(){
+        $("#backtop").hide();
+        $(window).scroll(function () {
+            if ($(this).scrollTop() >50) {
+                $('#backtop').fadeIn();
+            } else {
+                $('#backtop').fadeOut();
+            }
+        });
+        $('#backtop').click(function () {
+            $('body,html').animate({
+                scrollTop: 0
+            }, 500);
+        });
+        $("pre").addClass("prettyprint");
+        prettyPrint();
+    });
+</script>
+<!--返回顶部end-->	
+
+</BODY>
+<!--图片显示  弹出窗口-->
+<link rel="stylesheet" href="https://geology.nju.edu.cn/js/colorbox/colorbox.css" />
+<script src="https://geology.nju.edu.cn/js/colorbox/jquery.colorbox.js"></script>
+<!--图片显示  弹出窗口   结束-->
+</HTML>

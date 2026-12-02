@@ -1,0 +1,2813 @@
+Figure 3. Sandy channel or possibly a river delta foreset bed belonging to the Glenns Ferry Formation (Tgf). Sage brush in 
+foreground are approximately 0.5 m (1.6 ft) tall. 
+Figure 1. Light-brown, ﬁnely bedded, Bonneville Flood slack-water silt and clay deposit with soil cover and colluvium apron at the 
+base of the cliﬀ.
+Figure 2. Aggregate pit showing typical appearance of gravel deposits of the Oregon Slope (Qgos).
+1 m (3.28 ft)
+2 m (6.56 ft)
+m
+mata
+Qal
+Qaf
+Qac
+Qafo
+Qat1
+Qat2
+Qat3
+Qgos
+Qls
+Tgf
+Tch
+Tvu
+Tsu
+Tgfm
+Qau
+Tpc
+Tp
+SYMBOLS
+Contact: solid where certain; dashed where approximately located.
+Normal fault: ball and bar on downthrown side; dotted where concealed.
+Strike and dip of bedding.
+Head or main scarp of landslide; hatchures point downscarp. 
+Approximate extent of the Bonneville Flood slack-water at maximum 
+stage, 760 m (2,493 ft) elevation (O’Connor, 1993); hachures point 
+towards lower elevations.
+B
+74
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LOCATION OF FIELD OBSERVATIONS
+Weiser South Quadrangle
+Extent of LiDAR coverage as of 10/2023
+The IGS does not guarantee this map or digital data to be free of 
+errors nor assume liability for interpretations made from this 
+map or digital data, or decisions based thereon. 
+DOGAMI – This product is for informational purposes and may 
+not have been prepared for or be suitable for legal, engineering, 
+or surveying purposes.  Users of this information should review 
+or consult the primary data and information sources to ascertain 
+the usability of the information. This publication cannot 
+substitute for site-speciﬁc investgations by qualiﬁed practioners. 
+Site-speciﬁc data may give results that diﬀer from the results 
+shown in the publication.
+Base Map Credit
+Topographic base modiﬁed from digitally scanned 
+1:24,000-scale USGS paper map, compiled from aerial 
+photographs taken in 1950. 
+Transverse Mercator projection. 1927 North American Datum. 
+10,000-foot grid ticks: State Plane Coordinate System, Idaho 
+West Zone and Oregon South Zone.
+1000-meter grid ticks: Universal Transverse Mercator, zone 11.
+Shaded relief from 10 m DEM.
+Declination from NOAA National Geophysical Data Center.
+Field work conducted in 2022.
+This geologic map was supported by the U. S. Geological 
+Survey, National Cooperative Geologic Mapping 
+Program, under assistance Award No. G22AC00357. The 
+views and conclusions contained in this document are 
+those of the authors and should not be interpreted as 
+necessarily representing the oﬃcial policies, either 
+expressed or implied, of the U.S. Government.
+Digital cartography by Jonathan Sandquist, 
+Nathan Hopkins, and Linda Tedrow at the Idaho 
+Geological Survey’s Digital Mapping Lab.
+Technical review by Russell Di Fiori and Claudio Berti.
+Map version 12-28-2023.
+This map can be downloaded in PDF format from 
+www.idahogeology.org
+www.oregon.gov/dogami
+REFERENCES 
+Brooks, H.C., McIntyre, J.R., and Walker G.W., 1976, Geology of the Oregon 
+part of the Baker 1 x 2 degree quadrangle: Oregon Department of Geology 
+and Mineral Industries Geologic Map Series 7, scale 1:250,000.
+Cohen, K.M. and Gibbard, P.L., 2016, Global chronostratigraphical correlation 
+table for the last 2.7 million years v.2016. Subcommission on Quaternary 
+Stratigraphy, International Commission on Stratigraphy, Cambridge.
+Feeney, D.M., Barton, M.D., and Hopkins, N.R., 2023a, Geologic map of the 
+Birding Island quadrangle, Payette County, Idaho: Idaho Geological Survey 
+Digital Web Map 216, scale 1:24,000.
+Feeney, D.M., McClaughry, J.D, Ferns, M.L., and Barton, M.D, 2023b, 
+Geologic map of the Payette quadrangle, Payette County, Idaho and 
+Malheur County, Oregon: Idaho Geological Survey Digital Web Map 215 
+and Oregon Department of Geology and Mineral Resources Geologic Map 
+Series 132, scale 1:24:000.
+Fitzgerald, J.F., 1981, Geology and basalt stratigraphy of the Weiser embay-
+ment, west-central Idaho: University of Idaho Ph.D. dissertation, 121 p.
+Fitzgerald, J.F., 1982, Geology and basalt stratigraphy of the Weiser embay-
+ment, west-central Idaho, in Bill Bonnichsen and R.M. Breckenridge, eds., 
+Cenozoic Geology of Idaho: Idaho Bureau of Mines and Geology Bulletin 
+26, p. 103-128.
+Gilluly, J., 1937, Geology and mineral resources of the Baker Quadrangle, 
+Oregon: U.S. Geological Survey Bulletin 879, scale 1:125,000.
+Hart, W.K., and Brueseke, M.E., 1999, Analysis and dating of volcanic horizons 
+from Hagerman Fossil Beds National Monument and a revised interpreta-
+tion of eastern Glenns Ferry Formation chronostratigraphy: unpublished 
+National Park Service Report 1443-PX9608-97-003, 37 p. Available from: 
+Hagerman Fossil Beds National Monument, PO Box 570, 221 North State 
+Street, Hagerman, ID 83332.
+Link, P.K., McDonald, H.G., Fanning, C.M., and Godfrey, A.E., 2002, Detrital 
+zircon evidence for Pleistocene drainage reversal at Hagerman Fossil Beds 
+National Monument, central Snake River Plain, Idaho, in Bonnichsen, Bill, 
+White, C.M., and McCurry, Michael, eds., Tectonic and Magmatic Evolu-
+tion of the Snake River Plain Volcanic Province: Idaho Geological Survey 
+Bulletin 30, p. 105-119.
+Idaho Department of Water Resources (IDWR), 2022, Wells and groundwater 
+management webapp viewer. Available at: https://idwr.maps.arcgis.com/ 
+a p p s / w e b a p p v i e w e r / i n d e x . h t m l ? i d = c 9 c 6 5 a 6 3 6 a d b 4 7 8 f -
+bc63057bc267d741 (accessed October 5th, 2022).
+Idaho Geological Survey (IGS), 2022, Oil and gas webmap. Available at: 
+https://idahogeology.org/WebMap/ (accessed November 10, 2022).
+Janecke, S.U., and Oaks, R.Q., Jr., 2011, Reinterpreted history of latest Pleisto-
+cene Lake Bonneville: Geologic setting of threshold failure, Bonneville 
+ﬂood, deltas of the Bear River, and outlets for two Provo shorelines, south-
+eastern Idaho, USA, in Lee, J., and Evans, J.P., eds., Geologic Field Trips to 
+the Basin and Range, Rocky Mountains, Snake River Plain, and Terranes of 
+the U.S. Cordillera: Geological Society of America Field Guide 21, 
+p. 195-222.
+Kirkham, V.R.D., 1931, Snake River downwarp: Journal of Geology, v. 39, 
+no. 5, p. 456-482. 
+Lane, E.W., 1947, Report of the subcommittee on sediment terminology: Trans-
+actions of the American Geophysical Union, v. 28, no. 6, p. 936-938.
+Madin, I.P., and Ferns, M.L., 1997, Geologic map of the Malheur Butte quad-
+rangle, Malheur County, Oregon: Oregon Department of Geology and 
+Mineral Resources Open File report 97-2, scale 1:24,000.
+Malde, H.E., 1968, The catastrophic Late Pleistocene Bonneville Flood in the 
+Snake River Plain, Idaho; U.S. Geological Survey Professional Paper 596, 
+p. 1-52.
+McKee, E.D., and Weir, G.W., 1953, Terminology for stratiﬁcation and cross 
+stratiﬁcation in sedimentary rocks: Geological Society of America Bulletin, 
+v. 64, p. 381-390.
+O’Connor, J.E., 1993, Hydrology, hydraulics, and geomorphology of the 
+Bonneville Flood: Geological Society of America Special Paper 274, 83 p.
+Oregon Department of Geology and Mineral Industries (DOGAMI), 2022, 
+Mineral Land Regulation and Reclamation, Oil and gas well log index. 
+Available at: https://www.oregon.gov/dogami/mlrr/Pages/oilgas-logs.aspx 
+(accessed October 17, 2022).
+Oregon Water Resources Department (OWRD), 2022, Well report mapping 
+tool. Available at: https://apps.wrd.state.or.us/apps/gw/wl_well_report_map 
+/Default.aspx (accessed October 5, 2022).
+Repenning, C.A., Weasma, T.R., and Scott, G.R., 1995, The early Pleistocene 
+(latest Blancan-earliest Irvingtonian) Froman Ferry fauna and history of the 
+Glenns Ferry Formation, southwestern Idaho: U.S. Geological Survey Bulle-
+tin 2105, 86 p.
+Savage, C.N., 1961, Geology and mineral resources of Gem and Payette 
+counties: Idaho Bureau of Mines and Geology County Report 4, 50 p., scale 
+1:125,000.
+Soil Survey Staﬀ, Natural Resources Conservation Service, U.S. Department of 
+Agriculture, 2023, Web soil Survey. Available at: http://websoilsurvey.sc. 
+egov.usda.gov/ (accessed February 13, 2023).
+Thompson, R.S., 1991, Pliocene environments and climates of the Western 
+United States: Quaternary Science Reviews, v. 10, p. 115–132.
+Walker, J.D., and Geissman, J.W., compilers, 2022, Geologic Time Scale v. 6.0, 
+Geological Society of America.
+Wood, S.H., 1994, Seismic expression and geological signiﬁcance of a lacus-
+trine delta in Neogene deposits of the Western Snake River Plain, Idaho: 
+American Association of Petroleum Geologists Bulletin, v. 78, no. 1, 
+p. 102-121.
+Wood, S.H., 2019, Multiple basalt sill intrusions into the Miocene Payette/Drip 
+Springs and lower Chalk Hills Formation sediments, 1.4-2.4 km deep 
+beneath Ontario, Oregon: Identiﬁcation and signiﬁcance for western Snake 
+River plain stratigraphy: The Geologic Society of America Abstracts with 
+programs, Vol. 51.
+DESCRIPTION OF MAP UNITS 
+Grain-size classiﬁcation of unconsolidated sediment and consolidated 
+sedimentary rocks employs the Wentworth scale (Lane, 1947), and bedding 
+thickness is after McKee and Weir (1953). Where possible grain sizes are 
+listed in order of decreasing abundance, otherwise listed in decreasing 
+grain size. Time scale is from the Geological Society of America (Walker 
+and Geissman, 2022) integrated with the global chronostratigraphical 
+correlation table for the last 2.7 million years (Cohen and Gilbert, 2016). 
+Measurements are given in abbreviation of metric units (e.g., dm=decime-
+ter). Unit thicknesses, distances, and elevations are in both metric and 
+English units.
+MAN-MADE DEPOSITS 
+Made ground (late Holocene)—Riprap, gravel, sand, silt, clay, and concrete 
+emplaced by anthropogenic activities. Natural materials are locally 
+derived. Includes ﬁlls for road base for Highway 95, bridge abutments, and 
+railroad subgrade more than 2 m (7 ft) above the surrounding landscape. To 
+emphasize the underlying geology, municipal and rural infrastructures 
+(most roads, buildings, canals, foundations, bridges, or small-scale modi-
+ﬁed ground) were not mapped.
+Modiﬁed alluvium and terrace deposits related to agricultural development 
+(late Holocene)—Land excavated around streams emerging from the 
+Oregon Slope to create ﬂat farmland. Land has been excavated to an eleva-
+tion just above the stream, which has largely been diverted to canals during 
+this process. The surface of mata is a sifted sand to clay mix of terrace and 
+alluvium deposits. Most of these areas are found in the third terrace (Qat3) 
+above Dead Ox Flat in the state of Oregon, though two shallower mata 
+zones are found in the Glenns Ferry Formation (Tgf). Excavation is 2 to 4 m 
+(6 to 12 ft), and walls tend to be very steep. Modiﬁed land is readily 
+mapped from LiDAR-derived imagery. It is not clear where the excavated 
+sediments were redistributed.
+ALLUVIAL DEPOSITS
+Stream alluvium (Holocene to Late Pleistocene)—Unconsolidated, well- to 
+moderately-sorted, compositionally diverse, sand, silt, gravel, cobbles, and 
+clay deposited in channels, levees, and ﬂood plains by rivers, tributary 
+streams, and ephemeral streams. Thickness up to 15 m (50 ft) along the 
+Snake River, up to 10 m (34 ft) along the Weiser River, and up to 5 m (18 ft) 
+in tributary streams. The surface of ﬂoodplain deposits of the Snake and 
+Weiser rivers have been heavily modiﬁed by agricultural practices.
+Alluvial-fan deposits (Holocene to Late Pleistocene)—Crudely stratiﬁed sand, 
+silt, and clayey-gravel in lightly dissected to undissected fans emerging 
+from streams and ephemeral drainages from local highlands onto the 
+plains. Thickness ranges from 2 to 20 m (6 to 66 ft).
+Alluvium and colluvium (Holocene to Late Pleistocene)—Sand and clayey-silt 
+in the form of debris aprons, wedges, small alluvial fans, and deposited 
+along ephemeral streams and in dry drainages. Little to no sorting or 
+bedding. Thickness varies but no more than 3 m (10 ft).
+Older alluvial fan deposits (Pleistocene)—Moderate to highly dissected 
+remnant fan deposits of sand, silt, clay, and gravel. Base is diﬃcult to 
+discern from neighboring units, unit contains light soil development and is 
+deﬁned mostly based on morphological expression in LiDAR derived 
+imagery. Maximum 15 m (50 ft) thick.
+Stream alluvium, terraces, and man-made deposits, undivided (Quaterna-
+ry)—Appears in cross section only; individual units of modern stream 
+alluvium and gravels are too thin to subdivide in the cross section at this 
+scale.
+BONNEVILLE FLOOD SLACK-WATER DEPOSITS
+Around 17.4 ka (Janecke and Oaks, 2011), Utah’s Lake Bonneville 
+overﬂowed and incised its banks at Red Rock Pass in southeast Idaho. The 
+subsequent draining of the lake lead to a cataclysmic ﬂood along the Snake 
+River Plain (Malde, 1968). After tearing through southern Idaho, the 
+Bonneville Flood waters were constricted and temporarily impinged at 
+Farewell Bend, 20 km (12 mi) to the northwest of the quadrangle, where the 
+wide and shallow Snake River Plain meets the narrow and deep Hells 
+Canyon. From this point the voluminous and raging ﬂood waters were 
+backed-up and transformed into an enormous slack-water pond, impeding 
+the ﬂows of Snake, Weiser, Payette, Boise, Malheur rivers, and numerous 
+other minor drainages. Slack-waters of the Bonneville Flood inundated 
+these drainages to a minimum elevation of 742 m (2,435 ft) and a 
+maximum of 760 m (2,493 ft) (O’Connor, 1993) resulting in the deposition 
+of up to 6 m (19 ft) of brown to dark-brown clay, silt, and sand (Figure 1). 
+The sediments are massive to ﬁnely laminated and bury older soils 
+developed in the underlying deposits. Locations below 760 m (2,493 ft) 
+elevation in the map area may contain remnant Bonneville Flood 
+slack-water deposits, which have not been eroded by younger ﬂuvial 
+systems. To maximize the utility of the map, we show units underlying the 
+Bonneville Flood deposits and denote with a line on the map the upper 
+limit of the Bonneville Flood slack-water (see symbols).
+ALLUVIAL TERRACE DEPOSITS
+Pleistocene to Holocene alluvial terraces are composed of moderately 
+sorted gravely sand, silt, and clay. Gravel clasts are rounded to sub-rounded 
+pebbles, cobbles, and some boulders. Clast lithologies are diverse: mostly 
+composed of granitic rocks, felsic volcanic rocks, quartzites, and maﬁc 
+volcanic rocks. The terrace sequence records long-term episodic incision of 
+the western Snake River Plain, which was largely driven by glacial climate 
+ﬂuctuations during the Pleistocene, and potentially minor inﬂuences from 
+local tectonics.
+First alluvial terrace deposits (Holocene to Late Pleistocene)—Lightly dissect-
+ed and continuous surface 2 to 6 m (6 to 20 ft) above the Payette and Weiser 
+rivers. Moulton, Greenleaf, Bissell loam, Owyhee Silt series are present 
+(Soil staﬀ survey, 2023). Unit varies in thickness from 3 to 8 m (10 to 26 ft). 
+Surface highly modiﬁed by agricultural practices.
+Second alluvial terrace deposits (Late Pleistocene)—Light to moderate dissec-
+tion, mostly continuous surface 9 to 19 m (30 to 62 ft) above the Payette and 
+Weiser rivers. Unit has a slight surﬁcial gradient (1 to 3 degrees) down 
+towards the river for the deposits found on Dead Ox Flats and south of 
+Weiser River. Nyssaton silt, Owyhee silt loam, Greenleaf series soils (Soil 
+staﬀ survey, 2023) are present. Thickness up to 16 m (52 ft). Surface highly 
+modiﬁed by agricultural practices.
+Third alluvial terrace deposits (Late Pleistocene)—Moderately dissected, 
+continuous surface found between Dead Ox Flat and Oregon Slope and on 
+two perched surfaces north of the Weiser River. Surface is 20 to 28 m (65 to 
+92 ft) above the Snake River and 32 to 35 m (105 to 115 ft) above the 
+Weiser River. Greenleaf, McLoughlin, Lolaliota sandy loam, Owyhee silt 
+loam soils series are present (Soil staﬀ survey, 2023). Thickness as much as 
+12 m (39 ft). Surface highly modiﬁed by agricultural practices.
+HIGH GRAVELS
+Gravel of the Oregon Slope (Middle to Late Pleistocene)—Gravel, sand, and 
+silt forming the planar Oregon Slope. The Oregon Slope dips shallowly to 
+the east. Unit is equivalent to the Intermediate terrace deposits of the 
+Malheur Butte quadrangle (Madin and Ferns, 1997). Cobble- and 
+pebble-size clasts are granite, Tertiary porphyritic felsic intrusive rock, 
+quartzite, black chert, and aphyric basalt (Figure 2). Since there are not 
+proximal chert bearing formations in Idaho, the chert is likely derived from 
+the Elkhorn Ridge Formation in the Blue Mountains of Oregon to the north-
+west. The headwaters and tributary drainages of the Burnt River pass 
+through large segments of the Elkhorn Ridge Formation (Gilluly, 1937; 
+Brooks and others, 1976), however the mouth of the river is currently 
+located 32 km (20 mi) northwest of the Oregon Slope. The mouth of the 
+Malheur River divides the gravel of the Oregon Slope in two, but neither the 
+headwaters nor any tributary streams of the Malheur River access any 
+signiﬁcant chert bearing deposits. Therefore, gravel of the Oregon Slope 
+may represent an older stage of the Burnt River or record a time when the 
+Malheur River was capturing more northerly drainages which would access 
+the Elkhorn Ridge Formation. The porphyritic felsic volcanic clasts are 
+unique in provenance to Idaho. The gravel of Oregon Slope deposit reﬂects 
+the mixing of multiple drainage systems; the Snake River of Idaho and 
+possibly either, or both, an early stage of the Burnt River and/or the Malheur 
+River of Oregon. Thickness varies but is generally less than 15 m (50 ft) as 
+measured from water well data (OWRD, 2022).
+MASS-MOVEMENT DEPOSITS
+Landslide deposit (Holocene)—Clay- to pebble-sized debris in a rotational 
+slide. Rotational block of poorly indurated Chalk Hills Formation sliding 
+onto the Snake River ﬂoodplain. Transverse cracks and ridges are visible in 
+the ﬁeld, aerial imagery, and in LiDAR-derived imagery. Thickness is 
+diﬃcult to determine but likely less than 12 m (40 ft).
+SEDIMENTARY DEPOSITS
+Idaho Group
+Glenns Ferry Formation (Pliocene)—Coarse to ﬁne arkosic sandstone, 
+siltstone, claystone, rare pebble-cobble conglomerate, and silicic ash tuﬀs. 
+Lightly consolidated and poorly to well indurated. Generally ﬂat lying to 
+dipping less than 5 degrees. Exposures of the Glenns Ferry Formation in the 
+quadrangle are generally limited, however, decent exposures can be found 
+in old sand extraction pits in the southeast corner of the map in Idaho 
+(Figure 3). Exposures show buﬀ to tan, medium- to ﬁne-grained sand and 
+lesser silt with orange to burnt-orange Liesegang banding throughout. 
+Bedding is mostly massive but large scale, 30 m (98 ft) long cross beds can 
+be seen in Figure 3. The sandy cliﬀs of the Glenns Ferry Formation in Idaho 
+are considered the sand-fronts of progradational deltas (Wood, 1994). Well 
+logs and high-resolution 2-D seismic reﬂection data indicate that the sandy 
+cliﬀs overlie progradational clinoform beds of clay, silt, and ﬁne sand at 
+depth. Water-well data from the state of Oregon conﬁrm most of the forma-
+tion in the quadrangle is brown clay to silt with rare sand layers (OWRD, 
+2022). In aerial imagery The Glenns Ferry Formation appears as a banded 
+unit with alternating 3 to 5 meter (10 to 16 ft) horizons of light-tan and faint 
+maroon. The maroon sections are produced by iron and manganese 
+staining or cementation in coarse-grained sands (see description below). In 
+Oregon, 5 km (3 mi) west of the quadrangle along state highway 201 on a 
+bend in the Snake River a landslide created a 70 m (230 ft) exposure of 
+ﬁne-grained lacustrine Glenns Ferry Formation, with multiple thin ash beds, 
+conglomerates, and sand. Dates from two of the ten ashes present revealed 
+zircon ﬁssion track ages of 3.3 ± 1.0 Ma (middle) and 5.5 ± 0.4 Ma (base) 
+(Thompson, 1991). At the Hagerman Fossil beds, near the type locality of 
+The Glenns Ferry Formation ash beds are dated from 4.2 to 3.2 Ma 
+(40Ar/39Ar on ash Hart and Brueseke, 1999; Link and others, 2002). The 
+youngest Glenns Ferry Formation is the Fromans Ferry marsh deposit found 
+50 km (31 mi) to the south, near Marsing, Idaho. Based on fossil assem-
+blage the Fromans Ferry deposit is bracketed from 1.5 to 1.67 Ma (Repen-
+ning and others, 1995). From the ash dates of Thompson (1991) and the 
+type of deposits seen we interpret the Glenns Ferry Formation present in this 
+quadrangle to be Pliocene in age. Unit thickness as mapped is 183 m (600 
+ft). If the lower ﬁne-grained progradational delta beds interpreted from 
+geophysical data were to be included in the unit would be as much as 600 
+m (1,969 ft) thick (see alternative Tch-Tgf contact in cross sections).
+Manganese-stained sandstone beds of Glenns Ferry Formation— 
+Black-stained arkosic sandstone cemented with manganese oxide. Sand 
+grains are subangular to well-rounded and coarse. Massively bedded, and 
+typically less than 2 m (6 ft) thick. May be equivalent to black sand found 
+in water well data.
+Chalk Hills Formation (late Miocene)—White to light-tan tuﬀaceous silt and 
+clay. Only the upper part of unit crops out in the quadrangle. Well consoli-
+dated with light to no induration. Exposure is poor. Interpreted from oil and 
+gas wells and water wells as abundant appearance of “blue clay” (IDWR, 
+2022; OWRD, 2022).
+Poison Creek Formation (late Miocene)—Interpreted from oil and gas wells, 
+2-D seismic data, and regional mapping (Feeney and others, 2023a, b). 
+Appears in cross section only.
+Payette Formation (late to middle Miocene)—Interpreted from oil and gas 
+wells, 2-D seismic data, and regional mapping (Feeney and others, 2023a, 
+b). Appears in cross section only.
+VOLCANIC ROCKS
+Volcanic rocks, undiﬀerentiated (Miocene)—Interpreted from regional 
+mapping and 2-D seismic data. Appears in cross section only.
+INTRUSIVE ROCKS
+Sill rocks, undiﬀerentiated (Pliocene? to Miocene)—Interpreted from 2-D 
+seismic data. Appears in cross section only.
+STRUCTURE 
+There are two concealed normal faults present in the map. The fault on the 
+east side of the Snake River plain is interpreted from the oﬀsetting of young-
+er Glenns Ferry Formation (Tgf) cliﬀs on the west in Oregon and older Chalk 
+Hills Formation (Tch) on the east in Idaho. The second fault in the southern 
+part of the map was identiﬁed from a north-south 2-D seismic line. The 
+seismic line indicates this fault is the northeastern half of a northwest trend-
+ing horst that continues southeast into the Payette quadrangle (Feeney and 
+others, 2023b). The northwest trend of the faults is interpreted from the 
+shallow dip of the fault in seismic data and following trends seen in region-
+al structures (Fitzgerald, 1982).
+INTRODUCTION
+The geologic map of the Weiser South 7.5' quadrangle depicts rock units 
+exposed at the surface or underlying a thin cover of soil or colluvium; 
+alluvial and man-made deposits are depicted where they form signiﬁcant 
+mappable units. This map is the result of ﬁeld work performed in the 
+summer and autumn of 2022 by Feeney and McClaughry and from unpub-
+lished mapping in the state of Oregon conducted by Mark L. Ferns. This 
+map was produced concurrently with the geologic map of the Payette 7.5' 
+quadrangle (Feeney and others, 2023b). Previously published work in the 
+area includes Kirkham (1931; Idaho side), Savage (1961; Idaho side), 
+Brooks and others (1976; Oregon side) and Fitzgerald (1981; Idaho side). 
+Water well data (IDWR, 2022; OWRD, 2022) Oil and Gas logs (IGS, 2022; 
+DOGAMI 2022), and 2-D seismic lines were used to support subsurface 
+interpretations. Soils information was accessed via the USDA Natural 
+Resources Conservation Service Web Soil Survey (Soil Survey Staﬀ, 2023).
+The Weiser South 7.5' quadrangle is underlain by the Pliocene to Miocene 
+sedimentary rocks of ancient Lake Idaho. Regional geothermal and petro-
+leum well information and geophysical data indicate Tertiary igneous 
+intrusions and volcanic rocks are interbedded with and underlie the Lake 
+Idaho sedimentary rocks at depth (Wood, 2019). In the southwestern part of 
+the map area the Lake Idaho sedimentary deposits are overlain by Early to 
+Middle Pleistocene gravels. The Snake River Plain is the path of the Late 
+Pleistocene Bonneville Flood, and the quadrangle includes remnants of 
+Bonneville Flood slack-water deposits. Quaternary alluvial deposits related 
+to the modern Snake and Weiser rivers are prominent features, as well as 
+Quaternary alluvial fans, a landslide, and man-made deposits.
+CORRELATION OF MAP UNITS
+Volcanic 
+Rocks
+Tvu*
+Intrusive
+Rocks
+Tsu*
+Man-made
+Deposits
+m
+mata
+Mass-Movement
+Deposits
+Qls
+*appears in cross section only
+Sedimentary
+Deposits
+Tp*
+Tgf
+Tch
+Tpc*
+Tgfm
+Idaho Group
+Holocene
+Pleistocene
+Pliocene
+QUATERNARY
+TERTIARY
+Miocene
+Alluvial Deposits
+Qaf
+Qal
+Qac
+Qau*
+Qafo
+Qgos
+Qat1
+Qat 2
+Qat 3
+Tvu
+Tpc
+Tp
+Qau
+Tsu
+Tsu
+Tsu
+Tsu
+Tsu
+Tsu
+Qau
+Qau
+Qau
+
+alternative Tch-Tgf contact
+0
+1000
+2000
+3000
+-8000
+-1000
+-3000
+-4000
+-5000
+-6000
+-7000
+-2000
+-2000
+-8000
+-6000
+0
+-4000
+3000
+1000
+-1000
+-3000
+2000
+-5000
+-7000
+B
+FEET
+No vertical exaggeration. Indicators of fault motion in cross section: arrow depicts relative motion. 
+B’
+FEET
+Weiser River
+Snake River
+Tch
+Tch
+Tch
+Tch
+A-A’ 
+intersection
+Tch
+Tp
+Tpc
+Tp
+Tgf
+Qau
+Qau
+Qgos
+Qls
+Tvu
+Tvu
+Tpc
+Tch
+Tch
+Qgos
+
+alternative Tch-Tgf contact
+alternative Tch-Tgf contact
+-1000
+-2000
+-3000
+-4000
+-5000
+-6000
+0
+1000
+2000
+3000
+-1000
+-2000
+-3000
+-4000
+-5000
+-6000
+0
+1000
+2000
+3000A
+A’
+FEET
+FEET
+No vertical exaggeration. Indicators of fault motion in cross section: arrow depicts relative motion. 
+Snake River
+Buttermilk Slough
+B-B’
+intersection
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+!
+!
+!
+!
+!
+!
+!
+!
+!
+(
+(
+(
+(((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+B’
+A’
+B
+A
+Qat3
+Qal
+Qal
+Qat2
+Qgos
+Tch
+Qal
+Qal
+Qat2
+Qal
+Tgf
+Qaf
+Qat1
+Qat1
+Tgf
+Qgos
+Tgf
+Qat1
+Qal
+Qal
+Qaf
+Tgf
+Tgf
+Qal
+Tgf
+Qaf
+Qat1
+Qal
+Qat1
+mata
+mata
+Qat1?
+Qat3
+Qaf
+Qal
+Qls
+Qafo
+Qal
+Qal
+Qal
+Qat2
+Qat1
+mata
+Qat1
+Qac
+Qal
+Qat2
+mata
+Qal
+Qal
+Qal
+Qat2
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Qat1
+Qaf
+Qat1
+Qaf
+Qal
+Qal
+Qal
+Qat3
+Qal
+Qal
+Qat1
+mata
+Qat3
+Qaf
+m
+m
+mata
+Qal
+Qal
+Qal
+Qal
+Qal
+m
+Qal
+Qal
+Qal
+Qal
+Tgf
+Qal
+Qal
+Qal
+Qal
+Qal
+Tgf
+Qal
+m
+Qal
+Qal
+Qal
+Qal
+Qal
+m
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Tgf
+Qal
+Qal
+m
+Tgf
+Qal
+Tgf
+Qal
+Qal
+Qal
+Qal
+Qal
+Tgf
+Tgf
+m
+m
+Qal
+Tch
+Tch
+Qgos
+Qgos
+Qgos
+mata
+mata
+mata
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Qal
+Qat3
+Qaf
+Qal
+Qal
+Qat3
+Qat2
+Qac
+Qat2
+Qat2
+Tgf
+Qal
+7
+25
+10
+26
+Tgfm
+GEOLOGIC MAP OF THE WEISER SOUTH QUADRANGLE, PAYETTE AND WASHINGTON COUNTIES, 
+IDAHO AND MALHEUR COUNTY, OREGON
+Dennis M. Feeney1, Jason D. McClaughry2, Mark L. Ferns3, and Mark D. Barton1
+1Idaho Geological Survey, 2Oregon Department of Geology and Mineral Industries, 3Oregon Department of Geology and Mineral Industries, Retired
+2023
+ADJOINING QUADRANGLES
+MANN
+CREEK SE
+BIRDING
+ISLAND
+WEISER
+COVE
+MALHEUR
+BUTTE
+MOORES
+HOLLOW
+PAYETTE
+WEISER
+NORTH
+PORTERS
+FLAT
+WEISER
+SOUTH
+QUADRANGLE LOCATION
+IDAHO
+MILE
+KILOMETER
+1
+0
+1
+0.5
+1
+0
+1
+0.5
+SCALE  1:24,000
+Contour interval 10 feet
+FEET
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+1000
+UTM Grid and 
+2023 Magnetic North 
+Declination at Center of Map
+GN
+MN
+0
+o 03
+13.3.
+Published and sold by the Idaho Geological Survey
+University of Idaho, Moscow, Idaho 83844-3014 and by 
+the Oregon Department of Geology and Mineral Industries, Portland, Oregon 97232
+DIGITAL WEB MAP 214
+GEOLOGIC MAP SERIES 131
+FEENEY AND OTHERS
+IDAHO GEOLOGICAL SURVEY
+STATE OF OREGON DEPARTMENT OF GEOLOGY AND MINERAL INDUSTRIES
+IDAHOGEOLOGY.ORG
+OREGON.GOV/DOGAMI

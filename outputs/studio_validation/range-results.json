@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "checks": [
+    "range false-positive deletion",
+    "range deletion undo",
+    "backup JSON download",
+    "all-project feedback export from homepage"
+  ],
+  "errors": []
+}

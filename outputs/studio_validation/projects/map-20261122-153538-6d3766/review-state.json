@@ -1,0 +1,28 @@
+{
+  "schema": "geology-label-review/v1",
+  "document_sha256": "67c078b3749317aa87a7bf76acbba78524a7baacefcfb660027fea0ad1864bd5",
+  "project_id": "pdf-058a880d86c1471d",
+  "revision": 0,
+  "updated_at": "2026-11-22T07:35:39.356+00:00",
+  "annotations": [
+    {
+      "id": "T0001",
+      "bbox": [
+        20.0,
+        19.25,
+        30.560001373291016,
+        32.9900016784668
+      ],
+      "text": "J2",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    }
+  ],
+  "coverage": [],
+  "events": []
+}

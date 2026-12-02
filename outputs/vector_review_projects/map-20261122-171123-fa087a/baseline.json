@@ -1,0 +1,7133 @@
+[
+  {
+    "bbox": [
+      302.6,
+      15.5,
+      319.6,
+      21.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          302.6,
+          15.5,
+          306.4,
+          21.1
+        ],
+        "ink_area": 683,
+        "pdf_bbox": [
+          302.6692199707031,
+          15.57025146484375,
+          306.35821533203125,
+          21.115234375
+        ],
+        "pdf_path_indices": [
+          141
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96026,
+        "shape_matches": [
+          [
+            "4",
+            0.96026
+          ],
+          [
+            "1",
+            0.7064
+          ],
+          [
+            "d",
+            0.6143
+          ]
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "confidence": 0.9999955892562866,
+        "accepted": true,
+        "topk": [
+          [
+            "4",
+            1.0
+          ],
+          [
+            "A",
+            0.0
+          ],
+          [
+            "ц",
+            0.0
+          ],
+          [
+            "⊄",
+            0.0
+          ],
+          [
+            "#",
+            0.0
+          ]
+        ],
+        "raw_char": "4",
+        "font_matches": [
+          [
+            "4",
+            0.9674
+          ],
+          [
+            "1",
+            0.7384
+          ],
+          [
+            "d",
+            0.5671
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3026,
+          155,
+          3064,
+          211
+        ]
+      },
+      {
+        "bbox": [
+          307.3,
+          15.5,
+          310.9,
+          21.2
+        ],
+        "ink_area": 813,
+        "pdf_bbox": [
+          307.3492431640625,
+          15.5692138671875,
+          310.86322021484375,
+          21.21026611328125
+        ],
+        "pdf_path_indices": [
+          142
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97635,
+        "shape_matches": [
+          [
+            "0",
+            0.97635
+          ],
+          [
+            "θ",
+            0.9073
+          ],
+          [
+            "6",
+            0.76243
+          ]
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "confidence": 0.9914536476135254,
+        "accepted": true,
+        "topk": [
+          [
+            "0",
+            0.99145
+          ],
+          [
+            "O",
+            0.00821
+          ],
+          [
+            "∂",
+            0.00025
+          ],
+          [
+            "д",
+            6e-05
+          ],
+          [
+            "U",
+            2e-05
+          ]
+        ],
+        "raw_char": "0",
+        "font_matches": [
+          [
+            "0",
+            0.9656
+          ],
+          [
+            "θ",
+            0.9068
+          ],
+          [
+            "η",
+            0.7548
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3073,
+          155,
+          3109,
+          212
+        ]
+      },
+      {
+        "bbox": [
+          313.3,
+          17.3,
+          319.6,
+          21.1
+        ],
+        "ink_area": 984,
+        "pdf_bbox": [
+          313.2752380371094,
+          17.33526611328125,
+          319.55523681640625,
+          21.1162109375
+        ],
+        "pdf_path_indices": [
+          143
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95489,
+        "shape_matches": [
+          [
+            "m",
+            0.95489
+          ],
+          [
+            "ω",
+            0.62616
+          ],
+          [
+            "ψ",
+            0.55334
+          ]
+        ],
+        "char": "m",
+        "suggestion": "m",
+        "confidence": 0.9999841451644897,
+        "accepted": true,
+        "topk": [
+          [
+            "m",
+            0.99998
+          ],
+          [
+            "м",
+            1e-05
+          ],
+          [
+            "ш",
+            0.0
+          ],
+          [
+            "n",
+            0.0
+          ],
+          [
+            "щ",
+            0.0
+          ]
+        ],
+        "raw_char": "m",
+        "font_matches": [
+          [
+            "m",
+            0.9819
+          ],
+          [
+            "ω",
+            0.5963
+          ],
+          [
+            "ψ",
+            0.5561
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3133,
+          173,
+          3196,
+          211
+        ]
+      }
+    ],
+    "shape_hint": "40m",
+    "needs_review": false,
+    "text": "40m",
+    "suggestion": "40m",
+    "latex": "40m",
+    "ocr_needs_review": false,
+    "id": "S0001",
+    "category": "target",
+    "bbox_native": [
+      3026,
+      155,
+      3196,
+      212
+    ],
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "检测与字符检查未触发警示；仍未人工确认"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      2.9,
+      57.4,
+      30.6,
+      72.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2.9,
+          57.4,
+          26.8,
+          72.1
+        ],
+        "ink_area": 29706,
+        "pdf_bbox": [
+          2.9152297973632812,
+          57.459228515625,
+          26.81122589111328,
+          72.04022216796875
+        ],
+        "pdf_path_indices": [
+          4
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7366,
+        "shape_matches": [
+          [
+            "-",
+            0.7366
+          ],
+          [
+            "+",
+            0.60027
+          ],
+          [
+            "w",
+            0.5976
+          ]
+        ],
+        "char": ">",
+        "suggestion": ">",
+        "confidence": 0.9820175766944885,
+        "accepted": true,
+        "topk": [
+          [
+            ">",
+            0.98202
+          ],
+          [
+            "D",
+            0.01368
+          ],
+          [
+            "≫",
+            0.0027
+          ],
+          [
+            "г",
+            0.00047
+          ],
+          [
+            "ь",
+            0.00044
+          ]
+        ],
+        "raw_char": ">",
+        "font_matches": [
+          [
+            "w",
+            0.5989
+          ],
+          [
+            "W",
+            0.5495
+          ],
+          [
+            "m",
+            0.5401
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          29,
+          574,
+          268,
+          721
+        ]
+      },
+      {
+        "bbox": [
+          4.1,
+          62.0,
+          7.8,
+          67.5
+        ],
+        "ink_area": 583,
+        "pdf_bbox": [
+          4.150230407714844,
+          61.979248046875,
+          7.740226745605469,
+          67.459228515625
+        ],
+        "pdf_path_indices": [
+          61
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85042,
+        "shape_matches": [
+          [
+            "P",
+            0.85042
+          ],
+          [
+            "p",
+            0.76845
+          ],
+          [
+            "F",
+            0.75713
+          ]
+        ],
+        "char": "□",
+        "suggestion": "Ш",
+        "confidence": 0.6939253807067871,
+        "accepted": false,
+        "topk": [
+          [
+            "Ш",
+            0.69393
+          ],
+          [
+            "П",
+            0.17214
+          ],
+          [
+            "E",
+            0.05078
+          ],
+          [
+            "U",
+            0.02217
+          ],
+          [
+            "Σ",
+            0.02208
+          ]
+        ],
+        "raw_char": "Ш",
+        "font_matches": [
+          [
+            "s",
+            0.7074
+          ],
+          [
+            "a",
+            0.682
+          ],
+          [
+            "z",
+            0.6684
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          41,
+          620,
+          78,
+          675
+        ]
+      },
+      {
+        "bbox": [
+          9.1,
+          66.4,
+          10.7,
+          69.2
+        ],
+        "ink_area": 143,
+        "pdf_bbox": [
+          9.121231079101562,
+          66.3912353515625,
+          10.67523193359375,
+          69.19525146484375
+        ],
+        "pdf_path_indices": [
+          63
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8039,
+        "shape_matches": [
+          [
+            "3",
+            0.8039
+          ],
+          [
+            "8",
+            0.75268
+          ],
+          [
+            "δ",
+            0.66349
+          ]
+        ],
+        "char": "L",
+        "suggestion": "L",
+        "confidence": 0.7404634356498718,
+        "accepted": true,
+        "topk": [
+          [
+            "L",
+            0.74046
+          ],
+          [
+            "I",
+            0.14684
+          ],
+          [
+            "ι",
+            0.02579
+          ],
+          [
+            "l",
+            0.02058
+          ],
+          [
+            "U",
+            0.02016
+          ]
+        ],
+        "raw_char": "L",
+        "font_matches": [
+          [
+            "ι",
+            0.5615
+          ],
+          [
+            "t",
+            0.5586
+          ],
+          [
+            "χ",
+            0.5564
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          91,
+          664,
+          107,
+          692
+        ]
+      },
+      {
+        "bbox": [
+          11.6,
+          63.8,
+          15.1,
+          67.5
+        ],
+        "ink_area": 429,
+        "pdf_bbox": [
+          11.630226135253906,
+          63.86822509765625,
+          15.091232299804688,
+          67.459228515625
+        ],
+        "pdf_path_indices": [
+          62
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81402,
+        "shape_matches": [
+          [
+            "X",
+            0.81402
+          ],
+          [
+            "x",
+            0.79628
+          ],
+          [
+            "χ",
+            0.78241
+          ]
+        ],
+        "char": "L",
+        "suggestion": "L",
+        "confidence": 0.7984486222267151,
+        "accepted": true,
+        "topk": [
+          [
+            "L",
+            0.79845
+          ],
+          [
+            "I",
+            0.05202
+          ],
+          [
+            "ш",
+            0.04211
+          ],
+          [
+            "E",
+            0.03625
+          ],
+          [
+            "U",
+            0.01968
+          ]
+        ],
+        "raw_char": "L",
+        "font_matches": [
+          [
+            "4",
+            0.6162
+          ],
+          [
+            "x",
+            0.6156
+          ],
+          [
+            "θ",
+            0.5786
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          116,
+          638,
+          151,
+          675
+        ]
+      },
+      {
+        "bbox": [
+          17.7,
+          63.1,
+          21.4,
+          68.1
+        ],
+        "ink_area": 536,
+        "pdf_bbox": [
+          17.75322723388672,
+          63.10723876953125,
+          21.459228515625,
+          68.11724853515625
+        ],
+        "pdf_path_indices": [
+          64
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88204,
+        "shape_matches": [
+          [
+            "η",
+            0.88204
+          ],
+          [
+            "q",
+            0.73413
+          ],
+          [
+            "θ",
+            0.6926
+          ]
+        ],
+        "char": "□",
+        "suggestion": "Ш",
+        "confidence": 0.670094907283783,
+        "accepted": false,
+        "topk": [
+          [
+            "Ш",
+            0.67009
+          ],
+          [
+            "E",
+            0.11457
+          ],
+          [
+            "L",
+            0.05913
+          ],
+          [
+            "Σ",
+            0.04896
+          ],
+          [
+            "U",
+            0.04398
+          ]
+        ],
+        "raw_char": "Ш",
+        "font_matches": [
+          [
+            "s",
+            0.7043
+          ],
+          [
+            "a",
+            0.6824
+          ],
+          [
+            "n",
+            0.6712
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          177,
+          631,
+          214,
+          681
+        ]
+      },
+      {
+        "bbox": [
+          26.5,
+          63.2,
+          30.6,
+          68.8
+        ],
+        "ink_area": 442,
+        "pdf_bbox": [
+          26.522232055664062,
+          63.26123046875,
+          30.593231201171875,
+          68.74224853515625
+        ],
+        "pdf_path_indices": [
+          65
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.66301,
+        "shape_matches": [
+          [
+            "γ",
+            0.66301
+          ],
+          [
+            "7",
+            0.61545
+          ],
+          [
+            "y",
+            0.60449
+          ]
+        ],
+        "char": "N",
+        "suggestion": "N",
+        "confidence": 0.7641363926231861,
+        "accepted": true,
+        "topk": [
+          [
+            "N",
+            0.76414
+          ],
+          [
+            "K",
+            0.16204
+          ],
+          [
+            "¶",
+            0.05504
+          ],
+          [
+            "W",
+            0.01049
+          ],
+          [
+            "∥",
+            0.00193
+          ]
+        ],
+        "raw_char": "Ν",
+        "font_matches": [
+          [
+            "γ",
+            0.6333
+          ],
+          [
+            "7",
+            0.5743
+          ],
+          [
+            "y",
+            0.542
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          265,
+          632,
+          306,
+          688
+        ]
+      }
+    ],
+    "shape_hint": "-P3Xηγ",
+    "needs_review": true,
+    "text": ">□LL□N",
+    "suggestion": ">ШLLШN",
+    "latex": ">□LL□N",
+    "ocr_needs_review": true,
+    "id": "S0002",
+    "category": "target",
+    "bbox_native": [
+      29,
+      574,
+      306,
+      721
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      75.9,
+      87.0,
+      92.0,
+      94.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          75.9,
+          87.1,
+          81.7,
+          92.7
+        ],
+        "ink_area": 801,
+        "pdf_bbox": [
+          75.89822387695312,
+          87.10821533203125,
+          81.667236328125,
+          92.66424560546875
+        ],
+        "pdf_path_indices": [
+          76
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94781,
+        "shape_matches": [
+          [
+            "A",
+            0.94781
+          ],
+          [
+            "4",
+            0.51566
+          ],
+          [
+            "x",
+            0.49573
+          ]
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "confidence": 0.9999909326434135,
+        "accepted": true,
+        "topk": [
+          [
+            "A",
+            0.99999
+          ],
+          [
+            "Д",
+            0.0
+          ],
+          [
+            "д",
+            0.0
+          ],
+          [
+            "Δ",
+            0.0
+          ],
+          [
+            "β",
+            0.0
+          ]
+        ],
+        "raw_char": "A",
+        "font_matches": [
+          [
+            "A",
+            0.9439
+          ],
+          [
+            "4",
+            0.5193
+          ],
+          [
+            "x",
+            0.4875
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          759,
+          871,
+          817,
+          927
+        ]
+      },
+      {
+        "bbox": [
+          82.2,
+          88.9,
+          85.0,
+          92.7
+        ],
+        "ink_area": 397,
+        "pdf_bbox": [
+          82.22222900390625,
+          88.88525390625,
+          84.95523071289062,
+          92.66424560546875
+        ],
+        "pdf_path_indices": [
+          77
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96505,
+        "shape_matches": [
+          [
+            "r",
+            0.96505
+          ],
+          [
+            "τ",
+            0.77428
+          ],
+          [
+            "T",
+            0.68848
+          ]
+        ],
+        "char": "r",
+        "suggestion": "r",
+        "confidence": 0.9999982118606567,
+        "accepted": true,
+        "topk": [
+          [
+            "r",
+            1.0
+          ],
+          [
+            "f",
+            0.0
+          ],
+          [
+            "I",
+            0.0
+          ],
+          [
+            "г",
+            0.0
+          ],
+          [
+            "κ",
+            0.0
+          ]
+        ],
+        "raw_char": "r",
+        "font_matches": [
+          [
+            "t",
+            0.584
+          ],
+          [
+            "r",
+            0.5762
+          ],
+          [
+            "f",
+            0.5269
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          822,
+          889,
+          850,
+          927
+        ]
+      },
+      {
+        "bbox": [
+          85.5,
+          91.5,
+          87.0,
+          94.4
+        ],
+        "ink_area": 154,
+        "pdf_bbox": [
+          85.480224609375,
+          91.53125,
+          87.02423095703125,
+          94.35125732421875
+        ],
+        "pdf_path_indices": [
+          78
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94611,
+        "shape_matches": [
+          [
+            "3",
+            0.94611
+          ],
+          [
+            "5",
+            0.64954
+          ],
+          [
+            "8",
+            0.63697
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.9070661664009094,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.90707
+          ],
+          [
+            "z",
+            0.08143
+          ],
+          [
+            "З",
+            0.0084
+          ],
+          [
+            "}",
+            0.00305
+          ],
+          [
+            "?",
+            6e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4357
+          ],
+          [
+            "1",
+            0.3843
+          ],
+          [
+            "J",
+            0.3548
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          855,
+          915,
+          870,
+          944
+        ]
+      },
+      {
+        "bbox": [
+          87.7,
+          87.0,
+          92.0,
+          92.8
+        ],
+        "ink_area": 731,
+        "pdf_bbox": [
+          87.72622680664062,
+          86.96722412109375,
+          92.00822448730469,
+          92.76123046875
+        ],
+        "pdf_path_indices": [
+          79
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94869,
+        "shape_matches": [
+          [
+            "d",
+            0.94869
+          ],
+          [
+            "J",
+            0.73608
+          ],
+          [
+            "4",
+            0.6526
+          ]
+        ],
+        "char": "d",
+        "suggestion": "d",
+        "confidence": 0.9999184608459473,
+        "accepted": true,
+        "topk": [
+          [
+            "d",
+            0.99992
+          ],
+          [
+            "∛",
+            8e-05
+          ],
+          [
+            "∂",
+            0.0
+          ],
+          [
+            "й",
+            0.0
+          ],
+          [
+            "д",
+            0.0
+          ]
+        ],
+        "raw_char": "d",
+        "font_matches": [
+          [
+            "d",
+            0.9696
+          ],
+          [
+            "J",
+            0.726
+          ],
+          [
+            "4",
+            0.6498
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          877,
+          870,
+          920,
+          928
+        ]
+      }
+    ],
+    "shape_hint": "Ar3d",
+    "needs_review": false,
+    "text": "Ar_{□}d",
+    "suggestion": "Ar₃d",
+    "latex": "Ar_{□}d",
+    "ocr_needs_review": true,
+    "id": "S0003",
+    "category": "target",
+    "bbox_native": [
+      759,
+      870,
+      920,
+      944
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      280.8,
+      121.0,
+      296.9,
+      128.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          280.8,
+          121.2,
+          286.6,
+          126.8
+        ],
+        "ink_area": 797,
+        "pdf_bbox": [
+          280.84521484375,
+          121.18121337890625,
+          286.615234375,
+          126.73724365234375
+        ],
+        "pdf_path_indices": [
+          80
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94763,
+        "shape_matches": [
+          [
+            "A",
+            0.94763
+          ],
+          [
+            "4",
+            0.50457
+          ],
+          [
+            "π",
+            0.49276
+          ]
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "confidence": 0.9999918043613434,
+        "accepted": true,
+        "topk": [
+          [
+            "A",
+            0.99999
+          ],
+          [
+            "β",
+            0.0
+          ],
+          [
+            "Δ",
+            0.0
+          ],
+          [
+            "д",
+            0.0
+          ],
+          [
+            "Д",
+            0.0
+          ]
+        ],
+        "raw_char": "A",
+        "font_matches": [
+          [
+            "A",
+            0.9485
+          ],
+          [
+            "4",
+            0.5082
+          ],
+          [
+            "π",
+            0.4805
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2808,
+          1212,
+          2866,
+          1268
+        ]
+      },
+      {
+        "bbox": [
+          287.2,
+          122.9,
+          289.9,
+          126.8
+        ],
+        "ink_area": 399,
+        "pdf_bbox": [
+          287.1692199707031,
+          122.958251953125,
+          289.9022216796875,
+          126.73724365234375
+        ],
+        "pdf_path_indices": [
+          81
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95985,
+        "shape_matches": [
+          [
+            "r",
+            0.95985
+          ],
+          [
+            "τ",
+            0.76111
+          ],
+          [
+            "f",
+            0.71171
+          ]
+        ],
+        "char": "r",
+        "suggestion": "r",
+        "confidence": 0.9999986886978149,
+        "accepted": true,
+        "topk": [
+          [
+            "r",
+            1.0
+          ],
+          [
+            "f",
+            0.0
+          ],
+          [
+            "г",
+            0.0
+          ],
+          [
+            "↑",
+            0.0
+          ],
+          [
+            "Σ",
+            0.0
+          ]
+        ],
+        "raw_char": "r",
+        "font_matches": [
+          [
+            "r",
+            0.5996
+          ],
+          [
+            "t",
+            0.5869
+          ],
+          [
+            "f",
+            0.5264
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2872,
+          1229,
+          2899,
+          1268
+        ]
+      },
+      {
+        "bbox": [
+          290.4,
+          125.6,
+          292.0,
+          128.4
+        ],
+        "ink_area": 153,
+        "pdf_bbox": [
+          290.4272155761719,
+          125.604248046875,
+          291.9712219238281,
+          128.42425537109375
+        ],
+        "pdf_path_indices": [
+          82
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94973,
+        "shape_matches": [
+          [
+            "3",
+            0.94973
+          ],
+          [
+            "s",
+            0.65557
+          ],
+          [
+            "2",
+            0.64169
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.7683717608451843,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.76837
+          ],
+          [
+            "z",
+            0.17458
+          ],
+          [
+            "З",
+            0.05208
+          ],
+          [
+            "}",
+            0.00494
+          ],
+          [
+            "?",
+            2e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4309
+          ],
+          [
+            "1",
+            0.3602
+          ],
+          [
+            "J",
+            0.3519
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          2904,
+          1256,
+          2920,
+          1284
+        ]
+      },
+      {
+        "bbox": [
+          292.7,
+          121.0,
+          296.9,
+          126.8
+        ],
+        "ink_area": 725,
+        "pdf_bbox": [
+          292.6732177734375,
+          121.03924560546875,
+          296.95623779296875,
+          126.833251953125
+        ],
+        "pdf_path_indices": [
+          83
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.9668,
+        "shape_matches": [
+          [
+            "d",
+            0.9668
+          ],
+          [
+            "J",
+            0.73209
+          ],
+          [
+            "4",
+            0.64443
+          ]
+        ],
+        "char": "d",
+        "suggestion": "d",
+        "confidence": 0.9999637603759766,
+        "accepted": true,
+        "topk": [
+          [
+            "d",
+            0.99996
+          ],
+          [
+            "∛",
+            3e-05
+          ],
+          [
+            "д",
+            0.0
+          ],
+          [
+            "Й",
+            0.0
+          ],
+          [
+            "й",
+            0.0
+          ]
+        ],
+        "raw_char": "d",
+        "font_matches": [
+          [
+            "d",
+            0.9789
+          ],
+          [
+            "J",
+            0.7185
+          ],
+          [
+            "4",
+            0.6354
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2927,
+          1210,
+          2969,
+          1268
+        ]
+      }
+    ],
+    "shape_hint": "Ar3d",
+    "needs_review": false,
+    "text": "Ar_{□}d",
+    "suggestion": "Ar₃d",
+    "latex": "Ar_{□}d",
+    "ocr_needs_review": true,
+    "id": "S0004",
+    "category": "target",
+    "bbox_native": [
+      2808,
+      1210,
+      2969,
+      1284
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      31.8,
+      140.4,
+      48.5,
+      147.6
+    ],
+    "characters": [
+      {
+        "bbox": [
+          31.8,
+          140.4,
+          35.9,
+          145.9
+        ],
+        "ink_area": 849,
+        "pdf_bbox": [
+          31.788230895996094,
+          140.44622802734375,
+          35.92723083496094,
+          145.87924194335938
+        ],
+        "pdf_path_indices": [
+          56
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.98135,
+        "shape_matches": [
+          [
+            "P",
+            0.98135
+          ],
+          [
+            "p",
+            0.81863
+          ],
+          [
+            "F",
+            0.79146
+          ]
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "confidence": 0.9982211738824844,
+        "accepted": true,
+        "topk": [
+          [
+            "P",
+            0.99822
+          ],
+          [
+            "p",
+            0.00122
+          ],
+          [
+            "F",
+            0.00055
+          ],
+          [
+            "Γ",
+            0.0
+          ],
+          [
+            "Г",
+            0.0
+          ]
+        ],
+        "raw_char": "P",
+        "font_matches": [
+          [
+            "P",
+            0.972
+          ],
+          [
+            "p",
+            0.8129
+          ],
+          [
+            "F",
+            0.7818
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          318,
+          1404,
+          359,
+          1459
+        ]
+      },
+      {
+        "bbox": [
+          36.8,
+          144.7,
+          38.4,
+          147.6
+        ],
+        "ink_area": 159,
+        "pdf_bbox": [
+          36.79322814941406,
+          144.74624633789062,
+          38.33722686767578,
+          147.56625366210938
+        ],
+        "pdf_path_indices": [
+          57
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92104,
+        "shape_matches": [
+          [
+            "3",
+            0.92104
+          ],
+          [
+            "5",
+            0.63482
+          ],
+          [
+            "2",
+            0.60917
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.9059100151062012,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.90591
+          ],
+          [
+            "z",
+            0.0826
+          ],
+          [
+            "З",
+            0.00622
+          ],
+          [
+            "}",
+            0.00525
+          ],
+          [
+            "?",
+            2e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4425
+          ],
+          [
+            "1",
+            0.3867
+          ],
+          [
+            "J",
+            0.3658
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          368,
+          1447,
+          384,
+          1476
+        ]
+      },
+      {
+        "bbox": [
+          38.6,
+          142.2,
+          42.5,
+          146.0
+        ],
+        "ink_area": 444,
+        "pdf_bbox": [
+          38.59423065185547,
+          142.25323486328125,
+          42.47222900390625,
+          145.9742431640625
+        ],
+        "pdf_path_indices": [
+          58
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95577,
+        "shape_matches": [
+          [
+            "x",
+            0.95577
+          ],
+          [
+            "χ",
+            0.72409
+          ],
+          [
+            "κ",
+            0.61999
+          ]
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "confidence": 0.9799793362617493,
+        "accepted": true,
+        "topk": [
+          [
+            "x",
+            0.97998
+          ],
+          [
+            "X",
+            0.01613
+          ],
+          [
+            "Ж",
+            0.00131
+          ],
+          [
+            "ж",
+            0.00127
+          ],
+          [
+            "*",
+            0.00068
+          ]
+        ],
+        "raw_char": "x",
+        "font_matches": [
+          [
+            "X",
+            0.5914
+          ],
+          [
+            "χ",
+            0.5831
+          ],
+          [
+            "x",
+            0.5497
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          386,
+          1422,
+          425,
+          1460
+        ]
+      },
+      {
+        "bbox": [
+          44.8,
+          141.4,
+          48.5,
+          146.4
+        ],
+        "ink_area": 536,
+        "pdf_bbox": [
+          44.83222961425781,
+          141.39724731445312,
+          48.53923034667969,
+          146.40823364257812
+        ],
+        "pdf_path_indices": [
+          59
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88317,
+        "shape_matches": [
+          [
+            "η",
+            0.88317
+          ],
+          [
+            "q",
+            0.73301
+          ],
+          [
+            "0",
+            0.6954
+          ]
+        ],
+        "char": "η",
+        "suggestion": "η",
+        "confidence": 0.9995914101600647,
+        "accepted": true,
+        "topk": [
+          [
+            "η",
+            0.99959
+          ],
+          [
+            "p",
+            0.00039
+          ],
+          [
+            "д",
+            1e-05
+          ],
+          [
+            "n",
+            1e-05
+          ],
+          [
+            "П",
+            0.0
+          ]
+        ],
+        "raw_char": "η",
+        "font_matches": [
+          [
+            "η",
+            0.7563
+          ],
+          [
+            "θ",
+            0.6482
+          ],
+          [
+            "q",
+            0.6037
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          448,
+          1414,
+          485,
+          1464
+        ]
+      }
+    ],
+    "shape_hint": "P3xη",
+    "needs_review": false,
+    "text": "P_{□}xη",
+    "suggestion": "P₃xη",
+    "latex": "P_{□}xη",
+    "ocr_needs_review": true,
+    "id": "S0005",
+    "category": "target",
+    "bbox_native": [
+      318,
+      1404,
+      485,
+      1476
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      53.6,
+      141.5,
+      57.6,
+      147.0
+    ],
+    "characters": [
+      {
+        "bbox": [
+          53.6,
+          141.5,
+          57.6,
+          147.0
+        ],
+        "ink_area": 430,
+        "pdf_bbox": [
+          53.60223388671875,
+          141.55224609375,
+          57.67323303222656,
+          147.03323364257812
+        ],
+        "pdf_path_indices": [
+          60
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.64041,
+        "shape_matches": [
+          [
+            "γ",
+            0.64041
+          ],
+          [
+            "7",
+            0.62149
+          ],
+          [
+            "y",
+            0.61232
+          ]
+        ],
+        "char": "□",
+        "suggestion": "∛",
+        "confidence": 0.42599761486053467,
+        "accepted": false,
+        "topk": [
+          [
+            "∛",
+            0.426
+          ],
+          [
+            "ψ",
+            0.38194
+          ],
+          [
+            "γ",
+            0.10594
+          ],
+          [
+            "¶",
+            0.02887
+          ],
+          [
+            "∜",
+            0.02736
+          ]
+        ],
+        "raw_char": "∛",
+        "font_matches": [
+          [
+            "γ",
+            0.6738
+          ],
+          [
+            "7",
+            0.6268
+          ],
+          [
+            "y",
+            0.5962
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          536,
+          1415,
+          576,
+          1470
+        ]
+      }
+    ],
+    "shape_hint": "γ",
+    "needs_review": true,
+    "text": "□",
+    "suggestion": "∛",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "S0006",
+    "category": "target",
+    "bbox_native": [
+      536,
+      1415,
+      576,
+      1470
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      298.0,
+      160.8,
+      325.2,
+      166.9
+    ],
+    "characters": [
+      {
+        "bbox": [
+          298.0,
+          161.1,
+          325.2,
+          166.9
+        ],
+        "ink_area": 8024,
+        "pdf_bbox": [
+          298.001220703125,
+          161.06924438476562,
+          325.18621826171875,
+          166.84722900390625
+        ],
+        "pdf_path_indices": [
+          97
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.63535,
+        "shape_matches": [
+          [
+            "-",
+            0.63535
+          ],
+          [
+            "+",
+            0.51036
+          ],
+          [
+            "H",
+            0.39277
+          ]
+        ],
+        "char": "…",
+        "suggestion": "…",
+        "confidence": 0.8046734929084778,
+        "accepted": true,
+        "topk": [
+          [
+            "…",
+            0.80467
+          ],
+          [
+            "—",
+            0.18314
+          ],
+          [
+            "–",
+            0.01018
+          ],
+          [
+            "_",
+            0.00137
+          ],
+          [
+            "¬",
+            0.00043
+          ]
+        ],
+        "raw_char": "…",
+        "font_matches": [
+          [
+            "-",
+            0.7002
+          ],
+          [
+            "H",
+            0.4118
+          ],
+          [
+            "F",
+            0.3826
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2980,
+          1611,
+          3252,
+          1669
+        ]
+      },
+      {
+        "bbox": [
+          308.7,
+          160.8,
+          312.8,
+          166.3
+        ],
+        "ink_area": 434,
+        "pdf_bbox": [
+          308.76922607421875,
+          160.813232421875,
+          312.8402404785156,
+          166.29425048828125
+        ],
+        "pdf_path_indices": [
+          99
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.74043,
+        "shape_matches": [
+          [
+            "γ",
+            0.74043
+          ],
+          [
+            "y",
+            0.60931
+          ],
+          [
+            "7",
+            0.6011
+          ]
+        ],
+        "char": "□",
+        "suggestion": "#",
+        "confidence": 0.4464784562587738,
+        "accepted": false,
+        "topk": [
+          [
+            "#",
+            0.44648
+          ],
+          [
+            "k",
+            0.22698
+          ],
+          [
+            "K",
+            0.16895
+          ],
+          [
+            "ψ",
+            0.05969
+          ],
+          [
+            "‡",
+            0.04317
+          ]
+        ],
+        "raw_char": "#",
+        "font_matches": [
+          [
+            "φ",
+            0.6429
+          ],
+          [
+            "a",
+            0.6081
+          ],
+          [
+            "v",
+            0.5965
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3087,
+          1608,
+          3128,
+          1663
+        ]
+      },
+      {
+        "bbox": [
+          317.7,
+          160.8,
+          321.4,
+          165.3
+        ],
+        "ink_area": 507,
+        "pdf_bbox": [
+          317.76422119140625,
+          160.77725219726562,
+          321.4072265625,
+          165.26922607421875
+        ],
+        "pdf_path_indices": [
+          100
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.70801,
+        "shape_matches": [
+          [
+            "ρ",
+            0.70801
+          ],
+          [
+            "p",
+            0.68455
+          ],
+          [
+            "μ",
+            0.64197
+          ]
+        ],
+        "char": "□",
+        "suggestion": "2",
+        "confidence": 0.6267275810241699,
+        "accepted": false,
+        "topk": [
+          [
+            "2",
+            0.62673
+          ],
+          [
+            "Q",
+            0.23566
+          ],
+          [
+            "Δ",
+            0.11344
+          ],
+          [
+            "Ω",
+            0.02011
+          ],
+          [
+            "4",
+            0.00265
+          ]
+        ],
+        "raw_char": "2",
+        "font_matches": [
+          [
+            "9",
+            0.6505
+          ],
+          [
+            "0",
+            0.6157
+          ],
+          [
+            "g",
+            0.613
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3177,
+          1608,
+          3214,
+          1653
+        ]
+      }
+    ],
+    "shape_hint": "-γρ",
+    "needs_review": true,
+    "text": "…□□",
+    "suggestion": "…#2",
+    "latex": "…□□",
+    "ocr_needs_review": true,
+    "id": "S0007",
+    "category": "target",
+    "bbox_native": [
+      2980,
+      1608,
+      3252,
+      1669
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      57.9,
+      164.2,
+      60.0,
+      166.9
+    ],
+    "characters": [
+      {
+        "bbox": [
+          57.9,
+          164.2,
+          60.0,
+          166.9
+        ],
+        "ink_area": 119,
+        "pdf_bbox": [
+          57.9642333984375,
+          164.20025634765625,
+          59.98323059082031,
+          166.917236328125
+        ],
+        "pdf_path_indices": [
+          103
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.78056,
+        "shape_matches": [
+          [
+            "γ",
+            0.78056
+          ],
+          [
+            "y",
+            0.65902
+          ],
+          [
+            "7",
+            0.64103
+          ]
+        ],
+        "char": "□",
+        "suggestion": "γ",
+        "confidence": 0.8686044216156006,
+        "accepted": false,
+        "topk": [
+          [
+            "γ",
+            0.8686
+          ],
+          [
+            "χ",
+            0.09465
+          ],
+          [
+            "Y",
+            0.02314
+          ],
+          [
+            "1",
+            0.00593
+          ],
+          [
+            "T",
+            0.00221
+          ]
+        ],
+        "raw_char": "γ",
+        "font_matches": [
+          [
+            "t",
+            0.3773
+          ],
+          [
+            "f",
+            0.3704
+          ],
+          [
+            "i",
+            0.3519
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          579,
+          1642,
+          600,
+          1669
+        ]
+      }
+    ],
+    "shape_hint": "γ",
+    "needs_review": false,
+    "text": "□",
+    "suggestion": "γ",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "S0008",
+    "category": "target",
+    "bbox_native": [
+      579,
+      1642,
+      600,
+      1669
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆",
+        "与 A0003 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      62.4,
+      164.2,
+      64.2,
+      166.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          62.4,
+          164.2,
+          64.2,
+          166.4
+        ],
+        "ink_area": 122,
+        "pdf_bbox": [
+          62.42523193359375,
+          164.18124389648438,
+          64.23222351074219,
+          166.40924072265625
+        ],
+        "pdf_path_indices": [
+          104
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7094,
+        "shape_matches": [
+          [
+            "ρ",
+            0.7094
+          ],
+          [
+            "p",
+            0.67668
+          ],
+          [
+            "υ",
+            0.64233
+          ]
+        ],
+        "char": "□",
+        "suggestion": "ρ",
+        "confidence": 0.9596707820892334,
+        "accepted": false,
+        "topk": [
+          [
+            "ρ",
+            0.95967
+          ],
+          [
+            "β",
+            0.03621
+          ],
+          [
+            "Q",
+            0.00343
+          ],
+          [
+            "p",
+            0.00026
+          ],
+          [
+            "P",
+            0.00015
+          ]
+        ],
+        "raw_char": "ρ",
+        "font_matches": [
+          [
+            "-",
+            0.2888
+          ],
+          [
+            "f",
+            0.2759
+          ],
+          [
+            "t",
+            0.2709
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          624,
+          1642,
+          642,
+          1664
+        ]
+      }
+    ],
+    "shape_hint": "ρ",
+    "needs_review": false,
+    "text": "□",
+    "suggestion": "ρ",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "S0009",
+    "category": "target",
+    "bbox_native": [
+      624,
+      1642,
+      642,
+      1664
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆",
+        "与 A0003 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      179.8,
+      177.7,
+      196.0,
+      185.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          179.8,
+          177.8,
+          185.6,
+          183.4
+        ],
+        "ink_area": 771,
+        "pdf_bbox": [
+          179.86322021484375,
+          177.84625244140625,
+          185.63323974609375,
+          183.40225219726562
+        ],
+        "pdf_path_indices": [
+          84
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93118,
+        "shape_matches": [
+          [
+            "A",
+            0.93118
+          ],
+          [
+            "4",
+            0.52938
+          ],
+          [
+            "x",
+            0.48569
+          ]
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "confidence": 0.9999880269169807,
+        "accepted": true,
+        "topk": [
+          [
+            "A",
+            0.99999
+          ],
+          [
+            "д",
+            1e-05
+          ],
+          [
+            "Д",
+            0.0
+          ],
+          [
+            "Δ",
+            0.0
+          ],
+          [
+            "β",
+            0.0
+          ]
+        ],
+        "raw_char": "A",
+        "font_matches": [
+          [
+            "A",
+            0.9324
+          ],
+          [
+            "4",
+            0.5308
+          ],
+          [
+            "W",
+            0.4791
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1798,
+          1778,
+          1856,
+          1834
+        ]
+      },
+      {
+        "bbox": [
+          186.2,
+          179.6,
+          188.9,
+          183.4
+        ],
+        "ink_area": 393,
+        "pdf_bbox": [
+          186.188232421875,
+          179.62423706054688,
+          188.92022705078125,
+          183.40423583984375
+        ],
+        "pdf_path_indices": [
+          85
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.98668,
+        "shape_matches": [
+          [
+            "r",
+            0.98668
+          ],
+          [
+            "τ",
+            0.76373
+          ],
+          [
+            "f",
+            0.69617
+          ]
+        ],
+        "char": "r",
+        "suggestion": "r",
+        "confidence": 0.9999991655349731,
+        "accepted": true,
+        "topk": [
+          [
+            "r",
+            1.0
+          ],
+          [
+            "f",
+            0.0
+          ],
+          [
+            "г",
+            0.0
+          ],
+          [
+            "↑",
+            0.0
+          ],
+          [
+            "κ",
+            0.0
+          ]
+        ],
+        "raw_char": "r",
+        "font_matches": [
+          [
+            "t",
+            0.5898
+          ],
+          [
+            "r",
+            0.5692
+          ],
+          [
+            "f",
+            0.5237
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1862,
+          1796,
+          1889,
+          1834
+        ]
+      },
+      {
+        "bbox": [
+          189.4,
+          182.2,
+          191.0,
+          185.1
+        ],
+        "ink_area": 157,
+        "pdf_bbox": [
+          189.44622802734375,
+          182.27023315429688,
+          190.98922729492188,
+          185.09024047851562
+        ],
+        "pdf_path_indices": [
+          86
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.92385,
+        "shape_matches": [
+          [
+            "3",
+            0.92385
+          ],
+          [
+            "8",
+            0.64889
+          ],
+          [
+            "θ",
+            0.6313
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.8429601192474365,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.84296
+          ],
+          [
+            "z",
+            0.12837
+          ],
+          [
+            "З",
+            0.02235
+          ],
+          [
+            "}",
+            0.00625
+          ],
+          [
+            "?",
+            6e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4328
+          ],
+          [
+            "1",
+            0.3669
+          ],
+          [
+            "J",
+            0.3503
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          1894,
+          1822,
+          1910,
+          1851
+        ]
+      },
+      {
+        "bbox": [
+          191.7,
+          177.7,
+          196.0,
+          183.5
+        ],
+        "ink_area": 731,
+        "pdf_bbox": [
+          191.69122314453125,
+          177.70623779296875,
+          195.9742431640625,
+          183.49923706054688
+        ],
+        "pdf_path_indices": [
+          87
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96786,
+        "shape_matches": [
+          [
+            "d",
+            0.96786
+          ],
+          [
+            "J",
+            0.72778
+          ],
+          [
+            "4",
+            0.64832
+          ]
+        ],
+        "char": "d",
+        "suggestion": "d",
+        "confidence": 0.9995623230934143,
+        "accepted": true,
+        "topk": [
+          [
+            "d",
+            0.99956
+          ],
+          [
+            "∛",
+            0.00042
+          ],
+          [
+            "Й",
+            1e-05
+          ],
+          [
+            "й",
+            1e-05
+          ],
+          [
+            "д",
+            0.0
+          ]
+        ],
+        "raw_char": "d",
+        "font_matches": [
+          [
+            "d",
+            0.98
+          ],
+          [
+            "J",
+            0.7158
+          ],
+          [
+            "4",
+            0.6416
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1917,
+          1777,
+          1960,
+          1835
+        ]
+      }
+    ],
+    "shape_hint": "Ar3d",
+    "needs_review": false,
+    "text": "Ar_{□}d",
+    "suggestion": "Ar₃d",
+    "latex": "Ar_{□}d",
+    "ocr_needs_review": true,
+    "id": "S0010",
+    "category": "target",
+    "bbox_native": [
+      1798,
+      1777,
+      1960,
+      1851
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      248.2,
+      178.0,
+      265.0,
+      185.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          248.2,
+          178.0,
+          252.4,
+          183.5
+        ],
+        "ink_area": 851,
+        "pdf_bbox": [
+          248.2252197265625,
+          178.05325317382812,
+          252.36422729492188,
+          183.48623657226562
+        ],
+        "pdf_path_indices": [
+          66
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96969,
+        "shape_matches": [
+          [
+            "P",
+            0.96969
+          ],
+          [
+            "p",
+            0.82282
+          ],
+          [
+            "F",
+            0.78067
+          ]
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "confidence": 0.9981293231248856,
+        "accepted": true,
+        "topk": [
+          [
+            "P",
+            0.99813
+          ],
+          [
+            "p",
+            0.00151
+          ],
+          [
+            "F",
+            0.00035
+          ],
+          [
+            "Γ",
+            0.0
+          ],
+          [
+            "Г",
+            0.0
+          ]
+        ],
+        "raw_char": "P",
+        "font_matches": [
+          [
+            "P",
+            0.9537
+          ],
+          [
+            "p",
+            0.8155
+          ],
+          [
+            "F",
+            0.7695
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2482,
+          1780,
+          2524,
+          1835
+        ]
+      },
+      {
+        "bbox": [
+          253.2,
+          182.3,
+          254.8,
+          185.2
+        ],
+        "ink_area": 155,
+        "pdf_bbox": [
+          253.22921752929688,
+          182.35324096679688,
+          254.772216796875,
+          185.17324829101562
+        ],
+        "pdf_path_indices": [
+          67
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94912,
+        "shape_matches": [
+          [
+            "3",
+            0.94912
+          ],
+          [
+            "5",
+            0.64637
+          ],
+          [
+            "2",
+            0.64206
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.8821915984153748,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.88219
+          ],
+          [
+            "z",
+            0.08192
+          ],
+          [
+            "}",
+            0.02694
+          ],
+          [
+            "З",
+            0.00892
+          ],
+          [
+            "?",
+            2e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.422
+          ],
+          [
+            "1",
+            0.3702
+          ],
+          [
+            "J",
+            0.3565
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          2532,
+          1823,
+          2548,
+          1852
+        ]
+      },
+      {
+        "bbox": [
+          255.0,
+          179.8,
+          258.9,
+          183.6
+        ],
+        "ink_area": 437,
+        "pdf_bbox": [
+          255.02923583984375,
+          179.8602294921875,
+          258.9082336425781,
+          183.58023071289062
+        ],
+        "pdf_path_indices": [
+          68
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96598,
+        "shape_matches": [
+          [
+            "x",
+            0.96598
+          ],
+          [
+            "χ",
+            0.70894
+          ],
+          [
+            "κ",
+            0.59674
+          ]
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "confidence": 0.9527423679828644,
+        "accepted": true,
+        "topk": [
+          [
+            "x",
+            0.95274
+          ],
+          [
+            "X",
+            0.03879
+          ],
+          [
+            "χ",
+            0.00401
+          ],
+          [
+            "Ж",
+            0.00371
+          ],
+          [
+            "ж",
+            0.00039
+          ]
+        ],
+        "raw_char": "x",
+        "font_matches": [
+          [
+            "χ",
+            0.5849
+          ],
+          [
+            "X",
+            0.5843
+          ],
+          [
+            "x",
+            0.5601
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2550,
+          1798,
+          2589,
+          1836
+        ]
+      },
+      {
+        "bbox": [
+          261.2,
+          179.0,
+          265.0,
+          184.0
+        ],
+        "ink_area": 538,
+        "pdf_bbox": [
+          261.26922607421875,
+          179.00424194335938,
+          264.9752197265625,
+          184.01522827148438
+        ],
+        "pdf_path_indices": [
+          69
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88836,
+        "shape_matches": [
+          [
+            "η",
+            0.88836
+          ],
+          [
+            "q",
+            0.71589
+          ],
+          [
+            "0",
+            0.70147
+          ]
+        ],
+        "char": "η",
+        "suggestion": "η",
+        "confidence": 0.9981058835983276,
+        "accepted": true,
+        "topk": [
+          [
+            "η",
+            0.99811
+          ],
+          [
+            "p",
+            0.0011
+          ],
+          [
+            "n",
+            0.00024
+          ],
+          [
+            "П",
+            0.00023
+          ],
+          [
+            "Π",
+            0.00014
+          ]
+        ],
+        "raw_char": "η",
+        "font_matches": [
+          [
+            "η",
+            0.7552
+          ],
+          [
+            "θ",
+            0.6439
+          ],
+          [
+            "q",
+            0.6064
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2612,
+          1790,
+          2650,
+          1840
+        ]
+      }
+    ],
+    "shape_hint": "P3xη",
+    "needs_review": false,
+    "text": "P_{□}xη",
+    "suggestion": "P₃xη",
+    "latex": "P_{□}xη",
+    "ocr_needs_review": true,
+    "id": "S0011",
+    "category": "target",
+    "bbox_native": [
+      2482,
+      1780,
+      2650,
+      1852
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      270.0,
+      179.1,
+      274.1,
+      184.7
+    ],
+    "characters": [
+      {
+        "bbox": [
+          270.0,
+          179.1,
+          274.1,
+          184.7
+        ],
+        "ink_area": 440,
+        "pdf_bbox": [
+          270.0382385253906,
+          179.15823364257812,
+          274.1092224121094,
+          184.64022827148438
+        ],
+        "pdf_path_indices": [
+          70
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.682,
+        "shape_matches": [
+          [
+            "γ",
+            0.682
+          ],
+          [
+            "7",
+            0.60854
+          ],
+          [
+            "y",
+            0.60238
+          ]
+        ],
+        "char": "γ",
+        "suggestion": "γ",
+        "confidence": 0.31002265214920044,
+        "accepted": true,
+        "topk": [
+          [
+            "∛",
+            0.43932
+          ],
+          [
+            "γ",
+            0.31002
+          ],
+          [
+            "ψ",
+            0.20036
+          ],
+          [
+            "∜",
+            0.01878
+          ],
+          [
+            "T",
+            0.01657
+          ]
+        ],
+        "raw_char": "∛",
+        "font_matches": [
+          [
+            "γ",
+            0.7153
+          ],
+          [
+            "7",
+            0.6159
+          ],
+          [
+            "y",
+            0.5821
+          ]
+        ],
+        "reason": "font_and_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2700,
+          1791,
+          2741,
+          1847
+        ]
+      }
+    ],
+    "shape_hint": "γ",
+    "needs_review": true,
+    "text": "γ",
+    "suggestion": "γ",
+    "latex": "γ",
+    "ocr_needs_review": false,
+    "id": "S0012",
+    "category": "target",
+    "bbox_native": [
+      2700,
+      1791,
+      2741,
+      1847
+    ],
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "检测与字符检查未触发警示；仍未人工确认"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      17.0,
+      187.5,
+      33.8,
+      194.6
+    ],
+    "characters": [
+      {
+        "bbox": [
+          17.0,
+          187.5,
+          21.2,
+          192.9
+        ],
+        "ink_area": 825,
+        "pdf_bbox": [
+          17.052230834960938,
+          187.49822998046875,
+          21.190231323242188,
+          192.93023681640625
+        ],
+        "pdf_path_indices": [
+          144
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96918,
+        "shape_matches": [
+          [
+            "P",
+            0.96918
+          ],
+          [
+            "F",
+            0.78713
+          ],
+          [
+            "p",
+            0.78659
+          ]
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "confidence": 0.9985627681016922,
+        "accepted": true,
+        "topk": [
+          [
+            "P",
+            0.99856
+          ],
+          [
+            "F",
+            0.00119
+          ],
+          [
+            "p",
+            0.00025
+          ],
+          [
+            "Γ",
+            0.0
+          ],
+          [
+            "Г",
+            0.0
+          ]
+        ],
+        "raw_char": "P",
+        "font_matches": [
+          [
+            "P",
+            0.9688
+          ],
+          [
+            "p",
+            0.7863
+          ],
+          [
+            "F",
+            0.7831
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          170,
+          1875,
+          212,
+          1929
+        ]
+      },
+      {
+        "bbox": [
+          22.1,
+          191.8,
+          23.6,
+          194.6
+        ],
+        "ink_area": 148,
+        "pdf_bbox": [
+          22.057228088378906,
+          191.7972412109375,
+          23.60022735595703,
+          194.61724853515625
+        ],
+        "pdf_path_indices": [
+          145
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93661,
+        "shape_matches": [
+          [
+            "3",
+            0.93661
+          ],
+          [
+            "5",
+            0.63879
+          ],
+          [
+            "2",
+            0.63595
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.8389737010002136,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.83897
+          ],
+          [
+            "z",
+            0.10716
+          ],
+          [
+            "}",
+            0.03088
+          ],
+          [
+            "З",
+            0.02296
+          ],
+          [
+            "?",
+            2e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4278
+          ],
+          [
+            "1",
+            0.3679
+          ],
+          [
+            "J",
+            0.3507
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          221,
+          1918,
+          236,
+          1946
+        ]
+      },
+      {
+        "bbox": [
+          23.8,
+          189.3,
+          27.8,
+          193.0
+        ],
+        "ink_area": 442,
+        "pdf_bbox": [
+          23.858230590820312,
+          189.30422973632812,
+          27.736228942871094,
+          193.02523803710938
+        ],
+        "pdf_path_indices": [
+          146
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96554,
+        "shape_matches": [
+          [
+            "x",
+            0.96554
+          ],
+          [
+            "χ",
+            0.71124
+          ],
+          [
+            "X",
+            0.63655
+          ]
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "confidence": 0.9547370374202728,
+        "accepted": true,
+        "topk": [
+          [
+            "x",
+            0.95474
+          ],
+          [
+            "X",
+            0.03949
+          ],
+          [
+            "χ",
+            0.00382
+          ],
+          [
+            "Ж",
+            0.00136
+          ],
+          [
+            "ж",
+            0.00039
+          ]
+        ],
+        "raw_char": "x",
+        "font_matches": [
+          [
+            "χ",
+            0.5864
+          ],
+          [
+            "x",
+            0.5728
+          ],
+          [
+            "X",
+            0.5691
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          238,
+          1893,
+          278,
+          1930
+        ]
+      },
+      {
+        "bbox": [
+          30.1,
+          188.4,
+          33.8,
+          193.5
+        ],
+        "ink_area": 507,
+        "pdf_bbox": [
+          30.095230102539062,
+          188.44924926757812,
+          33.80223083496094,
+          193.459228515625
+        ],
+        "pdf_path_indices": [
+          147
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81392,
+        "shape_matches": [
+          [
+            "η",
+            0.81392
+          ],
+          [
+            "q",
+            0.71773
+          ],
+          [
+            "0",
+            0.64848
+          ]
+        ],
+        "char": "η",
+        "suggestion": "η",
+        "confidence": 0.9996767044067383,
+        "accepted": true,
+        "topk": [
+          [
+            "η",
+            0.99968
+          ],
+          [
+            "n",
+            0.00013
+          ],
+          [
+            "p",
+            9e-05
+          ],
+          [
+            "П",
+            5e-05
+          ],
+          [
+            "Π",
+            2e-05
+          ]
+        ],
+        "raw_char": "η",
+        "font_matches": [
+          [
+            "η",
+            0.7125
+          ],
+          [
+            "q",
+            0.6293
+          ],
+          [
+            "θ",
+            0.6052
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          301,
+          1884,
+          338,
+          1935
+        ]
+      }
+    ],
+    "shape_hint": "P3xη",
+    "needs_review": false,
+    "text": "P_{□}xη",
+    "suggestion": "P₃xη",
+    "latex": "P_{□}xη",
+    "ocr_needs_review": true,
+    "id": "S0013",
+    "category": "target",
+    "bbox_native": [
+      170,
+      1875,
+      338,
+      1946
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      38.8,
+      188.6,
+      42.9,
+      194.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          38.8,
+          188.6,
+          42.9,
+          194.1
+        ],
+        "ink_area": 445,
+        "pdf_bbox": [
+          38.864227294921875,
+          188.60324096679688,
+          42.93622589111328,
+          194.083251953125
+        ],
+        "pdf_path_indices": [
+          148
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.73892,
+        "shape_matches": [
+          [
+            "γ",
+            0.73892
+          ],
+          [
+            "7",
+            0.61229
+          ],
+          [
+            "y",
+            0.61025
+          ]
+        ],
+        "char": "∛",
+        "suggestion": "∛",
+        "confidence": 0.772934079170227,
+        "accepted": true,
+        "topk": [
+          [
+            "∛",
+            0.77293
+          ],
+          [
+            "γ",
+            0.14893
+          ],
+          [
+            "ψ",
+            0.03479
+          ],
+          [
+            "T",
+            0.02355
+          ],
+          [
+            "∜",
+            0.00724
+          ]
+        ],
+        "raw_char": "∛",
+        "font_matches": [
+          [
+            "γ",
+            0.7674
+          ],
+          [
+            "7",
+            0.6219
+          ],
+          [
+            "y",
+            0.6029
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          388,
+          1886,
+          429,
+          1941
+        ]
+      }
+    ],
+    "shape_hint": "γ",
+    "needs_review": false,
+    "text": "∛",
+    "suggestion": "∛",
+    "latex": "∛",
+    "ocr_needs_review": false,
+    "id": "S0014",
+    "category": "target",
+    "bbox_native": [
+      388,
+      1886,
+      429,
+      1941
+    ],
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "检测与字符检查未触发警示；仍未人工确认"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      312.1,
+      265.8,
+      328.9,
+      272.9
+    ],
+    "characters": [
+      {
+        "bbox": [
+          312.1,
+          265.8,
+          316.3,
+          271.2
+        ],
+        "ink_area": 826,
+        "pdf_bbox": [
+          312.1302185058594,
+          265.7882385253906,
+          316.26922607421875,
+          271.22125244140625
+        ],
+        "pdf_path_indices": [
+          149
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97512,
+        "shape_matches": [
+          [
+            "P",
+            0.97512
+          ],
+          [
+            "F",
+            0.79076
+          ],
+          [
+            "p",
+            0.78991
+          ]
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "confidence": 0.9981226697564125,
+        "accepted": true,
+        "topk": [
+          [
+            "P",
+            0.99812
+          ],
+          [
+            "F",
+            0.00145
+          ],
+          [
+            "p",
+            0.00043
+          ],
+          [
+            "Γ",
+            0.0
+          ],
+          [
+            "Г",
+            0.0
+          ]
+        ],
+        "raw_char": "P",
+        "font_matches": [
+          [
+            "P",
+            0.9733
+          ],
+          [
+            "p",
+            0.7883
+          ],
+          [
+            "F",
+            0.7852
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3121,
+          2658,
+          3163,
+          2712
+        ]
+      },
+      {
+        "bbox": [
+          317.1,
+          270.1,
+          318.7,
+          272.9
+        ],
+        "ink_area": 155,
+        "pdf_bbox": [
+          317.1352233886719,
+          270.0882263183594,
+          318.67822265625,
+          272.90924072265625
+        ],
+        "pdf_path_indices": [
+          150
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94861,
+        "shape_matches": [
+          [
+            "3",
+            0.94861
+          ],
+          [
+            "s",
+            0.66769
+          ],
+          [
+            "5",
+            0.65632
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.7933070659637451,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.79331
+          ],
+          [
+            "z",
+            0.16134
+          ],
+          [
+            "З",
+            0.03935
+          ],
+          [
+            "}",
+            0.00594
+          ],
+          [
+            "?",
+            5e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4285
+          ],
+          [
+            "1",
+            0.3599
+          ],
+          [
+            "J",
+            0.3523
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          3171,
+          2701,
+          3187,
+          2729
+        ]
+      },
+      {
+        "bbox": [
+          318.9,
+          267.6,
+          322.8,
+          271.3
+        ],
+        "ink_area": 437,
+        "pdf_bbox": [
+          318.93621826171875,
+          267.5952453613281,
+          322.8142395019531,
+          271.3162536621094
+        ],
+        "pdf_path_indices": [
+          151
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95498,
+        "shape_matches": [
+          [
+            "x",
+            0.95498
+          ],
+          [
+            "χ",
+            0.69225
+          ],
+          [
+            "λ",
+            0.60475
+          ]
+        ],
+        "char": "x",
+        "suggestion": "x",
+        "confidence": 0.9565934836864471,
+        "accepted": true,
+        "topk": [
+          [
+            "x",
+            0.95659
+          ],
+          [
+            "X",
+            0.0405
+          ],
+          [
+            "χ",
+            0.00219
+          ],
+          [
+            "Ж",
+            0.0005
+          ],
+          [
+            "ж",
+            0.00014
+          ]
+        ],
+        "raw_char": "x",
+        "font_matches": [
+          [
+            "X",
+            0.5843
+          ],
+          [
+            "χ",
+            0.5831
+          ],
+          [
+            "x",
+            0.5612
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3189,
+          2676,
+          3228,
+          2713
+        ]
+      },
+      {
+        "bbox": [
+          325.2,
+          266.7,
+          328.9,
+          271.7
+        ],
+        "ink_area": 529,
+        "pdf_bbox": [
+          325.1742248535156,
+          266.7392272949219,
+          328.8802185058594,
+          271.7492370605469
+        ],
+        "pdf_path_indices": [
+          152
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.89405,
+        "shape_matches": [
+          [
+            "η",
+            0.89405
+          ],
+          [
+            "q",
+            0.71429
+          ],
+          [
+            "0",
+            0.7025
+          ]
+        ],
+        "char": "η",
+        "suggestion": "η",
+        "confidence": 0.999626636505127,
+        "accepted": true,
+        "topk": [
+          [
+            "η",
+            0.99963
+          ],
+          [
+            "n",
+            0.00026
+          ],
+          [
+            "p",
+            8e-05
+          ],
+          [
+            "П",
+            2e-05
+          ],
+          [
+            "п",
+            1e-05
+          ]
+        ],
+        "raw_char": "η",
+        "font_matches": [
+          [
+            "η",
+            0.7176
+          ],
+          [
+            "q",
+            0.6416
+          ],
+          [
+            "θ",
+            0.6219
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3252,
+          2667,
+          3289,
+          2717
+        ]
+      }
+    ],
+    "shape_hint": "P3xη",
+    "needs_review": false,
+    "text": "P_{□}xη",
+    "suggestion": "P₃xη",
+    "latex": "P_{□}xη",
+    "ocr_needs_review": true,
+    "id": "S0015",
+    "category": "target",
+    "bbox_native": [
+      3121,
+      2658,
+      3289,
+      2729
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      137.8,
+      266.9,
+      154.1,
+      274.1
+    ],
+    "characters": [
+      {
+        "bbox": [
+          137.8,
+          266.9,
+          141.9,
+          272.4
+        ],
+        "ink_area": 848,
+        "pdf_bbox": [
+          137.7842254638672,
+          266.9422302246094,
+          141.92222595214844,
+          272.375244140625
+        ],
+        "pdf_path_indices": [
+          71
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.98235,
+        "shape_matches": [
+          [
+            "P",
+            0.98235
+          ],
+          [
+            "p",
+            0.81895
+          ],
+          [
+            "F",
+            0.795
+          ]
+        ],
+        "char": "P",
+        "suggestion": "P",
+        "confidence": 0.99813511967659,
+        "accepted": true,
+        "topk": [
+          [
+            "P",
+            0.99814
+          ],
+          [
+            "p",
+            0.00124
+          ],
+          [
+            "F",
+            0.00062
+          ],
+          [
+            "Γ",
+            0.0
+          ],
+          [
+            "Г",
+            0.0
+          ]
+        ],
+        "raw_char": "P",
+        "font_matches": [
+          [
+            "P",
+            0.9734
+          ],
+          [
+            "p",
+            0.8133
+          ],
+          [
+            "F",
+            0.7852
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1378,
+          2669,
+          1419,
+          2724
+        ]
+      },
+      {
+        "bbox": [
+          142.8,
+          271.2,
+          144.3,
+          274.1
+        ],
+        "ink_area": 156,
+        "pdf_bbox": [
+          142.78822326660156,
+          271.24224853515625,
+          144.3322296142578,
+          274.063232421875
+        ],
+        "pdf_path_indices": [
+          72
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94507,
+        "shape_matches": [
+          [
+            "3",
+            0.94507
+          ],
+          [
+            "5",
+            0.65661
+          ],
+          [
+            "8",
+            0.6389
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.9227272868156433,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.92273
+          ],
+          [
+            "z",
+            0.06527
+          ],
+          [
+            "}",
+            0.00628
+          ],
+          [
+            "З",
+            0.00566
+          ],
+          [
+            "?",
+            5e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4363
+          ],
+          [
+            "1",
+            0.3886
+          ],
+          [
+            "J",
+            0.3585
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          1428,
+          2712,
+          1443,
+          2741
+        ]
+      },
+      {
+        "bbox": [
+          144.8,
+          268.7,
+          147.9,
+          272.5
+        ],
+        "ink_area": 390,
+        "pdf_bbox": [
+          144.8012237548828,
+          268.7492370605469,
+          147.855224609375,
+          272.47125244140625
+        ],
+        "pdf_path_indices": [
+          73
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95129,
+        "shape_matches": [
+          [
+            "s",
+            0.95129
+          ],
+          [
+            "S",
+            0.87049
+          ],
+          [
+            "8",
+            0.70852
+          ]
+        ],
+        "char": "□",
+        "suggestion": "S",
+        "confidence": 0.9560735821723938,
+        "accepted": false,
+        "topk": [
+          [
+            "S",
+            0.95607
+          ],
+          [
+            "s",
+            0.04379
+          ],
+          [
+            "$",
+            9e-05
+          ],
+          [
+            "§",
+            3e-05
+          ],
+          [
+            "g",
+            1e-05
+          ]
+        ],
+        "raw_char": "S",
+        "font_matches": [
+          [
+            "χ",
+            0.4867
+          ],
+          [
+            "X",
+            0.4696
+          ],
+          [
+            "x",
+            0.4609
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1448,
+          2687,
+          1479,
+          2725
+        ]
+      },
+      {
+        "bbox": [
+          150.4,
+          267.9,
+          154.1,
+          272.9
+        ],
+        "ink_area": 539,
+        "pdf_bbox": [
+          150.38023376464844,
+          267.89422607421875,
+          154.0862274169922,
+          272.90423583984375
+        ],
+        "pdf_path_indices": [
+          74
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.88658,
+        "shape_matches": [
+          [
+            "η",
+            0.88658
+          ],
+          [
+            "q",
+            0.71793
+          ],
+          [
+            "0",
+            0.69856
+          ]
+        ],
+        "char": "η",
+        "suggestion": "η",
+        "confidence": 0.9971053004264832,
+        "accepted": true,
+        "topk": [
+          [
+            "η",
+            0.99711
+          ],
+          [
+            "p",
+            0.00095
+          ],
+          [
+            "П",
+            0.00056
+          ],
+          [
+            "n",
+            0.00054
+          ],
+          [
+            "д",
+            0.00038
+          ]
+        ],
+        "raw_char": "η",
+        "font_matches": [
+          [
+            "η",
+            0.7261
+          ],
+          [
+            "q",
+            0.6451
+          ],
+          [
+            "θ",
+            0.6226
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1504,
+          2679,
+          1541,
+          2729
+        ]
+      }
+    ],
+    "shape_hint": "P3sη",
+    "needs_review": false,
+    "text": "P_{□}□η",
+    "suggestion": "P₃Sη",
+    "latex": "P_{□}□η",
+    "ocr_needs_review": true,
+    "id": "S0016",
+    "category": "target",
+    "bbox_native": [
+      1378,
+      2669,
+      1541,
+      2741
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      333.9,
+      266.9,
+      338.0,
+      272.4
+    ],
+    "characters": [
+      {
+        "bbox": [
+          333.9,
+          266.9,
+          338.0,
+          272.4
+        ],
+        "ink_area": 440,
+        "pdf_bbox": [
+          333.9432373046875,
+          266.89324951171875,
+          338.01422119140625,
+          272.3742370605469
+        ],
+        "pdf_path_indices": [
+          153
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.71211,
+        "shape_matches": [
+          [
+            "γ",
+            0.71211
+          ],
+          [
+            "7",
+            0.61712
+          ],
+          [
+            "y",
+            0.60159
+          ]
+        ],
+        "char": "□",
+        "suggestion": "∛",
+        "confidence": 0.6634843945503235,
+        "accepted": false,
+        "topk": [
+          [
+            "∛",
+            0.66348
+          ],
+          [
+            "T",
+            0.14891
+          ],
+          [
+            "γ",
+            0.13072
+          ],
+          [
+            "ψ",
+            0.03962
+          ],
+          [
+            "¶",
+            0.00768
+          ]
+        ],
+        "raw_char": "∛",
+        "font_matches": [
+          [
+            "γ",
+            0.7436
+          ],
+          [
+            "7",
+            0.6253
+          ],
+          [
+            "y",
+            0.5952
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3339,
+          2669,
+          3380,
+          2724
+        ]
+      }
+    ],
+    "shape_hint": "γ",
+    "needs_review": false,
+    "text": "□",
+    "suggestion": "∛",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "S0017",
+    "category": "target",
+    "bbox_native": [
+      3339,
+      2669,
+      3380,
+      2724
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      159.1,
+      268.0,
+      163.2,
+      273.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          159.1,
+          268.0,
+          163.2,
+          273.5
+        ],
+        "ink_area": 444,
+        "pdf_bbox": [
+          159.14923095703125,
+          268.0482482910156,
+          163.22023010253906,
+          273.52923583984375
+        ],
+        "pdf_path_indices": [
+          75
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.70768,
+        "shape_matches": [
+          [
+            "γ",
+            0.70768
+          ],
+          [
+            "y",
+            0.6115
+          ],
+          [
+            "7",
+            0.604
+          ]
+        ],
+        "char": "γ",
+        "suggestion": "γ",
+        "confidence": 0.29361653327941895,
+        "accepted": true,
+        "topk": [
+          [
+            "∛",
+            0.3435
+          ],
+          [
+            "ψ",
+            0.29682
+          ],
+          [
+            "γ",
+            0.29362
+          ],
+          [
+            "T",
+            0.02746
+          ],
+          [
+            "∜",
+            0.01598
+          ]
+        ],
+        "raw_char": "∛",
+        "font_matches": [
+          [
+            "γ",
+            0.7378
+          ],
+          [
+            "7",
+            0.6131
+          ],
+          [
+            "y",
+            0.595
+          ]
+        ],
+        "reason": "font_and_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1591,
+          2680,
+          1632,
+          2735
+        ]
+      }
+    ],
+    "shape_hint": "γ",
+    "needs_review": false,
+    "text": "γ",
+    "suggestion": "γ",
+    "latex": "γ",
+    "ocr_needs_review": false,
+    "id": "S0018",
+    "category": "target",
+    "bbox_native": [
+      1591,
+      2680,
+      1632,
+      2735
+    ],
+    "risk": {
+      "level": "low",
+      "reasons": [
+        "检测与字符检查未触发警示；仍未人工确认"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      319.6,
+      300.7,
+      335.7,
+      308.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          319.6,
+          300.9,
+          325.4,
+          306.5
+        ],
+        "ink_area": 786,
+        "pdf_bbox": [
+          319.61224365234375,
+          300.896240234375,
+          325.3812255859375,
+          306.4522399902344
+        ],
+        "pdf_path_indices": [
+          92
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.95192,
+        "shape_matches": [
+          [
+            "A",
+            0.95192
+          ],
+          [
+            "4",
+            0.50053
+          ],
+          [
+            "6",
+            0.49675
+          ]
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "confidence": 0.9999955892562866,
+        "accepted": true,
+        "topk": [
+          [
+            "A",
+            1.0
+          ],
+          [
+            "д",
+            0.0
+          ],
+          [
+            "Д",
+            0.0
+          ],
+          [
+            "Δ",
+            0.0
+          ],
+          [
+            "β",
+            0.0
+          ]
+        ],
+        "raw_char": "A",
+        "font_matches": [
+          [
+            "A",
+            0.9506
+          ],
+          [
+            "4",
+            0.5048
+          ],
+          [
+            "6",
+            0.4894
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3196,
+          3009,
+          3254,
+          3065
+        ]
+      },
+      {
+        "bbox": [
+          325.9,
+          302.7,
+          328.7,
+          306.5
+        ],
+        "ink_area": 395,
+        "pdf_bbox": [
+          325.93621826171875,
+          302.6732482910156,
+          328.6692199707031,
+          306.4522399902344
+        ],
+        "pdf_path_indices": [
+          93
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96459,
+        "shape_matches": [
+          [
+            "r",
+            0.96459
+          ],
+          [
+            "τ",
+            0.77622
+          ],
+          [
+            "T",
+            0.69362
+          ]
+        ],
+        "char": "r",
+        "suggestion": "r",
+        "confidence": 0.9999990463256836,
+        "accepted": true,
+        "topk": [
+          [
+            "r",
+            1.0
+          ],
+          [
+            "г",
+            0.0
+          ],
+          [
+            "f",
+            0.0
+          ],
+          [
+            "I",
+            0.0
+          ],
+          [
+            "κ",
+            0.0
+          ]
+        ],
+        "raw_char": "r",
+        "font_matches": [
+          [
+            "t",
+            0.5801
+          ],
+          [
+            "r",
+            0.5773
+          ],
+          [
+            "f",
+            0.5305
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3259,
+          3027,
+          3287,
+          3065
+        ]
+      },
+      {
+        "bbox": [
+          329.2,
+          305.3,
+          330.8,
+          308.2
+        ],
+        "ink_area": 157,
+        "pdf_bbox": [
+          329.1942138671875,
+          305.3192443847656,
+          330.73822021484375,
+          308.1392517089844
+        ],
+        "pdf_path_indices": [
+          94
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.90568,
+        "shape_matches": [
+          [
+            "3",
+            0.90568
+          ],
+          [
+            "5",
+            0.63053
+          ],
+          [
+            "2",
+            0.61965
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.8686630725860596,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.86866
+          ],
+          [
+            "z",
+            0.11344
+          ],
+          [
+            "З",
+            0.01352
+          ],
+          [
+            "}",
+            0.00435
+          ],
+          [
+            "?",
+            3e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4353
+          ],
+          [
+            "1",
+            0.3894
+          ],
+          [
+            "J",
+            0.3556
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          3292,
+          3053,
+          3308,
+          3082
+        ]
+      },
+      {
+        "bbox": [
+          331.4,
+          300.7,
+          335.7,
+          306.6
+        ],
+        "ink_area": 736,
+        "pdf_bbox": [
+          331.4402160644531,
+          300.7552490234375,
+          335.72222900390625,
+          306.54925537109375
+        ],
+        "pdf_path_indices": [
+          95
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96823,
+        "shape_matches": [
+          [
+            "d",
+            0.96823
+          ],
+          [
+            "J",
+            0.72792
+          ],
+          [
+            "4",
+            0.64757
+          ]
+        ],
+        "char": "d",
+        "suggestion": "d",
+        "confidence": 0.9999843835830688,
+        "accepted": true,
+        "topk": [
+          [
+            "d",
+            0.99998
+          ],
+          [
+            "∛",
+            2e-05
+          ],
+          [
+            "д",
+            0.0
+          ],
+          [
+            "й",
+            0.0
+          ],
+          [
+            "Й",
+            0.0
+          ]
+        ],
+        "raw_char": "d",
+        "font_matches": [
+          [
+            "d",
+            0.9707
+          ],
+          [
+            "J",
+            0.7102
+          ],
+          [
+            "4",
+            0.637
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          3314,
+          3007,
+          3357,
+          3066
+        ]
+      }
+    ],
+    "shape_hint": "Ar3d",
+    "needs_review": false,
+    "text": "Ar_{□}d",
+    "suggestion": "Ar₃d",
+    "latex": "Ar_{□}d",
+    "ocr_needs_review": true,
+    "id": "S0019",
+    "category": "target",
+    "bbox_native": [
+      3196,
+      3007,
+      3357,
+      3082
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      262.1,
+      312.4,
+      278.2,
+      319.8
+    ],
+    "characters": [
+      {
+        "bbox": [
+          262.1,
+          312.5,
+          267.9,
+          318.1
+        ],
+        "ink_area": 770,
+        "pdf_bbox": [
+          262.0992431640625,
+          312.54925537109375,
+          267.86822509765625,
+          318.1062316894531
+        ],
+        "pdf_path_indices": [
+          88
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.94705,
+        "shape_matches": [
+          [
+            "A",
+            0.94705
+          ],
+          [
+            "4",
+            0.52608
+          ],
+          [
+            "6",
+            0.50189
+          ]
+        ],
+        "char": "A",
+        "suggestion": "A",
+        "confidence": 0.9999484531581402,
+        "accepted": true,
+        "topk": [
+          [
+            "A",
+            0.99995
+          ],
+          [
+            "Δ",
+            4e-05
+          ],
+          [
+            "д",
+            0.0
+          ],
+          [
+            "Д",
+            0.0
+          ],
+          [
+            "B",
+            0.0
+          ]
+        ],
+        "raw_char": "A",
+        "font_matches": [
+          [
+            "A",
+            0.9441
+          ],
+          [
+            "4",
+            0.5289
+          ],
+          [
+            "6",
+            0.4935
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2621,
+          3125,
+          2679,
+          3181
+        ]
+      },
+      {
+        "bbox": [
+          268.4,
+          314.3,
+          271.2,
+          318.1
+        ],
+        "ink_area": 393,
+        "pdf_bbox": [
+          268.4232177734375,
+          314.3272399902344,
+          271.1562194824219,
+          318.1062316894531
+        ],
+        "pdf_path_indices": [
+          89
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97142,
+        "shape_matches": [
+          [
+            "r",
+            0.97142
+          ],
+          [
+            "τ",
+            0.75984
+          ],
+          [
+            "f",
+            0.68997
+          ]
+        ],
+        "char": "r",
+        "suggestion": "r",
+        "confidence": 0.9999992847442627,
+        "accepted": true,
+        "topk": [
+          [
+            "r",
+            1.0
+          ],
+          [
+            "f",
+            0.0
+          ],
+          [
+            "г",
+            0.0
+          ],
+          [
+            "↑",
+            0.0
+          ],
+          [
+            "κ",
+            0.0
+          ]
+        ],
+        "raw_char": "r",
+        "font_matches": [
+          [
+            "t",
+            0.5816
+          ],
+          [
+            "r",
+            0.5653
+          ],
+          [
+            "f",
+            0.5261
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2684,
+          3143,
+          2712,
+          3181
+        ]
+      },
+      {
+        "bbox": [
+          271.7,
+          317.0,
+          273.2,
+          319.8
+        ],
+        "ink_area": 150,
+        "pdf_bbox": [
+          271.68023681640625,
+          316.9732360839844,
+          273.2242431640625,
+          319.792236328125
+        ],
+        "pdf_path_indices": [
+          90
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93948,
+        "shape_matches": [
+          [
+            "3",
+            0.93948
+          ],
+          [
+            "5",
+            0.66422
+          ],
+          [
+            "2",
+            0.64528
+          ]
+        ],
+        "char": "□",
+        "suggestion": "3",
+        "confidence": 0.8750131130218506,
+        "accepted": false,
+        "topk": [
+          [
+            "3",
+            0.87501
+          ],
+          [
+            "z",
+            0.10136
+          ],
+          [
+            "З",
+            0.02024
+          ],
+          [
+            "}",
+            0.00331
+          ],
+          [
+            "?",
+            7e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "j",
+            0.4278
+          ],
+          [
+            "1",
+            0.3726
+          ],
+          [
+            "J",
+            0.352
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "subscript",
+        "bbox_native": [
+          2717,
+          3170,
+          2732,
+          3198
+        ]
+      },
+      {
+        "bbox": [
+          273.9,
+          312.4,
+          278.2,
+          318.2
+        ],
+        "ink_area": 730,
+        "pdf_bbox": [
+          273.9272155761719,
+          312.4082336425781,
+          278.2102355957031,
+          318.2032470703125
+        ],
+        "pdf_path_indices": [
+          91
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93269,
+        "shape_matches": [
+          [
+            "d",
+            0.93269
+          ],
+          [
+            "J",
+            0.73959
+          ],
+          [
+            "4",
+            0.64159
+          ]
+        ],
+        "char": "d",
+        "suggestion": "d",
+        "confidence": 0.9998544454574585,
+        "accepted": true,
+        "topk": [
+          [
+            "d",
+            0.99985
+          ],
+          [
+            "∛",
+            0.00013
+          ],
+          [
+            "д",
+            1e-05
+          ],
+          [
+            "й",
+            0.0
+          ],
+          [
+            "Й",
+            0.0
+          ]
+        ],
+        "raw_char": "d",
+        "font_matches": [
+          [
+            "d",
+            0.9749
+          ],
+          [
+            "J",
+            0.731
+          ],
+          [
+            "4",
+            0.6421
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2739,
+          3124,
+          2782,
+          3182
+        ]
+      }
+    ],
+    "shape_hint": "Ar3d",
+    "needs_review": false,
+    "text": "Ar_{□}d",
+    "suggestion": "Ar₃d",
+    "latex": "Ar_{□}d",
+    "ocr_needs_review": true,
+    "id": "S0020",
+    "category": "target",
+    "bbox_native": [
+      2621,
+      3124,
+      2782,
+      3198
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "部分字符识别待核对",
+        "字符可能与线条或符号混淆"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      113.1,
+      160.0,
+      118.5,
+      167.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          113.1,
+          160.0,
+          118.5,
+          167.2
+        ],
+        "ink_area": 1150,
+        "pdf_bbox": [
+          113.12722778320312,
+          160.00625610351562,
+          118.45222473144531,
+          167.16925048828125
+        ],
+        "pdf_path_indices": [
+          55
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96364,
+        "shape_matches": [
+          [
+            "Q",
+            0.96364
+          ],
+          [
+            "φ",
+            0.61037
+          ],
+          [
+            "u",
+            0.58727
+          ]
+        ],
+        "char": "Q",
+        "suggestion": "Q",
+        "confidence": 0.9998015761375427,
+        "accepted": true,
+        "topk": [
+          [
+            "Q",
+            0.9998
+          ],
+          [
+            "O",
+            0.0002
+          ],
+          [
+            "C",
+            0.0
+          ],
+          [
+            "o",
+            0.0
+          ],
+          [
+            "0",
+            0.0
+          ]
+        ],
+        "raw_char": "Q",
+        "font_matches": [
+          [
+            "Q",
+            0.9348
+          ],
+          [
+            "φ",
+            0.6041
+          ],
+          [
+            "u",
+            0.5843
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1131,
+          1600,
+          1185,
+          1672
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "Q",
+    "suggestion": "Q",
+    "latex": "Q",
+    "ocr_needs_review": false,
+    "id": "U0001",
+    "category": "uncertain",
+    "bbox_native": [
+      1131,
+      1600,
+      1185,
+      1672
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "检测证据较弱"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      269.0,
+      15.5,
+      272.6,
+      21.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          269.0,
+          15.5,
+          272.6,
+          21.2
+        ],
+        "ink_area": 805,
+        "pdf_bbox": [
+          269.0582275390625,
+          15.5692138671875,
+          272.57122802734375,
+          21.21026611328125
+        ],
+        "pdf_path_indices": [
+          138
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97585,
+        "shape_matches": [
+          [
+            "0",
+            0.97585
+          ],
+          [
+            "θ",
+            0.91001
+          ],
+          [
+            "6",
+            0.7576
+          ]
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "confidence": 0.9918304085731506,
+        "accepted": true,
+        "topk": [
+          [
+            "0",
+            0.99183
+          ],
+          [
+            "O",
+            0.00788
+          ],
+          [
+            "∂",
+            0.0002
+          ],
+          [
+            "д",
+            6e-05
+          ],
+          [
+            "U",
+            1e-05
+          ]
+        ],
+        "raw_char": "0",
+        "font_matches": [
+          [
+            "0",
+            0.963
+          ],
+          [
+            "θ",
+            0.9072
+          ],
+          [
+            "η",
+            0.7516
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2690,
+          155,
+          2726,
+          212
+        ]
+      }
+    ],
+    "shape_hint": "0",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "0",
+    "suggestion": "0",
+    "latex": "0",
+    "ocr_needs_review": false,
+    "id": "A0001",
+    "category": "auxiliary",
+    "bbox_native": [
+      2690,
+      155,
+      2726,
+      212
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      287.4,
+      15.5,
+      295.5,
+      21.2
+    ],
+    "characters": [
+      {
+        "bbox": [
+          287.4,
+          15.5,
+          290.9,
+          21.1
+        ],
+        "ink_area": 606,
+        "pdf_bbox": [
+          287.3712158203125,
+          15.57025146484375,
+          290.95721435546875,
+          21.1142578125
+        ],
+        "pdf_path_indices": [
+          139
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93914,
+        "shape_matches": [
+          [
+            "2",
+            0.93914
+          ],
+          [
+            "3",
+            0.63957
+          ],
+          [
+            "8",
+            0.56321
+          ]
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "confidence": 0.9999995231628418,
+        "accepted": true,
+        "topk": [
+          [
+            "2",
+            1.0
+          ],
+          [
+            "l",
+            0.0
+          ],
+          [
+            "Ω",
+            0.0
+          ],
+          [
+            "Q",
+            0.0
+          ],
+          [
+            "λ",
+            0.0
+          ]
+        ],
+        "raw_char": "2",
+        "font_matches": [
+          [
+            "2",
+            0.959
+          ],
+          [
+            "3",
+            0.6378
+          ],
+          [
+            "8",
+            0.5557
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2874,
+          155,
+          2909,
+          211
+        ]
+      },
+      {
+        "bbox": [
+          292.0,
+          15.5,
+          295.5,
+          21.2
+        ],
+        "ink_area": 796,
+        "pdf_bbox": [
+          292.0052185058594,
+          15.5692138671875,
+          295.51922607421875,
+          21.21026611328125
+        ],
+        "pdf_path_indices": [
+          140
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96481,
+        "shape_matches": [
+          [
+            "0",
+            0.96481
+          ],
+          [
+            "θ",
+            0.88917
+          ],
+          [
+            "6",
+            0.76434
+          ]
+        ],
+        "char": "0",
+        "suggestion": "0",
+        "confidence": 0.9904242157936096,
+        "accepted": true,
+        "topk": [
+          [
+            "0",
+            0.99042
+          ],
+          [
+            "O",
+            0.00902
+          ],
+          [
+            "∂",
+            0.00044
+          ],
+          [
+            "д",
+            8e-05
+          ],
+          [
+            "Q",
+            1e-05
+          ]
+        ],
+        "raw_char": "0",
+        "font_matches": [
+          [
+            "0",
+            0.9484
+          ],
+          [
+            "θ",
+            0.9102
+          ],
+          [
+            "η",
+            0.7613
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2920,
+          155,
+          2955,
+          212
+        ]
+      }
+    ],
+    "shape_hint": "20",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "20",
+    "suggestion": "20",
+    "latex": "20",
+    "ocr_needs_review": false,
+    "id": "A0002",
+    "category": "auxiliary",
+    "bbox_native": [
+      2874,
+      155,
+      2955,
+      212
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      51.4,
+      163.5,
+      73.9,
+      170.0
+    ],
+    "characters": [
+      {
+        "bbox": [
+          51.4,
+          163.5,
+          73.9,
+          170.0
+        ],
+        "ink_area": 4859,
+        "pdf_bbox": [
+          51.38023376464844,
+          163.54324340820312,
+          73.88223266601562,
+          169.96524047851562
+        ],
+        "pdf_path_indices": [
+          101
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.54518,
+        "shape_matches": [
+          [
+            "-",
+            0.54518
+          ],
+          [
+            "+",
+            0.3731
+          ],
+          [
+            "S",
+            0.36262
+          ]
+        ],
+        "char": "–",
+        "suggestion": "–",
+        "confidence": 0.7414904832839966,
+        "accepted": true,
+        "topk": [
+          [
+            "–",
+            0.74149
+          ],
+          [
+            "—",
+            0.23709
+          ],
+          [
+            "_",
+            0.02005
+          ],
+          [
+            "-",
+            0.00051
+          ],
+          [
+            "¬",
+            0.00046
+          ]
+        ],
+        "raw_char": "–",
+        "font_matches": [
+          [
+            "-",
+            0.5834
+          ],
+          [
+            "S",
+            0.3587
+          ],
+          [
+            "H",
+            0.3388
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          514,
+          1635,
+          739,
+          1700
+        ]
+      }
+    ],
+    "shape_hint": "-",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "–",
+    "suggestion": "–",
+    "latex": "–",
+    "ocr_needs_review": false,
+    "id": "A0003",
+    "category": "auxiliary",
+    "bbox_native": [
+      514,
+      1635,
+      739,
+      1700
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串",
+        "部分字形与通用字体匹配较弱",
+        "与 S0008 明显重叠，请检查是否重复或拆分错误",
+        "与 S0009 明显重叠，请检查是否重复或拆分错误"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      232.7,
+      237.0,
+      260.1,
+      244.0
+    ],
+    "characters": [
+      {
+        "bbox": [
+          232.7,
+          237.0,
+          260.1,
+          244.0
+        ],
+        "ink_area": 12722,
+        "pdf_bbox": [
+          232.68423461914062,
+          236.99124145507812,
+          260.06121826171875,
+          243.94525146484375
+        ],
+        "pdf_path_indices": [
+          46
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83235,
+        "shape_matches": [
+          [
+            "-",
+            0.83235
+          ],
+          [
+            "+",
+            0.6481
+          ],
+          [
+            "H",
+            0.43587
+          ]
+        ],
+        "char": "□",
+        "suggestion": "–",
+        "confidence": 0.4346502125263214,
+        "accepted": false,
+        "topk": [
+          [
+            "–",
+            0.43465
+          ],
+          [
+            "—",
+            0.42106
+          ],
+          [
+            "_",
+            0.13889
+          ],
+          [
+            "-",
+            0.00372
+          ],
+          [
+            "…",
+            0.00154
+          ]
+        ],
+        "raw_char": "–",
+        "font_matches": [
+          [
+            "-",
+            0.6982
+          ],
+          [
+            "H",
+            0.4443
+          ],
+          [
+            "e",
+            0.3916
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          2327,
+          2370,
+          2601,
+          2440
+        ]
+      }
+    ],
+    "shape_hint": "-",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "□",
+    "suggestion": "–",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "id": "A0004",
+    "category": "auxiliary",
+    "bbox_native": [
+      2327,
+      2370,
+      2601,
+      2440
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串",
+        "部分字符识别待核对"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      106.7,
+      281.7,
+      110.4,
+      287.3
+    ],
+    "characters": [
+      {
+        "bbox": [
+          106.7,
+          281.7,
+          110.4,
+          287.3
+        ],
+        "ink_area": 640,
+        "pdf_bbox": [
+          106.67422485351562,
+          281.7202453613281,
+          110.36323547363281,
+          287.2652282714844
+        ],
+        "pdf_path_indices": [
+          131
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.98204,
+        "shape_matches": [
+          [
+            "4",
+            0.98204
+          ],
+          [
+            "1",
+            0.67174
+          ],
+          [
+            "d",
+            0.61761
+          ]
+        ],
+        "char": "4",
+        "suggestion": "4",
+        "confidence": 0.9999992847442627,
+        "accepted": true,
+        "topk": [
+          [
+            "4",
+            1.0
+          ],
+          [
+            "A",
+            0.0
+          ],
+          [
+            "ц",
+            0.0
+          ],
+          [
+            "⊄",
+            0.0
+          ],
+          [
+            "‡",
+            0.0
+          ]
+        ],
+        "raw_char": "4",
+        "font_matches": [
+          [
+            "4",
+            0.9747
+          ],
+          [
+            "1",
+            0.7138
+          ],
+          [
+            "d",
+            0.5747
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1067,
+          2817,
+          1104,
+          2873
+        ]
+      }
+    ],
+    "shape_hint": "4",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "4",
+    "suggestion": "4",
+    "latex": "4",
+    "ocr_needs_review": false,
+    "id": "A0005",
+    "category": "auxiliary",
+    "bbox_native": [
+      1067,
+      2817,
+      1104,
+      2873
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      46.5,
+      282.0,
+      48.7,
+      287.6
+    ],
+    "characters": [
+      {
+        "bbox": [
+          46.5,
+          282.0,
+          48.7,
+          287.6
+        ],
+        "ink_area": 443,
+        "pdf_bbox": [
+          46.515228271484375,
+          282.0302429199219,
+          48.656227111816406,
+          287.57525634765625
+        ],
+        "pdf_path_indices": [
+          128
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.98894,
+        "shape_matches": [
+          [
+            "1",
+            0.98894
+          ],
+          [
+            "l",
+            0.96825
+          ],
+          [
+            "I",
+            0.91278
+          ]
+        ],
+        "char": "1",
+        "suggestion": "1",
+        "confidence": 0.8873780369758606,
+        "accepted": true,
+        "topk": [
+          [
+            "1",
+            0.88738
+          ],
+          [
+            "l",
+            0.10789
+          ],
+          [
+            "]",
+            0.00252
+          ],
+          [
+            "I",
+            0.00207
+          ],
+          [
+            "Z",
+            8e-05
+          ]
+        ],
+        "raw_char": "1",
+        "font_matches": [
+          [
+            "1",
+            0.9931
+          ],
+          [
+            "l",
+            0.9651
+          ],
+          [
+            "I",
+            0.9089
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          465,
+          2820,
+          487,
+          2876
+        ]
+      }
+    ],
+    "shape_hint": "1",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "1",
+    "suggestion": "1",
+    "latex": "1",
+    "ocr_needs_review": false,
+    "id": "A0006",
+    "category": "auxiliary",
+    "bbox_native": [
+      465,
+      2820,
+      487,
+      2876
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      45.7,
+      305.9,
+      49.3,
+      311.5
+    ],
+    "characters": [
+      {
+        "bbox": [
+          45.7,
+          305.9,
+          49.3,
+          311.5
+        ],
+        "ink_area": 636,
+        "pdf_bbox": [
+          45.73023223876953,
+          305.9212341308594,
+          49.31623077392578,
+          311.46624755859375
+        ],
+        "pdf_path_indices": [
+          129
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.96538,
+        "shape_matches": [
+          [
+            "2",
+            0.96538
+          ],
+          [
+            "3",
+            0.66655
+          ],
+          [
+            "z",
+            0.60064
+          ]
+        ],
+        "char": "2",
+        "suggestion": "2",
+        "confidence": 0.9999995231628418,
+        "accepted": true,
+        "topk": [
+          [
+            "2",
+            1.0
+          ],
+          [
+            "l",
+            0.0
+          ],
+          [
+            "Q",
+            0.0
+          ],
+          [
+            "Ω",
+            0.0
+          ],
+          [
+            "λ",
+            0.0
+          ]
+        ],
+        "raw_char": "2",
+        "font_matches": [
+          [
+            "2",
+            0.9676
+          ],
+          [
+            "3",
+            0.6665
+          ],
+          [
+            "8",
+            0.5769
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          457,
+          3059,
+          493,
+          3115
+        ]
+      }
+    ],
+    "shape_hint": "2",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "2",
+    "suggestion": "2",
+    "latex": "2",
+    "ocr_needs_review": false,
+    "id": "A0007",
+    "category": "auxiliary",
+    "bbox_native": [
+      457,
+      3059,
+      493,
+      3115
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      106.9,
+      306.2,
+      110.1,
+      311.7
+    ],
+    "characters": [
+      {
+        "bbox": [
+          106.9,
+          306.2,
+          110.1,
+          311.7
+        ],
+        "ink_area": 592,
+        "pdf_bbox": [
+          106.938232421875,
+          306.1732482910156,
+          110.10823059082031,
+          311.7032470703125
+        ],
+        "pdf_path_indices": [
+          132
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97483,
+        "shape_matches": [
+          [
+            "5",
+            0.97483
+          ],
+          [
+            "6",
+            0.66564
+          ],
+          [
+            "8",
+            0.65725
+          ]
+        ],
+        "char": "5",
+        "suggestion": "5",
+        "confidence": 0.9999655485153198,
+        "accepted": true,
+        "topk": [
+          [
+            "5",
+            0.99997
+          ],
+          [
+            "s",
+            1e-05
+          ],
+          [
+            "У",
+            1e-05
+          ],
+          [
+            "S",
+            1e-05
+          ],
+          [
+            "J",
+            0.0
+          ]
+        ],
+        "raw_char": "5",
+        "font_matches": [
+          [
+            "5",
+            0.9813
+          ],
+          [
+            "6",
+            0.6709
+          ],
+          [
+            "8",
+            0.6595
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1069,
+          3062,
+          1101,
+          3117
+        ]
+      }
+    ],
+    "shape_hint": "5",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "5",
+    "suggestion": "5",
+    "latex": "5",
+    "ocr_needs_review": false,
+    "id": "A0008",
+    "category": "auxiliary",
+    "bbox_native": [
+      1069,
+      3062,
+      1101,
+      3117
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      106.9,
+      329.7,
+      110.3,
+      335.3
+    ],
+    "characters": [
+      {
+        "bbox": [
+          106.9,
+          329.7,
+          110.3,
+          335.3
+        ],
+        "ink_area": 717,
+        "pdf_bbox": [
+          106.89622497558594,
+          329.6842346191406,
+          110.33122253417969,
+          335.32623291015625
+        ],
+        "pdf_path_indices": [
+          133
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.97982,
+        "shape_matches": [
+          [
+            "6",
+            0.97982
+          ],
+          [
+            "δ",
+            0.69226
+          ],
+          [
+            "b",
+            0.67918
+          ]
+        ],
+        "char": "6",
+        "suggestion": "6",
+        "confidence": 0.9999889135360718,
+        "accepted": true,
+        "topk": [
+          [
+            "6",
+            0.99999
+          ],
+          [
+            "б",
+            1e-05
+          ],
+          [
+            "f",
+            0.0
+          ],
+          [
+            "t",
+            0.0
+          ],
+          [
+            "ь",
+            0.0
+          ]
+        ],
+        "raw_char": "6",
+        "font_matches": [
+          [
+            "6",
+            0.9552
+          ],
+          [
+            "δ",
+            0.6972
+          ],
+          [
+            "8",
+            0.6762
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1069,
+          3297,
+          1103,
+          3353
+        ]
+      }
+    ],
+    "shape_hint": "6",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "6",
+    "suggestion": "6",
+    "latex": "6",
+    "ocr_needs_review": false,
+    "id": "A0009",
+    "category": "auxiliary",
+    "bbox_native": [
+      1069,
+      3297,
+      1103,
+      3353
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      45.9,
+      330.2,
+      49.0,
+      335.9
+    ],
+    "characters": [
+      {
+        "bbox": [
+          45.9,
+          330.2,
+          49.0,
+          335.9
+        ],
+        "ink_area": 578,
+        "pdf_bbox": [
+          45.88822937011719,
+          330.2042541503906,
+          48.97722625732422,
+          335.84423828125
+        ],
+        "pdf_path_indices": [
+          130
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.93557,
+        "shape_matches": [
+          [
+            "3",
+            0.93557
+          ],
+          [
+            "5",
+            0.64516
+          ],
+          [
+            "2",
+            0.60555
+          ]
+        ],
+        "char": "3",
+        "suggestion": "3",
+        "confidence": 0.9768669009208679,
+        "accepted": true,
+        "topk": [
+          [
+            "3",
+            0.97687
+          ],
+          [
+            "З",
+            0.01847
+          ],
+          [
+            "z",
+            0.00458
+          ],
+          [
+            "}",
+            7e-05
+          ],
+          [
+            "?",
+            1e-05
+          ]
+        ],
+        "raw_char": "3",
+        "font_matches": [
+          [
+            "3",
+            0.9229
+          ],
+          [
+            "5",
+            0.6563
+          ],
+          [
+            "s",
+            0.612
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          459,
+          3302,
+          490,
+          3359
+        ]
+      }
+    ],
+    "shape_hint": "3",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "3",
+    "suggestion": "3",
+    "latex": "3",
+    "ocr_needs_review": false,
+    "id": "A0010",
+    "category": "auxiliary",
+    "bbox_native": [
+      459,
+      3302,
+      490,
+      3359
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  },
+  {
+    "bbox": [
+      165.4,
+      330.7,
+      168.8,
+      336.3
+    ],
+    "characters": [
+      {
+        "bbox": [
+          165.4,
+          330.7,
+          168.8,
+          336.3
+        ],
+        "ink_area": 475,
+        "pdf_bbox": [
+          165.34722900390625,
+          330.7252502441406,
+          168.77923583984375,
+          336.271240234375
+        ],
+        "pdf_path_indices": [
+          136
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.91246,
+        "shape_matches": [
+          [
+            "7",
+            0.91246
+          ],
+          [
+            "γ",
+            0.64718
+          ],
+          [
+            "J",
+            0.63449
+          ]
+        ],
+        "char": "7",
+        "suggestion": "7",
+        "confidence": 0.9960952401161194,
+        "accepted": true,
+        "topk": [
+          [
+            "7",
+            0.9961
+          ],
+          [
+            "T",
+            0.00282
+          ],
+          [
+            "1",
+            0.00076
+          ],
+          [
+            "П",
+            0.0001
+          ],
+          [
+            "Π",
+            8e-05
+          ]
+        ],
+        "raw_char": "7",
+        "font_matches": [
+          [
+            "7",
+            0.9025
+          ],
+          [
+            "1",
+            0.6294
+          ],
+          [
+            "J",
+            0.6176
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal",
+        "bbox_native": [
+          1654,
+          3307,
+          1688,
+          3363
+        ]
+      }
+    ],
+    "shape_hint": "7",
+    "reason": "numeric_or_thin_line_annotation",
+    "text": "7",
+    "suggestion": "7",
+    "latex": "7",
+    "ocr_needs_review": false,
+    "id": "A0011",
+    "category": "auxiliary",
+    "bbox_native": [
+      1654,
+      3307,
+      1688,
+      3363
+    ],
+    "risk": {
+      "level": "high",
+      "reasons": [
+        "辅助标注，需判断是否为目标字符串"
+      ]
+    },
+    "detection_source": "outlined_paths"
+  }
+]

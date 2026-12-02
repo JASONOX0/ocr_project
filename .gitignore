@@ -16,6 +16,7 @@ models/
 
 # 临时文件夹
 .pycache_tmp/
+.codex_ppt_build_*/
 
 # IDE 配置
 .vscode/
@@ -44,6 +45,7 @@ debug_chars/
 debug_chars2/
 debug_line_test/
 analysis_debug/
+outputs/**/tile_cache/
 line_preview/
 out_test/
 out_test1/

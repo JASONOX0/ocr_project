@@ -1,0 +1,378 @@
+[
+  {
+    "bbox": [
+      13497,
+      2081,
+      13516,
+      2106
+    ],
+    "characters": [
+      {
+        "bbox": [
+          13497,
+          2081,
+          13516,
+          2106
+        ],
+        "ink_area": 165,
+        "pdf_bbox": [
+          2016.85009765625,
+          390.1199951171875,
+          2018.7000732421875,
+          392.5899963378906
+        ],
+        "pdf_path_indices": [
+          35259
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86259,
+        "shape_matches": [
+          [
+            "s",
+            0.86259
+          ],
+          [
+            "S",
+            0.80324
+          ],
+          [
+            "8",
+            0.73079
+          ]
+        ],
+        "char": "□",
+        "suggestion": "S",
+        "confidence": 0.7147369980812073,
+        "accepted": false,
+        "topk": [
+          [
+            "S",
+            0.71474
+          ],
+          [
+            "s",
+            0.28348
+          ],
+          [
+            "5",
+            0.00176
+          ],
+          [
+            "$",
+            1e-05
+          ],
+          [
+            "Σ",
+            1e-05
+          ]
+        ],
+        "raw_char": "S",
+        "font_matches": [
+          [
+            "X",
+            0.3684
+          ],
+          [
+            "i",
+            0.3646
+          ],
+          [
+            "I",
+            0.3606
+          ]
+        ],
+        "reason": "non_text_shape",
+        "reference_matches": [],
+        "position": "normal"
+      }
+    ],
+    "shape_hint": "s",
+    "needs_review": true,
+    "reason": "ambiguous_latin_singleton",
+    "text": "□",
+    "suggestion": "S",
+    "latex": "□",
+    "ocr_needs_review": true,
+    "files": {
+      "original": "other/uncertain_001.png"
+    }
+  },
+  {
+    "bbox": [
+      11130,
+      3454,
+      11297,
+      3537
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11130,
+          3456,
+          11212,
+          3537
+        ],
+        "ink_area": 1441,
+        "pdf_bbox": [
+          1780.0999755859375,
+          527.659912109375,
+          1788.27001953125,
+          535.659912109375
+        ],
+        "pdf_path_indices": [
+          34227
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.52043,
+        "shape_matches": [
+          [
+            "N",
+            0.52043
+          ],
+          [
+            "H",
+            0.51983
+          ],
+          [
+            "M",
+            0.50208
+          ]
+        ],
+        "char": "□",
+        "suggestion": "∛",
+        "confidence": 0.6051165461540222,
+        "accepted": false,
+        "topk": [
+          [
+            "∛",
+            0.60512
+          ],
+          [
+            "Φ",
+            0.24842
+          ],
+          [
+            "%",
+            0.12616
+          ],
+          [
+            "ё",
+            0.00662
+          ],
+          [
+            "Ж",
+            0.00536
+          ]
+        ],
+        "raw_char": "∛",
+        "font_matches": [
+          [
+            "N",
+            0.5217
+          ],
+          [
+            "H",
+            0.5154
+          ],
+          [
+            "M",
+            0.5008
+          ]
+        ],
+        "reason": "uncertain_cnn",
+        "reference_matches": [],
+        "position": "normal"
+      },
+      {
+        "bbox": [
+          11213,
+          3454,
+          11297,
+          3537
+        ],
+        "ink_area": 2145,
+        "pdf_bbox": [
+          1788.43994140625,
+          527.3900146484375,
+          1796.7698974609375,
+          535.6600341796875
+        ],
+        "pdf_path_indices": [
+          34228
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.50714,
+        "shape_matches": [
+          [
+            "N",
+            0.50714
+          ],
+          [
+            "φ",
+            0.50251
+          ],
+          [
+            "ψ",
+            0.49017
+          ]
+        ],
+        "char": "≢",
+        "suggestion": "≢",
+        "confidence": 0.9780504703521729,
+        "accepted": true,
+        "topk": [
+          [
+            "≢",
+            0.97805
+          ],
+          [
+            "∉",
+            0.02096
+          ],
+          [
+            "≪",
+            0.00091
+          ],
+          [
+            "#",
+            8e-05
+          ],
+          [
+            "ё",
+            0.0
+          ]
+        ],
+        "raw_char": "≢",
+        "font_matches": [
+          [
+            "N",
+            0.5057
+          ],
+          [
+            "φ",
+            0.4962
+          ],
+          [
+            "u",
+            0.4853
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal"
+      }
+    ],
+    "shape_hint": "NN",
+    "needs_review": true,
+    "reason": "low_font_evidence_group",
+    "text": "□≢",
+    "suggestion": "∛≢",
+    "latex": "□≢",
+    "ocr_needs_review": true,
+    "files": {
+      "original": "other/uncertain_002.png"
+    }
+  },
+  {
+    "bbox": [
+      11631,
+      5376,
+      11661,
+      5414
+    ],
+    "characters": [
+      {
+        "bbox": [
+          11631,
+          5376,
+          11661,
+          5414
+        ],
+        "ink_area": 402,
+        "pdf_bbox": [
+          1830.1700439453125,
+          719.6099853515625,
+          1833.2401123046875,
+          723.3399658203125
+        ],
+        "pdf_path_indices": [
+          44830
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83054,
+        "shape_matches": [
+          [
+            "E",
+            0.83054
+          ],
+          [
+            "L",
+            0.75686
+          ],
+          [
+            "F",
+            0.75335
+          ]
+        ],
+        "char": "E",
+        "suggestion": "E",
+        "confidence": 0.9999703019857407,
+        "accepted": true,
+        "topk": [
+          [
+            "E",
+            0.99997
+          ],
+          [
+            "F",
+            3e-05
+          ],
+          [
+            "∈",
+            0.0
+          ],
+          [
+            "в",
+            0.0
+          ],
+          [
+            "G",
+            0.0
+          ]
+        ],
+        "raw_char": "Ε",
+        "font_matches": [
+          [
+            "r",
+            0.531
+          ],
+          [
+            "v",
+            0.4922
+          ],
+          [
+            "ν",
+            0.4922
+          ]
+        ],
+        "reason": "cnn",
+        "reference_matches": [],
+        "position": "normal"
+      }
+    ],
+    "shape_hint": "E",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "text": "E",
+    "suggestion": "E",
+    "latex": "E",
+    "ocr_needs_review": false,
+    "files": {
+      "original": "other/uncertain_003.png"
+    }
+  }
+]

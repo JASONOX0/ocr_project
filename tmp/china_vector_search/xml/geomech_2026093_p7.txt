@@ -1,0 +1,75 @@
+续追踪。同时，强背景信号的结构形态保持良好，
+未因弱信号增强而产生畸变或能量失衡。
+ 3.1.4　逆散射级数法的层间多次波压制
+在塔里木盆地台盆区，地下煤层、火成岩等强
+波阻抗界面产生的层间多次波严重干扰超深地震
+反射信号，是影响超深地震成像品质的关键难题之
+一。目前全程多次波已可有效压制，但层间多次波
+的识别与压制仍是公认的难题。针对该问题，目前
+ 
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+时间/ms
+204
+2511
+3569
+4380
+5055
+5663
+6401
+偏移距/m
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+时间/ms
+204
+2511
+3569
+4380
+5055
+5663
+6401
+偏移距/m
+（a）原始CMP道集
+（b）基于曲波变换弱信号增强后CMP道集
+图 5    弱信号增强前后CMP 道集对比
+Fig. 5    Comparison of CMP gathers before and after weak-signal enhancement
+(a) Original CMP gather; (b) CMP gather after weak-signal enhancement
+ 
+3.5
+3.7
+3.9
+4.1
+时间/s
+4.3
+4.5
+3.5
+3.7
+3.9
+4.1
+时间/s
+4.3
+4.5
+0
+1 km
+0
+1 km
+（a）原始叠加剖面
+（b）基于曲波变换弱信号增强后叠加剖面
+图 6    弱信号增强前后叠加剖面对比
+Fig. 6     Comparison of stacked seismic sections before and after weak-signal enhancement
+(a) Original stacked seismic section; (b) Stacked seismic section after weak-signal enhancement based on the Curvelet transform
+第 5 期
+李亚林，等：塔里木盆地台盆区超深油气地震技术及应用
+1107

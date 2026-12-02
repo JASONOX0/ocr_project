@@ -1,0 +1,2342 @@
+[
+  {
+    "tile": 1,
+    "bbox": [
+      490,
+      420,
+      2538,
+      2468
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 9,
+    "seconds": 0.667,
+    "raw_components": 23
+  },
+  {
+    "tile": 2,
+    "bbox": [
+      1955,
+      420,
+      4003,
+      2468
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 5,
+    "seconds": 0.761,
+    "raw_components": 8
+  },
+  {
+    "tile": 3,
+    "bbox": [
+      3420,
+      420,
+      5468,
+      2468
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 9,
+    "seconds": 0.784,
+    "raw_components": 32
+  },
+  {
+    "tile": 4,
+    "bbox": [
+      4886,
+      420,
+      6934,
+      2468
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 2,
+    "seconds": 1.095,
+    "raw_components": 169
+  },
+  {
+    "tile": 5,
+    "bbox": [
+      6351,
+      420,
+      8399,
+      2468
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 5,
+    "seconds": 1.71,
+    "raw_components": 172
+  },
+  {
+    "tile": 6,
+    "bbox": [
+      7816,
+      420,
+      9864,
+      2468
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 7,
+    "seconds": 0.905,
+    "raw_components": 134
+  },
+  {
+    "tile": 7,
+    "bbox": [
+      9281,
+      420,
+      11329,
+      2468
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 8,
+    "seconds": 1.299,
+    "raw_components": 112
+  },
+  {
+    "tile": 8,
+    "bbox": [
+      10746,
+      420,
+      12794,
+      2468
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 12,
+    "seconds": 1.071,
+    "raw_components": 331
+  },
+  {
+    "tile": 9,
+    "bbox": [
+      12212,
+      420,
+      14260,
+      2468
+    ],
+    "strings_local": 9,
+    "glyphs_collected": 39,
+    "seconds": 2.254,
+    "raw_components": 497
+  },
+  {
+    "tile": 10,
+    "bbox": [
+      13677,
+      420,
+      15725,
+      2468
+    ],
+    "strings_local": 16,
+    "glyphs_collected": 71,
+    "seconds": 2.789,
+    "raw_components": 217
+  },
+  {
+    "tile": 11,
+    "bbox": [
+      15142,
+      420,
+      17190,
+      2468
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 31,
+    "seconds": 2.003,
+    "raw_components": 100
+  },
+  {
+    "tile": 12,
+    "bbox": [
+      16607,
+      420,
+      18655,
+      2468
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 27,
+    "seconds": 1.267,
+    "raw_components": 322
+  },
+  {
+    "tile": 13,
+    "bbox": [
+      18073,
+      420,
+      20121,
+      2468
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 26,
+    "seconds": 1.059,
+    "raw_components": 115
+  },
+  {
+    "tile": 14,
+    "bbox": [
+      19538,
+      420,
+      21586,
+      2468
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 34,
+    "seconds": 3.259,
+    "raw_components": 251
+  },
+  {
+    "tile": 15,
+    "bbox": [
+      21003,
+      420,
+      23051,
+      2468
+    ],
+    "strings_local": 15,
+    "glyphs_collected": 59,
+    "seconds": 3.712,
+    "raw_components": 511
+  },
+  {
+    "tile": 16,
+    "bbox": [
+      490,
+      1824,
+      2538,
+      3872
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 3,
+    "seconds": 0.894,
+    "raw_components": 22
+  },
+  {
+    "tile": 17,
+    "bbox": [
+      1955,
+      1824,
+      4003,
+      3872
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 16,
+    "seconds": 4.268,
+    "raw_components": 168
+  },
+  {
+    "tile": 18,
+    "bbox": [
+      3420,
+      1824,
+      5468,
+      3872
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 23,
+    "seconds": 6.32,
+    "raw_components": 262
+  },
+  {
+    "tile": 19,
+    "bbox": [
+      4886,
+      1824,
+      6934,
+      3872
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 1.07,
+    "raw_components": 138
+  },
+  {
+    "tile": 20,
+    "bbox": [
+      6351,
+      1824,
+      8399,
+      3872
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 7,
+    "seconds": 1.263,
+    "raw_components": 115
+  },
+  {
+    "tile": 21,
+    "bbox": [
+      7816,
+      1824,
+      9864,
+      3872
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 8,
+    "seconds": 1.493,
+    "raw_components": 42
+  },
+  {
+    "tile": 22,
+    "bbox": [
+      9281,
+      1824,
+      11329,
+      3872
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 12,
+    "seconds": 2.17,
+    "raw_components": 24
+  },
+  {
+    "tile": 23,
+    "bbox": [
+      10746,
+      1824,
+      12794,
+      3872
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 5,
+    "seconds": 1.941,
+    "raw_components": 247
+  },
+  {
+    "tile": 24,
+    "bbox": [
+      12212,
+      1824,
+      14260,
+      3872
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 17,
+    "seconds": 1.46,
+    "raw_components": 677
+  },
+  {
+    "tile": 25,
+    "bbox": [
+      13677,
+      1824,
+      15725,
+      3872
+    ],
+    "strings_local": 11,
+    "glyphs_collected": 33,
+    "seconds": 1.763,
+    "raw_components": 345
+  },
+  {
+    "tile": 26,
+    "bbox": [
+      15142,
+      1824,
+      17190,
+      3872
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 42,
+    "seconds": 3.331,
+    "raw_components": 447
+  },
+  {
+    "tile": 27,
+    "bbox": [
+      16607,
+      1824,
+      18655,
+      3872
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 30,
+    "seconds": 1.885,
+    "raw_components": 158
+  },
+  {
+    "tile": 28,
+    "bbox": [
+      18073,
+      1824,
+      20121,
+      3872
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 15,
+    "seconds": 1.527,
+    "raw_components": 141
+  },
+  {
+    "tile": 29,
+    "bbox": [
+      19538,
+      1824,
+      21586,
+      3872
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 22,
+    "seconds": 1.228,
+    "raw_components": 74
+  },
+  {
+    "tile": 30,
+    "bbox": [
+      21003,
+      1824,
+      23051,
+      3872
+    ],
+    "strings_local": 12,
+    "glyphs_collected": 52,
+    "seconds": 2.868,
+    "raw_components": 320
+  },
+  {
+    "tile": 31,
+    "bbox": [
+      490,
+      3227,
+      2538,
+      5275
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 0.941,
+    "raw_components": 179
+  },
+  {
+    "tile": 32,
+    "bbox": [
+      1955,
+      3227,
+      4003,
+      5275
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 7,
+    "seconds": 4.773,
+    "raw_components": 165
+  },
+  {
+    "tile": 33,
+    "bbox": [
+      3420,
+      3227,
+      5468,
+      5275
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 6,
+    "seconds": 2.783,
+    "raw_components": 141
+  },
+  {
+    "tile": 34,
+    "bbox": [
+      4886,
+      3227,
+      6934,
+      5275
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 7,
+    "seconds": 0.902,
+    "raw_components": 57
+  },
+  {
+    "tile": 35,
+    "bbox": [
+      6351,
+      3227,
+      8399,
+      5275
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 8,
+    "seconds": 3.517,
+    "raw_components": 361
+  },
+  {
+    "tile": 36,
+    "bbox": [
+      7816,
+      3227,
+      9864,
+      5275
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 5,
+    "seconds": 0.63,
+    "raw_components": 132
+  },
+  {
+    "tile": 37,
+    "bbox": [
+      9281,
+      3227,
+      11329,
+      5275
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 7,
+    "seconds": 1.266,
+    "raw_components": 15
+  },
+  {
+    "tile": 38,
+    "bbox": [
+      10746,
+      3227,
+      12794,
+      5275
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 1.822,
+    "raw_components": 60
+  },
+  {
+    "tile": 39,
+    "bbox": [
+      12212,
+      3227,
+      14260,
+      5275
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 11,
+    "seconds": 1.24,
+    "raw_components": 30
+  },
+  {
+    "tile": 40,
+    "bbox": [
+      13677,
+      3227,
+      15725,
+      5275
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 12,
+    "seconds": 3.461,
+    "raw_components": 360
+  },
+  {
+    "tile": 41,
+    "bbox": [
+      15142,
+      3227,
+      17190,
+      5275
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 9,
+    "seconds": 1.697,
+    "raw_components": 776
+  },
+  {
+    "tile": 42,
+    "bbox": [
+      16607,
+      3227,
+      18655,
+      5275
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 10,
+    "seconds": 0.901,
+    "raw_components": 216
+  },
+  {
+    "tile": 43,
+    "bbox": [
+      18073,
+      3227,
+      20121,
+      5275
+    ],
+    "strings_local": 8,
+    "glyphs_collected": 18,
+    "seconds": 2.53,
+    "raw_components": 158
+  },
+  {
+    "tile": 44,
+    "bbox": [
+      19538,
+      3227,
+      21586,
+      5275
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 22,
+    "seconds": 1.749,
+    "raw_components": 139
+  },
+  {
+    "tile": 45,
+    "bbox": [
+      21003,
+      3227,
+      23051,
+      5275
+    ],
+    "strings_local": 12,
+    "glyphs_collected": 49,
+    "seconds": 4.103,
+    "raw_components": 161
+  },
+  {
+    "tile": 46,
+    "bbox": [
+      490,
+      4631,
+      2538,
+      6679
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 7,
+    "seconds": 1.183,
+    "raw_components": 183
+  },
+  {
+    "tile": 47,
+    "bbox": [
+      1955,
+      4631,
+      4003,
+      6679
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 8,
+    "seconds": 2.891,
+    "raw_components": 140
+  },
+  {
+    "tile": 48,
+    "bbox": [
+      3420,
+      4631,
+      5468,
+      6679
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 23,
+    "seconds": 3.448,
+    "raw_components": 701
+  },
+  {
+    "tile": 49,
+    "bbox": [
+      4886,
+      4631,
+      6934,
+      6679
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 8,
+    "seconds": 1.789,
+    "raw_components": 883
+  },
+  {
+    "tile": 50,
+    "bbox": [
+      6351,
+      4631,
+      8399,
+      6679
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 20,
+    "seconds": 4.087,
+    "raw_components": 1934
+  },
+  {
+    "tile": 51,
+    "bbox": [
+      7816,
+      4631,
+      9864,
+      6679
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 8,
+    "seconds": 1.797,
+    "raw_components": 749
+  },
+  {
+    "tile": 52,
+    "bbox": [
+      9281,
+      4631,
+      11329,
+      6679
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 14,
+    "seconds": 1.197,
+    "raw_components": 82
+  },
+  {
+    "tile": 53,
+    "bbox": [
+      10746,
+      4631,
+      12794,
+      6679
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 7,
+    "seconds": 1.034,
+    "raw_components": 44
+  },
+  {
+    "tile": 54,
+    "bbox": [
+      12212,
+      4631,
+      14260,
+      6679
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 12,
+    "seconds": 2.009,
+    "raw_components": 213
+  },
+  {
+    "tile": 55,
+    "bbox": [
+      13677,
+      4631,
+      15725,
+      6679
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 4,
+    "seconds": 0.489,
+    "raw_components": 106
+  },
+  {
+    "tile": 56,
+    "bbox": [
+      15142,
+      4631,
+      17190,
+      6679
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 4,
+    "seconds": 1.741,
+    "raw_components": 301
+  },
+  {
+    "tile": 57,
+    "bbox": [
+      16607,
+      4631,
+      18655,
+      6679
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 23,
+    "seconds": 2.91,
+    "raw_components": 324
+  },
+  {
+    "tile": 58,
+    "bbox": [
+      18073,
+      4631,
+      20121,
+      6679
+    ],
+    "strings_local": 11,
+    "glyphs_collected": 18,
+    "seconds": 4.36,
+    "raw_components": 286
+  },
+  {
+    "tile": 59,
+    "bbox": [
+      19538,
+      4631,
+      21586,
+      6679
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 24,
+    "seconds": 2.556,
+    "raw_components": 161
+  },
+  {
+    "tile": 60,
+    "bbox": [
+      21003,
+      4631,
+      23051,
+      6679
+    ],
+    "strings_local": 9,
+    "glyphs_collected": 40,
+    "seconds": 4.573,
+    "raw_components": 142
+  },
+  {
+    "tile": 61,
+    "bbox": [
+      490,
+      6034,
+      2538,
+      8082
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 10,
+    "seconds": 1.512,
+    "raw_components": 100
+  },
+  {
+    "tile": 62,
+    "bbox": [
+      1955,
+      6034,
+      4003,
+      8082
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 10,
+    "seconds": 2.091,
+    "raw_components": 301
+  },
+  {
+    "tile": 63,
+    "bbox": [
+      3420,
+      6034,
+      5468,
+      8082
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 14,
+    "seconds": 1.891,
+    "raw_components": 482
+  },
+  {
+    "tile": 64,
+    "bbox": [
+      4886,
+      6034,
+      6934,
+      8082
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 10,
+    "seconds": 2.804,
+    "raw_components": 408
+  },
+  {
+    "tile": 65,
+    "bbox": [
+      6351,
+      6034,
+      8399,
+      8082
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 22,
+    "seconds": 1.748,
+    "raw_components": 1429
+  },
+  {
+    "tile": 66,
+    "bbox": [
+      7816,
+      6034,
+      9864,
+      8082
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 8,
+    "seconds": 2.71,
+    "raw_components": 922
+  },
+  {
+    "tile": 67,
+    "bbox": [
+      9281,
+      6034,
+      11329,
+      8082
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 14,
+    "seconds": 1.491,
+    "raw_components": 133
+  },
+  {
+    "tile": 68,
+    "bbox": [
+      10746,
+      6034,
+      12794,
+      8082
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 2,
+    "seconds": 0.702,
+    "raw_components": 12
+  },
+  {
+    "tile": 69,
+    "bbox": [
+      12212,
+      6034,
+      14260,
+      8082
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 5,
+    "seconds": 2.567,
+    "raw_components": 490
+  },
+  {
+    "tile": 70,
+    "bbox": [
+      13677,
+      6034,
+      15725,
+      8082
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 2,
+    "seconds": 1.293,
+    "raw_components": 303
+  },
+  {
+    "tile": 71,
+    "bbox": [
+      15142,
+      6034,
+      17190,
+      8082
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 1,
+    "seconds": 2.108,
+    "raw_components": 320
+  },
+  {
+    "tile": 72,
+    "bbox": [
+      16607,
+      6034,
+      18655,
+      8082
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 15,
+    "seconds": 2.856,
+    "raw_components": 353
+  },
+  {
+    "tile": 73,
+    "bbox": [
+      18073,
+      6034,
+      20121,
+      8082
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 12,
+    "seconds": 3.499,
+    "raw_components": 220
+  },
+  {
+    "tile": 74,
+    "bbox": [
+      19538,
+      6034,
+      21586,
+      8082
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 10,
+    "seconds": 1.667,
+    "raw_components": 371
+  },
+  {
+    "tile": 75,
+    "bbox": [
+      21003,
+      6034,
+      23051,
+      8082
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 34,
+    "seconds": 5.803,
+    "raw_components": 235
+  },
+  {
+    "tile": 76,
+    "bbox": [
+      490,
+      7438,
+      2538,
+      9486
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 14,
+    "seconds": 1.813,
+    "raw_components": 141
+  },
+  {
+    "tile": 77,
+    "bbox": [
+      1955,
+      7438,
+      4003,
+      9486
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 14,
+    "seconds": 2.169,
+    "raw_components": 277
+  },
+  {
+    "tile": 78,
+    "bbox": [
+      3420,
+      7438,
+      5468,
+      9486
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 5,
+    "seconds": 2.238,
+    "raw_components": 68
+  },
+  {
+    "tile": 79,
+    "bbox": [
+      4886,
+      7438,
+      6934,
+      9486
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 1,
+    "seconds": 0.899,
+    "raw_components": 461
+  },
+  {
+    "tile": 80,
+    "bbox": [
+      6351,
+      7438,
+      8399,
+      9486
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 5,
+    "seconds": 3.058,
+    "raw_components": 938
+  },
+  {
+    "tile": 81,
+    "bbox": [
+      7816,
+      7438,
+      9864,
+      9486
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 8,
+    "seconds": 3.678,
+    "raw_components": 659
+  },
+  {
+    "tile": 82,
+    "bbox": [
+      9281,
+      7438,
+      11329,
+      9486
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 7,
+    "seconds": 2.177,
+    "raw_components": 129
+  },
+  {
+    "tile": 83,
+    "bbox": [
+      10746,
+      7438,
+      12794,
+      9486
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 2,
+    "seconds": 0.466,
+    "raw_components": 22
+  },
+  {
+    "tile": 84,
+    "bbox": [
+      12212,
+      7438,
+      14260,
+      9486
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 1,
+    "seconds": 1.007,
+    "raw_components": 282
+  },
+  {
+    "tile": 85,
+    "bbox": [
+      13677,
+      7438,
+      15725,
+      9486
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 11,
+    "seconds": 1.622,
+    "raw_components": 330
+  },
+  {
+    "tile": 86,
+    "bbox": [
+      15142,
+      7438,
+      17190,
+      9486
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 8,
+    "seconds": 1.28,
+    "raw_components": 10
+  },
+  {
+    "tile": 87,
+    "bbox": [
+      16607,
+      7438,
+      18655,
+      9486
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 7,
+    "seconds": 0.868,
+    "raw_components": 40
+  },
+  {
+    "tile": 88,
+    "bbox": [
+      18073,
+      7438,
+      20121,
+      9486
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 8,
+    "seconds": 1.023,
+    "raw_components": 150
+  },
+  {
+    "tile": 89,
+    "bbox": [
+      19538,
+      7438,
+      21586,
+      9486
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 23,
+    "seconds": 1.978,
+    "raw_components": 539
+  },
+  {
+    "tile": 90,
+    "bbox": [
+      21003,
+      7438,
+      23051,
+      9486
+    ],
+    "strings_local": 9,
+    "glyphs_collected": 38,
+    "seconds": 4.03,
+    "raw_components": 744
+  },
+  {
+    "tile": 91,
+    "bbox": [
+      490,
+      8841,
+      2538,
+      10889
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 14,
+    "seconds": 3.491,
+    "raw_components": 134
+  },
+  {
+    "tile": 92,
+    "bbox": [
+      1955,
+      8841,
+      4003,
+      10889
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 8,
+    "seconds": 2.393,
+    "raw_components": 561
+  },
+  {
+    "tile": 93,
+    "bbox": [
+      3420,
+      8841,
+      5468,
+      10889
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 21,
+    "seconds": 2.973,
+    "raw_components": 582
+  },
+  {
+    "tile": 94,
+    "bbox": [
+      4886,
+      8841,
+      6934,
+      10889
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 9,
+    "seconds": 0.85,
+    "raw_components": 74
+  },
+  {
+    "tile": 95,
+    "bbox": [
+      6351,
+      8841,
+      8399,
+      10889
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 12,
+    "seconds": 2.411,
+    "raw_components": 175
+  },
+  {
+    "tile": 96,
+    "bbox": [
+      7816,
+      8841,
+      9864,
+      10889
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 7,
+    "seconds": 3.121,
+    "raw_components": 166
+  },
+  {
+    "tile": 97,
+    "bbox": [
+      9281,
+      8841,
+      11329,
+      10889
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 9,
+    "seconds": 1.349,
+    "raw_components": 77
+  },
+  {
+    "tile": 98,
+    "bbox": [
+      10746,
+      8841,
+      12794,
+      10889
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 4,
+    "seconds": 0.83,
+    "raw_components": 9
+  },
+  {
+    "tile": 99,
+    "bbox": [
+      12212,
+      8841,
+      14260,
+      10889
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 1,
+    "seconds": 0.554,
+    "raw_components": 45
+  },
+  {
+    "tile": 100,
+    "bbox": [
+      13677,
+      8841,
+      15725,
+      10889
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 3,
+    "seconds": 1.762,
+    "raw_components": 107
+  },
+  {
+    "tile": 101,
+    "bbox": [
+      15142,
+      8841,
+      17190,
+      10889
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 0,
+    "seconds": 1.212,
+    "raw_components": 45
+  },
+  {
+    "tile": 102,
+    "bbox": [
+      16607,
+      8841,
+      18655,
+      10889
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 8,
+    "seconds": 1.035,
+    "raw_components": 157
+  },
+  {
+    "tile": 103,
+    "bbox": [
+      18073,
+      8841,
+      20121,
+      10889
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 22,
+    "seconds": 2.798,
+    "raw_components": 423
+  },
+  {
+    "tile": 104,
+    "bbox": [
+      19538,
+      8841,
+      21586,
+      10889
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 16,
+    "seconds": 2.443,
+    "raw_components": 443
+  },
+  {
+    "tile": 105,
+    "bbox": [
+      21003,
+      8841,
+      23051,
+      10889
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 16,
+    "seconds": 2.594,
+    "raw_components": 205
+  },
+  {
+    "tile": 106,
+    "bbox": [
+      490,
+      10245,
+      2538,
+      12293
+    ],
+    "strings_local": 11,
+    "glyphs_collected": 48,
+    "seconds": 6.821,
+    "raw_components": 723
+  },
+  {
+    "tile": 107,
+    "bbox": [
+      1955,
+      10245,
+      4003,
+      12293
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 23,
+    "seconds": 3.901,
+    "raw_components": 178
+  },
+  {
+    "tile": 108,
+    "bbox": [
+      3420,
+      10245,
+      5468,
+      12293
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 16,
+    "seconds": 1.43,
+    "raw_components": 176
+  },
+  {
+    "tile": 109,
+    "bbox": [
+      4886,
+      10245,
+      6934,
+      12293
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 13,
+    "seconds": 1.282,
+    "raw_components": 154
+  },
+  {
+    "tile": 110,
+    "bbox": [
+      6351,
+      10245,
+      8399,
+      12293
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 7,
+    "seconds": 2.071,
+    "raw_components": 310
+  },
+  {
+    "tile": 111,
+    "bbox": [
+      7816,
+      10245,
+      9864,
+      12293
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 11,
+    "seconds": 1.623,
+    "raw_components": 287
+  },
+  {
+    "tile": 112,
+    "bbox": [
+      9281,
+      10245,
+      11329,
+      12293
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 6,
+    "seconds": 1.249,
+    "raw_components": 91
+  },
+  {
+    "tile": 113,
+    "bbox": [
+      10746,
+      10245,
+      12794,
+      12293
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 4,
+    "seconds": 0.925,
+    "raw_components": 9
+  },
+  {
+    "tile": 114,
+    "bbox": [
+      12212,
+      10245,
+      14260,
+      12293
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 1,
+    "seconds": 0.43,
+    "raw_components": 6
+  },
+  {
+    "tile": 115,
+    "bbox": [
+      13677,
+      10245,
+      15725,
+      12293
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 0.431,
+    "raw_components": 29
+  },
+  {
+    "tile": 116,
+    "bbox": [
+      15142,
+      10245,
+      17190,
+      12293
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 9,
+    "seconds": 1.539,
+    "raw_components": 79
+  },
+  {
+    "tile": 117,
+    "bbox": [
+      16607,
+      10245,
+      18655,
+      12293
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 10,
+    "seconds": 1.521,
+    "raw_components": 217
+  },
+  {
+    "tile": 118,
+    "bbox": [
+      18073,
+      10245,
+      20121,
+      12293
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 13,
+    "seconds": 1.025,
+    "raw_components": 707
+  },
+  {
+    "tile": 119,
+    "bbox": [
+      19538,
+      10245,
+      21586,
+      12293
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 14,
+    "seconds": 1.088,
+    "raw_components": 455
+  },
+  {
+    "tile": 120,
+    "bbox": [
+      21003,
+      10245,
+      23051,
+      12293
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 21,
+    "seconds": 1.158,
+    "raw_components": 149
+  },
+  {
+    "tile": 121,
+    "bbox": [
+      490,
+      11648,
+      2538,
+      13696
+    ],
+    "strings_local": 14,
+    "glyphs_collected": 55,
+    "seconds": 6.987,
+    "raw_components": 882
+  },
+  {
+    "tile": 122,
+    "bbox": [
+      1955,
+      11648,
+      4003,
+      13696
+    ],
+    "strings_local": 8,
+    "glyphs_collected": 28,
+    "seconds": 5.039,
+    "raw_components": 642
+  },
+  {
+    "tile": 123,
+    "bbox": [
+      3420,
+      11648,
+      5468,
+      13696
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 2,
+    "seconds": 1.353,
+    "raw_components": 61
+  },
+  {
+    "tile": 124,
+    "bbox": [
+      4886,
+      11648,
+      6934,
+      13696
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 0.47,
+    "raw_components": 4
+  },
+  {
+    "tile": 125,
+    "bbox": [
+      6351,
+      11648,
+      8399,
+      13696
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 4,
+    "seconds": 2.094,
+    "raw_components": 947
+  },
+  {
+    "tile": 126,
+    "bbox": [
+      7816,
+      11648,
+      9864,
+      13696
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 6,
+    "seconds": 1.778,
+    "raw_components": 775
+  },
+  {
+    "tile": 127,
+    "bbox": [
+      9281,
+      11648,
+      11329,
+      13696
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 5,
+    "seconds": 0.843,
+    "raw_components": 187
+  },
+  {
+    "tile": 128,
+    "bbox": [
+      10746,
+      11648,
+      12794,
+      13696
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 3,
+    "seconds": 0.999,
+    "raw_components": 15
+  },
+  {
+    "tile": 129,
+    "bbox": [
+      12212,
+      11648,
+      14260,
+      13696
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 4,
+    "seconds": 1.331,
+    "raw_components": 8
+  },
+  {
+    "tile": 130,
+    "bbox": [
+      13677,
+      11648,
+      15725,
+      13696
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 2,
+    "seconds": 0.873,
+    "raw_components": 200
+  },
+  {
+    "tile": 131,
+    "bbox": [
+      15142,
+      11648,
+      17190,
+      13696
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 12,
+    "seconds": 1.856,
+    "raw_components": 105
+  },
+  {
+    "tile": 132,
+    "bbox": [
+      16607,
+      11648,
+      18655,
+      13696
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 12,
+    "seconds": 0.715,
+    "raw_components": 101
+  },
+  {
+    "tile": 133,
+    "bbox": [
+      18073,
+      11648,
+      20121,
+      13696
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 6,
+    "seconds": 1.08,
+    "raw_components": 242
+  },
+  {
+    "tile": 134,
+    "bbox": [
+      19538,
+      11648,
+      21586,
+      13696
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 8,
+    "seconds": 0.419,
+    "raw_components": 338
+  },
+  {
+    "tile": 135,
+    "bbox": [
+      21003,
+      11648,
+      23051,
+      13696
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 18,
+    "seconds": 0.826,
+    "raw_components": 120
+  },
+  {
+    "tile": 136,
+    "bbox": [
+      490,
+      13052,
+      2538,
+      15100
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 18,
+    "seconds": 3.373,
+    "raw_components": 1308
+  },
+  {
+    "tile": 137,
+    "bbox": [
+      1955,
+      13052,
+      4003,
+      15100
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 20,
+    "seconds": 2.258,
+    "raw_components": 1651
+  },
+  {
+    "tile": 138,
+    "bbox": [
+      3420,
+      13052,
+      5468,
+      15100
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 7,
+    "seconds": 1.632,
+    "raw_components": 107
+  },
+  {
+    "tile": 139,
+    "bbox": [
+      4886,
+      13052,
+      6934,
+      15100
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 0.367,
+    "raw_components": 0
+  },
+  {
+    "tile": 140,
+    "bbox": [
+      6351,
+      13052,
+      8399,
+      15100
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 3,
+    "seconds": 1.569,
+    "raw_components": 713
+  },
+  {
+    "tile": 141,
+    "bbox": [
+      7816,
+      13052,
+      9864,
+      15100
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 9,
+    "seconds": 1.963,
+    "raw_components": 974
+  },
+  {
+    "tile": 142,
+    "bbox": [
+      9281,
+      13052,
+      11329,
+      15100
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 3,
+    "seconds": 0.845,
+    "raw_components": 6
+  },
+  {
+    "tile": 143,
+    "bbox": [
+      10746,
+      13052,
+      12794,
+      15100
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 2,
+    "seconds": 0.756,
+    "raw_components": 5
+  },
+  {
+    "tile": 144,
+    "bbox": [
+      12212,
+      13052,
+      14260,
+      15100
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 6,
+    "seconds": 1.328,
+    "raw_components": 13
+  },
+  {
+    "tile": 145,
+    "bbox": [
+      13677,
+      13052,
+      15725,
+      15100
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 12,
+    "seconds": 3.04,
+    "raw_components": 744
+  },
+  {
+    "tile": 146,
+    "bbox": [
+      15142,
+      13052,
+      17190,
+      15100
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 9,
+    "seconds": 1.866,
+    "raw_components": 139
+  },
+  {
+    "tile": 147,
+    "bbox": [
+      16607,
+      13052,
+      18655,
+      15100
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 14,
+    "seconds": 1.154,
+    "raw_components": 137
+  },
+  {
+    "tile": 148,
+    "bbox": [
+      18073,
+      13052,
+      20121,
+      15100
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 10,
+    "seconds": 0.903,
+    "raw_components": 39
+  },
+  {
+    "tile": 149,
+    "bbox": [
+      19538,
+      13052,
+      21586,
+      15100
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 6,
+    "seconds": 0.782,
+    "raw_components": 9
+  },
+  {
+    "tile": 150,
+    "bbox": [
+      21003,
+      13052,
+      23051,
+      15100
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 4,
+    "seconds": 0.713,
+    "raw_components": 4
+  },
+  {
+    "tile": 151,
+    "bbox": [
+      490,
+      14455,
+      2538,
+      16503
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 5,
+    "seconds": 1.594,
+    "raw_components": 231
+  },
+  {
+    "tile": 152,
+    "bbox": [
+      1955,
+      14455,
+      4003,
+      16503
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 2,
+    "seconds": 1.037,
+    "raw_components": 1252
+  },
+  {
+    "tile": 153,
+    "bbox": [
+      3420,
+      14455,
+      5468,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 6,
+    "seconds": 2.705,
+    "raw_components": 237
+  },
+  {
+    "tile": 154,
+    "bbox": [
+      4886,
+      14455,
+      6934,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 6,
+    "seconds": 1.953,
+    "raw_components": 107
+  },
+  {
+    "tile": 155,
+    "bbox": [
+      6351,
+      14455,
+      8399,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 4,
+    "seconds": 1.386,
+    "raw_components": 139
+  },
+  {
+    "tile": 156,
+    "bbox": [
+      7816,
+      14455,
+      9864,
+      16503
+    ],
+    "strings_local": 0,
+    "glyphs_collected": 0,
+    "seconds": 1.411,
+    "raw_components": 225
+  },
+  {
+    "tile": 157,
+    "bbox": [
+      9281,
+      14455,
+      11329,
+      16503
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 1,
+    "seconds": 1.232,
+    "raw_components": 17
+  },
+  {
+    "tile": 158,
+    "bbox": [
+      10746,
+      14455,
+      12794,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 6,
+    "seconds": 0.971,
+    "raw_components": 58
+  },
+  {
+    "tile": 159,
+    "bbox": [
+      12212,
+      14455,
+      14260,
+      16503
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 10,
+    "seconds": 2.811,
+    "raw_components": 112
+  },
+  {
+    "tile": 160,
+    "bbox": [
+      13677,
+      14455,
+      15725,
+      16503
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 17,
+    "seconds": 4.412,
+    "raw_components": 499
+  },
+  {
+    "tile": 161,
+    "bbox": [
+      15142,
+      14455,
+      17190,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 12,
+    "seconds": 0.823,
+    "raw_components": 102
+  },
+  {
+    "tile": 162,
+    "bbox": [
+      16607,
+      14455,
+      18655,
+      16503
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 14,
+    "seconds": 1.642,
+    "raw_components": 127
+  },
+  {
+    "tile": 163,
+    "bbox": [
+      18073,
+      14455,
+      20121,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 6,
+    "seconds": 0.877,
+    "raw_components": 13
+  },
+  {
+    "tile": 164,
+    "bbox": [
+      19538,
+      14455,
+      21586,
+      16503
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 5,
+    "seconds": 0.803,
+    "raw_components": 54
+  },
+  {
+    "tile": 165,
+    "bbox": [
+      21003,
+      14455,
+      23051,
+      16503
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 13,
+    "seconds": 0.992,
+    "raw_components": 206
+  },
+  {
+    "tile": 166,
+    "bbox": [
+      490,
+      15859,
+      2538,
+      17907
+    ],
+    "strings_local": 4,
+    "glyphs_collected": 10,
+    "seconds": 1.206,
+    "raw_components": 961
+  },
+  {
+    "tile": 167,
+    "bbox": [
+      1955,
+      15859,
+      4003,
+      17907
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 3,
+    "seconds": 1.348,
+    "raw_components": 1056
+  },
+  {
+    "tile": 168,
+    "bbox": [
+      3420,
+      15859,
+      5468,
+      17907
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 4,
+    "seconds": 2.451,
+    "raw_components": 551
+  },
+  {
+    "tile": 169,
+    "bbox": [
+      4886,
+      15859,
+      6934,
+      17907
+    ],
+    "strings_local": 1,
+    "glyphs_collected": 2,
+    "seconds": 1.208,
+    "raw_components": 167
+  },
+  {
+    "tile": 170,
+    "bbox": [
+      6351,
+      15859,
+      8399,
+      17907
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 19,
+    "seconds": 2.952,
+    "raw_components": 446
+  },
+  {
+    "tile": 171,
+    "bbox": [
+      7816,
+      15859,
+      9864,
+      17907
+    ],
+    "strings_local": 5,
+    "glyphs_collected": 21,
+    "seconds": 3.711,
+    "raw_components": 487
+  },
+  {
+    "tile": 172,
+    "bbox": [
+      9281,
+      15859,
+      11329,
+      17907
+    ],
+    "strings_local": 7,
+    "glyphs_collected": 32,
+    "seconds": 1.983,
+    "raw_components": 152
+  },
+  {
+    "tile": 173,
+    "bbox": [
+      10746,
+      15859,
+      12794,
+      17907
+    ],
+    "strings_local": 9,
+    "glyphs_collected": 48,
+    "seconds": 2.675,
+    "raw_components": 275
+  },
+  {
+    "tile": 174,
+    "bbox": [
+      12212,
+      15859,
+      14260,
+      17907
+    ],
+    "strings_local": 6,
+    "glyphs_collected": 28,
+    "seconds": 3.152,
+    "raw_components": 325
+  },
+  {
+    "tile": 175,
+    "bbox": [
+      13677,
+      15859,
+      15725,
+      17907
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 6,
+    "seconds": 2.29,
+    "raw_components": 265
+  },
+  {
+    "tile": 176,
+    "bbox": [
+      15142,
+      15859,
+      17190,
+      17907
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 10,
+    "seconds": 1.051,
+    "raw_components": 226
+  },
+  {
+    "tile": 177,
+    "bbox": [
+      16607,
+      15859,
+      18655,
+      17907
+    ],
+    "strings_local": 3,
+    "glyphs_collected": 16,
+    "seconds": 0.841,
+    "raw_components": 123
+  },
+  {
+    "tile": 178,
+    "bbox": [
+      18073,
+      15859,
+      20121,
+      17907
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 10,
+    "seconds": 1.301,
+    "raw_components": 80
+  },
+  {
+    "tile": 179,
+    "bbox": [
+      19538,
+      15859,
+      21586,
+      17907
+    ],
+    "strings_local": 2,
+    "glyphs_collected": 5,
+    "seconds": 0.633,
+    "raw_components": 144
+  },
+  {
+    "tile": 180,
+    "bbox": [
+      21003,
+      15859,
+      23051,
+      17907
+    ],
+    "strings_local": 10,
+    "glyphs_collected": 41,
+    "seconds": 3.357,
+    "raw_components": 356
+  }
+]

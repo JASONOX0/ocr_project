@@ -1,0 +1,56 @@
+fractionated, F-rich magmatism with the enrichment of Sn, Rb, and other rare metals. (5) A three-stage enrichment model is
+established: basement pre-enrichment, Mesozoic crust-mantle interaction, and magmatic fluid exsolution and unloading.
+Regional mineralization is likely driven by Paleo-Pacific slab rollback and lithospheric extension. (6) Four categories of
+deep  prospecting  targets,  e.g.  fault  intersections  and  concealed  pluton  domes,  are  proposed.  [Conclusions]  The  W-Sn
+mineralization in the Jiangnan Orogen is not restricted to S-type granites; S-, I- and A-type granites constitute differentiated
+metallogenic  systems.  The  W-Sn-enriched  meta-sedimentary  rock  basement  of  the  Shuangqiaoshan  Group  provides
+primary ore-forming materials, while crust-mantle interaction supplies heat and partial components; magma differentiation
+and fluid evolution dominate metal precipitation. [Significance] This work improves the regional understanding of W-Sn
+metallogenesis and provides theoretical support for the deep exploration of strategic critical minerals, not only in Northern
+Jiangxi-Southern Anhui provinces but also in other areas with similar geological conditions.
+Keywords: tungsten-tin  mineralization；I-,  S-,  and  A-type  granites；basement  pre-enrichment；Mesozoic  crust–mantle
+interaction；magmatic  fluid  exsolution  and  unloading；Northern  Jiangxi–Southern  Anhui  metallogenic  belt；Jiangnan
+Orogen
+摘     要：江南造山带东段赣北—皖南成矿带是近些年新厘定的世界级钨（W）富集区。为突破传统S 型
+花岗岩单一控矿的认识，厘清区内S 型、I 型、A 型花岗岩对应的钨−锡（W-Sn）成矿差异，揭示成矿动
+力学机制，建立区域成矿模式并服务深部勘查，文章综合运用野外地质调查、岩矿相学观察、锆石/热液
+矿物U-Pb 测年、辉钼矿Re-Os 年代学、Sr-Nd-Hf 同位素分析、矿物原位微区微量元素测定以及流体包裹
+体分析等，系统对比朱溪、大湖塘、香炉山、阳储岭、东源、西坞口等典型矿床的地质−岩浆−热液特
+征，按照S 型、I 型、A 型花岗岩分类剖析成矿作用，归纳成矿物质迁移富集过程。研究结果表明：该成
+矿带W 资源总量已超南岭成矿带，主成矿时代集中于燕山期150～130 Ma；S 型花岗岩控制朱溪和大湖塘
+超大型钨−铜（W-Cu）多金属矿床，为强过铝、还原岩浆体系，以矽卡岩及复合叠加矿化为特征；I 型花
+岗岩产出香炉山、阳储岭、东源等大—中型钨−钼（W-Mo）多金属矿床，属于中—高温弱过铝质岩浆，发
+育斑岩−矽卡岩矿化，白钨矿钙质既可来自碳酸盐围岩，也可来自岩体中斜长石等硅酸盐矿物蚀变；A 型
+花岗岩以西坞口锡−钨−铷（Sn-W-Rb）矿床为代表，高分异富氟，富集锡、铷等稀有金属；该成矿带遵循
+“基底预富集—中生代壳幔作用—岩浆流体卸载”成矿三阶段富集模式，深部动力源自古太平洋板块俯冲
+后撤与岩石圈伸展；该成矿带可划定出断裂交汇、隐伏岩体穹窿等4 类深部找矿靶区。江南造山带钨−锡
+成矿并不局限于S 型花岗岩，S-I-A 型花岗岩可形成差异化成矿体系；双桥山群富钨、锡变质基底提供物
+质基础，壳幔相互作用提供热源与部分物质贡献，岩浆分异−流体演化控制金属沉淀。此研究成果完善了
+区域钨−锡成矿理论，可为赣北—皖南地区及其他相似地区关键矿产深部勘查提供理论依据。
+关键词：钨−锡成矿；I-S-A 型花岗岩；基底预富集；中生代壳幔作用；岩浆流体卸载；赣北—皖南成矿
+带；江南造山带
+中图分类号：P313；P542　 　 文献标识码：A　 　 文章编号：1006−6616（2026）05−1162−30
+DOI： 10.12090/j.issn.1006-6616.2026103
+ 
+ 0　引言
+钨、锡（W、Sn）作为2 类重要矿产，已被美国、
+欧盟等主要经济体列入关键矿产清单，其供应链安
+全已上升至国家层面（翟明国等，2019；蒋少涌等，
+2020）。中国W、Sn 资源丰富，储量和产量长期居世
+界首位（陈郑辉等，2015；盛继福等，2015）。位于华
+南地区的南岭W-Sn 成矿带资源丰富、勘查开发历
+史悠久，而华南地区的赣北—皖南成矿带位于江南
+造山带东段，是近些年来新厘定的重要W 成矿带。
+与南岭成矿带黑钨矿与白钨矿并举不同，该成矿带
+W 矿以白钨矿为主（华仁民等，2010； Su and Jiang，
+2017；蒋少涌等，2020；Ni et al.，2023）。
+江南造山带是华南大陆内部最重要的前寒武
+纪构造单元之一，通常指分布于扬子地块东南缘与
+华夏地块西北缘之间的一条中—新元古代碰撞拼
+贴带（王孝磊等，2017；Shu et al.，2019），岩性主要包
+括中—新元古代浅变质火山−沉积岩系、新元古代花
+岗质岩浆岩、少量镁铁质—超镁铁质岩石以及局部
+保存的蛇绿岩、弧火山岩和高压变质岩等。在边界
+第 5 期
+蒋少涌，等：江南造山带东段赣北—皖南成矿带钨−锡成矿作用研究
+1163

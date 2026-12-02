@@ -1,0 +1,66 @@
+disagreements regarding the closure time limit of the Paleo-Tethys Ocean in this area. Volcanic rock interlayers
+in the Hongshuichuan Formation in the Gouli area of the eastern segment of this region were selected for zircon
+U-Pb isotopic age and petrogeochemical studies. The results show that this suite of volcanic rocks is composed
+of basaltic andesite, dacite, and rhyolite. The selected zircons in the dacite and rhyolite samples all exhibit mag-
+matic rhythmic zoning, and most of them have a high Th/U ratio, indicating that they are of magmatic origin.
+The LA-ICP-MS zircon U-Pb ages are (250±2.1) Ma (MSWD=4.9) and (248±4.5) Ma (MSWD=1.2), represent-
+ing that the volcanic rocks were formed during the Olenekian period of the Early Triassic. Petrogeochemical
+analysis shows that this suite of volcanic rock interlayers belongs to the calc-alkaline series, showing the charac-
+teristics of enrichment in large ion lithophile elements (LILE) such as Rb, Ba, Th, and U, depletion in high field
+strength elements (HFSE) such as Nb, Ta, P, and Ti, and no obvious anomalies in Zr and Hf, exhibiting the char-
+acteristics of arc magmatic rocks related to the subduction zone. The basaltic andesite is a magma from the man-
+tle source area metasomatized by subduction fluids, formed through later crystallization differentiation and
+crustal material contamination; the dacite and rhyolite have a homologous evolutionary relationship and are
+products of crustal melting induced by the upwelling of mantle-derived magma, formed in the environment of
+northward subduction of the Paleo-Tethys Ocean. The study on the age and sedimentary environment of the vol-
+canic rock interlayers in the Hongshuichuan Formation limits that the closure time of the Paleo-Tethys Ocean in
+the East Kunlun area is not earlier than 248 Ma.
+Keywords：eastern section of the East Kunlun；volcanic rock interlayers in Hongshuichuan Formation；zir-
+con U-Pb dating；petrogenesis；tectonic environment
+东昆仑造山带是中央造山带的重要组成部分、也
+是青藏高原北部重要的构造岩浆带，先后经历了多次
+弧岩浆作用和碰撞事件（Wu et al., 2019；钟世华等，
+2025a），以前寒武纪—泥盆纪原特提斯洋和石炭纪—
+三叠纪古特提斯洋两期造山事件最为显著（许志琴等，
+2007; 李荣社等，2008；Xiong et al., 2014；Shao et al.,
+2017；Dong et al., 2018；王秉璋等，2022），其中古特提
+斯洋的造山事件更是奠定了东昆仑造山带最终的构
+造格局。前人对东昆仑造山带古特提斯洋的扩张、俯
+冲、大洋闭合、陆–陆碰撞及碰撞后的伸展开展了大
+量研究工作（丰成友，2002；莫宣学等，2007；裴先治等，
+2018），认为东昆仑地区昆南缝合带中的蛇绿岩作为
+古特提斯洋的残片，记录了古特提斯洋的形成与扩张
+历史（边千韬等，1999；杨经绥，2004），然而对于古特
+提斯洋的闭合时间还存在争议：① 东昆仑古特提斯洋
+在晚二叠世闭合（Huang et al., 2014），从早三叠世开始
+已经进入了碰撞及后碰撞造山阶段，并形成了以俯冲
+洋壳和沉积物为岩浆源区的具碰撞构造属性的花岗
+岩（Huang et al., 2014）；②东昆仑古特提斯洋在晚二叠
+世—中三叠世还在继续向北俯冲（Xiong et al., 2014；
+Xia et al., 2015；Dong et al., 2018；裴先治等，2018），从
+中三叠世晚期开始弧（陆）陆碰撞造山，晚三叠世已转
+入到后碰撞造山阶段并引发幔源岩浆活动，形成东昆
+仑成矿带以Au、Cu、Pb、Zn 为主的多金属成矿期（王
+秉璋等，2014；Gao et al., 2021）；③ 东昆仑古特提斯洋
+在晚三叠世之前（＞215 Ma）仍未完全关闭（Ding et al.,
+2014；Wu et al., 2019）。这些争议限制了对东昆仑造山
+带印支期岩浆岩构造属性以及古特提斯洋构造演化
+时间的认识。
+基于上述问题，本次研究选取东昆仑造山带东段
+德龙金矿区下三叠统洪水川组火山岩夹层作为研究
+对象，通过对其进行详细的LA-ICP-MS 锆石U-Pb 年
+代学及全岩地球化学研究，探讨其构造环境，以期为
+东昆仑地区古特提斯洋的构造演化提供约束。
+ 1　地质背景
+东昆仑造山带北邻柴达木地块，南接巴颜喀拉地
+块，东与西秦岭相接，西边被阿尔金走滑断裂与西昆
+仑错开（图1a）。东昆仑造山带以昆北、昆中（缝合带）
+和昆南（缝合带）3 条断裂带将东昆仑造山带由北向南
+分为祁漫塔格构造带、东昆北构造带和东昆南构造带
+（许志琴等，2006; 李荣社等，2008；Dong et al., 2018；鲍
+泓辰等，2026）。祁漫塔格构造带以古元古界金水口
+群、中元古界小庙群为变质基底，在长期洋陆转换过
+程中相对稳定；东昆北构造带与祁漫塔格构造带有同
+第 5 期祁尧刚等：东昆仑东段沟里地区洪水川组火山岩夹层锆石U-Pb 年代学、岩石成因及对古特提斯洋演化的制约
+87
+ 

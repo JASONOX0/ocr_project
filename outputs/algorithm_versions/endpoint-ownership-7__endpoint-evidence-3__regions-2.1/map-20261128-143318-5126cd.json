@@ -1,0 +1,776 @@
+{
+  "project": "map-20261128-143318-5126cd",
+  "name": "08_内蒙古巴音珠日和_地质图.pdf",
+  "sha256": "e2b26598b8232b8e3afe17aa6fd843f814d6f8695932da6d43a63a76f8855074",
+  "created_at": "2026-11-28T07:14:38.755+00:00",
+  "versions": "endpoint-ownership-7__endpoint-evidence-3__regions-2.1",
+  "region_diagnostics": {
+    "version": "regions-2.1",
+    "raw_fill_objects": 5,
+    "visible_fill_regions": 5,
+    "unsupported_translucent_fills": 0,
+    "coloured_glyph_fills_excluded": 0,
+    "fill_source": "regions-2 fill extraction",
+    "stroke_lines": 376,
+    "faces_total": 104,
+    "faces_kept": 75,
+    "fill_regions": 5,
+    "face_regions": 75,
+    "fill_cover": 0.1295,
+    "face_cover": 0.8704,
+    "uncovered": 0.0,
+    "image_fraction": 0.0,
+    "structure_type": "boundary_lines",
+    "notes": [
+      "相当部分区域没有独立填充，已按描边闭合围成的“边界面”补充；断层、经纬线或纹理可能把一个地质单元切成多块。"
+    ]
+  },
+  "leader_diagnostics": {
+    "short_strokes": 267,
+    "labels": 105,
+    "overprinted_paths_merged": 2,
+    "without_candidates": 86,
+    "labels_with_primary_candidates": 1
+  },
+  "rows": {
+    "S0001": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00010-001"
+      ]
+    },
+    "S0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00010-001"
+      ]
+    },
+    "S0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B9564393a93"
+      ]
+    },
+    "S0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B22e79bccfa"
+      ]
+    },
+    "S0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "S0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "S0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "S0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "S0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bd43f6011b3"
+      ]
+    },
+    "S0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B38a54786f6"
+      ]
+    },
+    "S0012": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B6e0c1240de"
+      ]
+    },
+    "S0013": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B38a54786f6"
+      ]
+    },
+    "S0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "S0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bf62bbc9d2f"
+      ]
+    },
+    "S0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "S0018": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "S0019": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0002": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "U0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B63440a6071"
+      ]
+    },
+    "U0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0013": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "B38a54786f6"
+      ]
+    },
+    "U0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B0912cbdb89"
+      ]
+    },
+    "U0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0018": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0019": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0020": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B50e290ac5e"
+      ]
+    },
+    "U0021": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0022": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0023": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B3bf574bf22"
+      ]
+    },
+    "U0024": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0025": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "Bd973251ea2"
+      ]
+    },
+    "U0026": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0027": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B7b115e51d4"
+      ]
+    },
+    "U0028": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0029": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0030": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Baee45cc3f9"
+      ]
+    },
+    "U0031": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B19172d0a32"
+      ]
+    },
+    "U0032": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0033": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bae1ff5327e"
+      ]
+    },
+    "U0034": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0035": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B12561f9fb5"
+      ]
+    },
+    "U0036": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0037": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0038": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "Bfa17443f3c"
+      ]
+    },
+    "U0039": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "Bfa17443f3c"
+      ]
+    },
+    "U0040": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0041": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0042": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0043": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0044": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0045": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "Bcf46923bb5"
+      ]
+    },
+    "U0046": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0047": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "U0048": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "U0049": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0002": {
+      "primary_lines": [
+        [
+          38
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "Bd43f6011b3"
+      ]
+    },
+    "X0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0005": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0007": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0010": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0012": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0013": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0014": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0015": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B38a54786f6"
+      ]
+    },
+    "X0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0018": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0019": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0020": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0021": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0022": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0023": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0024": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0025": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0026": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0027": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0028": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0029": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0030": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0031": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0032": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "Bfa17443f3c"
+      ]
+    },
+    "X0033": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0034": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0035": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B4d89977a7b"
+      ]
+    },
+    "X0036": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    },
+    "X0037": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "B16b7ffdf9e"
+      ]
+    }
+  }
+}

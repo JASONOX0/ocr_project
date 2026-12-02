@@ -1,0 +1,35 @@
+{
+  "revision": 1,
+  "reviews": {
+    "S0001": {
+      "signature": "6b834f55c41381c16da2a14585a2ccebceb3229f9fc254b34c15fc2106803ba3",
+      "algorithm_version": "endpoint-evidence-3",
+      "choices": {
+        "direct": "F00010-001"
+      },
+      "issues": [],
+      "note": "",
+      "status": "confirmed",
+      "updated_at": "2026-11-28T07:16:29.453+00:00"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-11-28T07:16:29.453+00:00",
+      "label_id": "S0001",
+      "action": "confirm",
+      "before": null,
+      "after": {
+        "signature": "6b834f55c41381c16da2a14585a2ccebceb3229f9fc254b34c15fc2106803ba3",
+        "algorithm_version": "endpoint-evidence-3",
+        "choices": {
+          "direct": "F00010-001"
+        },
+        "issues": [],
+        "note": "",
+        "status": "confirmed",
+        "updated_at": "2026-11-28T07:16:29.453+00:00"
+      }
+    }
+  ]
+}

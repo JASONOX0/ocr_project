@@ -1,0 +1,63 @@
+引文格式：祁尧刚，孟勇，李佐臣，等. 东昆仑东段沟里地区洪水川组火山岩夹层锆石U-Pb 年代学、岩石成因及对
+古特提斯洋演化的制约[J]. 西北地质，2026，59（5）：86−102. DOI：10.12401/j.nwg.2025085
+Citation：QI Yaogang，MENG Yong，LI Zuochen，et al. Zircon U-Pb Geochronology and Petrogenesis of Volcanic Interlay-
+ers in the Hongshuichuan Formation: Insights into the Evolution of Paleo-Tethys Ocean in the Gouli Area of the Eastern Sec-
+tion of East Kunlun[J]. Northwestern Geology，2026，59（5）：86−102. DOI：10.12401/j.nwg.2025085
+东昆仑东段沟里地区洪水川组火山岩夹层锆石U-Pb
+年代学、岩石成因及对古特提斯洋演化的制约
+祁尧刚
+1 ，孟勇
+1，* ，李佐臣
+2 ，许星辰
+1 ，张吉廷
+1 ，王鹏
+1 ，朱兴明
+1 ，周霖
+1
+（1.  中国地质调查局西宁自然资源综合调查中心，青海 西宁　810021；2.  长安大学地球科学与资源学院，陕西 西安　710054）
+摘　要：东昆仑造山带是古特提斯域的重要组成部分，该区古特提斯洋的闭合时限目前还存在分
+歧。选取该区东段沟里地区洪水川组中的火山岩夹层开展锆石U-Pb 同位素年龄和岩石地球化
+学研究。结果表明，该套火山岩由玄武安山岩、英安岩和流纹岩组成；英安岩和流纹岩的样品中
+所挑锆石均具有岩浆韵律环带，大多数具有较高Th/U 值，为岩浆成因锆石；LA-ICP-MS 锆石U-Pb
+年龄分别为（250 ± 2.1） Ma（MSWD=4.9）和（248 ± 4.5）Ma（MSWD=1.2），代表火山岩形成时代为早
+三叠世奥列尼奥克期。岩石地球化学分析表明，该套火山岩夹层属于钙碱性，呈现出Rb、Ba、Th、
+U 等大离子亲石元素（LILE）富集，Nb、Ta、P、Ti 等高场强元素（HFSE）亏损，Zr 和Hf 无明显异常的
+特点，表现出与俯冲带相关的弧岩浆岩特征。玄武安山岩是受俯冲流体交代的地幔源区岩浆，
+经历后期结晶分异和地壳物质混染形成的；英安岩和流纹岩属于同源演化关系，是幔源岩浆上
+涌诱发的地壳熔融产物，形成于古特提斯洋向北俯冲的环境下。洪水川组火山岩夹层的时代和
+沉积环境研究，限定了东昆仑地区古特提斯洋的闭合时间不早于248 Ma。
+关键词：东昆仑东段；洪水川组火山岩夹层；锆石U-Pb 定年；岩石成因；构造环境
+中图分类号：P581；P584
+文献标志码：A
+文章编号：1009-6248（2026）05-0086-17
+Zircon U-Pb Geochronology and Petrogenesis of Volcanic Interlayers in the Hongshuichuan
+Formation: Insights into the Evolution of Paleo-Tethys Ocean in the Gouli Area of
+the Eastern Section of East Kunlun
+QI Yaogang
+1，MENG Yong
+1，*，LI Zuochen
+2，XU Xingchen
+1，ZHANG Jiting
+1，WANG Peng
+1，ZHU Xingming
+1，ZHOU Lin
+1
+（1.  Xining Center of Natural Resource Comprehensive Survey, China Geologicial Survey, Xining 810021, Qinghai, China；
+2.  School of Earth Science and Resources, Chang’an University, Xi’an 710054, Shaanxi, China）
+Abstract：The East Kunlun Orogenic Belt is an important part of the Paleo-Tethys domain, and there are still
+ 
+ 
+收稿日期：2025-03-29；修回日期：2025-05-21；责任编辑：曹佰迪
+基金项目：中国地质调查局项目“ 青海省格尔木市纳赤台西地区小南川等2 幅1∶5 万区域地质调查 ”（DD20250103002），
+“东昆仑成矿带金矿资源潜力动态评价”（DD20220978），“祁连成矿带金矿资源潜力动态评价”（DD20220979），
+陕西高校青年创新团队联合资助。
+作者简介：祁尧刚（1992−），男，工程师，从事区域地质矿产调查工作。E−mail：13519738002@163.com。
+* 通讯作者：孟勇（1979−），男，正高级工程师，硕士生导师，从事区域地质和成矿规律研究工作。E−mail：myong@mail.cgs.gov.cn。
+© Editorial Office of Northwestern Geology. OA under CC BY-NC-ND
+ 
+第 59 卷 第 5 期
+西   北   地   质
+Vol. 59　No. 5
+2026 年 （总249 期）
+NORTHWESTERN  GEOLOGY
+2026（Sum249）

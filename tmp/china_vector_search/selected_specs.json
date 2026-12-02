@@ -1,0 +1,689 @@
+[
+  {
+    "name": "云南临沧_区域地质图",
+    "source": "nju_2022058",
+    "page": 3,
+    "clip": [
+      159.09091186523438,
+      90.90908813476562,
+      459.0909118652344,
+      336.3636474609375
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/PDF/10.16108/j.issn1006-7493.2022058"
+  },
+  {
+    "name": "安徽巢湖_银屏山地质图",
+    "source": "nju_9608",
+    "page": 3,
+    "clip": [
+      89.09091186523438,
+      98.18181610107422,
+      529.0908813476562,
+      516.3636474609375
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9608"
+  },
+  {
+    "name": "贺兰山及周边_区域地质图",
+    "source": "nju_9979",
+    "page": 3,
+    "clip": [
+      98.18181610107422,
+      254.5454559326172,
+      504.5454406738281,
+      700.0
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9979"
+  },
+  {
+    "name": "贺兰山_研究区地质图",
+    "source": "nju_9979",
+    "page": 4,
+    "clip": [
+      131.81817626953125,
+      345.4545593261719,
+      481.81817626953125,
+      738.1818237304688
+    ],
+    "figure": "图2",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9979"
+  },
+  {
+    "name": "广西桂北_区域地质图",
+    "source": "nju_10236",
+    "page": 3,
+    "clip": [
+      98.18181610107422,
+      93.63636016845703,
+      513.6363525390625,
+      386.3636474609375
+    ],
+    "figure": "图1b，含位置小图",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10236"
+  },
+  {
+    "name": "广西三门街_局部地质图",
+    "source": "nju_10236",
+    "page": 3,
+    "clip": [
+      98.18181610107422,
+      387.2727355957031,
+      513.6363525390625,
+      605.4545288085938
+    ],
+    "figure": "图1c及图例",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10236"
+  },
+  {
+    "name": "四川义敦及三江_区域地质图",
+    "source": "nju_9932",
+    "page": 3,
+    "clip": [
+      98.18181610107422,
+      95.45454406738281,
+      512.727294921875,
+      616.3636474609375
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9932"
+  },
+  {
+    "name": "内蒙古巴音珠日和_地质图",
+    "source": "nju_9499",
+    "page": 3,
+    "clip": [
+      102.7272720336914,
+      90.90908813476562,
+      495.4545593261719,
+      354.5454406738281
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9499"
+  },
+  {
+    "name": "江西画子山_地质图",
+    "source": "nju_10095",
+    "page": 3,
+    "clip": [
+      125.45454406738281,
+      93.63636016845703,
+      487.2727355957031,
+      380.9090881347656
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10095"
+  },
+  {
+    "name": "云南兰坪_地质矿产图",
+    "source": "nju_9767",
+    "page": 4,
+    "clip": [
+      72.7272720336914,
+      93.63636016845703,
+      527.272705078125,
+      427.2727355957031
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9767"
+  },
+  {
+    "name": "西藏甲玛矿区_地质图",
+    "source": "nju_9368",
+    "page": 3,
+    "clip": [
+      74.54545593261719,
+      86.36363983154297,
+      518.1818237304688,
+      440.9090881347656
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9368"
+  },
+  {
+    "name": "四川川南_区域地质图",
+    "source": "nju_10134",
+    "page": 2,
+    "clip": [
+      90.90908813476562,
+      412.7272644042969,
+      316.3636474609375,
+      666.3636474609375
+    ],
+    "figure": "图1a",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10134"
+  },
+  {
+    "name": "四川普格_研究区地质图",
+    "source": "nju_10134",
+    "page": 2,
+    "clip": [
+      318.18182373046875,
+      412.7272644042969,
+      518.1818237304688,
+      666.3636474609375
+    ],
+    "figure": "图1b及图例",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10134"
+  },
+  {
+    "name": "秦岭中部_区域地质图",
+    "source": "nju_9987",
+    "page": 3,
+    "clip": [
+      133.33333333333334,
+      100.0,
+      478.88888888888886,
+      273.3333333333333
+    ],
+    "figure": "图1a",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9987",
+    "article_title": "秦岭造山带中部两河口岩体花岗岩锆石U-Pb年代学、地球化学及地质意义"
+  },
+  {
+    "name": "秦岭两河口_岩体地质图",
+    "source": "nju_9987",
+    "page": 3,
+    "clip": [
+      133.33333333333334,
+      272.22222222222223,
+      478.88888888888886,
+      421.1111111111111
+    ],
+    "figure": "图1b",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9987",
+    "article_title": "秦岭造山带中部两河口岩体花岗岩锆石U-Pb年代学、地球化学及地质意义"
+  },
+  {
+    "name": "内蒙古阿鲁科尔沁旗_林西组地质图",
+    "source": "nju_9988",
+    "page": 3,
+    "clip": [
+      110.21100952148437,
+      98.98581298828125,
+      489.82670898437505,
+      325.82830108642577
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9988",
+    "article_title": "内蒙古阿鲁科尔沁旗林西组碎屑岩LA-ICP-MS锆石U-Pb年龄及构造意义"
+  },
+  {
+    "name": "河北窟窿山_复式岩体地质图",
+    "source": "nju_9990",
+    "page": 3,
+    "clip": [
+      125,
+      345,
+      490,
+      735
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9990",
+    "article_title": "冀北窟窿山复式岩体年代学、地球化学特征及岩石成因"
+  },
+  {
+    "name": "四川甲基卡_稀有金属矿区地质图",
+    "source": "nju_9991",
+    "page": 3,
+    "clip": [
+      143.88659576416015,
+      98.98581298828125,
+      471.45820739746097,
+      453.6849761962891
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9991",
+    "article_title": "中性盐溶液提取土壤中金属活动态及其对隐伏矿的指示：以甲基卡稀有金属矿区为例"
+  },
+  {
+    "name": "云南宾川_峨眉山火山岩地质图",
+    "source": "nju_9989",
+    "page": 3,
+    "clip": [
+      61.22833862304688,
+      98.98581298828125,
+      318.3873608398438,
+      383.57002532958984
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9989",
+    "article_title": "宾川苦橄岩的水含量：对峨眉山大火成岩省成因的启示"
+  },
+  {
+    "name": "塔里木及敦煌地区_地质简图",
+    "source": "nju_10001",
+    "page": 2,
+    "clip": [
+      91.8425079345703,
+      478.4314294433593,
+      520.4408782958984,
+      705.2739175415039
+    ],
+    "figure": "图1",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10001",
+    "article_title": "甘肃敦煌东巴兔山地区敦煌杂岩的变质变形特征及时代限定"
+  },
+  {
+    "name": "甘肃敦煌_东巴兔山地质图",
+    "source": "nju_10001",
+    "page": 3,
+    "clip": [
+      153.0708465576172,
+      453.6849761962891,
+      453.0897058105469,
+      701.1495086669921
+    ],
+    "figure": "图2",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10001",
+    "article_title": "甘肃敦煌东巴兔山地区敦煌杂岩的变质变形特征及时代限定"
+  },
+  {
+    "name": "大别山_地质简图",
+    "source": "nju_10003",
+    "page": 3,
+    "clip": [
+      148.64881469726564,
+      120.24566162109376,
+      504.1133715820313,
+      409.69414709472653
+    ],
+    "figure": "图1a",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10003",
+    "article_title": "大别山花凉亭-弥陀剪切带与超高压变质岩片的斜向差异折返"
+  },
+  {
+    "name": "内蒙古白乃庙_研究区地质图",
+    "source": "nju_10005",
+    "page": 3,
+    "clip": [
+      106.6393670654297,
+      111.65668579101563,
+      542.8913232421875,
+      422.57761083984377
+    ],
+    "figure": "图1b及位置小图",
+    "source_url": "https://geology.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10005",
+    "article_title": "白乃庙岛弧东段早古生代火山岩年代学、地球化学特征及地质意义"
+  },
+  {
+    "name": "甘肃邓家沟_石英岩矿区地质图",
+    "source": "sc_88B703283E66431CB42221FEA0971666",
+    "page": 2,
+    "clip": [
+      62.22222222222222,
+      81.11111111111111,
+      550.0,
+      486.66666666666663
+    ],
+    "figure": "图1",
+    "source_url": "https://files.sciengine.com/pdfs/1000-3657/88B703283E66431CB42221FEA0971666.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "陕西南部_大地构造分区图",
+    "source": "sc_1459CB07145F47FA86A237E71E20BE69",
+    "page": 3,
+    "clip": [
+      56.666666666666664,
+      51.11111111111111,
+      445.55555555555554,
+      345.55555555555554
+    ],
+    "figure": "图1",
+    "source_url": "https://files.sciengine.com/pdfs/1009-6248/1459CB07145F47FA86A237E71E20BE69.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "陕西略阳_煎茶岭矿区地质图",
+    "source": "sc_1459CB07145F47FA86A237E71E20BE69",
+    "page": 4,
+    "clip": [
+      33.333333333333336,
+      51.11111111111111,
+      467.77777777777777,
+      333.3333333333333
+    ],
+    "figure": "图2",
+    "source_url": "https://files.sciengine.com/pdfs/1009-6248/1459CB07145F47FA86A237E71E20BE69.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "新疆阿拉尔_地质简图",
+    "source": "sc_C9D6D0E07E134D9A95A12FFBA3B927DE",
+    "page": 4,
+    "clip": [
+      102.22222222222221,
+      106.66666666666666,
+      493.3333333333333,
+      531.1111111111111
+    ],
+    "figure": "图2",
+    "source_url": "https://files.sciengine.com/pdfs/1009-6248/C9D6D0E07E134D9A95A12FFBA3B927DE.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "内蒙古乌拉山_区域地质图",
+    "source": "xbdz",
+    "page": 3,
+    "clip": [
+      14.444444444444445,
+      41.11111111111111,
+      486.66666666666663,
+      348.88888888888886
+    ],
+    "figure": "图1",
+    "source_url": "https://xbdz.net.cn/cn/article/pdf/preview/10.19751/j.cnki.61-1149/p.2021.02.020.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "内蒙古乌拉山_矿区局部地质图",
+    "source": "xbdz",
+    "page": 4,
+    "clip": [
+      77.77777777777777,
+      57.77777777777778,
+      423.3333333333333,
+      444.44444444444446
+    ],
+    "figure": "图2",
+    "source_url": "https://xbdz.net.cn/cn/article/pdf/preview/10.19751/j.cnki.61-1149/p.2021.02.020.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "河南熊耳山_矿集区地质图",
+    "source": "xiongershan",
+    "page": 4,
+    "clip": [
+      156.13649688720704,
+      119.53364929199218,
+      508.20898986816405,
+      379.21019775390624
+    ],
+    "figure": "图1",
+    "source_url": "https://pubs.cstam.org.cn/data/article/dzlxxb/preview/pdf/2023121.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "河南菁坪沟_金银矿床地质图",
+    "source": "xiongershan",
+    "page": 5,
+    "clip": [
+      104.0909979248047,
+      94.80254943847656,
+      514.3319897460938,
+      441.03794738769534
+    ],
+    "figure": "图2",
+    "source_url": "https://pubs.cstam.org.cn/data/article/dzlxxb/preview/pdf/2023121.pdf",
+    "article_title": ""
+  },
+  {
+    "name": "青海东昆仑_洪水河区域构造图",
+    "source": "xbdz_2026071",
+    "page": 3,
+    "clip": [
+      56.666666666666664,
+      371.1111111111111,
+      538.8888888888889,
+      573.3333333333334
+    ],
+    "figure": "图1a",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2026071.pdf",
+    "article_title": "东昆仑洪水河锰矿床成矿过程：来自地层学、矿物学和地球化学的证据"
+  },
+  {
+    "name": "青海洪水河_矿区地质图",
+    "source": "xbdz_2026071",
+    "page": 3,
+    "clip": [
+      56.666666666666664,
+      575.5555555555555,
+      538.8888888888889,
+      712.2222222222222
+    ],
+    "figure": "图1b",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2026071.pdf",
+    "article_title": "东昆仑洪水河锰矿床成矿过程：来自地层学、矿物学和地球化学的证据"
+  },
+  {
+    "name": "青海洪水河_矿点地质图",
+    "source": "xbdz_2026071",
+    "page": 4,
+    "clip": [
+      98.22449798583985,
+      420.95001220703125,
+      514.934489440918,
+      753.500521850586
+    ],
+    "figure": "图2",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2026071.pdf",
+    "article_title": "东昆仑洪水河锰矿床成矿过程：来自地层学、矿物学和地球化学的证据"
+  },
+  {
+    "name": "青海沟里_区域地质图",
+    "source": "xbdz_2025085",
+    "page": 3,
+    "clip": [
+      57.77777777777778,
+      108.88888888888889,
+      286.6666666666667,
+      311.1111111111111
+    ],
+    "figure": "图1a",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2025085.pdf",
+    "article_title": "东昆仑东段沟里地区洪水川组火山岩夹层锆石U-Pb年代学、岩石成因及对古特提斯洋演化的制约"
+  },
+  {
+    "name": "青海沟里_采样区地质图",
+    "source": "xbdz_2025085",
+    "page": 3,
+    "clip": [
+      57.77777777777778,
+      311.1111111111111,
+      286.6666666666667,
+      477.77777777777777
+    ],
+    "figure": "图1b",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2025085.pdf",
+    "article_title": "东昆仑东段沟里地区洪水川组火山岩夹层锆石U-Pb年代学、岩石成因及对古特提斯洋演化的制约"
+  },
+  {
+    "name": "北秦岭_构造地质图",
+    "source": "xbdz_2025087",
+    "page": 3,
+    "clip": [
+      101.11111111111111,
+      107.77777777777777,
+      493.3333333333333,
+      298.88888888888886
+    ],
+    "figure": "图1a",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2025087.pdf",
+    "article_title": "北秦岭寨根地区峡河岩群的变质作用与原岩形成时代研究"
+  },
+  {
+    "name": "河南寨根_峡河岩群地质图",
+    "source": "xbdz_2025087",
+    "page": 3,
+    "clip": [
+      102.22222222222221,
+      301.1111111111111,
+      493.3333333333333,
+      568.8888888888889
+    ],
+    "figure": "图1b",
+    "source_url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2025087.pdf",
+    "article_title": "北秦岭寨根地区峡河岩群的变质作用与原岩形成时代研究"
+  },
+  {
+    "name": "江南造山带_岩浆岩地质分布图",
+    "source": "geomech_2026103",
+    "page": 4,
+    "clip": [
+      105.55555555555556,
+      96.66666666666666,
+      507.77777777777777,
+      444.44444444444446
+    ],
+    "figure": "图1",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026103.pdf",
+    "article_title": "江南造山带东段赣北—皖南成矿带钨−锡成矿作用研究"
+  },
+  {
+    "name": "南岭_区域构造及矿产地质图",
+    "source": "geomech_2026126",
+    "page": 3,
+    "clip": [
+      81.11111111111111,
+      456.66666666666663,
+      533.3333333333334,
+      702.2222222222222
+    ],
+    "figure": "图1",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026126.pdf",
+    "article_title": "陆内伸展全温度域成矿模式及其在水口山地区的找矿突破"
+  },
+  {
+    "name": "湖南水口山_矿田地质图",
+    "source": "geomech_2026126",
+    "page": 5,
+    "clip": [
+      77.77777777777777,
+      93.33333333333333,
+      280.0,
+      444.44444444444446
+    ],
+    "figure": "图2a，图例共用原图右侧图例，见来源论文",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026126.pdf",
+    "article_title": "陆内伸展全温度域成矿模式及其在水口山地区的找矿突破"
+  },
+  {
+    "name": "广西下雷龙邦_研究区地质图",
+    "source": "geomech_2026087",
+    "page": 4,
+    "clip": [
+      81.11111111111111,
+      93.33333333333333,
+      526.6666666666666,
+      424.44444444444446
+    ],
+    "figure": "图1",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026087.pdf",
+    "article_title": "桂西南下雷−龙邦地区沉积型锰矿找矿模型研究与应用"
+  },
+  {
+    "name": "广西下雷龙邦_含锰岩系地质图",
+    "source": "geomech_2026087",
+    "page": 5,
+    "clip": [
+      91.11111111111111,
+      93.33333333333333,
+      521.1111111111111,
+      351.1111111111111
+    ],
+    "figure": "图2",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026087.pdf",
+    "article_title": "桂西南下雷−龙邦地区沉积型锰矿找矿模型研究与应用"
+  },
+  {
+    "name": "广西下雷_锰矿区地质图",
+    "source": "geomech_2026087",
+    "page": 6,
+    "clip": [
+      81.11111111111111,
+      93.33333333333333,
+      526.6666666666666,
+      362.22222222222223
+    ],
+    "figure": "图3a",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026087.pdf",
+    "article_title": "桂西南下雷−龙邦地区沉积型锰矿找矿模型研究与应用"
+  },
+  {
+    "name": "山东胶东半岛_地质矿产图",
+    "source": "geomech_2026094",
+    "page": 4,
+    "clip": [
+      82.22222222222221,
+      366.1111111111111,
+      528.8888888888889,
+      557.7777777777777
+    ],
+    "figure": "图1b",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026094.pdf",
+    "article_title": "胶东金矿端元成矿理论认识初论：两类成矿端元的提出及成矿机制的热力学约束"
+  },
+  {
+    "name": "黑龙江杂岩带_区域地质图",
+    "source": "geomech_2026050",
+    "page": 5,
+    "clip": [
+      134.70599731445313,
+      98.92439941406249,
+      495.96299011230474,
+      494.6219970703125
+    ],
+    "figure": "图1，含邻区构造背景",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026050.pdf",
+    "article_title": "黑龙江杂岩对牡丹江洋晚古生代至中生代构造演化的制约"
+  },
+  {
+    "name": "黑龙江依兰_地区地质图",
+    "source": "geomech_2026050",
+    "page": 6,
+    "clip": [
+      162.22222222222223,
+      183.33333333333334,
+      448.88888888888886,
+      437.77777777777777
+    ],
+    "figure": "图2",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026050.pdf",
+    "article_title": "黑龙江杂岩对牡丹江洋晚古生代至中生代构造演化的制约"
+  },
+  {
+    "name": "南岭中段_构造地质格架图",
+    "source": "geomech_2026126",
+    "page": 11,
+    "clip": [
+      77.77777777777777,
+      93.33333333333333,
+      308.88888888888886,
+      406.66666666666663
+    ],
+    "figure": "图8a",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026126.pdf",
+    "article_title": "陆内伸展全温度域成矿模式及其在水口山地区的找矿突破"
+  },
+  {
+    "name": "鄂尔多斯北部_铀矿地质图",
+    "source": "geomech_2026074",
+    "page": 3,
+    "clip": [
+      64.44444444444444,
+      93.33333333333333,
+      330.0,
+      343.3333333333333
+    ],
+    "figure": "图1a",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026074.pdf",
+    "article_title": "鄂尔多斯盆地特拉敖包铀矿床还原介质与铀成矿关系"
+  },
+  {
+    "name": "四川川西_断裂带区域地质图",
+    "source": "geomech_2026056",
+    "page": 4,
+    "clip": [
+      100.0,
+      97.77777777777777,
+      513.3333333333334,
+      453.3333333333333
+    ],
+    "figure": "图1",
+    "source_url": "https://journal.geomech.ac.cn//cn/article/pdf/preview/10.12090/j.issn.1006-6616.2026056.pdf",
+    "article_title": "川西高原三大断裂带高温地热成因与资源潜力研究"
+  }
+]

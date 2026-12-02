@@ -1,0 +1,8 @@
+{
+  "source_size": [23501, 18367],
+  "note": "Reserved spatial holdout crops for PNG-only detection evaluation; no labels are read by the detector.",
+  "samples": [
+    {"id":"holdout_northeast","bbox":[17000,2600,19000,4300],"split":"spatial_holdout_v4"},
+    {"id":"holdout_southeast","bbox":[15000,12800,17300,14700],"split":"spatial_holdout_v4"}
+  ]
+}

@@ -1,0 +1,68 @@
+the Jiamusi and Songnen blocks. (3) Temporal and spatial tectonic analyses reveal that its subduction initiated in the south
+during  the  Early  Permian  and  propagated  northward  through  the  Late  Triassic  into  Early  Jurassic.  The  ocean  basin
+underwent unidirectional westward subduction beneath the Songnen Block and finally closed after the Middle Jurassic.
+[Significance]  The  revised  evolutionary  model  of  the  Mudanjiang  Ocean  improves  our  understanding  of  the  spatio-
+temporal  span  of  the  Paleo-Pacific  Ocean  in  Northeast  China  and  refines  the  Late  Paleozoic  to  Mesozoic  accretionary
+orogenic history of the Eastern Central Asian Orogenic Belt.
+Keywords: Heilongjiang Complex；geochemistry；Mudanjiang Ocean；Paleo-Pacific；Jiamusi Block
+摘     要：黑龙江杂岩是牡丹江洋俯冲闭合后的构造残余，对厘清牡丹江洋晚古生代—中生代构造演化过
+程具有重要指示意义。该杂岩岩石类型主要包括蓝片岩、斜长角闪岩、绿片岩、超基性岩、云母片岩、
+硅质岩及大理岩等，整体呈蛇绿岩岩石组合特征，为典型的俯冲增生杂岩。以依兰地区黑龙江杂岩中出
+露的蓝片岩、绿片岩和超基性岩为研究对象，系统开展了全岩地球化学和Sr-Nd 同位素测试分析。地球化
+学数据显示，依兰地区蓝片岩与绿片岩原岩为碱性玄武岩，具备洋岛玄武岩（OIB）的典型地球化学特
+征，反映其形成于洋岛环境。区内超基性岩普遍遭受强烈的蛇纹石化改造，地球化学特征指示其原岩可
+能为洋中脊（MOR）型地幔橄榄岩，形成于洋中脊构造环境。基于依兰地区已获得的蓝片岩原岩形成年
+龄（288～281 Ma）得出以下结论：在早二叠世之前，牡丹江洋作为古太平洋的分支洋盆夹持于佳木斯与
+松嫩地块之间，而非陆内裂谷演化形成的小洋盆；洋盆的南部在早二叠世最先开始发生俯冲，并于晚三
+叠世—早侏罗世逐步向北发展，向西单向俯冲到松嫩地块之下，最终在中侏罗世之后完成闭合。
+关键词：黑龙江杂岩；地球化学；牡丹江洋；古太平洋；佳木斯地块
+中图分类号：P97+.3；P548　 　 文献标识码：A　 　 文章编号：1006−6616（xxxx）00−0001−19
+DOI： 10.12090/j.issn.1006-6616.2026050
+ 
+ 0　引言
+黑龙江杂岩为东北亚陆块东缘最靠近内陆的
+典型增生杂岩，为牡丹江洋俯冲闭合后的构造残
+余。其形成与演化过程经历了古亚洲洋和古太平
+洋两大构造域的叠加与改造，记录了佳木斯地块与
+松嫩地块间牡丹江洋的演化历史，同时也为探究古
+亚洲洋构造域和古太平洋构造域叠加与转换机制
+提供宝贵信息（李锦轶等，1999；Wu et al.，2007；Zhou
+et al.，2009，2010；Zhu et al.，2015；Ge et al.，2016；Wang
+et al.，2024）。
+牡丹江洋曾是分隔佳木斯地块与松嫩地块之
+间的古洋盆，最早由Wu et al.（2011）提出并命名。
+随后，Zhu et al.（2017b）对黑龙江杂岩的进一步研究
+中发现，该古大洋对应的地质记录分布范围远超以
+往认知，据此将其重新命名为黑龙江洋。已有学者
+对牡丹江洋开展了许多研究，但对其成因、形成时
+代以及演化模式等一直存在争议。部分学者认为，
+牡丹江洋形成于二叠纪陆内裂谷环境，其洋盆自晚
+三叠世—早侏罗世开始俯冲消减（Zhou et al.，2009，
+2010；Zhu et al.，2015，2017a），直至早白垩世最终闭
+合（Zhu et al.，2015，2017b）；另有研究显示，黑龙江蓝
+片岩原岩形成于距今约288 Ma 的洋岛环境；牡丹江
+洋作为古太平洋的分支洋盆，在早二叠世就已夹持
+于佳木斯和松嫩地块之间，其初始俯冲发生在早二
+叠世（约275 Ma），一直持续到早—中侏罗世才完全
+闭合（Ge et al.，2016，2018；Yang et al.，2017；Dong et
+al.，2019；Yu et al.，2023；Wang et al.，2024；Sun et al.，
+2025a）。近期，李功宇团队（Li et al.，2022，2023；李
+功宇等，2026）在佳木斯−兴凯地块的东、西缘厘
+定出早二叠世、晚二叠世两期南北向岛弧岩浆岩
+带，证实该地块存在双岛弧结构特征；由此提出早
+二叠世期因蒙古−鄂霍茨克洋或泛大洋西向俯冲影
+响，佳木斯地块西缘发生弧后扩张，进而形成牡丹
+江洋。
+此外，针对牡丹江洋的俯冲极性目前仍存在较
+大争议。部分学者（Wu et al.，2007，2011；Zhou et al.，
+2009，2010；Yu et al.，2012；Zhu et al.，2015；Ge et al.，
+2016，2017，2018，2019；葛茂卉等，2019，2020；Long et
+al.，2020；Sun et al.，2025a）依据佳木斯地块西侧俯冲
+成因变质岩和花岗岩的研究结果，提出牡丹江洋向
+西俯冲到松嫩地块之下；另有学者（Yang et al.，2017；
+Dong et al.，2017，2018，2019）综合已有相关研究成
+果，在佳木斯地块和松嫩地块内厘定出2 条南北向
+2
+地质力学学报　https://journal.geomech.ac.cn
+xxxx
+《地质力学学报》预出版

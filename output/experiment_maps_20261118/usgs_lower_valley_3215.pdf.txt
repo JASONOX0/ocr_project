@@ -1,0 +1,1309 @@
+Any use of trade, firm, or product names is for descriptive purposes 
+only and does not imply endoresement by the U.S. Government.
+If printed on an electronic plotter directly from digital files, note that 
+dimensional calibration may vary between electronic plotters and 
+between X and Y directions on the same plotter, and paper 
+may change size due to atmospheric conditions; therefore, scale and 
+proportions may not be true on plots of this map.
+Digital files available at https://doi.org/10.3133/sim3215
+Suggested citation: Oberlindacher, H.P., Hovland, R.D., Miller, S.T. , 
+Evans, J.G.,  and Miller, R.J., 2018, Geologic map of the Lower Valley 
+quadrangle, Caribou County, Idaho: U.S. Geological 
+Survey Scientific Investigations Map 3215, 6 p., 1 sheet, scale 
+1:24,000, https://doi.org/10.3133/sim3215.
+Geologic Map of the Lower Valley Quadrangle, Caribou County, Idaho
+By
+H. Peter Oberlindacher, R. David Hovland, Susan T. Miller, James G. Evans, and Robert J. Miller
+2018
+ISSN 2329-132X (online)
+https://doi.org/10.3133/sim3215
+^tpu
+^tpl
+^tc
+^al
+dsm
+Qa
+Qs
+QTb
+QTls
+QTs
+^ta
+^tb
+Ppc
+Ppg
+Ppm
+Pprc
+Ppr
+Mmc
+P*wl
+Pwu
+47
+50
+^du
+^d
+^dl
+^dlm
+^dm
+^dmu
+ 
+B-2
+1
+Table 1. Potassium-argon age determination.
+number 
+  
+K-Ar age  
+Description, unit 
+B-1                          2.1 ± 0.9 Ma 
+basalt, QTb
+By Teledyne Isotopes Inc., Westwood, New Jersey, 1981
+B-3 
+ 
+1.6 ± 0.7 Ma 
+basalt, QTb
+B-2 
+ 
+2.2 ± 1.0 Ma 
+basalt, QTb
+Sample
+1
+Disturbed surface, as of field mapping in 1979 and 1980; may include open pits, waste disposal areas, and mining 
+facilities; where dsm overlaps with disturbed surface as of 1984 photorevision, dsm is generally less exten-
+sive, and faults, contacts, and structures are commonly concealed, except in open pits that have not been 
+backfilled
+Alluivum (Holocene)—Unconsolidated, poorly sorted gravel, sand, silt, and clay
+Surficial deposits (Holocene and Pleistocene)—Undifferentiated older alluvium and hillwash
+Basalt (Pleistocene or Pliocene)—Dark gray crystalline vesicular olivine basalt; sample B-1 was dated at 2.1 ± 0.9 
+Ma; sample B-2 was dated at 2.2 ± 1.0 Ma, sample B-3 was dated at 1.6 ± 0.7 Ma (Teledyne Isotopes, written 
+commun., 1981, see table 1)
+Sedimentary deposits (Quaternary and (or) Tertiary)
+Landslide deposits (Quaternary and (or) Tertiary)
+Thaynes Formation (Lower Triassic)
+Portneuf Limestone Member
+Upper part—Yellowish-beige to reddish-brown sandstone and blue-gray limestone; local crossbedding and 
+dolomitization of sandstone; limestone locally contains gray chert nodules; about 107 m thick, top not exposed
+Lower part—Gray limestone, generally cliff-forming; minor very fine-grained sandstone and siltstone; about 
+153 m thick
+Member C—Olive to brown siltstone containing dark-gray limestone nodules in upper part; interbedded with 
+yellowish-brown sandstone and limestone near top; gray to black fissile siltstone and minor dark-gray 
+limestone in lower part; about 213 m thick
+Member B—Yellowish-brown calcareous platy siltstone and minor nodular gray limestone; about 183 m thick
+Member A—Dark-gray to black silty limestone; Meekoceras ammonite zone at base; 
+      about 168 m thick
+Ankareh Formation (Lower Triassic)
+Lanes Tongue—Reddish-brown to red sandstone and siltstone; 60 m thick; top not exposed; where present, 
+separates upper and lower parts of the Portneuf Limestone Member of  the Thaynes Formation
+Dinwoody Formation (Lower Triassic)—Consists mainly of interbedded siltstone, limestone, and subordinate 
+sandstone. The true thickness of the Dinwoody Formation in the quadrangle cannot be determined because of 
+poor exposure and structural complications. Cross-sectional data yield a thickness of about 519–610 meters. 
+The Dinwoody Formation is mapped as undifferentiated except in the southern part of the quadrangle, where it 
+is divided into five informal units:
+Upper part—Brownish-gray limestone and siltstone 
+Middle and upper parts—Undifferentiated
+Middle part—Blocky-weathering olive-gray to brownish-gray siltstone and minor very fine-grained sandstone 
+and limestone
+Lower and middle parts—Undifferentiated
+Lower part—Olive-gray shaly siltstone and minor silty limestone 
+Phosphoria Formation (lower Permian)
+Cherty shale member—Dark-gray to grayish brown cherty siltstone and mudstone and minor phosphatic 
+siltstone and phosphatic mudstone; 48 m thick
+Rex Chert and cherty shale members—Undifferentiated
+Rex Chert Member—Gray to bluish-gray chert, locally light gray to white; minor argillaceous chert; ledge 
+forming; 10–12 m thick
+Meade Peak Phosphatic Shale Member—Dark-brown phosphorite, siltstone, mudstone and minor limestone 
+and sandstone; phosphorite concentrated in upper and lower parts of member; swale-forming; rarely exposed; 
+about 40–50 m thick
+Park City Formation (lower Permian)
+Grandeur Tongue—Light-gray to brownish-gray dolomite and minor siltstone, chert, and phosphatic chert; 
+ledge-forming
+Wells Formation (Permian and Pennsylvanian)
+Upper member (lower Permian)—Brownish-gray to reddish-brown quartzose sandstone and quartzite and 
+dark- to light-gray dolomite beds, lenses, and nodules; quartzose sandstone and quartzite are locally 
+crossbedded; about 520 m thick
+Lower member (lower Permian and Middle Pennsylvanian)—Gray limestone and quartzite and siltstone; 
+limestone locally cherty and sandy; 293 to 316 m thick
+Phosphatic marker bed—In upper part of lower member of Wells Formation; a 0.5- to 1.2-m-thick 
+phosphorite and phosphatic silty mudstone bed occurs 33 m below top of formation
+Chesterfield Range Group (Upper Mississippian) 
+Monroe Canyon Limestone—Dark gray limestone and minor siltstone and sandstone; locally dolomitic; 
+contains large horn corals and brachiopods near top of formation; at least 281 m thick; base not exposed
+EXPLANATION OF MAP SYMBOLS              
+Disturbed surface, as 1984 photorevision; present topography differs from that shown on map; faults, contacts, 
+and structures originally mapped in disturbed surface areas may be concealed, or removed, or their 
+locations may be altered as a result of subsequent mining activity; open pits, where present, are large 
+elongate trenches that follow the locus of the Meade Peak Phosphatic Shale Member of the Phosphoria 
+Formation; may include dsm 
+Contact—Dotted where concealed; dashed where approximate
+Fault—Dotted where concealed
+Normal fault—Ball and bar on downthrown side 
+Strike-slip fault—Arrows indicate relative horizontal movement
+Thrust fault—Sawteeth on upper plate
+Generic fault—Unknown or unspecified orientation
+Fold—Showing trace of axial surface; dotted where concealed
+Anticline—Showing crestline and direction of plunge
+Syncline—Showing troughline and direction of plunge 
+Overturned anticline—Showing crestline and direction of plunge 
+Overturned syncline—Showing troughline and direction of plunge 
+Strike and dip of bedding
+Strike and dip of overturned bedding
+Horizontal bedding
+Sample location for K-Ar determination (see table 1)
+DESCRIPTION OF MAP UNITS
+Unconformity
+Unconformity
+Unconformity
+Unconformity
+Unconformity
+Unconformity
+Unconformity
+Holocene
+Holocene and 
+Pleistocene
+Pleistocene or
+Pliocene
+Lower Triassic
+Lower Permian
+Lower Permian and
+Middle Pennsylvanian
+Upper Mississippian
+QUATERNARY
+QUATERNARY AND (OR) TERTIARY
+TRIASSIC
+PERMIAN
+PERMIAN AND
+PENNSYLVANIAN
+MISSISSIPPIAN
+CORRELATION OF MAP UNITS
+Qa
+dsm
+Qs
+QTs
+QTb
+QTls
+tpu
+^tpl
+tc
+tb
+ta
+al
+du
+d
+dm
+dmu
+dlm
+dl
+Ppc
+Ppr
+Pprc
+Ppm
+Ppg
+Pwu
+Pwl
+Mmc
+IDAHO
+MAP  LOCATION
+SCALE 1:24,000
+1
+0
+1 MILE
+.5
+1
+0
+1 KILOMETER
+.5
+APPROXIMATE MEAN
+DECLINATION, 2018
+111/2°
+MAGNETIC  NORTH
+TRUE  NORTH
+Base from U.S. Geological Survey
+1:24,000 Lower Valley, 1984
+Transverse Mercator
+UTM 1927
+Zone 12
+Geology mapped in 1979 and 1980 by H. Peter 
+Oberlindacher, R. David Hovland, and Susan T. 
+Miller and compiled in 1998 by James G. Evans.
+GIS database and digital cartography by Robert J. 
+Miller and Barry C. Moring.
+Edited by Claire Landowski; digital cartographic 
+production by Donna L. Knifong
+Manuscript approved for publication May 5, 2012
+U.S. Department of the Interior
+U.S. Geological Survey
+Scientific Investigations Map 3215
+Pamphlet accompanies map
+42
+54
+34
+28
+45
+39
+53
+60
+54
+37
+32
+34
+34
+25
+35
+65
+28
+70
+58
+50
+55
+51
+66
+47
+60
+27
+20
+28
+50
+30
+52
+37
+30
+40
+35
+30
+23
+22
+48
+33
+27
+57
+42
+25
+56
+45
+70
+33
+35
+50
+40
+42
+32
+68
+27
+44
+25
+27
+27
+15
+20
+38
+53
+36
+70
+33
+13
+33
+54
+46
+36
+26
+30
+32
+29
+36
+48
+34
+54
+44
+40
+23
+29
+40
+62
+48
+35
+23
+19
+25
+35
+42
+18
+48
+23
+24
+32
+17
+22
+45
+33
+20
+22
+30
+53
+31
+44
+70
+38
+24
+31
+22
+57
+27
+55
+47
+28
+45
+32
+35
+15
+38
+37
+22
+45
+25
+27
+82
+26
+53
+21
+24
+22
+24
+15
+35
+75
+59
+27
+73
+31
+43
+41
+34
+11
+40
+30
+50
+47
+51
+32
+26
+18
+13
+19
+11
+12
+24
+29
+34
+27
+41
+30
+45
+33
+47
+41
+16
+21
+34
+27
+28
+51
+45
+37
+36
+30
+39
+43
+65
+35
+51
+57
+34
+34
+43
+21
+47
+45
+45
+22
+36
+36
+15
+36
+32
+36 36
+23
+25
+32
+35
+36
+19
+30
+26
+25
+25
+20
+45
+32
+34
+45
+14
+20
+19
+70
+17
+45
+42
+45
+60
+56
+27
+60
+72
+74
+65
+45
+74
+56
+45
+75
+41
+55
+58
+67
+35
+35
+56
+30
+35
+25
+27
+42
+46
+47
+24
+29
+13
+65
+45
+50
+40
+43
+43
+30
+49
+45
+32
+52
+31
+33
+30
+27
+47
+35
+51
+29
+39
+15
+55
+35
+33
+49
+35
+37
+47
+39
+60
+56
+38
+56
+65
+47
+47
+45
+42
+30
+30
+56
+40
+60
+38
+32
+25
+53
+33
+80
+32
+39
+26
+30
+28
+30
+45
+22
+44
+16
+35
+37
+37
+45
+32
+61
+50
+44
+20
+80
+62
+44
+34
+34
+45
+32
+30
+50
+52
+76
+38
+40
+59
+47
+21
+43
+30
+32
+25
+11
+23
+45
+45
+53
+37
+34
+64
+47
+47
+46
+50
+73
+60
+56
+46
+46
+55
+42
+73
+54
+10
+9
+27
+39
+40
+42
+24
+42
+25
+12
+26
+43
+15
+36
+28
+36
+10
+12
+24
+12
+40
+50
+38
+31
+37
+51
+55
+38
+27
+49
+25
+42
+27
+27
+44
+53
+14
+27
+42
+23
+55
+18
+62
+42
+38
+20
+25
+20
+14
+26
+26
+16
+16
+71
+76
+41
+48
+19
+14
+13
+40
+65
+36
+60
+22
+19
+76
+42
+13
+42
+9
+15
+26
+65
+30
+19
+15
+34
+28
+32
+61
+39
+58
+35
+81
+33
+26
+66
+53
+53
+33
+41
+58
+61
+46
+30
+33
+49
+35
+23
+37
+42
+42
+28
+25
+15
+25
+41
+30
+24
+16
+20
+56
+30
+22 32
+40
+37
+55
+52
+20
+32
+18
+12
+48
+35
+39
+33
+46
+32
+50
+39
+23
+75
+50
+55
+33
+34
+44
+35
+13
+30
+14
+26
+22
+17
+6
+33
+15
+18
+37
+82
+41
+53
+67
+55
+58
+54
+36
+32
+25
+27
+53
+74
+83
+8
+86
+41
+24
+43
+29
+48
+46
+33
+41
+1
+43
+23
+86
+30
+43
+42
+30
+14
+52
+35
+51
+64
+50
+30
+55
+66
+64
+62
+87
+58
+80
+50
+51
+34
+65
+52
+59
+40
+65
+54
+76
+76
+41
+40
+56
+63
+50
+45
+48
+59
+72
+55
+60
+46
+46
+24
+15
+15
+13
+14
+5
+22
+12
+25
+15
+31
+20
+35
+30
+54
+30
+29
+37
+18
+48
+50
+70
+57
+35
+29
+48
+27
+55
+80
+22
+70
+78
+53
+56
+60
+32
+37
+43
+19
+23
+43
+7
+37
+55
+40
+30
+37
+40
+40
+30
+12
+52
+35
+36
+27
+32
+41
+36
+13
+45
+23
+50
+30
+26
+33
+16
+47
+36
+46
+38
+27
+70
+27
+12
+53
+46
+34
+39
+20
+38
+46
+40
+38
+13
+19
+55
+50
+45
+50
+81
+56
+71
+25
+80
+50
+43
+80
+52
+44
+58
+33
+26
+23
+32
+40
+18
+11
+46
+26
+50
+25
+17
+13
+20
+58
+68
+11
+32
+31
+12
+61
+18
+68
+23
+37
+60
+55
+56
+55
+52
+48
+25
+15
+30
+32
+40
+25
+31
+35
+31
+37
+26
+41
+58
+25
+67
+31
+65
+37
+25
+40
+19
+43
+13
+43
+48
+64
+46
+40
+60
+Qs
+Qa
+Qa
+QTb
+Ppg
+dsm
+^d
+^tc
+^ta
+^d
+Pwu
+Qs
+Ppm
+Qs
+^d
+Ppg
+^tb
+dsm
+Qs
+P*wl
+^tb
+^ta
+^ta
+^al
+^tb
+^tpl
+^tb
+^tc
+^tc
+^tpu
+^tb
+Qa
+Qs
+Mmc
+Ppg
+Ppm
+^ta
+^tc
+Qs
+Ppc
+P*wl
+^tc
+^tb
+Qa
+Pwu
+P*wl
+Mmc
+^d
+^ta
+Pwu
+Qs
+Qs
+P*wl
+Pwu
+^d
+P*wl
+Ppc
+Ppm
+Ppg
+Qa
+Pwu
+Ppr
+P*wl
+dsm
+Pwu
+Qa
+Ppm
+dsm
+Ppg
+Pprc
+Qa
+Pprc
+Ppc
+^d
+Qs
+Qs
+Ppm
+Qs
+Ppr
+Pwu
+^d
+Ppg
+^d
+Qa
+^d
+^ta
+Ppr
+Qs
+^d
+Qs
+Mmc
+P*wl
+Qs
+Ppg
+Ppm
+Ppc
+^d
+dsm
+Qs
+Ppc
+^tc
+Ppr
+Ppg
+Ppr
+Qs
+Ppc
+QTb
+Qa
+Qa
+QTs
+Qs
+^dl
+QTb
+^du
+^du
+Qa
+^d
+^tb
+Qs
+Pwu
+Qs
+Ppg
+^dl
+Pwu
+^tb
+^tc
+^du
+^du
+^tb
+QTs
+Qs
+^d
+QTs
+^tc
+Qa
+Qs
+^tc
+^du
+Qs
+QTs
+^tb
+Qs
+Ppc
+^dmu
+Qs
+QTs
+Ppr
+QTs
+Ppg
+^tc
+Pwu
+Mmc
+^tpl
+Qs
+^d
+Ppc
+Ppm
+Qs
+Qs
+^tb
+Ppr
+^dmu
+QTs
+^du
+Qa
+^tc
+Pwu
+^dlm
+Ppc
+Ppr
+^dmu
+^dm
+^tpl
+Ppg
+^du
+P*wl
+Qa
+QTls
+QTs
+QTs
+^dmu
+^tpl
+^tc
+QTls
+^tc
+^dm
+QTls
+^dl
+^tb
+Ppr
+Qs
+Ppm
+Ppg
+Qs
+^dm
+^du
+^dl
+Qs
+Ppr
+Qs
+Qs
+Qs
+Qa
+Ppr
+Ppm
+Ppc
+^d
+Qs
+Qa
+Qs
+^du
+Qs
+^du
+Pwu
+dsm
+Qs
+^tpl
+Qs
+QTb
+^tpu
+Pwu
+dsm
+^tc
+^d
+^tb
+Pwu
+Pwu
+Qa
+P*wl
+dsm
+Qs
+^d
+Pwu
+Qs
+Pwu
+Pprc
+^d
+dsm
+Ppc
+dsm
+Ppc
+Ppm
+dsm
+Qs
+Pwu
+^d
+Pwu
+^d
+Pwu
+QTb
+Ppm
+Ppc
+Ppr
+Ppr
+P*wl
+Ppg
+Ppg
+QTb
+Qa
+Ppr
+Mmc
+^ta
+^d
+QTb
+Mmc
+B-1
+B-2
+B-3
+0
+SN
+OW
+DR
+I
+FT
+   
+ 
+A
+N
+T
+ICLIN
+E
+ENOCH     VALLEY     FA
+ULT
+R
+AS
+MUSSE
+N   FAULT
+RA
+SMU
+SSEN   FA
+ULT 
+BLACKFOOT   FAULT
+WOO
+LEY    VALLEY    ANTICLINE
+W
+O
+OL
+EY 
+   R
+AN
+G
+E    SYNCLIN
+E
+SYNCL
+IN
+E
+TRAIL
+C
+R
+E
+E
+K
+Ppg
+Ppc
+S
+CH
+MID   
+          SYNCLI
+NE
+76
+Qs
+P*wl
+40
+Ppg
+Ppr
+P*wl
+Ppr
+52
+Ppc
+111°22'30
+111°22'30"
+111°30'
+111°30'
+42°52'30"
+42°52'30"
+42°45'
+42°45'

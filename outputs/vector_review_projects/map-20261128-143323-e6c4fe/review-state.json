@@ -1,0 +1,1320 @@
+{
+  "schema": "geology-label-review/v1",
+  "document_sha256": "42dffe99efeecab875d72502da40d31dd101e580f29866e33e8d99ce2a07284b",
+  "project_id": "pdf-bc236d7f7e339002",
+  "revision": 0,
+  "updated_at": "2026-11-28T06:33:23.970+00:00",
+  "annotations": [
+    {
+      "id": "S0001",
+      "bbox": [
+        76.5,
+        40.7,
+        78.8,
+        43.1
+      ],
+      "text": "`",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0002",
+      "bbox": [
+        126.2,
+        96.8,
+        129.3,
+        99.1
+      ],
+      "text": "‘‘.",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0003",
+      "bbox": [
+        127.0,
+        99.0,
+        130.5,
+        102.2
+      ],
+      "text": "IL",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "S0004",
+      "bbox": [
+        194.0,
+        210.7,
+        196.7,
+        213.1
+      ],
+      "text": "‘•",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0001",
+      "bbox": [
+        69.9,
+        49.9,
+        72.4,
+        52.4
+      ],
+      "text": "•",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0002",
+      "bbox": [
+        242.7,
+        165.3,
+        244.7,
+        167.6
+      ],
+      "text": "•",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0003",
+      "bbox": [
+        239.8,
+        202.4,
+        242.7,
+        204.8
+      ],
+      "text": "`",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0004",
+      "bbox": [
+        238.4,
+        203.5,
+        241.9,
+        206.5
+      ],
+      "text": "`°",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0005",
+      "bbox": [
+        196.2,
+        209.7,
+        198.0,
+        211.5
+      ],
+      "text": "‘",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0006",
+      "bbox": [
+        235.9,
+        210.0,
+        238.4,
+        212.5
+      ],
+      "text": "•",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0007",
+      "bbox": [
+        188.8,
+        212.6,
+        194.7,
+        217.5
+      ],
+      "text": "z",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0008",
+      "bbox": [
+        245.9,
+        219.7,
+        250.2,
+        223.5
+      ],
+      "text": "`",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0009",
+      "bbox": [
+        249.5,
+        222.6,
+        252.4,
+        225.3
+      ],
+      "text": "`",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0010",
+      "bbox": [
+        251.7,
+        224.4,
+        258.9,
+        230.6
+      ],
+      "text": "`",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0011",
+      "bbox": [
+        266.5,
+        225.0,
+        270.9,
+        229.1
+      ],
+      "text": "`",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "U0012",
+      "bbox": [
+        218.0,
+        316.6,
+        220.3,
+        319.0
+      ],
+      "text": "•",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0001",
+      "bbox": [
+        75.9,
+        41.5,
+        78.3,
+        44.1
+      ],
+      "text": "`",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0002",
+      "bbox": [
+        128.5,
+        102.1,
+        130.5,
+        107.3
+      ],
+      "text": "I",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0003",
+      "bbox": [
+        127.9,
+        105.4,
+        129.0,
+        109.7
+      ],
+      "text": "/",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0004",
+      "bbox": [
+        191.4,
+        227.5,
+        201.5,
+        230.4
+      ],
+      "text": "—–-",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0005",
+      "bbox": [
+        201.4,
+        229.6,
+        210.4,
+        232.2
+      ],
+      "text": "—",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "A0006",
+      "bbox": [
+        68.5,
+        315.6,
+        79.6,
+        321.5
+      ],
+      "text": "^",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "X0001",
+      "bbox": [
+        230.9,
+        198.6,
+        238.9,
+        204.7
+      ],
+      "text": "`",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "X0002",
+      "bbox": [
+        195.9,
+        209.4,
+        198.0,
+        210.9
+      ],
+      "text": "^",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "X0003",
+      "bbox": [
+        188.8,
+        212.3,
+        194.2,
+        217.2
+      ],
+      "text": "/",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "X0004",
+      "bbox": [
+        191.5,
+        227.1,
+        198.3,
+        228.9
+      ],
+      "text": "—",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "X0005",
+      "bbox": [
+        201.4,
+        229.1,
+        210.3,
+        231.4
+      ],
+      "text": "—",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0001",
+      "bbox": [
+        73.62452697753906,
+        318.3417663574219,
+        82.671142578125,
+        326.458984375
+      ],
+      "text": "ⅠⅠ-1",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0002",
+      "bbox": [
+        211.41854858398438,
+        319.6785583496094,
+        226.96067810058594,
+        327.057373046875
+      ],
+      "text": "ZK001",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0003",
+      "bbox": [
+        289.1075439453125,
+        320.2580261230469,
+        293.5300598144531,
+        326.2283020019531
+      ],
+      "text": "F2",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0004",
+      "bbox": [
+        348.39111328125,
+        314.5071716308594,
+        351.4047546386719,
+        318.6811828613281
+      ],
+      "text": "A",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0005",
+      "bbox": [
+        333.7821044921875,
+        322.4837341308594,
+        336.7957458496094,
+        326.6577453613281
+      ],
+      "text": "A",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0006",
+      "bbox": [
+        20.339027404785156,
+        297.245849609375,
+        26.205827713012695,
+        303.8131103515625
+      ],
+      "text": "Q4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0007",
+      "bbox": [
+        71.93273162841797,
+        296.6274719238281,
+        78.97571563720703,
+        303.88446044921875
+      ],
+      "text": "Jxl",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0008",
+      "bbox": [
+        78.9756851196289,
+        297.1740417480469,
+        80.48428344726562,
+        300.19122314453125
+      ],
+      "text": "2",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0009",
+      "bbox": [
+        134.96517944335938,
+        297.3481750488281,
+        142.0081787109375,
+        304.60516357421875
+      ],
+      "text": "Jxl",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0010",
+      "bbox": [
+        142.00814819335938,
+        297.1031494140625,
+        143.51675415039062,
+        301.1612548828125
+      ],
+      "text": "1",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0011",
+      "bbox": [
+        213.057373046875,
+        295.91259765625,
+        224.9553985595703,
+        303.9491271972656
+      ],
+      "text": "Pt1Jx",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0012",
+      "bbox": [
+        283.022216796875,
+        295.5675048828125,
+        288.5322570800781,
+        303.6847229003906
+      ],
+      "text": "γδ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0013",
+      "bbox": [
+        340.16241455078125,
+        296.0503234863281,
+        344.5167236328125,
+        304.2005920410156
+      ],
+      "text": "δ4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0014",
+      "bbox": [
+        19.79412078857422,
+        315.6257019042969,
+        26.10080337524414,
+        323.742919921875
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0015",
+      "bbox": [
+        214.21780395507812,
+        160.03033447265625,
+        235.5817108154297,
+        170.17311096191406
+      ],
+      "text": "ZK001",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0016",
+      "bbox": [
+        62.332801818847656,
+        0.0,
+        87.46730041503906,
+        9.163137435913086
+      ],
+      "text": "ZK6401",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0017",
+      "bbox": [
+        181.33880615234375,
+        108.64535522460938,
+        188.2238311767578,
+        118.78813934326172
+      ],
+      "text": "γδ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0018",
+      "bbox": [
+        53.819908142089844,
+        172.0777587890625,
+        61.884727478027344,
+        181.1044464111328
+      ],
+      "text": "Q4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0019",
+      "bbox": [
+        126.0941390991211,
+        64.20073699951172,
+        134.15855407714844,
+        73.22782897949219
+      ],
+      "text": "Q4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0020",
+      "bbox": [
+        380.3686828613281,
+        153.1105194091797,
+        388.4327087402344,
+        162.13760375976562
+      ],
+      "text": "Q4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0021",
+      "bbox": [
+        284.33489990234375,
+        38.74788284301758,
+        292.39892578125,
+        47.77497482299805
+      ],
+      "text": "Q4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0022",
+      "bbox": [
+        132.46713256835938,
+        20.183074951171875,
+        138.4499053955078,
+        31.388256072998047
+      ],
+      "text": "δ4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0023",
+      "bbox": [
+        215.92959594726562,
+        58.216339111328125,
+        223.50311279296875,
+        69.37338256835938
+      ],
+      "text": "γδ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0024",
+      "bbox": [
+        262.00311279296875,
+        188.94512939453125,
+        275.4573974609375,
+        201.78094482421875
+      ],
+      "text": "γδ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0025",
+      "bbox": [
+        173.624755859375,
+        132.78829956054688,
+        187.43551635742188,
+        146.59548950195312
+      ],
+      "text": "Jxl2",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0026",
+      "bbox": [
+        307.6825256347656,
+        235.3487548828125,
+        317.3631896972656,
+        245.32347106933594
+      ],
+      "text": "Jxl",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0027",
+      "bbox": [
+        317.36297607421875,
+        236.10110473632812,
+        319.436767578125,
+        240.2487030029297
+      ],
+      "text": "2",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0028",
+      "bbox": [
+        143.6209716796875,
+        171.78118896484375,
+        153.3016357421875,
+        181.7559051513672
+      ],
+      "text": "Jxl",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0029",
+      "bbox": [
+        153.30181884765625,
+        171.44427490234375,
+        155.37562561035156,
+        177.02279663085938
+      ],
+      "text": "1",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0030",
+      "bbox": [
+        318.6688232421875,
+        47.81391906738281,
+        331.34002685546875,
+        58.860992431640625
+      ],
+      "text": "Pt1J",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0031",
+      "bbox": [
+        165.08294677734375,
+        55.958648681640625,
+        173.75143432617188,
+        67.11569213867188
+      ],
+      "text": "βμ",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0032",
+      "bbox": [
+        73.94973754882812,
+        99.37677764892578,
+        82.87239837646484,
+        107.49102783203125
+      ],
+      "text": "Ⅱ-1",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0033",
+      "bbox": [
+        286.23638916015625,
+        205.53509521484375,
+        296.1078796386719,
+        215.906494140625
+      ],
+      "text": "Ⅰ-1",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0034",
+      "bbox": [
+        255.61752319335938,
+        156.62477111816406,
+        262.65185546875,
+        164.73902893066406
+      ],
+      "text": "Ⅰ-2",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0035",
+      "bbox": [
+        194.61871337890625,
+        230.44937133789062,
+        201.653076171875,
+        238.56362915039062
+      ],
+      "text": "Ⅰ-5",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0036",
+      "bbox": [
+        181.71441650390625,
+        209.97987365722656,
+        188.748779296875,
+        218.09413146972656
+      ],
+      "text": "Ⅰ-6",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0037",
+      "bbox": [
+        263.3695373535156,
+        231.54747009277344,
+        270.40386962890625,
+        239.66172790527344
+      ],
+      "text": "Ⅰ-8",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0038",
+      "bbox": [
+        252.78793334960938,
+        201.7630615234375,
+        259.822265625,
+        209.8773193359375
+      ],
+      "text": "Ⅰ-3",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0039",
+      "bbox": [
+        193.01992797851562,
+        213.78646850585938,
+        200.05429077148438,
+        221.90072631835938
+      ],
+      "text": "Ⅰ-7",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0040",
+      "bbox": [
+        201.64102172851562,
+        220.95989990234375,
+        208.67538452148438,
+        229.07415771484375
+      ],
+      "text": "Ⅰ-4",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0041",
+      "bbox": [
+        126.49352264404297,
+        9.203222274780273,
+        132.5725860595703,
+        17.7203311920166
+      ],
+      "text": "F1",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0042",
+      "bbox": [
+        26.507278442382812,
+        153.1387939453125,
+        32.586326599121094,
+        161.34532165527344
+      ],
+      "text": "F2",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0043",
+      "bbox": [
+        234.50503540039062,
+        263.81939697265625,
+        240.58409118652344,
+        272.0251159667969
+      ],
+      "text": "F2",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0044",
+      "bbox": [
+        352.40380859375,
+        160.86419677734375,
+        358.4832763671875,
+        169.38133239746094
+      ],
+      "text": "F1",
+      "category": "target",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0045",
+      "bbox": [
+        228.25494384765625,
+        176.3524932861328,
+        232.4477996826172,
+        183.8936004638672
+      ],
+      "text": "F",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0046",
+      "bbox": [
+        98.29642486572266,
+        116.12123107910156,
+        109.42740631103516,
+        126.9468002319336
+      ],
+      "text": "A",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0047",
+      "bbox": [
+        139.35659790039062,
+        84.36883544921875,
+        150.48757934570312,
+        95.19440460205078
+      ],
+      "text": "A",
+      "category": "uncertain",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0048",
+      "bbox": [
+        366.2445373535156,
+        261.8826599121094,
+        377.4945373535156,
+        271.9701843261719
+      ],
+      "text": "100",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0049",
+      "bbox": [
+        341.2093505859375,
+        263.85235595703125,
+        344.9593505859375,
+        271.35235595703125
+      ],
+      "text": "0",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    },
+    {
+      "id": "T0050",
+      "bbox": [
+        379.3843688964844,
+        263.85235595703125,
+        385.2193603515625,
+        271.35235595703125
+      ],
+      "text": "m",
+      "category": "auxiliary",
+      "box_status": "pending",
+      "text_status": "pending",
+      "note": "",
+      "origin": "automatic",
+      "updated_at": null,
+      "region_link": null
+    }
+  ],
+  "coverage": [],
+  "events": []
+}

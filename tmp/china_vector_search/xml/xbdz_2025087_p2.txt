@@ -1,0 +1,66 @@
+mentary sequences in the North Qinling belt. It exhibits distinct metamorphic characteristics differentiating it
+from the adjacent Qinling Complex. Despite this petrogenetic disparity, previous studies have commonly consid-
+ered the Xiahe Group as part of the Qinling Complex, resulting in insufficient systematic research, especially
+metamorphic petrological stuides remain underexplored, which affects the understanding of the metamorphic
+characteristics, formation age, and tectonic evolution history of the Xiahe Group. In this study, geothermome-
+ters show that the Zhaigen Formation has generally undergone medium pressure amphibolite facies metamor-
+phism at 5.5–7.5 kbar and 572–607 ℃, while the Jiepai Formation has undergone low-grade greenschist facies
+metamorphism at 1.6–2.6 kbar and 443–532 ℃. Detrital zircon U-Pb dating constrains the maximum sedimenta-
+ry age of the Zhaigen Formation is ～1.0 Ga, while the maximum sedimentary age of the Jiepai Formation
+is～0.5 Ga. In addition, U-Pb dating of monazite in the garnet quartz schist from the Zhaigen Formation ob-
+tained three metamorphic age clusters: a near-peak metamorphic event at (475±3)Ma, followed by retrogressive
+metamorphism between 432–403 Ma. The obtained geochronological framework, coupled with the reconstruct-
+ed prograde PT trajectory exhibiting simultaneous temperature-pressure increase, suggests the Zhaigen Forma-
+tion underwent crustal thickening processes. This tectonothermal event likely corresponds to Early Paleozoic
+continental collision of the North Qinling belt. The Zhaigen and Jiepai Formations not be coexisting stratigraph-
+ic units, but more likely different slices that were juxtaposed during subduction and collision.
+Keywords：Xiahe Group；metamorphic PT conditions；detrital zircon geochronology；North Qinling Belt
+峡河岩群分布于豫陕交界及豫西地区的北秦岭
+构造带之中，是一套以沉积作用为主的碎屑–火山碎
+屑的低级变质片岩系（陈瑞保等，1993；裴先治等，
+1995；王涛等，1997）。陈瑞保等（1993）在1∶5 万寨根
+幅填图中北以寨根北箭岈韧性剪切带为界，南至商丹
+断裂带，将寨根地区出露的一套浅变质岩系从原秦岭
+岩群南缘中解体出来，初建了“峡河岩群”，并划为
+寨根岩组和界牌岩组。峡河岩群以其低级的变质岩
+石类型（主要为泥质–长英质片岩及钙质片岩）有别于
+毗邻的秦岭杂岩高级变质岩石。随后，裴先治等
+（1995）在商丹地区1∶5 万填图中也将峡河岩群从原
+秦岭杂岩中解体。王涛等（1997）在1∶5 万狮子坪幅
+填图中沿用了这一构造地层单位名称，将原“峡河岩
+群”向西北延至官坡–双槐树，把发育在原秦岭岩群
+中部呈NW–SE 向展布的楔形部分划为广义的“峡河
+岩群”（图1b），两侧与秦岭杂岩均呈韧性剪切相接触。
+然而，陆松年等（2003）对峡河岩群与秦岭杂岩的接触
+关系进行了野外考察，认为两者之间没有截然的断层，
+且两侧的岩性亦无显著差异。因此，目前大多数研究
+者把峡河岩群归并为秦岭杂岩中的一部分，峡河岩群
+与秦岭杂岩的相互关系需要进一步研究探讨。虽然
+前人根据地层对比等方法，将“峡河岩群”其从秦岭
+杂岩中划出（陈瑞保等，1993；裴先治等，1995；王涛等，
+1997），但对该套构造岩石单元的原岩和变质时代一
+直缺乏精确的同位素定年资料。Zhao et al.（2021）对
+官坡–双槐树地区的峡河岩群开展了碎屑锆石年代学
+研究，并获得了与秦岭杂岩中副变质岩石相似的碎屑
+锆石年龄谱系，结合全岩地球化学以及区域资料对比，
+认为峡河岩群与秦岭岩群两者形成时代及环境一致
+或相近。目前，对峡河岩群的系统解析仍较为薄弱，
+特别是缺乏变质岩石学的深入分析，限制了对峡河岩
+群的变质特征、形成时代和构造属性的认识。
+笔者系统采集了北秦岭寨根地区峡河岩群典型
+剖面中寨根岩组和界牌岩组不同岩性段的代表岩石，
+进行了详细的岩相学、矿物化学研究，分别对两岩组
+的变质作用温压条件进行了限定，并通过碎屑锆石年
+代学和独居石U-Pb 定年研究，明确了峡河岩群的变
+质PT 条件和原岩形成时代。综合前人的研究成果，
+从区域变质岩石和年代学的角度，试图深入探讨寨根
+地区峡河岩群不同地层单元的构造归属及地质意义。
+ 1　区域地质背景
+秦岭造山带位于华北板块和扬子板块之间，西与
+祁连和昆仑造山带相连，东与大别–苏鲁造山带接壤，
+处于中国中部地区重要的构造位置（图1a；贾彬等，
+2026）。自北向南可划分为华北板块南缘、北秦岭构
+造带、南秦岭构造带（秦岭微板块）和扬子板块北缘4
+304
+西　北　地　质　　NORTHWESTERN GEOLOGY
+2026 年

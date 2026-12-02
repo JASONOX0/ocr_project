@@ -1,0 +1,54 @@
+ 
+引用格式：彭云彪，姜晓杰，鲁超，等，2026. 鄂尔多斯盆地特拉敖包铀矿床还原介质与铀成矿关系[J]. 地质力学学报，32（5）：
+1206−1222. DOI：10.12090/j.issn.1006-6616.2026074
+Citation: PENG Y B，JIANG X J，LU C，et al.，2026. Relationship between reducing media and uranium mineralization in the Telaaobao uranium deposit,
+Ordos Basin[J]. Journal of Geomechanics，32（5）：1206−1222. DOI：10.12090/j.issn.1006-6616.2026074
+鄂尔多斯盆地特拉敖包铀矿床还原介质与铀成矿关系
+彭云彪1， 姜晓杰1， 鲁　超1， 王龙辉1， 钟伟辉1， 杨　勇1， 罗文塔2
+PENG Yunbiao1，JIANG Xiaojie1，LU Chao1，WANG Longhui1，ZHONG Weihui1，YANG Yong1，LUO Wenta2
+1.　核工业二〇八大队，内蒙古 包头 014010；
+2.　东华理工大学，江西 南昌 330013
+1.　Geologic Party NO. 208, CNNC, Baotou 014010, Inner Mongolia, China;
+2.　East China University of Technology, Nanchang 330013, Jiangxi, China
+Relationship between reducing media and uranium mineralization in the Telaaobao uranium
+deposit, Ordos Basin
+Abstract:    [Objective]  The  Telaaobao  uranium  deposit  is  the  first  super-large  uranium  deposit  hosted  in  the  Lower
+Cretaceous  strata  in  the  northern  Ordos  Basin.  Its  sedimentary  setting  is  markedly  different  from  that  of  the  numerous
+uranium deposits previously studied in the Middle Jurassic Zhiluo Formation. The uranium-bearing sandstone reservoirs in
+this  deposit  are  notably  deficient  in  traditional  reducing  agents,  such  as  carbonaceous  debris  and  pyrite.  This  limited
+understanding  of  reducing  media  has  significantly  hindered  the  refinement  of  uranium  metallogenic  models  and  the
+advancement of successful exploration. This study aims to identify the types and genetic characteristics of reducing media
+in  the  Telaaobao  uranium  deposit  and  elucidate  their  roles  in  uranium  mineralization.  [Methods]  Optical  microscopy,
+scanning  electron  microscopy  (SEM)  coupled  with  energy-dispersive  spectroscopy  (EDS),  and  electron  probe
+microanalysis  (EPMA)  were  employed,  together  with  fluorescence  analysis,  sulfur  isotope  analysis,  and  acidolysis
+hydrocarbon analysis to characterize the reducing media and investigate their origins and roles in uranium mineralization.
+The  findings  were  interpreted  within  the  framework  of  the  metallogenic  model  of  the  Telaaobao  uranium  deposit.
+[Results]  Four  types  of  reducing  media  were  identified:  carbonaceous  debris,  pyrite,  hydrocarbon-bearing  fluids,  and
+chlorite. Hydrocarbon-bearing fluids were identified as the predominant reducing medium. The carbonaceous debris was
+mainly allochthonous and derived from older strata. Sulfur in pyrite primarily originated from bacteriogenic sulfides and
+organic sulfides. The hydrocarbon-bearing fluids were sourced from deep coal-, oil-, and gas-bearing strata and migrated
+into  the  deposit  via  faults  in  its  vicinity.  Chlorite  can  be  subdivided  into  alteration  products  of  mica  and  feldspar  and
+authigenic chlorite. [Conclusions] Based on the Telao Bao metallogenic model, the types and roles of reducing media
+during  different  mineralization  stages  were  discussed:  (1)  During  the  sedimentary-diagenetic  stage  in  the  early  Early
+Cretaceous, the main reducing media were carbonaceous debris and metal sulfides such as pyrite; (2) In the late Early
+Cretaceous  large-scale  reduction  stage,  the  principal  reducing  medium  was  deep-sourced  hydrocarbon-bearing  fluids;
+(3)  From  the  Late  Cretaceous  to  the  Oligocene,  during  the  secondary  oxidation–mineralization  stage,  chlorite  further
+enhanced  the  reducing  capacity  of  the  sandstone  reservoirs,  ultimately  leading  to  termination  of  redox-driven
+mineralization. [Significance] These findings clarify the types, origins, and stage-specific roles of reducing media in the
+Telaaobao  uranium  deposit,  highlighting  the  importance  of  deep-sourced  hydrocarbon-bearing  fluids  in  uranium
+mineralization. The results provide a basis for refining the metallogenic model of the deposit and may inform uranium
+ 
+ 
+基金项目：内蒙古自治区“英才兴蒙”工程项目（[2026]1 号）
+This research was financially supported by Inner Mongolia Autonomous Region "Elite Talent Boosting Mongolia" Project (Grant [2026] No. 1).
+第一作者：彭云彪（1965—），男，博士，正高级工程师，主要从事铀矿地质勘查工作。Email：3283928389@qq.com
+通信作者：姜晓杰（1993—），男，工程师，主要从事铀矿地质勘查工作。Email：643165505@qq.com
+收稿日期：2026−06−16；修回日期：2026−09−30；录用日期：2026−09−30；网络出版日期：2026−09−30；责任编辑：王婧
+Received：2026−06−16；Revised：2026−09−30；Accepted：2026−09−30；Available Online：2026−09−30；Handling Editor：WANG Jing
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

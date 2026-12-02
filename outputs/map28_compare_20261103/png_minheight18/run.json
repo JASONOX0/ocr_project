@@ -1,0 +1,29 @@
+{
+  "image": "/Users/shiqichen/Desktop/ocr_project/testphoto/28.JPG",
+  "input_type": "PNG_pixels_only",
+  "pdf_read": false,
+  "annotations_read": false,
+  "config": {
+    "min_height": 18,
+    "max_height": 220,
+    "max_gray": 145,
+    "max_color_spread": 120,
+    "min_area": 24,
+    "direct_shape": 0.6,
+    "direct_prototype": 0.86,
+    "recovery_score": 0.81,
+    "template_snap_min_score": 0.9,
+    "template_snap_min_margin": 0.08,
+    "template_snap_min_support": 8,
+    "string_gap": 0.75,
+    "tile_size": 2048,
+    "overlap": 512
+  },
+  "fit": {
+    "fit_tiles": 32,
+    "fit_components": 2683,
+    "prototypes": 230,
+    "fit_exclusions": [],
+    "seconds": 11.59
+  }
+}

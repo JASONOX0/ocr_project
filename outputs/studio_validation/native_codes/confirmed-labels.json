@@ -1,0 +1,24 @@
+{
+  "schema": "geology-region-input/v1",
+  "source": {
+    "sha256": "04f709a3b5429b24907e1b10ffd78362479824cc97a37049d78431af20bfcd5d",
+    "page": 1,
+    "page_size": [
+      391.1111145019531,
+      424.4444580078125
+    ],
+    "clip": [
+      0.0,
+      0.0,
+      391.1111145019531,
+      424.4444580078125
+    ],
+    "coordinate_system": "PDF points, unrotated page; top-left origin; x right, y down; xyxy."
+  },
+  "review_revision": 0,
+  "labels": [],
+  "unresolved_candidates": 117,
+  "unreviewed_grid_cells": 30,
+  "review_complete": false,
+  "note": "Only explicitly confirmed target boxes. OCR confirmation is separate. Current region proposals are included when available; stale proposals carry no region ID. Review completion is not an automatic accuracy score."
+}

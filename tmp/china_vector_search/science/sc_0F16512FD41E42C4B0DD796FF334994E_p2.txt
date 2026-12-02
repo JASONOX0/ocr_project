@@ -1,0 +1,83 @@
+http://geochina.cgs.gov.cn 中国地质, 2016, 43(4)
+geochronology and geochemistry of the amphibolites. LA-ICPMS zircon U-Pb dating yielded ages of (432.5±5) Ma and (857.4±
+7.1) Ma for metamorphic event and protolith respectively, and shows that the protolith was formed during Neoproterozoic
+Qingbaikou period. Amphibolite is slightly enriched in REE, and shows unnoticeable fractionation between light rare earth elements
+(LREE) and heavy rare earth elements (LREE) and the signatures of subduction zone basalt. The primary magma originated from an
+enriched mantle source, which was formed by the recirculation of subducted slab, and was modified by fluid or melt subsequently.
+Combined with the evolution of regional tectonic, the authors hold that the protolith of amphibolite was formed in an incipient
+continental rift and was a transitional type formed during the transition from continental extension to continental rift. The younger
+age of (432.5±5) Ma represents the time of metamorphic event, which was caused by the detachment of continental lower crust
+during Early Silurian. In this paper, the authors provide new geochronological and geochemical evidence about basic magmatic
+activity during middle-late stage of Neoproterozoicin on the southern margin of Altun terrain. The basic magmatic activity was the
+response to the Rodinia supercontinent breakup on the southern margin of Altun terrain.
+Key words: amphibolite; Paxialayidang; incipient continental rift; Rodinia supercontinent; southern margin of Altun terrain
+About the first author：BI Zheng-jia, male, born in 1988, master, majors in structural geology; E-mail: bizhengjia@163.com.
+About the corresponding author: LIU De- min, male, born in 1975, doctor, associate professor, engages in the teaching and
+scientific study of structural geology; E-mail: metmo2014@163.com.
+Fund support: Supported by China Geological Survey Program(No. 1212114081901)and State Key Laboratory Petroleum
+Resources and Prospecting Fund(No.KFKT2010-5).
+阿尔金造山带位于青藏高原的北部边缘，是塔
+里木地块和柴达木地块的天然分界线。由于其特
+殊的构造位置，一些重要的构造线（如蛇绿岩带和
+高压—超高压变质带）都在此突然消失或者转变了
+方向。它是一个经历了多期复杂的构造演化，由不
+同的构造层次和形成于不同构造环境地质体组成
+的复合构造带，因此一直成为中外学者关注的焦
+点
+[1-2]。前人对其大地构造属性存在不同的认识：张
+显庭等认为是早古生代造山带
+[3]。葛肖虹等则提出
+为肢解的“西域板块”，是板块在晚白垩世—始新世
+相互作用的结果
+[4]。整个地区长期以来被认为是塔
+里木地块的组成部分
+[5-6]。随着地区研究程度的加
+深，前人对阿尔金地区构造单元的划分提出了新的
+方案，如校培喜等认为阿尔金山构造带由两带两块
+组成,自北向南分别为阿北地块、红柳沟—拉配泉蛇
+绿构造混杂岩带、阿中地块、清水泉—茫崖蛇绿构
+造混杂岩带
+[7]。有些学者通过研究构造带内不同地
+质体的地质特征以及岩石学、地球化学和同位素等
+资料，将构造带划分为阿北变质地体、红柳沟—拉
+配泉构造混杂岩带、阿中米兰河—金雁山地块、阿
+南茫崖蛇绿构造混杂岩带四个构造单元
+[8],刘永顺等
+根据不同的岩石组合和构造特征将阿尔金地区划
+分为敦煌地块、阿北蛇绿混杂岩带、阿尔金中—新
+元古代构造岩片、阿尔金构造杂岩带和阿南基性超
+基性岩带5个构造单元
+[9]。
+近几年来，南阿尔金地区的研究主要集中在阿
+尔金高压—超高压变质带以及蛇绿混杂岩带，取得
+了显著的成果
+[10-14]。相对于北阿尔金地区，南阿尔
+金地区的研究程度相对较低，仅仅局限于研究区的
+高压超高压变质带。前人在南阿尔金超高压变质
+锆石微区LA-ICP-MS 定年获得核部年龄为(754±
+9) Ma，并认为其原岩具有洋壳性质
+[15]，表明南阿尔
+金以及柴北缘地区可能在800~750 Ma 已经出现了
+洋壳,本地区在青白口纪晚期就出现了初始的裂谷
+或者是洋盆，那么研究区Rodinia超大陆最早初始裂
+解发生在何时呢？笔者研究了阿尔金南部帕夏拉
+依档沟一带斜长角闪岩的岩石学、年代学以及地球
+化学特征，认为其可能为Rodinia超大陆初始裂解事
+件在阿尔金南缘的响应，为阿尔金造山带新元古代
+的构造演化提供了新的证据。
+2
+区域地质背景及岩石学特征
+2.1 区域地质背景
+研究区大地构造位置位于阿尔金造山带，以阿
+尔金南缘主断裂为界，进一步划分为阿中地块和阿
+南蛇绿构造混杂岩带2 个二级构造单元
+❶。阿中地
+块出露地层主要为古元古界阿尔金岩群和青白口
+系索尔库里群，其中阿尔金岩群为基底变质岩系，
+❶王永和, 校培喜, 潘长利, 等. 新疆1∶25万苏吾什杰幅区域地质调查报告[R]. 西安: 西安地质矿产研究所. 2003.
+1150
+中
+国
+地
+质
+2016年

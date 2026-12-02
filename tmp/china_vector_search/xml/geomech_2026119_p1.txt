@@ -1,0 +1,51 @@
+ 
+引用格式：操应长，郇志鹏，刘寅，等，2026. 塔里木盆地库车前陆区侏罗系—白垩系构造应力分布及其控缝作用[J]. 地质力学学报，
+32（5）：1027−1048. DOI：10.12090/j.issn.1006-6616.2026119
+Citation: CAO Y C，HUAN Z P，LIU Y，et al.，2026. Tectonic stress distribution and its control on fracture development in the Jurassic–Cretaceous succession
+of the Kuqa foreland area, Tarim Basin[J]. Journal of Geomechanics，32（5）：1027−1048. DOI：10.12090/j.issn.1006-6616.2026119
+塔里木盆地库车前陆区侏罗系—白垩系构造应力分布及其控缝
+作用
+操应长1,2， 郇志鹏1,2,3， 刘　寅1,2， 孙小龙1,2， 王　健1,2
+CAO Yingchang1,2，HUAN Zhipeng1,2,3，LIU Yin1,2，SUN Xiaolong1,2，WANG Jian1,2
+1.　深层油气全国重点实验室，山东 青岛 266580；
+2.　中国石油大学（华东）地球科学与技术学院，山东 青岛 266580；
+3.　中国石油天然气股份公司塔里木油田勘探开发研究院，新疆 库尔勒 841000
+1.　Key Laboratory of Deep Oil and Gas, Qingdao 266580, Shandong, China;
+2.　School of Geosciences, China University of Petroleum (East China), Qingdao 266580, Shandong, China;
+3.　Tarim Oilfield Company, PetroChina, Korla 841000, Xinjiang, China
+Tectonic stress distribution and its control on fracture development in the Jurassic–Cretaceous
+succession of the Kuqa foreland area, Tarim Basin
+Abstract:   [Objective] The clastic reservoirs in the Kuqa Depression are generally tight, making tectonic fractures crucial
+for identifying high-quality reservoirs and understanding hydrocarbon enrichment patterns. However, fracture development
+is highly heterogeneous under the influence of a complex tectonic stress field. This study aims to clarify the distribution
+patterns of tectonic stress in the Kuqa foreland area and elucidate how stress variations control fracture development and
+distribution.  [Methods]  The  Cretaceous  Bashijiqike  Formation  in  the  Kelasu  structural  belt  and  the  Jurassic  Ahe
+Formation in the Dibei area were selected as the study targets. Structural analysis, numerical simulation of the tectonic
+stress  field,  and  quantitative  fracture  characterization  were  integrated  to  investigate  stress  distribution  and  evaluate  the
+effects of stress variations and structural styles on fracture development. [Results] The macroscopic stress field can be
+divided into three zones: the northern detachment-release zone, the central fault-fold concentration zone, and the southern
+tectonically confined compressional zone. Stress heterogeneity within each zone is jointly controlled by fault assemblages,
+fold deformation, and the detachment along evaporite layers. This stress zonation strongly controls fracture development.
+The northern detachment-release zone is dominated by low-density, hinge-orthogonal, and oblique fractures; the central
+fault-fold  concentration  zone  features  widely  developed  fractures  with  complex  attitudes;  and  the  southern  tectonically
+confined compressional zone is characterized by E-W segmented, hinge-parallel fractures. This spatial distribution reflects
+a genetic transition of fractures from north to south, shifting from strike-slip accommodation and local fault-related origins
+to  fold-deformation-related  origins.  Furthermore,  structural  styles  within  a  single  stress  zone  play  a  critical  role  in
+regulating local stress differentiation and fracture development. Fractures are most developed with optimal connectivity in
+back-thrust structures, followed by imbricate structures, while counter-thrust structures exhibit the least developed fractures
+ 
+ 
+基金项目：国家自然科学基金项目（42488101, 42472192）；国家科技重大专项（2025ZD140050203, 2025ZD140050205）
+This research was financially supported by the National Natural Science Foundation of China (Grant Nos. 42488101 and 42472192) and the National Science and
+Technology Major Project (Grant Nos. 2025ZD140050203 and 2025ZD140050205).
+第一作者：操应长（1969—），男，博士，教授，从事沉积学、储层地质学、石油地质学研究。Email：caoych@upc.edu.cn
+通信作者：刘寅（1986—），男，博士，副教授，从事构造地质学、石油地质学研究。Email：liuyin@upc.edu.cn
+收稿日期：2026−08−20；修回日期：2026−09−25；录用日期：2026−09−28；网络出版日期：2026−09−29；责任编辑：吴芳
+Received：2026−08−20；Revised：2026−09−25；Accepted：2026−09−28；Available Online：2026−09−29；Handling Editor：WU Fang
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

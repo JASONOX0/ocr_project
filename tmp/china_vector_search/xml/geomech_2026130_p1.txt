@@ -1,0 +1,52 @@
+ 
+引用格式：胡祥云，谢建磊，张恒磊，2026. 基于重磁异常研究上海及邻区主要断裂与深部构造特征[J]. 地质力学学报，32（5）：
+1013−1026. DOI：10.12090/j.issn.1006-6616.2026130
+Citation: HU X Y，XIE J L，ZHANG H L，2026. Study of main faults and deep-seated structural characteristics of Shanghai and adjacent areas based on gravity
+and magnetic anomalies[J]. Journal of Geomechanics，32（5）：1013−1026. DOI：10.12090/j.issn.1006-6616.2026130
+基于重磁异常研究上海及邻区主要断裂与深部构造特征
+胡祥云1,2， 谢建磊3， 张恒磊1,2
+HU Xiangyun1,2，XIE Jianlei3，ZHANG Henglei1,2
+1.　中国地质大学（武汉）地球物理与空间信息学院，湖北 武汉 430074；
+2.　中国地质大学（武汉）地质探测与评估教育部重点实验室，湖北 武汉 430074；
+3.　上海市自然资源调查利用研究院，上海 200072
+1.　School of Geophysics and Geomatics, China University of Geosciences (Wuhan), Wuhan 430074, Hubei, China;
+2.　Key Laboratory of Geological Survey and Evaluation of Ministry of Education, China University of Geosciences (Wuhan), Wuhan 430074,
+Hubei, China;
+3.　Shanghai Institute of Natural Resources Survey and Utilization, Shanghai 200072, China
+Study of main faults and deep-seated structural characteristics of Shanghai and adjacent areas based
+on gravity and magnetic anomalies
+Abstract:   [Objective] Shanghai and its surrounding areas play a vital role in China’s economic development. As the
+region is also prone to earthquakes that are felt by local residents, its crustal structure has attracted considerable research
+interest. Despite previous investigations, uncertainties remain regarding the spatial distribution of major deep-seated faults,
+particularly the Hu-Su and Jiang-Shao faults, and their offshore extensions into the East China Sea. [Methods] Airborne
+gravity  and  magnetic  data  were  used  to  perform  three-dimensional  physical-property  inversion  and  construct  crustal
+residual-density  and  magnetization  models  for  the  study  area.  [Results]  Correlation  analysis  of  gravity  and  magnetic
+anomalies  revealed  that  the  sources  of  these  anomalies  are  distinct  but  spatially  associated,  with  absolute  correlation
+coefficients  below  0.4.  Medium-to  high-intensity  magnetic  anomalies  are  widely  distributed  along  density-anomaly
+gradient zones, suggesting that intermediate-to-felsic intrusions along the margins of uplifted structures are the main source
+of the magnetic anomalies. [Conclusions] This study provides critical quantitative constraints on the faults and on a crustal
+ring structure. Analysis of the gravity and magnetic features of the Hu-Su and Jiang-Shao fault segments that extend into
+the East China Sea indicates that both faults reach a depth of 20 km and control the tectonic framework of the Shanghai
+region. In addition, the density model reveals a crustal ring structure in the Yangtze Estuary. [Significance] Our findings
+highlight  the  value  of  3D  inversion  models  derived  from  magnetic  and  gravity  data  and  underscore  the  need  to  revise
+interpretations through 3D inversions of high-quality potential-field data—a step that is vital for understanding the crustal
+structure in the region.
+Keywords: magnetic anomaly；gravity anomaly；three-dimensional inversion；fault analysis；residual density
+摘     要：为研究上海及邻区的深部结构特征、厘定区内湖苏断裂和江绍断裂的空间展布尤其是入海后的
+延伸方向，利用航空重力与航空磁力数据，采用重磁异常三维物性反演构建了该区地壳剩余密度模型及
+ 
+ 
+基金项目：国家自然科学基金项目（42220104002）；国家重大专项（2024ZD1001907）；武汉市科技计划项目（2024030803010169）
+This research was financially supported by the National Natural Science Foundation of China (Grant No. 42220104002), the National Science and Technology
+Major Project (Grant No. 2024ZD1001907), and the Wuhan Science and Technology Project (Grant No. 2024030803010169).
+第一作者：胡祥云（1966—），男，博士，教授，主要从事电磁勘探教学与科研。Email：xyhu@cug.edu.cn
+通信作者：张恒磊（1984—），男，博士，副教授，主要从事重磁勘探教学与科研。Email：h.l.zhang@cug.edu.cn
+收稿日期：2026−09−05；修回日期：2026−09−27；录用日期：2026−09−28；网络出版日期：2026−09−30；责任编辑：范二平
+Received：2026−09−05；Revised：2026−09−27；Accepted：2026−09−28；Available Online：2026−09−30；Handling Editor：FAN Erping
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

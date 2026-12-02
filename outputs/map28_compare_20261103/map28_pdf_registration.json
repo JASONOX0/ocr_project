@@ -1,0 +1,15 @@
+{
+  "source_size": [11363, 6163],
+  "native_to_pdf": [
+    [0.2400021829268589, 0.000004163461227337398, 0.23743904355241113],
+    [-0.000004163461227337398, 0.2400021829268589, 0.8233152614918074]
+  ],
+  "raster_sha256": "e140743f53f833eb5071ddcd749d335a8735ed9d6f465d3215e5200a2ef3461b",
+  "pdf_sha256": "0e9acd680dea4ff1cc1f4d255c4e343d4df7a076f5cbbfddfaf71ed906e826d1",
+  "registration_method": "SIFT + RANSAC using the 300-dpi rasterization of 2.pdf and testphoto/28.JPG; affine refined from 3,782 inlier matches",
+  "matches": 4570,
+  "inliers": 3782,
+  "median_error_native_pixels": 1.1922,
+  "p95_error_native_pixels": 2.5553,
+  "note": "Registration error measures PDF-to-JPG feature alignment, not character detection accuracy. Valid only for these SHA-256-identified files. PDF/JPG page geometry verified as a full-page match; detection bounds are inferred from the largest colored map area."
+}

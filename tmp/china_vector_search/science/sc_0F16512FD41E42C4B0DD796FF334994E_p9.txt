@@ -1,0 +1,37 @@
+http://geochina.cgs.gov.cn 中国地质, 2016, 43(4)
+程中经历了岩浆不同程度的演化
+[29]。其中δEu值集
+中在0.79~0.92，说明玄武质岩浆在上涌过程中出现
+微量斜长石分离结晶作用
+[26]。但从表2 可见Mg
+#与
+主要氧化物之间没有明显的规律性变化，表示其结
+晶程度较弱，仅发生了镁铁质矿物（如橄榄石、辉
+石）以及斜长石的微弱分离结晶作用。同时Co 和
+Cr随着MgO含量降低而降低，呈正相关关系，Ni与
+MgO的线性关系不强，进一步说明分离结晶作用相
+对较弱。样品的Al2O3含量相对较高，可能是由于辉
+石的分离结晶造成Fe的亏损和Al的富集或者地幔
+橄榄岩部分熔融经历了后期俯冲作用的改造
+[30]。
+从蛛网图上可以看到各个样品的曲线分布相
+近，显示其相似的地球化学行为，具有共同的源区
+性质。微量元素Th/Ta比值可以作为基性岩在形成
+过程中发生同化混染的有效指标
+[24]，本次测试样品
+主要集中在5.11~6.95，介于原始地幔（2.3）和大陆地
+图4 斜长角闪岩的TAS图解(a,据文献[21])和Nb/Y-Zr/TiO2图解(b,据文献[22])
+Ir—Irvine 分界线，上方为碱性，下方为亚碱性；1—橄榄辉长岩；2a—碱性辉长岩；2b—亚碱性辉长岩；3—辉长闪长岩；4—闪长岩；5—花岗闪
+长岩；6—花岗岩；7—硅英岩；8—二长辉长岩；9—二长闪长岩；10—二长岩；11—石英二长岩；12—正长岩；13—副长石辉长岩；14—副长石二
+长闪长岩；15—副长石二长正长岩；16—副长正长岩；17—副长深成岩；18—霓方钠岩/磷霞岩/粗白榴岩
+Fig. 4 TAS diagram (a) and Nb/Y versus Zr/TiO2 diagram of the Plagioclase amphibolites (b)
+Ir-Irvine dividing line, The upper part is alkaline and the lower is sub-alkaline; 1-Olivine gabbro; 2a-Alkaline gabbro; 2b-Sub-alkaline gabbro;
+3-Gabbro-diorite; 4-Diorite; 5-Granodiorite; 6-Granite; 7-Quartzolite; 8-Monzogabbro; 9-Monzodiorite; 10-Monzonite; 11-Adamellite;
+12-Syenite; 13-Foid-gabbro; 14-Foid-monzodioritee; 15-Foid-monzosyenite; 16-Foid-syenite; 17-Foid-plutonite; 18-Beloeilite/urtite/italite
+图5 斜长角闪岩球粒陨石标准化稀土配分图解(a) 和原始地幔标准化微量元素配分图解(b)
+[24]
+Fig. 5 Chondrite-normalized REE patterns (a) and primitive-mantle-normalized trace element diagram (b)
+[24]
+第43卷第4期
+1157
+毕政家等：阿尔金南缘帕夏拉依档沟斜长角闪岩年代学、地球化学及其构造意义

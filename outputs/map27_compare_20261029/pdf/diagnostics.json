@@ -1,0 +1,79 @@
+{
+  "pdf_paths_total": 46614,
+  "candidate_characters": 1420,
+  "rejected_shapes": [
+    {
+      "bbox": [
+        18753,
+        6192,
+        18888,
+        6329
+      ],
+      "ink_area": 4228,
+      "pdf_bbox": [
+        1763.0899658203125,
+        527.5599365234375,
+        1771.260009765625,
+        535.7299194335938
+      ],
+      "pdf_path_indices": [
+        34225
+      ],
+      "source": "vector_path",
+      "component_id": null,
+      "shape_score": 0.44149,
+      "shape_matches": [
+        [
+          "4",
+          0.44149
+        ],
+        [
+          "π",
+          0.42104
+        ],
+        [
+          "s",
+          0.41985
+        ]
+      ]
+    },
+    {
+      "bbox": [
+        18896,
+        6194,
+        19029,
+        6328
+      ],
+      "ink_area": 4535,
+      "pdf_bbox": [
+        1771.7000732421875,
+        527.659912109375,
+        1779.7000732421875,
+        535.659912109375
+      ],
+      "pdf_path_indices": [
+        34226
+      ],
+      "source": "vector_path",
+      "component_id": null,
+      "shape_score": 0.46078,
+      "shape_matches": [
+        [
+          "α",
+          0.46078
+        ],
+        [
+          "π",
+          0.45781
+        ],
+        [
+          "n",
+          0.45727
+        ]
+      ]
+    }
+  ],
+  "bar_paths": 17,
+  "duplicate_character_paints_removed": 3,
+  "attached_range_bars": 5
+}

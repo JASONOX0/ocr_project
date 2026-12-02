@@ -1,0 +1,46 @@
+before and of Declination (Ds) = 342.5°, Inclination (Is) = 25.7°, precision parameter (ks) = 15.8, confidence cone
+half-angle of the mean direction (α95) = 10.3° after the tilt-adjustment. Several fold tests indicate a negative result. The
+corresponding paleomagnetic pole calculated from the in-situ ChRM direction is located at 64.9°N, 35.2°E (A95=7.9°).
+This paleomagnetic pole is consistent with reference poles for the SCB between 20~5 Ma, suggesting that the Kuanti
+Formation underwent remagnetization at approximately 20 Ma. [Conclusion] Integrating these results with previously
+reported reliable paleomagnetic data from small blocks within the southeastern Tibetan Plateau and the SCB since 50
+Ma, as well as prior studies on the tectonic evolution of the southeastern Tibetan Plateau, a two-stage model of
+co-evolution between the SCB and the southeastern Tibetan Plateau is proposed. During 50~20 Ma, collision between
+the Indian and Eurasian plates resulted in the uplift and crustal shortening of the southeastern Tibetan Plateau. The fault
+systems along the southeastern Tibetan Plateau exhibited left-lateral strike-slip motion, which induced clockwise
+rotation of the SCB relative to stable Eurasia. The amount of clockwise rotation varied across different locations of the
+SCB, with sites closer to the southeastern Tibetan Plateau fault systems experiencing larger rotations. Since 20 Ma,
+continuous northward subduction of the Indian Plate beneath Eurasia, combined with multiple dynamic processes,
+including lower to middle crustal flow, gravitational spreading, mantle convection inducing by the tearing of the Indian
+Plate, and Pacific–Indian Ocean subduction, has driven clockwise rotation and extrusion of the southeastern Tibetan
+Plateau. During this stage, the fault systems exhibit right-lateral strike-slip motion, while the SCB underwent
+counterclockwise rotation relative to stable Eurasia. The magnitude of rotation is generally consistent across different
+locations. [Significance] Therefore, the transition of the SCB from a “clockwise rotation” to a “counterclockwise
+rotation” behavior essentially represents a direct manifestation of the shift in the geodynamic regime along the
+southeastern Tibetan Plateau from vertical uplift to tectonic extrusion. The ~20 Ma paleomagnetic data in this study
+provide robust evidence for a regional inversion of the tectonic framework along the southeastern Tibetan Plateau.
+Keywords: South China Block; Upper Silurian Kuanti Formation; remagnetization; southeastern Tibetan Plateau;
+Cenozoic regional tectonic inversion
+摘
+要：基于华南地块云南曲靖地区上志留统关底组红层和灰岩系统的岩相学、岩石磁学和古地磁学研究，对
+哀牢山-松马古特提斯洋盆打开时限予以限定。岩石磁学结果显示，关底组红层以赤铁矿为主要载磁矿物，同时
+可能含有少量磁铁矿/磁赤铁矿颗粒。关底组红层磁化率各向异性（AMS）结果显示沉积组构和强劈理组构的组
+合特征，灰岩AMS 结果指示初始弱变形组构，表明关底组可能遭受了显著的同沉积或沉积后构造变形的影响。
+岩相学结果表明关底组红层、灰岩中的磁性矿物主要为自生成因。从14 个采点（85 个红层和灰岩样品）中分
+离得到一组有效趋于原点且稳定的高温或者高场特征剩磁分量，其地理坐标系下的平均方向为磁偏角Dg =
+332.2°、磁倾角Ig = 51.6°、精度参数kg = 19.0、平均方向95%置信圆锥半顶角α95 = 9.4°；地层坐标系下的平均方
+向为磁偏角Ds = 342.5°、磁倾角Is = 25.7°、精度参数ks = 15.8、平均方向95%置信圆锥半顶角α95 = 10.3°。进一
+步对特征分量进行褶皱检验，结果显示为负检验。利用地理坐标系下的特征分量计算得到对应古地磁极为64.9°N、
+35.2°E（古地磁极95%置信圆锥半顶角A95 = 7.9°）。该古地磁极与华南地块约20~5 Ma 的参考极接近，推测其
+在~20 Ma 发生了重磁化。结合青藏高原东南缘小块体和华南地块50 Ma 以来的古地磁数据以及青藏高原东南缘
+构造演化样式研究结果，提出新生代华南地块与青藏高原东南缘协同演化区域构造反转的两阶段模型：约50~20
+Ma 期间，印度和欧亚板块碰撞导致高原东南缘隆升和地壳缩短，东南缘断裂体系以左旋走滑为特征，华南地
+块内部发生差异顺时针旋转；~20 Ma 之后，印度板块的持续俯冲和挤压，导致高原东南缘物质主要是以顺时针
+旋转挤出逃逸的方式运动，断裂体系切穿岩石圈整体展现出右旋走滑特征，华南地块整体相对于欧亚大陆发生
+了一定量的逆时针旋转。
+关键词：华南地块；上志留统关底组；重磁化；青藏高原东南缘；新生代区域构造反转
+中图分类号：P548
+文献标识码：A
+文章编号：1006-6616（202X）00-0000-00
+DOI: 10. 12090 / j. issn. 1006-6616. 2025181
+《地质力学学报》预出版

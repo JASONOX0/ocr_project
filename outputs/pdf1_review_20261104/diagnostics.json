@@ -1,0 +1,114 @@
+{
+  "pdf_paths_total": 46614,
+  "candidate_characters": 1418,
+  "rejected_shapes": [
+    {
+      "bbox": [
+        10962,
+        3455,
+        11042,
+        3537
+      ],
+      "ink_area": 1608,
+      "pdf_bbox": [
+        1763.0899658203125,
+        527.5599365234375,
+        1771.260009765625,
+        535.7299194335938
+      ],
+      "pdf_path_indices": [
+        34225
+      ],
+      "source": "vector_path",
+      "component_id": null,
+      "shape_score": 0.45808,
+      "shape_matches": [
+        [
+          "4",
+          0.45808
+        ],
+        [
+          "π",
+          0.43654
+        ],
+        [
+          "s",
+          0.426
+        ]
+      ]
+    },
+    {
+      "bbox": [
+        11046,
+        3457,
+        11126,
+        3537
+      ],
+      "ink_area": 1694,
+      "pdf_bbox": [
+        1771.7000732421875,
+        527.659912109375,
+        1779.7000732421875,
+        535.659912109375
+      ],
+      "pdf_path_indices": [
+        34226
+      ],
+      "source": "vector_path",
+      "component_id": null,
+      "shape_score": 0.46721,
+      "shape_matches": [
+        [
+          "π",
+          0.46721
+        ],
+        [
+          "n",
+          0.4658
+        ],
+        [
+          "α",
+          0.46314
+        ]
+      ]
+    },
+    {
+      "bbox": [
+        7901,
+        0,
+        7936,
+        25
+      ],
+      "ink_area": 211,
+      "pdf_bbox": [
+        1456.949951171875,
+        180.51991271972656,
+        1460.6500244140625,
+        184.47991943359375
+      ],
+      "pdf_path_indices": [
+        44693
+      ],
+      "source": "vector_path",
+      "component_id": null,
+      "shape_score": 0.47396,
+      "shape_matches": [
+        [
+          "c",
+          0.47396
+        ],
+        [
+          "ω",
+          0.44488
+        ],
+        [
+          "e",
+          0.43974
+        ]
+      ]
+    }
+  ],
+  "bar_paths": 17,
+  "duplicate_character_paints_removed": 3,
+  "attached_range_bars": 5
+}

@@ -1,0 +1,51 @@
+ 
+引用格式：丁正江，辛未，孙丰月，等，2026. 胶东金矿端元成矿理论认识初论：两类成矿端元的提出及成矿机制的热力学约束[J]. 地质
+力学学报，32（5）：1223−1241. DOI：10.12090/j.issn.1006-6616.2026094
+Citation: DING  Z  J，XIN  W，SUN  F  Y，et  al.，2026.  A  preliminary  exploration  of  Extremal-Entropy  Mineralization  Theory  for  Jiaodong  gold  deposits:
+proposal of two metallogenic end members and thermodynamic constraints on their formation mechanisms[J]. Journal of Geomechanics，32（5）：1223−1241.
+DOI：10.12090/j.issn.1006-6616.2026094
+胶东金矿端元成矿理论认识初论：两类成矿端元的提出及成矿
+机制的热力学约束
+丁正江1,2,3,4,5， 辛　未3,4,6， 孙丰月1,3,4,5， 邱昆峰3,4,5,7,8， 薄军委1,3,4,5， 张琪彬3,4,5,9，
+王　斌3,4,5,7， 张　静3,4,7,8， 邓　军3,4,5,8,10
+DING Zhengjiang1,2,3,4,5，XIN Wei3,4,6，SUN Fengyue1,3,4,5，QIU Kunfeng3,4,5,7,8，BO Junwei1,3,4,5，ZHANG Qibin3,4,5,9，
+WANG Bin3,4,5,7，ZHANG Jing3,4,7,8，DENG Jun3,4,5,8,10
+1.　吉林大学地球科学学院，吉林 长春 130061；
+2.　山东黄金地质矿产勘查有限公司，山东 烟台 264000；
+3.　自然资源部深部金矿勘查开采技术创新中心，山东 威海 264209；
+4.　山东省深地资源勘查评价重点实验室，山东 威海 264209；
+5.　山东省地质矿产勘查开发局第六地质大队，山东 威海 264209；
+6.　山东科技大学地球科学与工程学院，山东 青岛 266590；
+7.　中国地质大学（北京）深时数字地球前沿科学中心，北京 100083；
+8.　中国地质大学（北京）地质过程与矿产资源国家重点实验室，北京 100083；
+9.　中国地质科学研究院地质研究所，北京 100037；
+10.　山东黄金地质研究院，山东 烟台 264000
+1.　College of Earth Sciences, Jilin University, Changchun 130061, Jilin, China;
+2.　Shandong Gold Geological and Mineral Exploration Co., Ltd., Yantai 264000, Shandong, China;
+3.　Technology Innovation Center for Deep Gold Resources Exploration and Mining, Ministry of Natural Resources, Weihai 264209, Shandong,
+China;
+4.　Shandong Provincial Key Laboratory for Exploration and Evaluation of Deep Resources, Weihai 264209, Shandong, China;
+5.　No.6 Geological Team, Shandong Provincial Bureau of Geology and Mineral Resources, Weihai 264209, Shandong, China;
+6.　College of Earth Science and Engineering, Shandong University of Science and Technology, Qingdao 266590, Shandong, China;
+7.　Frontiers Science Center for Deep-time Digital Earth, China University of Geosciences (Beijing), Beijing 100083, China;
+8.　State Key Laboratory of Geological Processes and Mineral Resources, China University of Geosciences (Beijing), Beijing 100083, China;
+9.　Institute of Geology, Chinese Academy of Geological Sciences, Beijing 100037, China;
+10.　Geology Research Institute of Shandong Gold Group, Yantai 264000, Shandong, China
+ 
+ 
+基金项目：国家重点研发计划（2023YFC2906900）；国家自然科学基金面上项目（41973048，42572115）；山东省重点研发计划（重大科
+技创新工程）项目（2023CXGC011001）；山东省泰山学者工程项目（tstp20240847）；自然资源部科技支撑项目（ZKKJ202419）
+This research was financially supported by the National Key R&D Program of China (Grant No. 2023YFC2906900), the General Program of the National Natural
+Science Foundation of China (Grant Nos. 41973048 and 42572115), the Key R&D Program of Shandong Province (Major Scientific and Technological Innovation
+Project) (Grant No. 2023CXGC011001), the Taishan Scholar Program of Shandong Province (Grant No. tstp20240847), and the Science and Technology Support
+Project of the Ministry of Natural Resources (Grant No. ZKKJ202419).
+第一作者及通信作者：丁正江（1977—），男，博士，研究员，从事找矿理论技术方法研究与应用。Email：ytdzhj@126.com
+收稿日期：2026−07−11；修回日期：2026−09−22；录用日期：2026−09−29；网络出版日期：2026−09−29；责任编辑：王婧
+Received：2026−07−11；Revised：2026−09−22；Accepted：2026−09−29；Available Online：2026−09−29；Handling Editor：WANG Jing
+ 
+第 32 卷第 5 期
+地   质   力   学   学   报
+Vol. 32 No. 5
+2026 年 10 月
+JOURNAL OF GEOMECHANICS
+Oct.  2026

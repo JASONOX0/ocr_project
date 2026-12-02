@@ -1,0 +1,77 @@
+ion lithophile elements Rb, Th, U and rare earth elements La, Ce, Nd, Sm, and depleted in Ba, Nb, Ta, Zr, Hf,
+Sr, P, Ti. It belongs to typical low Ba, Sr rocks. The zircon isotope 
+176Hf/
+177Hf values range from 0.282 714 to
+0.282 749, The range of εHf(t) value is +2.56～+3.65, the age of tDM
+C model is 852～912 Ma. the similarity of
+Zircon U–Pb isotopic age, the correlation of geochemical characteristics, the similarity of 
+176Hf/
+177Hf and εHf(t)
+values, indicates that they have a close genetic relationship. Based on the regional data, it is believed that the
+magmatic activities represented by the Mesozoic rare metal mineralized pegmatite vein and Aral Rock Mass are
+may originate from the partial melting of crustal materials such as Precambrian metasandstone and metamorphic
+mudstone, and significant crystallization differentiation occurred.
+Keywords：pegmatite vein；Be mineralization；zircon U–Pb isotopic age；geochemistry；Lu–Hf isotope；
+Koktokay area；Northern Xinjiang
+ 
+阿尔泰造山带位于中亚造山带的西南部，呈北
+西–南东向横跨中、俄、哈、蒙四国疆域，是中亚造山
+带的重要组成部分（Sengör et al.，1993；Xiao et al.，
+2004）。在古亚洲洋扩张、洋壳俯冲、大洋闭合、大陆
+碰撞/俯冲、山脉形成和垮塌等构造演化过程中，阿尔
+泰造山带伴随有不同程度的岩浆活动，形成了大量的
+岩浆岩和与岩浆活动有关的矿产资源，并以伟晶岩型
+稀有金属矿产闻名于世，与之相关的岩浆作用，一直
+是阿尔泰造山带研究的焦点（王登红等，2001，2003；
+邹天人等，2006；朱永峰，2007；任宝琴等，2011；刘锋
+等，2012，2014；周起凤等，2013；彭素霞等，2015；张亚
+峰等，2015，2017；王星等，2016，2019，2022；蔺新望等，
+2017，2019，2020，2021）。中国阿尔泰造山带内分布着
+数以万条的伟晶岩脉，这些伟晶岩脉主要分布于38
+个伟晶岩田内，蕴藏着丰富的后碰撞–后造山花岗伟
+晶岩型稀有金属锂铍铌钽矿、白云母、长石和宝玉石
+等矿产资源（王登红等，2003；邹天人等，2006；计文化
+等，2022；张照伟等，2022；孔会磊等，2023）。世界著
+名的典型伟晶岩型稀有金属矿床–可可托海3 号伟晶
+岩矿床，因产出巨晶矿物、清晰的矿物结构分带及稀
+有金属顺序矿化等特征，被国内外矿业界和地学界广
+泛关注（Windley et al.，2002；Xiao et al.，2004；Wang et
+al.，2006）。近年来，有学者研究认为，阿尔泰造山带
+伟晶岩型稀有金属矿产主要形成于印支期，稀有金属
+的成矿作用与同期岩浆–热液活动关系密切（朱永峰，
+2007；任宝琴等，2011；蔺新望等，2017）。
+新疆北部可可托海地区出露的阿拉尔岩体，位于
+可可托海3 号矿坑以北15 km 处，与伟晶岩脉独特的、
+密切的时空伴生关系，使其成为重要的研究载体。
+前人运用不同的测试方法获得其年龄为210～
+248.8 Ma 之间，并认为举世闻名的可可托海3 号伟晶
+岩脉与阿拉尔岩体存在成因上的联系（Zhu et al.，2006；
+邹天人等，2006；Wang et al.，2007，2008；Lü et al.，2012；
+刘锋等，2012；张亚峰等，2015）；但也有学者认为两者
+之间并无相关性，阿拉尔岩体即不是或者不可能是3
+号脉的母岩，而且两者的源区也有所不同，二者并不
+存在演化关系（陈剑锋等，2011；刘文政，2014；张辉等，
+2014）。鉴于前人对阿拉尔岩体与周围伟晶岩脉及其
+相关矿化的是否存在成因关系一直存在争议，且对伟
+晶岩脉的研究主要集中在形成时代上，岩浆成因以及
+源区研究相对较少，很难给出全面解释，故笔者以阿
+拉尔花岗岩体西部的含绿柱石伟晶岩脉群为研究对
+象，详细研究伟晶岩脉的地质特征、LA–ICP–MS 锆
+石U–Pb 年龄、岩石地球化学和Lu–Hf 同位素，并结
+合区域地质资料探讨含矿伟晶岩脉与阿拉尔岩体的
+关系，以期为可可托海地区伟晶岩型稀有金属矿产成
+矿规律研究提供有力支撑。
+ 1　区域地质概况
+阿尔泰造山带位于横跨中–俄–哈–蒙4 国疆域，
+北邻西萨彦岭岛弧带，南以额尔齐斯断裂与准噶尔地
+块相接，是中亚造山带的重要组成部分（图1a）。阿尔
+泰造山带呈北西–南东向展布，全长约为2 000 km，中
+国阿尔泰位于中亚造山带的西南缘，境内的部分约为
+500 km，大地构造位置属西伯利亚板块南部大陆边缘
+增生区，属古亚洲洋域的北带（何国琦等，1990；Wind-
+ley et al.，2002）。以红山嘴–诺尔特断裂和阿巴宫–库
+尔提断裂为界，可将阿尔泰造山带由北向南依次划分
+为：北阿尔泰、中阿尔泰和南阿尔泰3 个构造带
+76
+西　北　地　质　　NORTHWESTERN GEOLOGY
+2023 年

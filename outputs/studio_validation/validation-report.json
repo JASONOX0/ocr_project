@@ -1,0 +1,76 @@
+{
+  "automated_tests": 103,
+  "browser_checks": 30,
+  "browser_pass": true,
+  "original_review_unchanged": true,
+  "library_pdf_count": 50,
+  "library_with_vector_paths": 50,
+  "prepared_format_samples": [
+    "native font text",
+    "outlined glyphs",
+    "black and white",
+    "native geological codes",
+    "dense patterns (50537 paths)"
+  ],
+  "accuracy_claim": "No accuracy rate claimed; human review remains required",
+  "dense_map_leader_seconds": 0.27,
+  "browser_results": [
+    {
+      "pass": true,
+      "detectedProject": "map-20261122-153529-db0909",
+      "manualLabel": "M-90ed40b3-5fa",
+      "layerPathsHidden": 374,
+      "errors": [],
+      "checks": [
+        "local library",
+        "vector layers",
+        "new detection project",
+        "text and box confirmation",
+        "separate grid coverage",
+        "add/delete/restore box",
+        "manual polyline",
+        "leader confirmation",
+        "region extraction and picking",
+        "region issue note",
+        "feedback ZIP",
+        "reload persistence",
+        "switch project"
+      ]
+    },
+    {
+      "pass": true,
+      "checks": [
+        "real PDF upload",
+        "multiple pages",
+        "native font layer toggle",
+        "font-only PDF detection",
+        "correct target count",
+        "pending status",
+        "clear local crop",
+        "narrow layout"
+      ],
+      "errors": []
+    },
+    {
+      "pass": true,
+      "checks": [
+        "range false-positive deletion",
+        "range deletion undo",
+        "backup JSON download",
+        "all-project feedback export from homepage"
+      ],
+      "errors": []
+    },
+    {
+      "pass": true,
+      "checks": [
+        "final-service strings and clear crop",
+        "final-service leaders",
+        "final-service regions",
+        "region confirmation prerequisite",
+        "final-service vector structure"
+      ],
+      "errors": []
+    }
+  ]
+}

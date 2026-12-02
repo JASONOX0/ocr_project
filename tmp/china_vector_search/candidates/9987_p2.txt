@@ -1,0 +1,82 @@
+高
+校
+地
+质
+学
+报
+2 5 卷1 期
+two-stage Nd modal ages of TDM2=1.9-2.1 Ga and highly radiogenic Pb composition, indicating a crustal magmatic origin and the source
+rocks may be amphibolite and gneiss of Qinling Group. Combined with the regional geological background, we conclude that granites of
+Lianghekou pluton originated from melting of ancient middle-lower crust under tectonic transition stage of late continental crust collision
+during Neoproterozoic in response to the assembly of Rodinia supercontinent.
+Key words: Lianghekou pluton; zircon U-Pb age; isotopic geochemistry; North Qinling terrane.
+Corresponding author: ZHANG He, Postdoctoral Fellow; E-mail: zhanghe56@163.com
+1
+引言
+秦岭造山带横贯中国中部，是一个经历了新
+元古代—中生代构造岩浆热事件的复合型大陆造
+山带（Meng and Zhang，1999；张国伟等，
+2001）。前人对秦岭造山带的形成与演化进行了
+大量研究并提出了不同的造山带演化模型（Meng
+and Zhang，2000；Dong et al.，2011a；Wu and
+Zheng，2013）。对新元古代秦岭造山带的构造演
+化仍存在争议，目前主流观点认为新元古时期秦
+岭造山带新元古代岩浆作用及变形事件与新元古
+代大陆汇聚及裂解有关，但具体发生碰撞裂解的
+板块不同学者有不同见解。张国伟等（1997）认
+为中—新元古代秦岭处于大陆扩张裂谷环境下，
+并打开多个小洋盆，到新元古代板块构造体制发
+生转换，进入板块构造演化阶段，发生区内小块
+体的拼合碰撞，即由扩张垂向加积增生为主向侧
+向增生为主转换。郭进京等（1999）认为在新元
+古代1000~800 Ma，秦岭造山带有一次重要的地
+壳增生再造事件，即由晋宁运动导致华北板块与
+扬子地块的碰撞拼合。张本仁等（1998）和张本
+仁（2001）认为古元古代—新元古代秦岭下部有
+地幔柱活动，地幔柱活动是造成秦岭岩石圈多次
+破裂的热动力因素，导致新元古代商丹洋盆的形
+成及该地区新元古代—早古生代迭次的洋陆相互
+作用，秦岭造山带发展动力学特征表现为扬子的
+裂解和华北的增生。陆松年等（2004）认为1.25~
+0.84 Ga 这一期次的热—构造事件反映了扬子板块
+边缘曾经历过一次威尔逊构造旋回，表明该区存
+在中—新元古代造山带的地质记录，且这次造山
+作用是曾属于扬子板块边缘的北秦岭变质地体与
+其南部的扬子板块的一次汇聚过程。张成立等
+（2004）则认为新元古代早期北秦岭强烈的碰撞
+挤压造山作用已基本结束，并进入到由挤压向伸
+展转变的后碰撞造山阶段，而后进入更广泛的伸
+展裂解阶段。Dong等（2011b）则认为OIB型辉长
+岩暗示了地幔柱的存在，表明在~900 Ma 华南板
+块从新元古代Rodinia 超大陆裂解出来，而俯冲相
+关的镁铁质侵入体则表明在840~750 Ma 扬子板块
+西部或北部存在俯冲过程，裂解后的俯冲这一体
+系指示扬子板块位于Rodinia 超大陆的边缘位置或
+者Rodinia 超大陆的裂解并不是在所有地区同时发
+生的。
+秦岭造山带至今未发现有新元古代缝合带，
+新元古代花岗岩在南秦岭、北秦岭地块均有出露
+（Wang et al.，2015）。近年来，随着分析技术的发
+展和应用，众多学者获得了大量的秦岭造山带新
+元古代花岗岩类年代学和地球化学数据（王涛
+等，2005；丁仨平等，2006；陈隽璐等，2007；
+刘成军等，2012；刘丙祥等，2013；Zhu et al.，
+2014；Hu et al.，2016；Zhang et al.，2016）。早期
+的同碰撞花岗岩集中分布在北秦岭的秦岭群中，
+且该期岩体几乎都经历了强烈的变质变形作用；
+中期花岗岩多分布在南秦岭内，多为裂解成因。
+目前，已从北秦岭基底内识别出十几个花岗片麻
+岩体，但这些花岗岩类的时空演变、岩石组合和
+成因物源分析仍不明朗，部分岩体仍缺乏可靠的
+年代学、同位素地球化学资料。这限制了我们进
+一步了解秦岭造山带新元古代花岗岩的时空分
+布、源区特征及岩浆演化过程。因此，系统地研
+究秦岭新元古代岩浆作用可以为解析秦岭造山带
+构造演化提供制约。
+本文对出露于北秦岭西段秦岭杂岩中的两河
+口岩体（图1）进行了系统的锆石LA-ICP-MS 定
+年、元素地球化学和Sr-Nd-Pb 同位素地球化学分
+析，探讨其形成时代、岩石成因、形成构造环境
+及构造属性，进而为新元古代北秦岭构造演化及
+碰撞造山作用过程提供制约。
+2

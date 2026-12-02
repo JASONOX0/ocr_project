@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "checks": [
+    "final-service strings and clear crop",
+    "final-service leaders",
+    "final-service regions",
+    "region confirmation prerequisite",
+    "final-service vector structure"
+  ],
+  "errors": []
+}

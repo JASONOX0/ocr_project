@@ -1,0 +1,1532 @@
+[
+  {
+    "bbox": [
+      3063,
+      741,
+      3086,
+      772
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3063,
+          741,
+          3086,
+          772
+        ],
+        "ink_area": 224,
+        "pdf_bbox": [
+          735.3500366210938,
+          178.71990966796875,
+          740.9500122070312,
+          185.9499053955078
+        ],
+        "pdf_path_indices": [
+          27558
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86339,
+        "shape_matches": [
+          [
+            "Q",
+            0.86339
+          ],
+          [
+            "c",
+            0.62865
+          ],
+          [
+            "0",
+            0.61017
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_001.png"
+    }
+  },
+  {
+    "bbox": [
+      7550,
+      879,
+      7574,
+      910
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7550,
+          879,
+          7574,
+          910
+        ],
+        "ink_area": 230,
+        "pdf_bbox": [
+          1812.31005859375,
+          211.79998779296875,
+          1817.9100341796875,
+          219.0399932861328
+        ],
+        "pdf_path_indices": [
+          27695
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.87123,
+        "shape_matches": [
+          [
+            "Q",
+            0.87123
+          ],
+          [
+            "c",
+            0.65089
+          ],
+          [
+            "e",
+            0.63769
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_002.png"
+    }
+  },
+  {
+    "bbox": [
+      5222,
+      1068,
+      5246,
+      1099
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5222,
+          1068,
+          5246,
+          1099
+        ],
+        "ink_area": 231,
+        "pdf_bbox": [
+          1253.6199951171875,
+          257.20001220703125,
+          1259.219970703125,
+          264.4400329589844
+        ],
+        "pdf_path_indices": [
+          27548
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84996,
+        "shape_matches": [
+          [
+            "Q",
+            0.84996
+          ],
+          [
+            "c",
+            0.64806
+          ],
+          [
+            "e",
+            0.63287
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_003.png"
+    }
+  },
+  {
+    "bbox": [
+      3763,
+      1080,
+      3786,
+      1111
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3763,
+          1080,
+          3786,
+          1111
+        ],
+        "ink_area": 224,
+        "pdf_bbox": [
+          903.3099975585938,
+          260.08001708984375,
+          908.9099731445312,
+          267.3100280761719
+        ],
+        "pdf_path_indices": [
+          27661
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86808,
+        "shape_matches": [
+          [
+            "Q",
+            0.86808
+          ],
+          [
+            "c",
+            0.63139
+          ],
+          [
+            "e",
+            0.61943
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_004.png"
+    }
+  },
+  {
+    "bbox": [
+      4244,
+      1203,
+      4268,
+      1234
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4244,
+          1203,
+          4268,
+          1234
+        ],
+        "ink_area": 224,
+        "pdf_bbox": [
+          1018.9700317382812,
+          289.61993408203125,
+          1024.580078125,
+          296.8499450683594
+        ],
+        "pdf_path_indices": [
+          27656
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8159,
+        "shape_matches": [
+          [
+            "Q",
+            0.8159
+          ],
+          [
+            "c",
+            0.61736
+          ],
+          [
+            "0",
+            0.60192
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_005.png"
+    }
+  },
+  {
+    "bbox": [
+      6428,
+      1423,
+      6452,
+      1454
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6428,
+          1423,
+          6452,
+          1454
+        ],
+        "ink_area": 233,
+        "pdf_bbox": [
+          1543.0400390625,
+          342.36993408203125,
+          1548.6400146484375,
+          349.6099548339844
+        ],
+        "pdf_path_indices": [
+          27530
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8672,
+        "shape_matches": [
+          [
+            "Q",
+            0.8672
+          ],
+          [
+            "c",
+            0.65346
+          ],
+          [
+            "e",
+            0.63899
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_006.png"
+    }
+  },
+  {
+    "bbox": [
+      3547,
+      1542,
+      3571,
+      1572
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3547,
+          1542,
+          3571,
+          1572
+        ],
+        "ink_area": 225,
+        "pdf_bbox": [
+          851.5900268554688,
+          370.82000732421875,
+          857.1900024414062,
+          378.0600280761719
+        ],
+        "pdf_path_indices": [
+          27585
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83536,
+        "shape_matches": [
+          [
+            "Q",
+            0.83536
+          ],
+          [
+            "c",
+            0.65805
+          ],
+          [
+            "e",
+            0.65211
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_007.png"
+    }
+  },
+  {
+    "bbox": [
+      7313,
+      1643,
+      7337,
+      1674
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7313,
+          1643,
+          7337,
+          1674
+        ],
+        "ink_area": 231,
+        "pdf_bbox": [
+          1755.4300537109375,
+          395.23992919921875,
+          1761.030029296875,
+          402.4799499511719
+        ],
+        "pdf_path_indices": [
+          27538
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82183,
+        "shape_matches": [
+          [
+            "Q",
+            0.82183
+          ],
+          [
+            "c",
+            0.63897
+          ],
+          [
+            "0",
+            0.62556
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_008.png"
+    }
+  },
+  {
+    "bbox": [
+      7869,
+      1678,
+      7893,
+      1708
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7869,
+          1678,
+          7893,
+          1708
+        ],
+        "ink_area": 225,
+        "pdf_bbox": [
+          1888.989990234375,
+          403.50994873046875,
+          1894.5999755859375,
+          410.7399597167969
+        ],
+        "pdf_path_indices": [
+          27543
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79599,
+        "shape_matches": [
+          [
+            "Q",
+            0.79599
+          ],
+          [
+            "c",
+            0.672
+          ],
+          [
+            "e",
+            0.65831
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_009.png"
+    }
+  },
+  {
+    "bbox": [
+      3632,
+      2114,
+      3656,
+      2145
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3632,
+          2114,
+          3656,
+          2145
+        ],
+        "ink_area": 227,
+        "pdf_bbox": [
+          871.9700317382812,
+          508.26995849609375,
+          877.5800170898438,
+          515.5099487304688
+        ],
+        "pdf_path_indices": [
+          27651
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84169,
+        "shape_matches": [
+          [
+            "Q",
+            0.84169
+          ],
+          [
+            "c",
+            0.64345
+          ],
+          [
+            "e",
+            0.62825
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_010.png"
+    }
+  },
+  {
+    "bbox": [
+      8158,
+      2187,
+      8182,
+      2217
+    ],
+    "characters": [
+      {
+        "bbox": [
+          8158,
+          2187,
+          8182,
+          2217
+        ],
+        "ink_area": 230,
+        "pdf_bbox": [
+          1958.260009765625,
+          525.7099609375,
+          1963.8599853515625,
+          532.949951171875
+        ],
+        "pdf_path_indices": [
+          27581
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.78631,
+        "shape_matches": [
+          [
+            "Q",
+            0.78631
+          ],
+          [
+            "c",
+            0.68911
+          ],
+          [
+            "e",
+            0.67522
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_011.png"
+    }
+  },
+  {
+    "bbox": [
+      5648,
+      2341,
+      5672,
+      2372
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5648,
+          2341,
+          5672,
+          2372
+        ],
+        "ink_area": 231,
+        "pdf_bbox": [
+          1355.8499755859375,
+          562.68994140625,
+          1361.449951171875,
+          569.929931640625
+        ],
+        "pdf_path_indices": [
+          27577
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86879,
+        "shape_matches": [
+          [
+            "Q",
+            0.86879
+          ],
+          [
+            "c",
+            0.64989
+          ],
+          [
+            "e",
+            0.63551
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_012.png"
+    }
+  },
+  {
+    "bbox": [
+      4959,
+      2351,
+      4983,
+      2381
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4959,
+          2351,
+          4983,
+          2381
+        ],
+        "ink_area": 232,
+        "pdf_bbox": [
+          1190.4599609375,
+          565.0899658203125,
+          1196.0699462890625,
+          572.3199462890625
+        ],
+        "pdf_path_indices": [
+          27553
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.7859,
+        "shape_matches": [
+          [
+            "Q",
+            0.7859
+          ],
+          [
+            "c",
+            0.69341
+          ],
+          [
+            "e",
+            0.67932
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_013.png"
+    }
+  },
+  {
+    "bbox": [
+      7656,
+      2538,
+      7680,
+      2568
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7656,
+          2538,
+          7680,
+          2568
+        ],
+        "ink_area": 229,
+        "pdf_bbox": [
+          1837.8699951171875,
+          609.8399658203125,
+          1843.469970703125,
+          617.0699462890625
+        ],
+        "pdf_path_indices": [
+          27620
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84217,
+        "shape_matches": [
+          [
+            "Q",
+            0.84217
+          ],
+          [
+            "c",
+            0.65519
+          ],
+          [
+            "e",
+            0.64749
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_014.png"
+    }
+  },
+  {
+    "bbox": [
+      5672,
+      2805,
+      5696,
+      2835
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5672,
+          2805,
+          5696,
+          2835
+        ],
+        "ink_area": 224,
+        "pdf_bbox": [
+          1361.6700439453125,
+          674.0599975585938,
+          1367.27001953125,
+          681.2899780273438
+        ],
+        "pdf_path_indices": [
+          27615
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.77859,
+        "shape_matches": [
+          [
+            "Q",
+            0.77859
+          ],
+          [
+            "c",
+            0.6783
+          ],
+          [
+            "e",
+            0.66316
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_015.png"
+    }
+  },
+  {
+    "bbox": [
+      7227,
+      2915,
+      7250,
+      2945
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7227,
+          2915,
+          7250,
+          2945
+        ],
+        "ink_area": 220,
+        "pdf_bbox": [
+          1734.6800537109375,
+          700.3899536132812,
+          1740.280029296875,
+          707.6299438476562
+        ],
+        "pdf_path_indices": [
+          27573
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.8149,
+        "shape_matches": [
+          [
+            "Q",
+            0.8149
+          ],
+          [
+            "c",
+            0.66058
+          ],
+          [
+            "e",
+            0.65716
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_016.png"
+    }
+  },
+  {
+    "bbox": [
+      3838,
+      3019,
+      3862,
+      3049
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3838,
+          3019,
+          3862,
+          3049
+        ],
+        "ink_area": 229,
+        "pdf_bbox": [
+          921.510009765625,
+          725.2999877929688,
+          927.1099853515625,
+          732.5399780273438
+        ],
+        "pdf_path_indices": [
+          27666
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.84063,
+        "shape_matches": [
+          [
+            "Q",
+            0.84063
+          ],
+          [
+            "c",
+            0.65441
+          ],
+          [
+            "e",
+            0.6485
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_017.png"
+    }
+  },
+  {
+    "bbox": [
+      3056,
+      3085,
+      3080,
+      3116
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3056,
+          3085,
+          3080,
+          3116
+        ],
+        "ink_area": 234,
+        "pdf_bbox": [
+          733.8200073242188,
+          741.3199462890625,
+          739.4199829101562,
+          748.5599365234375
+        ],
+        "pdf_path_indices": [
+          27646
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82089,
+        "shape_matches": [
+          [
+            "Q",
+            0.82089
+          ],
+          [
+            "c",
+            0.63138
+          ],
+          [
+            "e",
+            0.61778
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_018.png"
+    }
+  },
+  {
+    "bbox": [
+      3899,
+      3207,
+      3923,
+      3238
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3899,
+          3207,
+          3923,
+          3238
+        ],
+        "ink_area": 230,
+        "pdf_bbox": [
+          936.1000366210938,
+          770.5499877929688,
+          941.7000122070312,
+          777.7899780273438
+        ],
+        "pdf_path_indices": [
+          27690
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.86187,
+        "shape_matches": [
+          [
+            "Q",
+            0.86187
+          ],
+          [
+            "c",
+            0.65017
+          ],
+          [
+            "e",
+            0.63414
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_019.png"
+    }
+  },
+  {
+    "bbox": [
+      5545,
+      3358,
+      5569,
+      3388
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5545,
+          3358,
+          5569,
+          3388
+        ],
+        "ink_area": 225,
+        "pdf_bbox": [
+          1331.1700439453125,
+          806.72998046875,
+          1336.77001953125,
+          813.969970703125
+        ],
+        "pdf_path_indices": [
+          27610
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79537,
+        "shape_matches": [
+          [
+            "Q",
+            0.79537
+          ],
+          [
+            "c",
+            0.67801
+          ],
+          [
+            "e",
+            0.66698
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_020.png"
+    }
+  },
+  {
+    "bbox": [
+      3864,
+      3771,
+      3888,
+      3802
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3864,
+          3771,
+          3888,
+          3802
+        ],
+        "ink_area": 232,
+        "pdf_bbox": [
+          927.7900390625,
+          905.9899291992188,
+          933.4000244140625,
+          913.2299194335938
+        ],
+        "pdf_path_indices": [
+          27641
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79006,
+        "shape_matches": [
+          [
+            "Q",
+            0.79006
+          ],
+          [
+            "c",
+            0.62533
+          ],
+          [
+            "0",
+            0.6215
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_021.png"
+    }
+  },
+  {
+    "bbox": [
+      5623,
+      3860,
+      5647,
+      3891
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5623,
+          3860,
+          5647,
+          3891
+        ],
+        "ink_area": 223,
+        "pdf_bbox": [
+          1349.949951171875,
+          927.2699584960938,
+          1355.5499267578125,
+          934.4999389648438
+        ],
+        "pdf_path_indices": [
+          27595
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81659,
+        "shape_matches": [
+          [
+            "Q",
+            0.81659
+          ],
+          [
+            "c",
+            0.61235
+          ],
+          [
+            "e",
+            0.59513
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_022.png"
+    }
+  },
+  {
+    "bbox": [
+      5269,
+      3866,
+      5293,
+      3897
+    ],
+    "characters": [
+      {
+        "bbox": [
+          5269,
+          3866,
+          5293,
+          3897
+        ],
+        "ink_area": 232,
+        "pdf_bbox": [
+          1264.8699951171875,
+          928.7599487304688,
+          1270.469970703125,
+          935.9999389648438
+        ],
+        "pdf_path_indices": [
+          27568
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83289,
+        "shape_matches": [
+          [
+            "Q",
+            0.83289
+          ],
+          [
+            "c",
+            0.64546
+          ],
+          [
+            "e",
+            0.62766
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_023.png"
+    }
+  },
+  {
+    "bbox": [
+      7074,
+      3952,
+      7098,
+      3982
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7074,
+          3952,
+          7098,
+          3982
+        ],
+        "ink_area": 228,
+        "pdf_bbox": [
+          1698.1099853515625,
+          949.2499389648438,
+          1703.7099609375,
+          956.4899291992188
+        ],
+        "pdf_path_indices": [
+          27590
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81835,
+        "shape_matches": [
+          [
+            "Q",
+            0.81835
+          ],
+          [
+            "c",
+            0.66844
+          ],
+          [
+            "e",
+            0.65806
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_024.png"
+    }
+  },
+  {
+    "bbox": [
+      3665,
+      3991,
+      3688,
+      4021
+    ],
+    "characters": [
+      {
+        "bbox": [
+          3665,
+          3991,
+          3688,
+          4021
+        ],
+        "ink_area": 221,
+        "pdf_bbox": [
+          879.8500366210938,
+          958.68994140625,
+          885.4600219726562,
+          965.919921875
+        ],
+        "pdf_path_indices": [
+          27671
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.80004,
+        "shape_matches": [
+          [
+            "Q",
+            0.80004
+          ],
+          [
+            "c",
+            0.68117
+          ],
+          [
+            "e",
+            0.65916
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_025.png"
+    }
+  },
+  {
+    "bbox": [
+      2969,
+      4414,
+      2993,
+      4445
+    ],
+    "characters": [
+      {
+        "bbox": [
+          2969,
+          4414,
+          2993,
+          4445
+        ],
+        "ink_area": 229,
+        "pdf_bbox": [
+          712.9000244140625,
+          1060.2398681640625,
+          718.510009765625,
+          1067.469970703125
+        ],
+        "pdf_path_indices": [
+          27676
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.85948,
+        "shape_matches": [
+          [
+            "Q",
+            0.85948
+          ],
+          [
+            "c",
+            0.65153
+          ],
+          [
+            "e",
+            0.63538
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_026.png"
+    }
+  },
+  {
+    "bbox": [
+      7948,
+      4456,
+      7972,
+      4487
+    ],
+    "characters": [
+      {
+        "bbox": [
+          7948,
+          4456,
+          7972,
+          4487
+        ],
+        "ink_area": 227,
+        "pdf_bbox": [
+          1907.9500732421875,
+          1070.3099365234375,
+          1913.550048828125,
+          1077.5400390625
+        ],
+        "pdf_path_indices": [
+          27605
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.82565,
+        "shape_matches": [
+          [
+            "Q",
+            0.82565
+          ],
+          [
+            "c",
+            0.6196
+          ],
+          [
+            "e",
+            0.60379
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_027.png"
+    }
+  },
+  {
+    "bbox": [
+      4991,
+      4478,
+      5015,
+      4508
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4991,
+          4478,
+          5015,
+          4508
+        ],
+        "ink_area": 234,
+        "pdf_bbox": [
+          1198.1400146484375,
+          1075.550048828125,
+          1203.75,
+          1082.7900390625
+        ],
+        "pdf_path_indices": [
+          27563
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.79702,
+        "shape_matches": [
+          [
+            "Q",
+            0.79702
+          ],
+          [
+            "c",
+            0.6857
+          ],
+          [
+            "e",
+            0.67409
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_028.png"
+    }
+  },
+  {
+    "bbox": [
+      6165,
+      4529,
+      6188,
+      4560
+    ],
+    "characters": [
+      {
+        "bbox": [
+          6165,
+          4529,
+          6188,
+          4560
+        ],
+        "ink_area": 229,
+        "pdf_bbox": [
+          1479.8499755859375,
+          1087.8900146484375,
+          1485.449951171875,
+          1095.1300048828125
+        ],
+        "pdf_path_indices": [
+          27600
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.81792,
+        "shape_matches": [
+          [
+            "Q",
+            0.81792
+          ],
+          [
+            "c",
+            0.63065
+          ],
+          [
+            "0",
+            0.62986
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_029.png"
+    }
+  },
+  {
+    "bbox": [
+      4000,
+      4893,
+      4024,
+      4924
+    ],
+    "characters": [
+      {
+        "bbox": [
+          4000,
+          4893,
+          4024,
+          4924
+        ],
+        "ink_area": 229,
+        "pdf_bbox": [
+          960.280029296875,
+          1175.260009765625,
+          965.8900146484375,
+          1182.5
+        ],
+        "pdf_path_indices": [
+          27685
+        ],
+        "source": "vector_path",
+        "component_id": null,
+        "shape_score": 0.83136,
+        "shape_matches": [
+          [
+            "Q",
+            0.83136
+          ],
+          [
+            "c",
+            0.64202
+          ],
+          [
+            "0",
+            0.62697
+          ]
+        ]
+      }
+    ],
+    "shape_hint": "Q",
+    "needs_review": false,
+    "reason": "ambiguous_latin_singleton",
+    "files": {
+      "original": "other/uncertain_030.png"
+    }
+  }
+]

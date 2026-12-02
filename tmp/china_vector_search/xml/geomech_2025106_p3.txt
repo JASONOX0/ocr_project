@@ -1,0 +1,43 @@
+provides an isochronous marker for comparative studies of basin evolution. In conjunction with basin evolution and
+metallogenic processes in the Yangtze region during the Ediacaran−Cambrian transition, this age provides a
+chronological constraint on the onset of phosphorite deposition in the southern Sichuan-eastern Yunnan region. It also
+constrains the period of most intense activity of the first episode of the Xingkai Movement in southern Sichuan to
+approximately 539 Ma. Zircon trace element and Hf isotope analyses indicate that the tuffaceous components are
+rhyolitic in composition and that the source materials were mainly derived from partial melting of juvenile lower crust.
+The magma was likely generated in a magmatic arc setting. The tuff formation may have been related to the collision
+and amalgamation of continental blocks with Gondwana, or to the subduction and collision of surrounding microplates
+toward Gondwana. [Significance] This study improves our understanding of the nature, provenance, and tectonic
+setting of volcanic materials during the Ediacaran−Cambrian transition in the Yangtze Block. It also provides important
+chronological evidence for determining the Ediacaran−Cambrian boundary, constraining the timing of phosphorite
+deposition, and reconstructing basin evolution.
+Keywords: Yangtze region; Meishucun Formation; tuffaceous; zircon U-Pb age; Hf isotope
+摘要：确定火山灰的岩石类型、沉积时代和构造背景，可为区域地层对比、成矿事件和沉积环境转变研究提供
+重要依据。川南雷波地区梅树村组底部发现了3 层凝灰质硅质岩，对其开展了锆石U-Pb 测年、微量元素和Hf
+同位素测试。结果显示，凝灰质硅质岩锆石U-Pb 谐和年龄为539.3±2.7 Ma，εHf(t)值为−1.2~2.9，二阶段模式
+年龄TDM2为1312~1567 Ma。根据区域上埃迪卡拉纪—寒武纪之交的火山沉积记录，认为凝灰质硅质岩的锆石
+U-Pb 年龄为梅树村组底部的时代厘定提供了年代学约束，对应寒武纪纽芬兰世幸运期，与全球寒武系底界推
+荐年龄基本一致。区域地层对比表明，将川南滇东地区埃迪卡拉系—寒武系界线
+−
+置于梅树村组待补段与灯影
+组界面处更为合理。同期广泛分布的凝灰岩层反应了这一时期全球构造运动的等时性，为盆地演化研究提供了
+可对比的等时面。结合扬子地区在埃迪卡拉纪—寒武纪过渡时期的盆地演化和成矿特征，该年龄较好地限定了
+川南滇东地区磷块岩开始沉积的时间，
+−
+并将川南地区兴凯运动Ⅰ幕活动最强烈的时期约束在~539 Ma。锆石
+微量元素及Hf 同位素分析表明，凝灰质组分具有流纹质特征，成岩物质主要来自新生下地壳的部分熔融，岩
+浆可能形成于岩浆弧环境；凝灰岩的形成可能与冈瓦纳大陆碰撞拼合或周缘微板块向冈瓦纳大陆俯冲碰撞有关。
+通过对凝灰质硅质岩形成时代和地球化学特征的研究，深化了扬子地块埃迪卡拉纪—寒武纪过渡期火山物质属
+性、来源与构造环境认识，为埃迪卡拉系—寒武系界线厘定、磷块岩沉积时限以及盆地演化过程解析提供重要
+年代学证据。
+关键词：扬子地区；梅树村组；凝灰质；锆石U-Pb 年龄；Hf 同位素
+中图分类号：P53；P54   文献标识码：A       文章编号： 1006-6616（2025）00-
+0000-00 DOI: 10. 12090 / j. issn. 1006-6616. 2025106 
+0  引言
+埃迪卡拉纪—寒武纪之交是地球上地质、环境和生物演化的重大突变时期之一，发生了一系列影响全球的
+重要事件，一直是地球科学研究的热点。扬子地区是全球埃迪卡拉系—寒武系过渡地层发育最好的地区之一，
+保存了连续的地层沉积记录，为研究该时期海洋环境演变、生物演化等科学问题提供了理想场所。近年来，地
+质学家在埃迪卡拉纪—寒武纪过渡时期的年代学、古生物学、地层学和地球化学等方面取得了一系列重要成果
+（周明忠等，2013；王新强等，2014；朱茂炎等，2019；陈灿等，2020；唐烽等，2020；王伟等，2020；Ｗu
+et al.，2021；周传明等，2021；Yang et al.，2022；陈启聪等，2024；徐进鸿等，2025），建立起比较完整的
+沉积组合、碳同位素记录和古生物演化框架。此外，在寒武纪生物大爆发（朱日祥等，2009；Fu et
+《地质力学学报》预出版

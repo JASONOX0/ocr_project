@@ -1,0 +1,11 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/u4wun8","index":6,"layout":{"id":"ly/8jedsjyx","name":"Blank"},"backgroundColor":"rgba(255,255,255,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/xoza1cr6","kind":"textbox","name":"当前进展与后续工作","position":{"left":52,"top":38,"width":1176,"height":65},"text":"当前进展与后续工作","style":{"fontSize":44,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/al8bqxsf","kind":"textbox","name":"7","position":{"left":1190,"top":672,"width":38,"height":25},"text":"7","style":{"fontSize":18,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"im/6dw7qp4j","kind":"image","position":{"left":52,"top":157,"width":540,"height":443},"fit":"contain","alt":"原图中一个字符串具有两条引导线的实例"},
+{"id":"sh/crm9g3ah","kind":"textbox","name":"当前进展","position":{"left":665,"top":143,"width":563,"height":42},"text":"当前进展","style":{"fontSize":30,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/dsvap8rm","kind":"textbox","name":"已实现彩色填充区域拆分\n已人工核对特殊字符检测框\n已建立字符串与","position":{"left":665,"top":204,"width":563,"height":144},"text":"已实现彩色填充区域拆分\n已人工核对特殊字符检测框\n已建立字符串与引导线候选关系","style":{"fontSize":26,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/hwb6h47e","kind":"textbox","name":"后续工作","position":{"left":665,"top":401,"width":563,"height":42},"text":"后续工作","style":{"fontSize":30,"typeface":"Hiragino Sans GB","color":"#000000","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/gv2pozq9","kind":"textbox","name":"继续检查引导线的漏检和误检\n在其他矢量图上统计检测效果\n确认引导","position":{"left":665,"top":463,"width":563,"height":144},"text":"继续检查引导线的漏检和误检\n在其他矢量图上统计检测效果\n确认引导线后，再验证色块对应","style":{"fontSize":26,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/futofupo","kind":"textbox","name":"候选数量和软件测试通过数不等同于识别准确率。","position":{"left":52,"top":642,"width":1176,"height":38},"text":"候选数量和软件测试通过数不等同于识别准确率。","style":{"fontSize":23,"typeface":"Hiragino Sans GB","color":"#000000","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

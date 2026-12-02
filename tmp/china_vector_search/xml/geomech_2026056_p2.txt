@@ -1,0 +1,62 @@
+heat input and the coupled effects of the Jinsha River Fault and deeply incised valleys. In contrast, the Kangding–Luhuo
+geothermal belt has a comparatively lower regional thermal background, although activity of the Xianshuihe Fault and local
+frictional heating promote the localized accumulation of high-temperature geothermal fluids. [Conclusions] Integration of
+geothermal manifestations and fault distribution suggests that the Ganzi–Litang and Batang geothermal belts have relatively
+favorable  regional  exploration  potential  for  high-temperature  geothermal  resources,  whereas  the  Kangding–Luhuo
+geothermal  belt  shows  stronger  localized  potential,  particularly  at  intersections  of  the  main  Xianshuihe  Fault  with
+subsidiary faults and in areas with concentrated high-temperature geothermal manifestations. [Significance] These results
+provide a basis for evaluating favorable areas and selecting exploration targets for high-temperature geothermal resources
+in western Sichuan Plateau.
+Keywords: high-temperature  geothermal  resources；water–rock  interaction；present-day  geothermal  field；genetic
+mechanism；western Sichuan Plateau
+摘     要：为揭示川西高原康定−炉霍、甘孜−理塘和巴塘三大地热带的现今地温场、地热流体演化及差异
+控热机制，基于55 处温泉和地热井的调查与水化学资料、10 口钻井的测温数据、2 口井的地温梯度和大
+地热流数据及43 组岩石热物性测试数据，结合区域断裂和深部速度结构资料开展综合分析。结果表明，
+川西高原温泉主要沿鲜水河、甘孜−理塘和金沙江等深大断裂呈带状展布；地温梯度为17.5～59.7 ℃/km，
+大地热流为50.8～116.2 mW/m2，平均值为77.2 mW/m2，整体呈西南高、东北低的分布格局。地热流体以
+HCO3-Na 型为主，主要接受高海拔大气降水补给，并经历不同程度的水−岩作用和阳离子交换；SiO2 温标
+估算的热储温度主要集中于100～180 ℃，局部接近或超过200 ℃。川西高温地热系统总体属于区域热背
+景、深部热输入、深大断裂输导和大气降水深循环共同控制的断裂型水热系统。区域对比表明，甘孜−理
+塘地热带大地热流和地壳热贡献较高，断裂输导较稳定；巴塘地热带深部热异常显著，受较强深部热输
+入及金沙江断裂−河谷耦合作用控制；康定−炉霍地热带区域热背景相对较低，但鲜水河断裂活动及局部
+摩擦生热促进了高温热流体局部汇聚。热显示与断裂分布特征表明，甘孜−理塘和巴塘地热带具有较好的
+区域高温地热资源勘查潜力，康定−炉霍地热带则以鲜水河主断裂与次级断裂交汇部位及高温热显示集中
+区的局部勘查潜力更为突出。研究结果可为川西高温地热资源有利区评价与勘探靶区优选提供依据。
+关键词：高温地热资源；水−岩作用；现今地温场；成因机制；川西高原
+中图分类号：P314　 　 文献标识码：A　 　 文章编号：1006−6616（2026）05−1062−20
+DOI： 10.12090/j.issn.1006-6616.2026056
+ 
+ 0　引言
+在全球能源结构低碳转型与能源安全需求不
+断提升的背景下，地热能因具有清洁低碳、可再生
+和基荷稳定供能等优势而受到广泛关注。随着全
+球地热发电装机规模持续增长以及增强型地热系
+统等技术不断发展，地热资源开发正由传统水热型
+资源利用向深部、高温和规模化开发拓展（Soltani et
+al.，2019；PatSnap Insights Team，2026）。其中，高温地
+热资源具有较高的能量品位和开发利用价值，其形
+成与深部热结构、活动构造和流体循环密切相关，
+因此成为地热资源勘查与成因研究的重要对象。
+从资源温度等级划分看，热储温度是判别高温地热
+资源的主要依据，依据《地热资源地质勘查规范》
+（GB/T 11615—2010；中华人民共和国国家质量监督
+检验检疫总局和中国国家标准化管理委员会，
+2011），主要热储层温度≥150 ℃的地热资源属于高
+温地热资源。高温地热系统的形成受区域构造−热
+背景、深部热源、断裂输导体系及地下流体循环过
+程共同制约（Alasino et al.，2026；Aviña-Jiménez et al.，
+2026；邱楠生等，2026），多发育于板块离散边界、汇
+聚边界及活动造山带等构造活动强烈地区。大陆
+碰撞造山带因地壳增厚、放射性生热增强、深部热
+异常及深大断裂发育，同样具备形成高温水热系统
+的有利条件（蔺文静等，2013；张健等，2017；Wallis et
+al.，2018；Leung et al.，2024）。青藏高原及其东缘是
+中国高温地热资源集中分布区（Tang et al.，2017；汪
+集暘等，2023），研究该区地热系统成因对于认识大
+陆碰撞造山带的热结构及指导资源勘查具有重要
+意义。
+川西高原位于青藏高原东缘构造转换带，是青
+藏高原向四川盆地过渡的关键区域。受印度板块
+第 5 期
+侯明才，等：川西高原三大断裂带高温地热成因与资源潜力研究
+1063

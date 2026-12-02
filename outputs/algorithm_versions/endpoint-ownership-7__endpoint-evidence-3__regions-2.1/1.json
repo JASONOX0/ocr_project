@@ -1,0 +1,3717 @@
+{
+  "project": "1",
+  "name": "1.pdf",
+  "sha256": "b99f082bd07cf59ea76d28d924594d03088d8dc054e2bbfa48f23f55ac3ba573",
+  "created_at": "2026-11-28T07:14:33.477+00:00",
+  "versions": "endpoint-ownership-7__endpoint-evidence-3__regions-2.1",
+  "region_diagnostics": {
+    "version": "regions-2.1",
+    "fill_source": "associations/regions.json (vector-regions-1)",
+    "stroke_lines": 23328,
+    "faces_total": 786,
+    "faces_kept": 3,
+    "fill_regions": 585,
+    "face_regions": 3,
+    "fill_cover": 0.9984,
+    "face_cover": 0.0015,
+    "uncovered": 0.0001,
+    "image_fraction": 0.0,
+    "structure_type": "colored_fill",
+    "notes": [
+      "主要由彩色/灰色填充面组成，区域按可见填充提取。"
+    ]
+  },
+  "leader_diagnostics": {
+    "short_strokes": 6136,
+    "labels": 362,
+    "overprinted_paths_merged": 9,
+    "without_candidates": 76,
+    "labels_with_primary_candidates": 248
+  },
+  "rows": {
+    "S0002": {
+      "primary_lines": [
+        [
+          15439
+        ],
+        [
+          15438
+        ],
+        [
+          15437
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00016-001",
+        "F00022-001",
+        "F00019-001"
+      ]
+    },
+    "S0003": {
+      "primary_lines": [
+        [
+          15263
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00014-001"
+      ]
+    },
+    "S0004": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00002-001"
+      ]
+    },
+    "S0005": {
+      "primary_lines": [
+        [
+          15273
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00013-001"
+      ]
+    },
+    "S0006": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00006-001"
+      ]
+    },
+    "S0007": {
+      "primary_lines": [
+        [
+          15214
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00018-001"
+      ]
+    },
+    "S0008": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00009-001"
+      ]
+    },
+    "S0009": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00010-001"
+      ]
+    },
+    "S0010": {
+      "primary_lines": [
+        [
+          15274
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00020-001"
+      ]
+    },
+    "S0011": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00008-001"
+      ]
+    },
+    "S0012": {
+      "primary_lines": [
+        [
+          15407
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00031-001"
+      ]
+    },
+    "S0013": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00000-001"
+      ]
+    },
+    "S0014": {
+      "primary_lines": [
+        [
+          15440
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00023-001"
+      ]
+    },
+    "S0015": {
+      "primary_lines": [
+        [
+          15213
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00036-001"
+      ]
+    },
+    "S0016": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00011-001"
+      ]
+    },
+    "S0017": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00027-001"
+      ]
+    },
+    "S0018": {
+      "primary_lines": [
+        [
+          15282
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00026-001"
+      ]
+    },
+    "S0019": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00003-001"
+      ]
+    },
+    "S0020": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00011-001"
+      ]
+    },
+    "S0021": {
+      "primary_lines": [
+        [
+          15094,
+          15347
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00029-001"
+      ]
+    },
+    "S0022": {
+      "primary_lines": [
+        [
+          15416
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00030-001"
+      ]
+    },
+    "S0023": {
+      "primary_lines": [
+        [
+          15278
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00034-001"
+      ]
+    },
+    "S0024": {
+      "primary_lines": [
+        [
+          15446
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00045-001"
+      ]
+    },
+    "S0025": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00017-001"
+      ]
+    },
+    "S0026": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00033-001"
+      ]
+    },
+    "S0027": {
+      "primary_lines": [
+        [
+          15262
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00046-001"
+      ]
+    },
+    "S0028": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00024-001"
+      ]
+    },
+    "S0029": {
+      "primary_lines": [
+        [
+          15395
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00050-001"
+      ]
+    },
+    "S0030": {
+      "primary_lines": [
+        [
+          15258
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00051-001"
+      ]
+    },
+    "S0031": {
+      "primary_lines": [
+        [
+          15261
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00058-001"
+      ]
+    },
+    "S0032": {
+      "primary_lines": [
+        [
+          15391
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00064-001"
+      ]
+    },
+    "S0033": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00035-001"
+      ]
+    },
+    "S0034": {
+      "primary_lines": [
+        [
+          15260
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00052-001"
+      ]
+    },
+    "S0035": {
+      "primary_lines": [
+        [
+          15212
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00063-001"
+      ]
+    },
+    "S0036": {
+      "primary_lines": [
+        [
+          15210
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00057-003"
+      ]
+    },
+    "S0037": {
+      "primary_lines": [
+        [
+          15253
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00070-001"
+      ]
+    },
+    "S0038": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00037-001"
+      ]
+    },
+    "S0039": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "F00059-001"
+      ]
+    },
+    "S0040": {
+      "primary_lines": [
+        [
+          15406
+        ]
+      ],
+      "warned_lines": 7,
+      "regions": [
+        "F00062-001"
+      ]
+    },
+    "S0041": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00025-001"
+      ]
+    },
+    "S0042": {
+      "primary_lines": [
+        [
+          15281
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00055-001"
+      ]
+    },
+    "S0043": {
+      "primary_lines": [
+        [
+          15414
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00069-001"
+      ]
+    },
+    "S0044": {
+      "primary_lines": [],
+      "warned_lines": 5,
+      "regions": [
+        "F00010-001"
+      ]
+    },
+    "S0045": {
+      "primary_lines": [
+        [
+          15259
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00075-001"
+      ]
+    },
+    "S0046": {
+      "primary_lines": [
+        [
+          15389
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00083-001"
+      ]
+    },
+    "S0047": {
+      "primary_lines": [
+        [
+          15288
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00079-001"
+      ]
+    },
+    "S0048": {
+      "primary_lines": [
+        [
+          15402
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00067-001"
+      ]
+    },
+    "S0049": {
+      "primary_lines": [
+        [
+          15392
+        ],
+        [
+          15393
+        ]
+      ],
+      "warned_lines": 9,
+      "regions": [
+        "F00068-001",
+        "F00073-001"
+      ]
+    },
+    "S0050": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00044-001"
+      ]
+    },
+    "S0051": {
+      "primary_lines": [
+        [
+          15277
+        ]
+      ],
+      "warned_lines": 8,
+      "regions": [
+        "F00054-001"
+      ]
+    },
+    "S0052": {
+      "primary_lines": [
+        [
+          15394
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00085-001"
+      ]
+    },
+    "S0053": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00049-001"
+      ]
+    },
+    "S0054": {
+      "primary_lines": [
+        [
+          15400
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00074-001"
+      ]
+    },
+    "S0055": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00040-001"
+      ]
+    },
+    "S0056": {
+      "primary_lines": [
+        [
+          15399
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00088-001"
+      ]
+    },
+    "S0057": {
+      "primary_lines": [
+        [
+          15388
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00091-001"
+      ]
+    },
+    "S0058": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00081-001"
+      ]
+    },
+    "S0059": {
+      "primary_lines": [
+        [
+          15287
+        ],
+        [
+          15286
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00087-001",
+        "F00080-001"
+      ]
+    },
+    "S0060": {
+      "primary_lines": [
+        [
+          15254
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00092-001"
+      ]
+    },
+    "S0061": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00094-001"
+      ]
+    },
+    "S0062": {
+      "primary_lines": [
+        [
+          15271
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00086-001"
+      ]
+    },
+    "S0063": {
+      "primary_lines": [
+        [
+          15272
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00078-001"
+      ]
+    },
+    "S0064": {
+      "primary_lines": [
+        [
+          15403
+        ]
+      ],
+      "warned_lines": 7,
+      "regions": [
+        "F00090-001"
+      ]
+    },
+    "S0065": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00089-001"
+      ]
+    },
+    "S0066": {
+      "primary_lines": [
+        [
+          15092,
+          15410
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00096-001"
+      ]
+    },
+    "S0067": {
+      "primary_lines": [
+        [
+          15211
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00095-001"
+      ]
+    },
+    "S0068": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00044-001"
+      ]
+    },
+    "S0069": {
+      "primary_lines": [
+        [
+          15390
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00103-001"
+      ]
+    },
+    "S0070": {
+      "primary_lines": [
+        [
+          15396
+        ]
+      ],
+      "warned_lines": 27,
+      "regions": [
+        "F00097-001"
+      ]
+    },
+    "S0071": {
+      "primary_lines": [
+        [
+          15099,
+          15348
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00098-001"
+      ]
+    },
+    "S0072": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00060-001"
+      ]
+    },
+    "S0073": {
+      "primary_lines": [
+        [
+          15445
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00104-001"
+      ]
+    },
+    "S0074": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00071-001"
+      ]
+    },
+    "S0075": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "F00108-001"
+      ]
+    },
+    "S0076": {
+      "primary_lines": [
+        [
+          15249
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00107-001"
+      ]
+    },
+    "S0077": {
+      "primary_lines": [
+        [
+          15256
+        ],
+        [
+          15255
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00106-001",
+        "F00100-001"
+      ]
+    },
+    "S0078": {
+      "primary_lines": [
+        [
+          15093,
+          15411
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00111-001"
+      ]
+    },
+    "S0079": {
+      "primary_lines": [
+        [
+          15401
+        ]
+      ],
+      "warned_lines": 11,
+      "regions": [
+        "F00112-001"
+      ]
+    },
+    "S0080": {
+      "primary_lines": [
+        [
+          15226
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00123-001"
+      ]
+    },
+    "S0081": {
+      "primary_lines": [
+        [
+          15227
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00127-001"
+      ]
+    },
+    "S0082": {
+      "primary_lines": [
+        [
+          15280
+        ],
+        [
+          15279
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00125-001",
+        "F00118-001"
+      ]
+    },
+    "S0083": {
+      "primary_lines": [
+        [
+          15397
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00124-001"
+      ]
+    },
+    "S0084": {
+      "primary_lines": [
+        [
+          15246
+        ],
+        [
+          15248
+        ],
+        [
+          15247
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00110-001",
+        "F00117-001",
+        "F00113-001"
+      ]
+    },
+    "S0085": {
+      "primary_lines": [
+        [
+          15408
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00130-001"
+      ]
+    },
+    "S0086": {
+      "primary_lines": [
+        [
+          15387
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00134-001"
+      ]
+    },
+    "S0087": {
+      "primary_lines": [
+        [
+          15250
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00133-001"
+      ]
+    },
+    "S0088": {
+      "primary_lines": [
+        [
+          15289
+        ],
+        [
+          15229
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00137-001",
+        "F00132-001"
+      ]
+    },
+    "S0089": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "F00128-001"
+      ]
+    },
+    "S0090": {
+      "primary_lines": [
+        [
+          15385
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00136-001"
+      ]
+    },
+    "S0091": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00138-001"
+      ]
+    },
+    "S0092": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0093": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00039-001"
+      ]
+    },
+    "S0094": {
+      "primary_lines": [
+        [
+          15386
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00139-001"
+      ]
+    },
+    "S0095": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00119-001"
+      ]
+    },
+    "S0096": {
+      "primary_lines": [
+        [
+          15228
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00126-001"
+      ]
+    },
+    "S0097": {
+      "primary_lines": [
+        [
+          15409
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00146-001"
+      ]
+    },
+    "S0098": {
+      "primary_lines": [],
+      "warned_lines": 19,
+      "regions": [
+        "F00115-001"
+      ]
+    },
+    "S0099": {
+      "primary_lines": [
+        [
+          15230
+        ]
+      ],
+      "warned_lines": 10,
+      "regions": [
+        "F00140-001"
+      ]
+    },
+    "S0100": {
+      "primary_lines": [
+        [
+          15216
+        ],
+        [
+          15284
+        ]
+      ],
+      "warned_lines": 7,
+      "regions": [
+        "F00143-001",
+        "F00145-001"
+      ]
+    },
+    "S0101": {
+      "primary_lines": [
+        [
+          15251
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00152-001"
+      ]
+    },
+    "S0102": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00149-001"
+      ]
+    },
+    "S0103": {
+      "primary_lines": [
+        [
+          15283
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00144-001"
+      ]
+    },
+    "S0104": {
+      "primary_lines": [
+        [
+          15383
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00159-001"
+      ]
+    },
+    "S0105": {
+      "primary_lines": [
+        [
+          15290
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00153-001"
+      ]
+    },
+    "S0106": {
+      "primary_lines": [
+        [
+          15215
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00142-001"
+      ]
+    },
+    "S0107": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00158-001"
+      ]
+    },
+    "S0108": {
+      "primary_lines": [
+        [
+          15382
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00163-001"
+      ]
+    },
+    "S0109": {
+      "primary_lines": [
+        [
+          15218
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00167-001"
+      ]
+    },
+    "S0110": {
+      "primary_lines": [
+        [
+          15384
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00168-001"
+      ]
+    },
+    "S0111": {
+      "primary_lines": [
+        [
+          15285
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00165-001"
+      ]
+    },
+    "S0112": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00162-001"
+      ]
+    },
+    "S0113": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00105-001"
+      ]
+    },
+    "S0114": {
+      "primary_lines": [
+        [
+          15219
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00166-001"
+      ]
+    },
+    "S0115": {
+      "primary_lines": [
+        [
+          15380
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00169-001"
+      ]
+    },
+    "S0116": {
+      "primary_lines": [
+        [
+          15404
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00164-001"
+      ]
+    },
+    "S0117": {
+      "primary_lines": [
+        [
+          15371
+        ],
+        [
+          15372
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00161-001",
+        "F00172-001"
+      ]
+    },
+    "S0118": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00170-001"
+      ]
+    },
+    "S0119": {
+      "primary_lines": [
+        [
+          15257
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00174-001"
+      ]
+    },
+    "S0120": {
+      "primary_lines": [
+        [
+          15221
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00155-001"
+      ]
+    },
+    "S0121": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0122": {
+      "primary_lines": [
+        [
+          15225
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00158-001"
+      ]
+    },
+    "S0123": {
+      "primary_lines": [
+        [
+          15222
+        ]
+      ],
+      "warned_lines": 8,
+      "regions": [
+        "F00154-001"
+      ]
+    },
+    "S0124": {
+      "primary_lines": [
+        [
+          15245
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00175-001"
+      ]
+    },
+    "S0125": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00160-001"
+      ]
+    },
+    "S0126": {
+      "primary_lines": [
+        [
+          15376
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00173-001"
+      ]
+    },
+    "S0127": {
+      "primary_lines": [
+        [
+          15264
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00176-001"
+      ]
+    },
+    "S0128": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00149-001"
+      ]
+    },
+    "S0129": {
+      "primary_lines": [
+        [
+          15381
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00177-001"
+      ]
+    },
+    "S0130": {
+      "primary_lines": [
+        [
+          15268
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00196-001"
+      ]
+    },
+    "S0131": {
+      "primary_lines": [
+        [
+          15220
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00179-001"
+      ]
+    },
+    "S0132": {
+      "primary_lines": [
+        [
+          15217
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00184-001"
+      ]
+    },
+    "S0133": {
+      "primary_lines": [
+        [
+          15269
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00178-001"
+      ]
+    },
+    "S0134": {
+      "primary_lines": [],
+      "warned_lines": 25,
+      "regions": [
+        "F00182-001"
+      ]
+    },
+    "S0135": {
+      "primary_lines": [
+        [
+          15373
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00188-001"
+      ]
+    },
+    "S0136": {
+      "primary_lines": [
+        [
+          15415
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00197-001"
+      ]
+    },
+    "S0137": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0138": {
+      "primary_lines": [
+        [
+          15374
+        ]
+      ],
+      "warned_lines": 3,
+      "regions": [
+        "F00191-001"
+      ]
+    },
+    "S0139": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00156-001"
+      ]
+    },
+    "S0140": {
+      "primary_lines": [
+        [
+          15412
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00192-001"
+      ]
+    },
+    "S0141": {
+      "primary_lines": [
+        [
+          15252
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00185-001"
+      ]
+    },
+    "S0142": {
+      "primary_lines": [
+        [
+          15375
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00193-001"
+      ]
+    },
+    "S0143": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00186-001"
+      ]
+    },
+    "S0144": {
+      "primary_lines": [
+        [
+          15223
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00148-001"
+      ]
+    },
+    "S0145": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00195-001"
+      ]
+    },
+    "S0146": {
+      "primary_lines": [
+        [
+          15224
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00148-001"
+      ]
+    },
+    "S0147": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00183-001"
+      ]
+    },
+    "S0148": {
+      "primary_lines": [
+        [
+          15398
+        ]
+      ],
+      "warned_lines": 3,
+      "regions": [
+        "F00204-001"
+      ]
+    },
+    "S0149": {
+      "primary_lines": [
+        [
+          15239
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00202-001"
+      ]
+    },
+    "S0150": {
+      "primary_lines": [
+        [
+          15368
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00209-001"
+      ]
+    },
+    "S0151": {
+      "primary_lines": [
+        [
+          15367
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00210-001"
+      ]
+    },
+    "S0152": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00156-001"
+      ]
+    },
+    "S0153": {
+      "primary_lines": [
+        [
+          15370
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00208-001"
+      ]
+    },
+    "S0154": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00102-001"
+      ]
+    },
+    "S0155": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00147-001"
+      ]
+    },
+    "S0156": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00147-001"
+      ]
+    },
+    "S0157": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00010-001"
+      ]
+    },
+    "S0158": {
+      "primary_lines": [
+        [
+          15377
+        ],
+        [
+          15378
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00205-001",
+        "F00211-001"
+      ]
+    },
+    "S0159": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "F00151-001"
+      ]
+    },
+    "S0160": {
+      "primary_lines": [
+        [
+          15240
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00230-001"
+      ]
+    },
+    "S0161": {
+      "primary_lines": [
+        [
+          15351
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00225-001"
+      ]
+    },
+    "S0162": {
+      "primary_lines": [
+        [
+          15366
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00221-001"
+      ]
+    },
+    "S0163": {
+      "primary_lines": [
+        [
+          15379
+        ],
+        [
+          15349
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00218-001",
+        "F00219-001"
+      ]
+    },
+    "S0164": {
+      "primary_lines": [
+        [
+          15244
+        ],
+        [
+          15243
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00227-001",
+        "F00212-001"
+      ]
+    },
+    "S0165": {
+      "primary_lines": [],
+      "warned_lines": 8,
+      "regions": [
+        "F00214-001"
+      ]
+    },
+    "S0166": {
+      "primary_lines": [
+        [
+          15369
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00220-001"
+      ]
+    },
+    "S0167": {
+      "primary_lines": [
+        [
+          15238
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00224-001"
+      ]
+    },
+    "S0168": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00183-001"
+      ]
+    },
+    "S0169": {
+      "primary_lines": [
+        [
+          15231
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00232-001"
+      ]
+    },
+    "S0170": {
+      "primary_lines": [
+        [
+          15417
+        ],
+        [
+          15418
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00213-001",
+        "F00242-001"
+      ]
+    },
+    "S0171": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00222-001"
+      ]
+    },
+    "S0172": {
+      "primary_lines": [
+        [
+          15350
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00237-001"
+      ]
+    },
+    "S0173": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00215-001"
+      ]
+    },
+    "S0174": {
+      "primary_lines": [
+        [
+          15242
+        ],
+        [
+          15241
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00250-001",
+        "F00249-001"
+      ]
+    },
+    "S0175": {
+      "primary_lines": [
+        [
+          15234
+        ],
+        [
+          15233
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00240-001",
+        "F00216-001"
+      ]
+    },
+    "S0176": {
+      "primary_lines": [
+        [
+          15413
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00234-001"
+      ]
+    },
+    "S0177": {
+      "primary_lines": [
+        [
+          15364
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00233-001"
+      ]
+    },
+    "S0178": {
+      "primary_lines": [
+        [
+          15353
+        ],
+        [
+          15352
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00252-001",
+        "F00251-001"
+      ]
+    },
+    "S0179": {
+      "primary_lines": [
+        [
+          15362
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00248-001"
+      ]
+    },
+    "S0180": {
+      "primary_lines": [
+        [
+          15356
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00255-001"
+      ]
+    },
+    "S0181": {
+      "primary_lines": [
+        [
+          15266
+        ],
+        [
+          15267
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00229-001",
+        "F00235-001"
+      ]
+    },
+    "S0182": {
+      "primary_lines": [
+        [
+          15365
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00243-001"
+      ]
+    },
+    "S0183": {
+      "primary_lines": [
+        [
+          15232
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00228-001"
+      ]
+    },
+    "S0184": {
+      "primary_lines": [
+        [
+          15357
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00256-001"
+      ]
+    },
+    "S0185": {
+      "primary_lines": [
+        [
+          15419
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00217-001"
+      ]
+    },
+    "S0186": {
+      "primary_lines": [
+        [
+          15276
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00245-001"
+      ]
+    },
+    "S0187": {
+      "primary_lines": [
+        [
+          15363
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00253-001"
+      ]
+    },
+    "S0188": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "F00246-001"
+      ]
+    },
+    "S0189": {
+      "primary_lines": [
+        [
+          15361
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00259-001"
+      ]
+    },
+    "S0190": {
+      "primary_lines": [
+        [
+          15359
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00260-001"
+      ]
+    },
+    "S0191": {
+      "primary_lines": [
+        [
+          15354
+        ],
+        [
+          15355
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00258-001",
+        "F00261-001"
+      ]
+    },
+    "S0192": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0193": {
+      "primary_lines": [
+        [
+          15405
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00257-001"
+      ]
+    },
+    "S0194": {
+      "primary_lines": [
+        [
+          15270
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00254-001"
+      ]
+    },
+    "S0195": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00241-001"
+      ]
+    },
+    "S0196": {
+      "primary_lines": [
+        [
+          15358
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00266-001"
+      ]
+    },
+    "S0197": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00226-001"
+      ]
+    },
+    "S0198": {
+      "primary_lines": [
+        [
+          15265
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00262-001"
+      ]
+    },
+    "S0199": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00247-001"
+      ]
+    },
+    "S0200": {
+      "primary_lines": [
+        [
+          15360
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00265-001"
+      ]
+    },
+    "S0201": {
+      "primary_lines": [
+        [
+          15235
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00270-001"
+      ]
+    },
+    "S0202": {
+      "primary_lines": [],
+      "warned_lines": 7,
+      "regions": [
+        "F00263-001"
+      ]
+    },
+    "S0203": {
+      "primary_lines": [
+        [
+          15127,
+          15237
+        ],
+        [
+          15236
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00268-001",
+        "F00267-001"
+      ]
+    },
+    "S0204": {
+      "primary_lines": [
+        [
+          15275
+        ]
+      ],
+      "warned_lines": 10,
+      "regions": [
+        "F00269-001"
+      ]
+    },
+    "S0205": {
+      "primary_lines": [
+        [
+          15150
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00272-001"
+      ]
+    },
+    "S0206": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00244-001"
+      ]
+    },
+    "S0207": {
+      "primary_lines": [
+        [
+          15152
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00276-001"
+      ]
+    },
+    "S0208": {
+      "primary_lines": [
+        [
+          15185
+        ],
+        [
+          15184
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00275-001",
+        "F00271-001"
+      ]
+    },
+    "S0209": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0210": {
+      "primary_lines": [
+        [
+          15201
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00274-001"
+      ]
+    },
+    "S0211": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00273-001"
+      ]
+    },
+    "S0212": {
+      "primary_lines": [
+        [
+          15153
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00278-001"
+      ]
+    },
+    "S0213": {
+      "primary_lines": [
+        [
+          15130
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00281-001"
+      ]
+    },
+    "S0214": {
+      "primary_lines": [
+        [
+          15203
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00284-001"
+      ]
+    },
+    "S0215": {
+      "primary_lines": [
+        [
+          15147
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00264-001"
+      ]
+    },
+    "S0216": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00226-001"
+      ]
+    },
+    "S0217": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00280-001"
+      ]
+    },
+    "S0218": {
+      "primary_lines": [
+        [
+          15144
+        ]
+      ],
+      "warned_lines": 11,
+      "regions": [
+        "F00287-001"
+      ]
+    },
+    "S0219": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00283-001"
+      ]
+    },
+    "S0220": {
+      "primary_lines": [],
+      "warned_lines": 10,
+      "regions": [
+        "F00285-001"
+      ]
+    },
+    "S0221": {
+      "primary_lines": [
+        [
+          15129
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00297-001"
+      ]
+    },
+    "S0222": {
+      "primary_lines": [
+        [
+          15202
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00289-001"
+      ]
+    },
+    "S0223": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0224": {
+      "primary_lines": [
+        [
+          15103
+        ]
+      ],
+      "warned_lines": 3,
+      "regions": [
+        "F00291-001"
+      ]
+    },
+    "S0225": {
+      "primary_lines": [
+        [
+          15098,
+          15208
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00293-001"
+      ]
+    },
+    "S0226": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00307-001"
+      ]
+    },
+    "S0227": {
+      "primary_lines": [
+        [
+          15154
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00299-001"
+      ]
+    },
+    "S0228": {
+      "primary_lines": [
+        [
+          15151
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00300-001"
+      ]
+    },
+    "S0229": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00327-001"
+      ]
+    },
+    "S0230": {
+      "primary_lines": [
+        [
+          15102
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00290-001"
+      ]
+    },
+    "S0231": {
+      "primary_lines": [
+        [
+          15191
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00303-001"
+      ]
+    },
+    "S0232": {
+      "primary_lines": [
+        [
+          15189
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00301-001"
+      ]
+    },
+    "S0233": {
+      "primary_lines": [
+        [
+          15192
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00305-001"
+      ]
+    },
+    "S0234": {
+      "primary_lines": [
+        [
+          15188
+        ],
+        [
+          15100,
+          15209
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00308-001",
+        "F00302-001"
+      ]
+    },
+    "S0235": {
+      "primary_lines": [
+        [
+          15145
+        ],
+        [
+          15101
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00290-001",
+        "F00295-001"
+      ]
+    },
+    "S0236": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00294-001"
+      ]
+    },
+    "S0237": {
+      "primary_lines": [
+        [
+          15128
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00306-001"
+      ]
+    },
+    "S0238": {
+      "primary_lines": [
+        [
+          15190
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00309-001"
+      ]
+    },
+    "S0239": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0240": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "F00304-001"
+      ]
+    },
+    "S0241": {
+      "primary_lines": [
+        [
+          15126
+        ]
+      ],
+      "warned_lines": 7,
+      "regions": [
+        "F00312-001"
+      ]
+    },
+    "S0242": {
+      "primary_lines": [
+        [
+          15186
+        ]
+      ],
+      "warned_lines": 7,
+      "regions": [
+        "F00319-001"
+      ]
+    },
+    "S0243": {
+      "primary_lines": [],
+      "warned_lines": 3,
+      "regions": [
+        "F00314-001"
+      ]
+    },
+    "S0244": {
+      "primary_lines": [
+        [
+          15187
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00318-001"
+      ]
+    },
+    "S0245": {
+      "primary_lines": [
+        [
+          15198
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00311-001"
+      ]
+    },
+    "S0246": {
+      "primary_lines": [
+        [
+          15155
+        ],
+        [
+          15156
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00316-001",
+        "F00321-001"
+      ]
+    },
+    "S0247": {
+      "primary_lines": [
+        [
+          15205
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00313-001"
+      ]
+    },
+    "S0248": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00241-001"
+      ]
+    },
+    "S0249": {
+      "primary_lines": [
+        [
+          15199
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00315-001"
+      ]
+    },
+    "S0250": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "S0251": {
+      "primary_lines": [
+        [
+          15200
+        ]
+      ],
+      "warned_lines": 3,
+      "regions": [
+        "F00320-001"
+      ]
+    },
+    "S0252": {
+      "primary_lines": [
+        [
+          15183
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00330-001"
+      ]
+    },
+    "S0253": {
+      "primary_lines": [],
+      "warned_lines": 5,
+      "regions": [
+        "F00310-001"
+      ]
+    },
+    "S0254": {
+      "primary_lines": [
+        [
+          15421
+        ],
+        [
+          15422
+        ]
+      ],
+      "warned_lines": 13,
+      "regions": [
+        "F00323-001",
+        "F00328-001"
+      ]
+    },
+    "S0255": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00325-001"
+      ]
+    },
+    "S0256": {
+      "primary_lines": [
+        [
+          15423
+        ]
+      ],
+      "warned_lines": 7,
+      "regions": [
+        "F00332-001"
+      ]
+    },
+    "S0257": {
+      "primary_lines": [
+        [
+          15206
+        ]
+      ],
+      "warned_lines": 8,
+      "regions": [
+        "F00331-001"
+      ]
+    },
+    "S0258": {
+      "primary_lines": [],
+      "warned_lines": 5,
+      "regions": [
+        "F00326-001"
+      ]
+    },
+    "S0259": {
+      "primary_lines": [
+        [
+          15157
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00340-001"
+      ]
+    },
+    "S0260": {
+      "primary_lines": [
+        [
+          15160
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00338-001"
+      ]
+    },
+    "S0261": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00334-001"
+      ]
+    },
+    "S0262": {
+      "primary_lines": [
+        [
+          15420
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00324-001"
+      ]
+    },
+    "S0263": {
+      "primary_lines": [
+        [
+          15136
+        ]
+      ],
+      "warned_lines": 11,
+      "regions": [
+        "F00336-001"
+      ]
+    },
+    "S0264": {
+      "primary_lines": [
+        [
+          15123
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00342-001"
+      ]
+    },
+    "S0265": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "F00335-001"
+      ]
+    },
+    "S0266": {
+      "primary_lines": [
+        [
+          15182
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00346-001"
+      ]
+    },
+    "S0267": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00352-001"
+      ]
+    },
+    "S0268": {
+      "primary_lines": [
+        [
+          15125
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00341-001"
+      ]
+    },
+    "S0269": {
+      "primary_lines": [
+        [
+          15204
+        ]
+      ],
+      "warned_lines": 10,
+      "regions": [
+        "F00344-001"
+      ]
+    },
+    "S0270": {
+      "primary_lines": [
+        [
+          15161
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00343-001"
+      ]
+    },
+    "S0271": {
+      "primary_lines": [],
+      "warned_lines": 21,
+      "regions": [
+        "F00345-001"
+      ]
+    },
+    "S0272": {
+      "primary_lines": [
+        [
+          15159
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00350-001"
+      ]
+    },
+    "S0273": {
+      "primary_lines": [
+        [
+          15115
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00356-001"
+      ]
+    },
+    "S0274": {
+      "primary_lines": [
+        [
+          15158
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00349-001"
+      ]
+    },
+    "S0275": {
+      "primary_lines": [
+        [
+          15164
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00353-001"
+      ]
+    },
+    "S0276": {
+      "primary_lines": [
+        [
+          15179
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00357-001"
+      ]
+    },
+    "S0277": {
+      "primary_lines": [
+        [
+          15137
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00351-001"
+      ]
+    },
+    "S0278": {
+      "primary_lines": [
+        [
+          15114
+        ],
+        [
+          15113
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00364-001",
+        "F00363-001"
+      ]
+    },
+    "S0279": {
+      "primary_lines": [
+        [
+          15436
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00362-001"
+      ]
+    },
+    "S0280": {
+      "primary_lines": [
+        [
+          15178
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00354-001"
+      ]
+    },
+    "S0281": {
+      "primary_lines": [
+        [
+          15162
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00368-001"
+      ]
+    },
+    "S0282": {
+      "primary_lines": [
+        [
+          15122
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00360-001"
+      ]
+    },
+    "S0283": {
+      "primary_lines": [],
+      "warned_lines": 12,
+      "regions": [
+        "F00359-001"
+      ]
+    },
+    "S0284": {
+      "primary_lines": [],
+      "warned_lines": 2,
+      "regions": [
+        "F00366-001"
+      ]
+    },
+    "S0285": {
+      "primary_lines": [
+        [
+          15180
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00369-001"
+      ]
+    },
+    "S0286": {
+      "primary_lines": [
+        [
+          15163
+        ]
+      ],
+      "warned_lines": 3,
+      "regions": [
+        "F00370-001"
+      ]
+    },
+    "S0287": {
+      "primary_lines": [],
+      "warned_lines": 6,
+      "regions": [
+        "F00381-001"
+      ]
+    },
+    "S0288": {
+      "primary_lines": [
+        [
+          15181
+        ],
+        [
+          15193
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00376-001",
+        "F00374-001"
+      ]
+    },
+    "S0289": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00337-001"
+      ]
+    },
+    "S0290": {
+      "primary_lines": [],
+      "warned_lines": 8,
+      "regions": [
+        "F00372-001"
+      ]
+    },
+    "S0291": {
+      "primary_lines": [
+        [
+          15097,
+          15207
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00378-001"
+      ]
+    },
+    "S0292": {
+      "primary_lines": [],
+      "warned_lines": 6,
+      "regions": [
+        "F00326-001"
+      ]
+    },
+    "S0293": {
+      "primary_lines": [
+        [
+          15116
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00382-001"
+      ]
+    },
+    "S0294": {
+      "primary_lines": [
+        [
+          15121
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00380-001"
+      ]
+    },
+    "S0295": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00355-001"
+      ]
+    },
+    "S0296": {
+      "primary_lines": [
+        [
+          15165
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00379-001"
+      ]
+    },
+    "S0297": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00325-001"
+      ]
+    },
+    "S0298": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00389-001"
+      ]
+    },
+    "S0299": {
+      "primary_lines": [
+        [
+          15110
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00388-001"
+      ]
+    },
+    "S0300": {
+      "primary_lines": [
+        [
+          15124
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00387-001"
+      ]
+    },
+    "S0301": {
+      "primary_lines": [
+        [
+          15141
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00395-001"
+      ]
+    },
+    "S0302": {
+      "primary_lines": [
+        [
+          15169
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00390-001"
+      ]
+    },
+    "S0303": {
+      "primary_lines": [
+        [
+          15194
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00392-001"
+      ]
+    },
+    "S0304": {
+      "primary_lines": [
+        [
+          15118
+        ],
+        [
+          15119
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00401-001",
+        "F00393-001"
+      ]
+    },
+    "S0305": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00404-001"
+      ]
+    },
+    "S0306": {
+      "primary_lines": [
+        [
+          15117
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00397-001"
+      ]
+    },
+    "S0307": {
+      "primary_lines": [
+        [
+          15166
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        null
+      ]
+    },
+    "S0308": {
+      "primary_lines": [],
+      "warned_lines": 1,
+      "regions": [
+        "F00384-001"
+      ]
+    },
+    "S0309": {
+      "primary_lines": [
+        [
+          15424
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00383-001"
+      ]
+    },
+    "S0310": {
+      "primary_lines": [
+        [
+          15143
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00406-001"
+      ]
+    },
+    "S0311": {
+      "primary_lines": [
+        [
+          15195
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00403-001"
+      ]
+    },
+    "S0312": {
+      "primary_lines": [
+        [
+          15140
+        ],
+        [
+          15139
+        ]
+      ],
+      "warned_lines": 2,
+      "regions": [
+        "F00400-001",
+        "F00402-001"
+      ]
+    },
+    "S0313": {
+      "primary_lines": [
+        [
+          15112
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00386-001"
+      ]
+    },
+    "S0314": {
+      "primary_lines": [
+        [
+          15111
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00385-001"
+      ]
+    },
+    "S0315": {
+      "primary_lines": [
+        [
+          15168
+        ],
+        [
+          15167
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00408-001",
+        "F00407-001"
+      ]
+    },
+    "S0316": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00398-001"
+      ]
+    },
+    "S0317": {
+      "primary_lines": [
+        [
+          15427
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00415-001"
+      ]
+    },
+    "S0318": {
+      "primary_lines": [
+        [
+          15173
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00405-001"
+      ]
+    },
+    "S0319": {
+      "primary_lines": [
+        [
+          15142
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00409-001"
+      ]
+    },
+    "S0320": {
+      "primary_lines": [
+        [
+          15425
+        ],
+        [
+          15426
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00410-001",
+        "F00420-001"
+      ]
+    },
+    "S0321": {
+      "primary_lines": [
+        [
+          15120
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00411-001"
+      ]
+    },
+    "S0322": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00421-001"
+      ]
+    },
+    "S0323": {
+      "primary_lines": [
+        [
+          15197
+        ]
+      ],
+      "warned_lines": 5,
+      "regions": [
+        "F00417-001"
+      ]
+    },
+    "S0324": {
+      "primary_lines": [
+        [
+          15174
+        ]
+      ],
+      "warned_lines": 9,
+      "regions": [
+        "F00416-001"
+      ]
+    },
+    "S0325": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00412-001"
+      ]
+    },
+    "S0326": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00355-001"
+      ]
+    },
+    "S0327": {
+      "primary_lines": [
+        [
+          15172
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00425-001"
+      ]
+    },
+    "S0328": {
+      "primary_lines": [
+        [
+          15196
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00423-001"
+      ]
+    },
+    "S0329": {
+      "primary_lines": [
+        [
+          15109
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00440-001"
+      ]
+    },
+    "S0330": {
+      "primary_lines": [
+        [
+          15170
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00424-001"
+      ]
+    },
+    "S0331": {
+      "primary_lines": [
+        [
+          15133
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00427-001"
+      ]
+    },
+    "S0332": {
+      "primary_lines": [
+        [
+          15107
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00445-001"
+      ]
+    },
+    "S0333": {
+      "primary_lines": [],
+      "warned_lines": 18,
+      "regions": [
+        "F00419-001"
+      ]
+    },
+    "S0334": {
+      "primary_lines": [
+        [
+          15435
+        ],
+        [
+          15434
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00436-001",
+        "F00434-001"
+      ]
+    },
+    "S0335": {
+      "primary_lines": [
+        [
+          15138
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00442-001"
+      ]
+    },
+    "S0336": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00432-001"
+      ]
+    },
+    "S0337": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00438-001"
+      ]
+    },
+    "S0338": {
+      "primary_lines": [
+        [
+          15171
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00437-001"
+      ]
+    },
+    "S0339": {
+      "primary_lines": [
+        [
+          15429
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00452-001"
+      ]
+    },
+    "S0340": {
+      "primary_lines": [
+        [
+          15095,
+          15148
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00435-001"
+      ]
+    },
+    "S0341": {
+      "primary_lines": [
+        [
+          15146
+        ]
+      ],
+      "warned_lines": 9,
+      "regions": [
+        "F00443-001"
+      ]
+    },
+    "S0342": {
+      "primary_lines": [
+        [
+          15432
+        ],
+        [
+          15433
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00439-001",
+        "F00447-001"
+      ]
+    },
+    "S0343": {
+      "primary_lines": [
+        [
+          15428
+        ]
+      ],
+      "warned_lines": 10,
+      "regions": [
+        "F00441-001"
+      ]
+    },
+    "S0344": {
+      "primary_lines": [
+        [
+          15430
+        ]
+      ],
+      "warned_lines": 3,
+      "regions": [
+        "F00455-001"
+      ]
+    },
+    "S0345": {
+      "primary_lines": [
+        [
+          15135
+        ],
+        [
+          15134
+        ]
+      ],
+      "warned_lines": 8,
+      "regions": [
+        "F00453-001",
+        "F00426-001"
+      ]
+    },
+    "S0346": {
+      "primary_lines": [
+        [
+          15105
+        ]
+      ],
+      "warned_lines": 6,
+      "regions": [
+        "F00449-001"
+      ]
+    },
+    "S0347": {
+      "primary_lines": [
+        [
+          15108
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00456-001"
+      ]
+    },
+    "S0348": {
+      "primary_lines": [
+        [
+          15132
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00430-001"
+      ]
+    },
+    "S0349": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00413-001"
+      ]
+    },
+    "S0350": {
+      "primary_lines": [
+        [
+          15096,
+          15149
+        ]
+      ],
+      "warned_lines": 1,
+      "regions": [
+        "F00433-001"
+      ]
+    },
+    "S0351": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00375-001"
+      ]
+    },
+    "S0352": {
+      "primary_lines": [
+        [
+          15106
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00446-001"
+      ]
+    },
+    "S0353": {
+      "primary_lines": [],
+      "warned_lines": 23,
+      "regions": [
+        "F00444-001"
+      ]
+    },
+    "S0354": {
+      "primary_lines": [
+        [
+          15176
+        ],
+        [
+          15175
+        ]
+      ],
+      "warned_lines": 9,
+      "regions": [
+        "F00459-001",
+        "F00454-001"
+      ]
+    },
+    "S0355": {
+      "primary_lines": [
+        [
+          15177
+        ],
+        [
+          15431
+        ]
+      ],
+      "warned_lines": 4,
+      "regions": [
+        "F00458-001",
+        "F00418-001"
+      ]
+    },
+    "S0356": {
+      "primary_lines": [],
+      "warned_lines": 6,
+      "regions": [
+        "F00451-001"
+      ]
+    },
+    "S0357": {
+      "primary_lines": [
+        [
+          15104
+        ]
+      ],
+      "warned_lines": 11,
+      "regions": [
+        "F00450-001"
+      ]
+    },
+    "S0358": {
+      "primary_lines": [],
+      "warned_lines": 11,
+      "regions": [
+        "F00428-001"
+      ]
+    },
+    "S0359": {
+      "primary_lines": [
+        [
+          15131
+        ]
+      ],
+      "warned_lines": 0,
+      "regions": [
+        "F00429-001"
+      ]
+    },
+    "U0001": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00128-001"
+      ]
+    },
+    "U0003": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00077-001"
+      ]
+    },
+    "M-19dcc427-9563-4ba0-b028-079a008e5696": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00061-001"
+      ]
+    },
+    "M-d5a6f27e-96cd-4b49-8971-b9d257a224b0": {
+      "primary_lines": [],
+      "warned_lines": 0,
+      "regions": [
+        "F00042-001"
+      ]
+    }
+  }
+}

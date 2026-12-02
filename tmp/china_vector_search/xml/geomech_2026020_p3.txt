@@ -1,0 +1,40 @@
+patterns, and pronounced negative Eu anomalies (0.23–0.73). Primitive mantle-normalized trace element
+patterns reveal enrichment in large-ion lithophile elements (Rb, K) and depletion in high field strength
+elements (Nb, Ta, Ti, P). [Conclusions]These characteristics indicate that the monzogranites are highly
+fractionated I-type granites derived from partial melting of ancient mid–upper crustal basement, and
+emplaced during a post-collisional extensional transition following Proto-Tethyan Ocean closure. This
+magmatic event records the tectonic switch from compression to extension and provides potential thermal
+and material conditions for polymetallic mineralization. The eastern and western EKOB experienced this
+tectonic transition nearly synchronously, demonstrating synchronous and unified evolutionary processes of
+the Proto-Tethyan Ocean across the whole EKOB.
+Keywords: East Kunlun orogenic belt; monzogranite; chronology; geochemistry; Tethyan tectonic
+evolution
+摘要：东昆仑造山带是特提斯构造域的重要组成部分，记录了特提斯演化的关键过程。近年来
+在构造演化研究方面取得了显著进展，但东昆仑西段研究比较薄弱，在原特提斯洋闭合时间、
+构造体制转换、地壳物质来源及成矿作用等方面尚未形成统一认识。为了进一步约束青海东昆
+仑造山带构造转换时限，并探讨其对区域成矿作用的指示意义，针对昆仑河地区三个主要的岩
+体（黑海北、加东、苏海图）开展岩石地球化学、锆石年代学研究，并与东昆仑造山带同期花
+岗岩进行对比分析。结果表明，昆仑河地区二长花岗岩锆石U-Pb 年龄为437.7Ma~ 428.8Ma，
+地球化学特征显示其总体表现为钙碱性系列、弱过铝质岩石特征，样品具有较低的全碱含量
+（Na₂O+K₂O）及较高的A/NK 值。昆仑河地区二长花岗岩的稀土元素总含量为212×10-
+6~256×10-6，（La/Yb）N 为8.78~21.05， LREE/HREE 值为8.15~14.13，显示轻稀土相对富集、
+重稀土配分较为平坦，并具有明显Eu 负异常（0.23~0.73）。在原始地幔标准化微量元素蛛网
+图上，昆仑河地区二长花岗岩表现出Rb、K 等大离子亲石元素富集以及Nb、Ta、Ti、P 等高
+场强元素明显亏损的特征。综合年代学与地球化学特征，认为昆仑河地区二长花岗岩为来源于
+中—上地壳古老基底物质部分熔融形成的高分异I 型花岗岩，形成于原特提斯洋闭合之后的后
+碰撞向伸展转换阶段。该阶段岩浆活动不仅记录了东昆仑造山带构造体制由挤压向伸展转换的
+关键过程，同时也为区域多金属成矿提供了潜在的热动力条件。研究结果表明东昆仑东段与西
+段基本在同一时期进入构造转换阶段，整个东昆仑地区原特提斯演化是一个相对同步的区域性
+事件。
+关键词：东昆仑；二长花岗岩；年代学；地球化学；特提斯构造演化
+中图分类号: P542   文献标志码: A  
+0 引言
+东昆仑造山带地处青藏高原北缘，构成中央造山带西段的关键部分（殷鸿福等，1998；封铿等，
+2022），同时东昆仑造山带作为原特提斯洋向古特提斯洋转变的关键位置（Dong et al.，2021；Fu
+et al.，2022），记录了原特提斯洋演化的关键过程。近年来在构造演化研究方面取得了显著进展，
+在东昆仑造山带，尤其是西段，原特提斯缝合带与古特提斯缝合带往往交织在一起，难以区分，在
+南昆仑（昆南）南缘的古特提斯缝合带中，发现了早古生代的蛇绿岩（裴先治等，2018；李文渊等，
+2022），李文渊等（2024）提出,原特提斯洋的缝合带往往是古特提斯洋再次裂解的薄弱带，传统
+认为的康西瓦-阿尼玛卿古特提斯缝合带，实际上是在原特提斯缝合带基础上再次开裂、扩张和闭
+合的结果。
+《地质力学学报》预出版

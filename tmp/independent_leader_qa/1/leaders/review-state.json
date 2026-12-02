@@ -1,0 +1,1145 @@
+{
+  "revision": 11,
+  "reviews": {
+    "S0203": {
+      "selected": [
+        {
+          "id": "J-P15127-0-P15237-0",
+          "pdf_path_indices": [
+            15127,
+            15237
+          ],
+          "alias_ids": [],
+          "component_keys": [
+            [
+              15237,
+              0
+            ]
+          ],
+          "points": [
+            [
+              1498.2696533203125,
+              700.2496948242188
+            ],
+            [
+              1502.0196533203125,
+              705.9796752929688
+            ],
+            [
+              1502.019775390625,
+              705.97998046875
+            ],
+            [
+              1503.27978515625,
+              707.9099731445312
+            ]
+          ],
+          "length": 9.15322,
+          "width": 0.14000000059604645,
+          "straightness": 1.0,
+          "network_like": false,
+          "endpoint_connections": [
+            0,
+            1
+          ],
+          "wider_than_common_thin_stroke": false,
+          "segments": [
+            [
+              [
+                1498.2696533203125,
+                700.2496948242188
+              ],
+              [
+                1502.0196533203125,
+                705.9796752929688
+              ]
+            ],
+            [
+              [
+                1502.019775390625,
+                705.97998046875
+              ],
+              [
+                1503.27978515625,
+                707.9099731445312
+              ]
+            ]
+          ],
+          "component_ids": [
+            "P15127-0",
+            "P15237-0"
+          ],
+          "sibling_subpaths": 1,
+          "gap": 1.0497,
+          "width_consistent": true,
+          "attachment_owner": "S0203",
+          "other_label_gap": 35.7696,
+          "score": 11.6317,
+          "warnings": []
+        },
+        {
+          "id": "P15236-0",
+          "pdf_path_indices": [
+            15236
+          ],
+          "alias_ids": [
+            "P15236-0"
+          ],
+          "component_keys": [
+            [
+              15236,
+              0
+            ]
+          ],
+          "points": [
+            [
+              1493.5096435546875,
+              692.3197021484375
+            ],
+            [
+              1487.0396728515625,
+              687.1796875
+            ]
+          ],
+          "length": 8.26319,
+          "width": 0.14000000059604645,
+          "straightness": 1.0,
+          "network_like": false,
+          "endpoint_connections": [
+            0,
+            0
+          ],
+          "wider_than_common_thin_stroke": false,
+          "sibling_subpaths": 1,
+          "gap": 1.1803,
+          "width_consistent": true,
+          "attachment_owner": "S0203",
+          "other_label_gap": 28.399,
+          "score": 11.5859,
+          "warnings": []
+        }
+      ],
+      "rejected": [],
+      "status": "confirmed",
+      "bbox": [
+        1492.6,
+        693.5,
+        1499.0,
+        699.2
+      ],
+      "updated_at": "2026-11-28T09:27:35.354+00:00"
+    },
+    "S0103": {
+      "selected": [
+        {
+          "id": "manual",
+          "points": [
+            [
+              1789.999999826734,
+              431.99999981171965
+            ],
+            [
+              1794.0000001836868,
+              430.00000028480844
+            ]
+          ],
+          "pdf_path_indices": [],
+          "origin": "manual"
+        }
+      ],
+      "rejected": [],
+      "status": "confirmed",
+      "bbox": [
+        1782.5,
+        429.3,
+        1790.7,
+        436.8
+      ],
+      "updated_at": "2026-11-28T09:27:37.732+00:00"
+    }
+  },
+  "events": [
+    {
+      "revision": 1,
+      "at": "2026-11-28T09:27:35.187+00:00",
+      "label_id": "S0203",
+      "action": "choose",
+      "before": null,
+      "after": {
+        "selected": [
+          {
+            "id": "J-P15127-0-P15237-0",
+            "pdf_path_indices": [
+              15127,
+              15237
+            ],
+            "alias_ids": [],
+            "component_keys": [
+              [
+                15237,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1498.2696533203125,
+                700.2496948242188
+              ],
+              [
+                1502.0196533203125,
+                705.9796752929688
+              ],
+              [
+                1502.019775390625,
+                705.97998046875
+              ],
+              [
+                1503.27978515625,
+                707.9099731445312
+              ]
+            ],
+            "length": 9.15322,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              1
+            ],
+            "wider_than_common_thin_stroke": false,
+            "segments": [
+              [
+                [
+                  1498.2696533203125,
+                  700.2496948242188
+                ],
+                [
+                  1502.0196533203125,
+                  705.9796752929688
+                ]
+              ],
+              [
+                [
+                  1502.019775390625,
+                  705.97998046875
+                ],
+                [
+                  1503.27978515625,
+                  707.9099731445312
+                ]
+              ]
+            ],
+            "component_ids": [
+              "P15127-0",
+              "P15237-0"
+            ],
+            "sibling_subpaths": 1,
+            "gap": 1.0497,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 35.7696,
+            "score": 11.6317,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1492.6,
+          693.5,
+          1499.0,
+          699.2
+        ],
+        "updated_at": "2026-11-28T09:27:35.187+00:00"
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-11-28T09:27:35.270+00:00",
+      "label_id": "S0203",
+      "action": "choose",
+      "before": {
+        "selected": [
+          {
+            "id": "J-P15127-0-P15237-0",
+            "pdf_path_indices": [
+              15127,
+              15237
+            ],
+            "alias_ids": [],
+            "component_keys": [
+              [
+                15237,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1498.2696533203125,
+                700.2496948242188
+              ],
+              [
+                1502.0196533203125,
+                705.9796752929688
+              ],
+              [
+                1502.019775390625,
+                705.97998046875
+              ],
+              [
+                1503.27978515625,
+                707.9099731445312
+              ]
+            ],
+            "length": 9.15322,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              1
+            ],
+            "wider_than_common_thin_stroke": false,
+            "segments": [
+              [
+                [
+                  1498.2696533203125,
+                  700.2496948242188
+                ],
+                [
+                  1502.0196533203125,
+                  705.9796752929688
+                ]
+              ],
+              [
+                [
+                  1502.019775390625,
+                  705.97998046875
+                ],
+                [
+                  1503.27978515625,
+                  707.9099731445312
+                ]
+              ]
+            ],
+            "component_ids": [
+              "P15127-0",
+              "P15237-0"
+            ],
+            "sibling_subpaths": 1,
+            "gap": 1.0497,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 35.7696,
+            "score": 11.6317,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1492.6,
+          693.5,
+          1499.0,
+          699.2
+        ],
+        "updated_at": "2026-11-28T09:27:35.187+00:00"
+      },
+      "after": {
+        "selected": [
+          {
+            "id": "J-P15127-0-P15237-0",
+            "pdf_path_indices": [
+              15127,
+              15237
+            ],
+            "alias_ids": [],
+            "component_keys": [
+              [
+                15237,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1498.2696533203125,
+                700.2496948242188
+              ],
+              [
+                1502.0196533203125,
+                705.9796752929688
+              ],
+              [
+                1502.019775390625,
+                705.97998046875
+              ],
+              [
+                1503.27978515625,
+                707.9099731445312
+              ]
+            ],
+            "length": 9.15322,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              1
+            ],
+            "wider_than_common_thin_stroke": false,
+            "segments": [
+              [
+                [
+                  1498.2696533203125,
+                  700.2496948242188
+                ],
+                [
+                  1502.0196533203125,
+                  705.9796752929688
+                ]
+              ],
+              [
+                [
+                  1502.019775390625,
+                  705.97998046875
+                ],
+                [
+                  1503.27978515625,
+                  707.9099731445312
+                ]
+              ]
+            ],
+            "component_ids": [
+              "P15127-0",
+              "P15237-0"
+            ],
+            "sibling_subpaths": 1,
+            "gap": 1.0497,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 35.7696,
+            "score": 11.6317,
+            "warnings": []
+          },
+          {
+            "id": "P15236-0",
+            "pdf_path_indices": [
+              15236
+            ],
+            "alias_ids": [
+              "P15236-0"
+            ],
+            "component_keys": [
+              [
+                15236,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1493.5096435546875,
+                692.3197021484375
+              ],
+              [
+                1487.0396728515625,
+                687.1796875
+              ]
+            ],
+            "length": 8.26319,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 1.1803,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 28.399,
+            "score": 11.5859,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1492.6,
+          693.5,
+          1499.0,
+          699.2
+        ],
+        "updated_at": "2026-11-28T09:27:35.270+00:00"
+      }
+    },
+    {
+      "revision": 3,
+      "at": "2026-11-28T09:27:35.354+00:00",
+      "label_id": "S0203",
+      "action": "confirm",
+      "before": {
+        "selected": [
+          {
+            "id": "J-P15127-0-P15237-0",
+            "pdf_path_indices": [
+              15127,
+              15237
+            ],
+            "alias_ids": [],
+            "component_keys": [
+              [
+                15237,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1498.2696533203125,
+                700.2496948242188
+              ],
+              [
+                1502.0196533203125,
+                705.9796752929688
+              ],
+              [
+                1502.019775390625,
+                705.97998046875
+              ],
+              [
+                1503.27978515625,
+                707.9099731445312
+              ]
+            ],
+            "length": 9.15322,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              1
+            ],
+            "wider_than_common_thin_stroke": false,
+            "segments": [
+              [
+                [
+                  1498.2696533203125,
+                  700.2496948242188
+                ],
+                [
+                  1502.0196533203125,
+                  705.9796752929688
+                ]
+              ],
+              [
+                [
+                  1502.019775390625,
+                  705.97998046875
+                ],
+                [
+                  1503.27978515625,
+                  707.9099731445312
+                ]
+              ]
+            ],
+            "component_ids": [
+              "P15127-0",
+              "P15237-0"
+            ],
+            "sibling_subpaths": 1,
+            "gap": 1.0497,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 35.7696,
+            "score": 11.6317,
+            "warnings": []
+          },
+          {
+            "id": "P15236-0",
+            "pdf_path_indices": [
+              15236
+            ],
+            "alias_ids": [
+              "P15236-0"
+            ],
+            "component_keys": [
+              [
+                15236,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1493.5096435546875,
+                692.3197021484375
+              ],
+              [
+                1487.0396728515625,
+                687.1796875
+              ]
+            ],
+            "length": 8.26319,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 1.1803,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 28.399,
+            "score": 11.5859,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1492.6,
+          693.5,
+          1499.0,
+          699.2
+        ],
+        "updated_at": "2026-11-28T09:27:35.270+00:00"
+      },
+      "after": {
+        "selected": [
+          {
+            "id": "J-P15127-0-P15237-0",
+            "pdf_path_indices": [
+              15127,
+              15237
+            ],
+            "alias_ids": [],
+            "component_keys": [
+              [
+                15237,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1498.2696533203125,
+                700.2496948242188
+              ],
+              [
+                1502.0196533203125,
+                705.9796752929688
+              ],
+              [
+                1502.019775390625,
+                705.97998046875
+              ],
+              [
+                1503.27978515625,
+                707.9099731445312
+              ]
+            ],
+            "length": 9.15322,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              1
+            ],
+            "wider_than_common_thin_stroke": false,
+            "segments": [
+              [
+                [
+                  1498.2696533203125,
+                  700.2496948242188
+                ],
+                [
+                  1502.0196533203125,
+                  705.9796752929688
+                ]
+              ],
+              [
+                [
+                  1502.019775390625,
+                  705.97998046875
+                ],
+                [
+                  1503.27978515625,
+                  707.9099731445312
+                ]
+              ]
+            ],
+            "component_ids": [
+              "P15127-0",
+              "P15237-0"
+            ],
+            "sibling_subpaths": 1,
+            "gap": 1.0497,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 35.7696,
+            "score": 11.6317,
+            "warnings": []
+          },
+          {
+            "id": "P15236-0",
+            "pdf_path_indices": [
+              15236
+            ],
+            "alias_ids": [
+              "P15236-0"
+            ],
+            "component_keys": [
+              [
+                15236,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1493.5096435546875,
+                692.3197021484375
+              ],
+              [
+                1487.0396728515625,
+                687.1796875
+              ]
+            ],
+            "length": 8.26319,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 1.1803,
+            "width_consistent": true,
+            "attachment_owner": "S0203",
+            "other_label_gap": 28.399,
+            "score": 11.5859,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "confirmed",
+        "bbox": [
+          1492.6,
+          693.5,
+          1499.0,
+          699.2
+        ],
+        "updated_at": "2026-11-28T09:27:35.354+00:00"
+      }
+    },
+    {
+      "revision": 4,
+      "at": "2026-11-28T09:27:36.753+00:00",
+      "label_id": "S0103",
+      "action": "choose",
+      "before": null,
+      "after": {
+        "selected": [
+          {
+            "id": "P15283-0",
+            "pdf_path_indices": [
+              15283
+            ],
+            "alias_ids": [
+              "P15283-0"
+            ],
+            "component_keys": [
+              [
+                15283,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1789.00927734375,
+                430.5498352050781
+              ],
+              [
+                1792.709228515625,
+                428.52984619140625
+              ]
+            ],
+            "length": 4.21545,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 0.0,
+            "width_consistent": true,
+            "attachment_owner": "S0103",
+            "other_label_gap": 13.0398,
+            "score": 11.0209,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:36.753+00:00"
+      }
+    },
+    {
+      "revision": 5,
+      "at": "2026-11-28T09:27:36.838+00:00",
+      "label_id": "S0103",
+      "action": "confirm",
+      "before": {
+        "selected": [
+          {
+            "id": "P15283-0",
+            "pdf_path_indices": [
+              15283
+            ],
+            "alias_ids": [
+              "P15283-0"
+            ],
+            "component_keys": [
+              [
+                15283,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1789.00927734375,
+                430.5498352050781
+              ],
+              [
+                1792.709228515625,
+                428.52984619140625
+              ]
+            ],
+            "length": 4.21545,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 0.0,
+            "width_consistent": true,
+            "attachment_owner": "S0103",
+            "other_label_gap": 13.0398,
+            "score": 11.0209,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:36.753+00:00"
+      },
+      "after": {
+        "selected": [
+          {
+            "id": "P15283-0",
+            "pdf_path_indices": [
+              15283
+            ],
+            "alias_ids": [
+              "P15283-0"
+            ],
+            "component_keys": [
+              [
+                15283,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1789.00927734375,
+                430.5498352050781
+              ],
+              [
+                1792.709228515625,
+                428.52984619140625
+              ]
+            ],
+            "length": 4.21545,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 0.0,
+            "width_consistent": true,
+            "attachment_owner": "S0103",
+            "other_label_gap": 13.0398,
+            "score": 11.0209,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "confirmed",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:36.838+00:00"
+      }
+    },
+    {
+      "revision": 6,
+      "at": "2026-11-28T09:27:37.139+00:00",
+      "label_id": "S0103",
+      "action": "none",
+      "before": {
+        "selected": [
+          {
+            "id": "P15283-0",
+            "pdf_path_indices": [
+              15283
+            ],
+            "alias_ids": [
+              "P15283-0"
+            ],
+            "component_keys": [
+              [
+                15283,
+                0
+              ]
+            ],
+            "points": [
+              [
+                1789.00927734375,
+                430.5498352050781
+              ],
+              [
+                1792.709228515625,
+                428.52984619140625
+              ]
+            ],
+            "length": 4.21545,
+            "width": 0.14000000059604645,
+            "straightness": 1.0,
+            "network_like": false,
+            "endpoint_connections": [
+              0,
+              0
+            ],
+            "wider_than_common_thin_stroke": false,
+            "sibling_subpaths": 1,
+            "gap": 0.0,
+            "width_consistent": true,
+            "attachment_owner": "S0103",
+            "other_label_gap": 13.0398,
+            "score": 11.0209,
+            "warnings": []
+          }
+        ],
+        "rejected": [],
+        "status": "confirmed",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:36.838+00:00"
+      },
+      "after": {
+        "selected": [],
+        "rejected": [],
+        "status": "none",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.139+00:00"
+      }
+    },
+    {
+      "revision": 7,
+      "at": "2026-11-28T09:27:37.230+00:00",
+      "label_id": "S0103",
+      "action": "reset",
+      "before": {
+        "selected": [],
+        "rejected": [],
+        "status": "none",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.139+00:00"
+      },
+      "after": null
+    },
+    {
+      "revision": 8,
+      "at": "2026-11-28T09:27:37.326+00:00",
+      "label_id": "S0103",
+      "action": "reject",
+      "before": null,
+      "after": {
+        "selected": [],
+        "rejected": [
+          "P15283-0"
+        ],
+        "status": "pending",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.326+00:00"
+      }
+    },
+    {
+      "revision": 9,
+      "at": "2026-11-28T09:27:37.429+00:00",
+      "label_id": "S0103",
+      "action": "reset",
+      "before": {
+        "selected": [],
+        "rejected": [
+          "P15283-0"
+        ],
+        "status": "pending",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.326+00:00"
+      },
+      "after": null
+    },
+    {
+      "revision": 10,
+      "at": "2026-11-28T09:27:37.628+00:00",
+      "label_id": "S0103",
+      "action": "manual",
+      "before": null,
+      "after": {
+        "selected": [
+          {
+            "id": "manual",
+            "points": [
+              [
+                1789.999999826734,
+                431.99999981171965
+              ],
+              [
+                1794.0000001836868,
+                430.00000028480844
+              ]
+            ],
+            "pdf_path_indices": [],
+            "origin": "manual"
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.628+00:00"
+      }
+    },
+    {
+      "revision": 11,
+      "at": "2026-11-28T09:27:37.732+00:00",
+      "label_id": "S0103",
+      "action": "confirm",
+      "before": {
+        "selected": [
+          {
+            "id": "manual",
+            "points": [
+              [
+                1789.999999826734,
+                431.99999981171965
+              ],
+              [
+                1794.0000001836868,
+                430.00000028480844
+              ]
+            ],
+            "pdf_path_indices": [],
+            "origin": "manual"
+          }
+        ],
+        "rejected": [],
+        "status": "pending",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.628+00:00"
+      },
+      "after": {
+        "selected": [
+          {
+            "id": "manual",
+            "points": [
+              [
+                1789.999999826734,
+                431.99999981171965
+              ],
+              [
+                1794.0000001836868,
+                430.00000028480844
+              ]
+            ],
+            "pdf_path_indices": [],
+            "origin": "manual"
+          }
+        ],
+        "rejected": [],
+        "status": "confirmed",
+        "bbox": [
+          1782.5,
+          429.3,
+          1790.7,
+          436.8
+        ],
+        "updated_at": "2026-11-28T09:27:37.732+00:00"
+      }
+    }
+  ]
+}

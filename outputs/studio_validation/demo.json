@@ -1,0 +1,15 @@
+{
+  "project": "map-20261122-154622-a2ca2c",
+  "url": "http://127.0.0.1:8770/studio.html?project=map-20261122-154622-a2ca2c&stage=labels",
+  "name": "09_江西画子山_地质图.pdf",
+  "candidates": 130,
+  "leader_diagnostics": {
+    "short_strokes": 10,
+    "labels": 98,
+    "overprinted_paths_merged": 0,
+    "without_candidates": 93,
+    "labels_with_primary_candidates": 2
+  },
+  "regions": 171,
+  "human_confirmations": 0
+}

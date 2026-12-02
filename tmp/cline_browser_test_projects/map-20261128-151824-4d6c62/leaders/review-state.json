@@ -1,0 +1,38 @@
+{
+  "revision": 1,
+  "reviews": {
+    "S0001": {
+      "selected": [],
+      "rejected": [],
+      "status": "none",
+      "bbox": [
+        106.7,
+        21.5,
+        140.5,
+        27.9
+      ],
+      "updated_at": "2026-11-28T07:18:27.768+00:00"
+    }
+  },
+  "events": [
+    {
+      "revision": 1,
+      "at": "2026-11-28T07:18:27.768+00:00",
+      "label_id": "S0001",
+      "action": "none",
+      "before": null,
+      "after": {
+        "selected": [],
+        "rejected": [],
+        "status": "none",
+        "bbox": [
+          106.7,
+          21.5,
+          140.5,
+          27.9
+        ],
+        "updated_at": "2026-11-28T07:18:27.768+00:00"
+      }
+    }
+  ]
+}

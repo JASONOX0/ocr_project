@@ -1,0 +1,88 @@
+{
+  "version": "width-consistent-strokes-4",
+  "reference_width_profile": {
+    "widths": [
+      0.14
+    ],
+    "source": "automatic",
+    "reliable": true,
+    "relative_tolerance": 0.12,
+    "evidence": [
+      {
+        "width": 0.14,
+        "label_votes": 245,
+        "example_labels": [
+          "S0002",
+          "S0003",
+          "S0005",
+          "S0007",
+          "S0010",
+          "S0012",
+          "S0014",
+          "S0015"
+        ]
+      },
+      {
+        "width": 0.28,
+        "label_votes": 32,
+        "example_labels": [
+          "S0002",
+          "S0049",
+          "S0064",
+          "S0070",
+          "S0082",
+          "S0098",
+          "S0116",
+          "S0130"
+        ]
+      },
+      {
+        "width": 0.43,
+        "label_votes": 3,
+        "example_labels": [
+          "S0073",
+          "S0331",
+          "S0333"
+        ]
+      }
+    ]
+  },
+  "before_diagnostics": {
+    "short_strokes": 5386,
+    "labels": 362,
+    "without_candidates": 92
+  },
+  "after_diagnostics": {
+    "short_strokes": 6136,
+    "labels": 362,
+    "overprinted_paths_merged": 9,
+    "without_candidates": 76,
+    "labels_with_primary_candidates": 250
+  },
+  "visually_checked_recovered_labels": [
+    "S0021",
+    "S0066",
+    "S0071",
+    "S0078",
+    "S0225",
+    "S0291",
+    "S0340",
+    "S0350"
+  ],
+  "unit_tests_passed": 78,
+  "browser_checks": [
+    "S0066 directly visible",
+    "eight overprinted-leader regressions",
+    "multiple leaders selection and persistence",
+    "no color association requests",
+    "review state preserved",
+    "manual corrections",
+    "mobile"
+  ],
+  "limitations": [
+    "Candidate counts are not recall or precision.",
+    "Only listed recovery cases were visually checked; no claim of all-PDF accuracy.",
+    "Far same-width lines remain review candidates, not automatic confirmations."
+  ],
+  "preview": "outputs/width-consistent-S0066-preview.png"
+}

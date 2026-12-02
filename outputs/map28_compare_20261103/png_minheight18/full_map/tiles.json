@@ -1,0 +1,158 @@
+[
+  {
+    "tile": 1,
+    "bbox": [
+      2655,
+      570,
+      4703,
+      2618
+    ],
+    "strings_local": 23,
+    "glyphs_collected": 71,
+    "seconds": 2.724,
+    "raw_components": 2395
+  },
+  {
+    "tile": 2,
+    "bbox": [
+      3889,
+      570,
+      5937,
+      2618
+    ],
+    "strings_local": 20,
+    "glyphs_collected": 62,
+    "seconds": 2.426,
+    "raw_components": 2711
+  },
+  {
+    "tile": 3,
+    "bbox": [
+      5122,
+      570,
+      7170,
+      2618
+    ],
+    "strings_local": 24,
+    "glyphs_collected": 77,
+    "seconds": 2.58,
+    "raw_components": 4052
+  },
+  {
+    "tile": 4,
+    "bbox": [
+      6356,
+      570,
+      8404,
+      2618
+    ],
+    "strings_local": 22,
+    "glyphs_collected": 80,
+    "seconds": 2.755,
+    "raw_components": 3940
+  },
+  {
+    "tile": 5,
+    "bbox": [
+      2655,
+      1789,
+      4703,
+      3837
+    ],
+    "strings_local": 21,
+    "glyphs_collected": 71,
+    "seconds": 3.238,
+    "raw_components": 3193
+  },
+  {
+    "tile": 6,
+    "bbox": [
+      3889,
+      1789,
+      5937,
+      3837
+    ],
+    "strings_local": 23,
+    "glyphs_collected": 63,
+    "seconds": 2.836,
+    "raw_components": 3037
+  },
+  {
+    "tile": 7,
+    "bbox": [
+      5122,
+      1789,
+      7170,
+      3837
+    ],
+    "strings_local": 23,
+    "glyphs_collected": 61,
+    "seconds": 2.258,
+    "raw_components": 3797
+  },
+  {
+    "tile": 8,
+    "bbox": [
+      6356,
+      1789,
+      8404,
+      3837
+    ],
+    "strings_local": 17,
+    "glyphs_collected": 54,
+    "seconds": 2.266,
+    "raw_components": 3870
+  },
+  {
+    "tile": 9,
+    "bbox": [
+      2655,
+      3008,
+      4703,
+      5056
+    ],
+    "strings_local": 24,
+    "glyphs_collected": 71,
+    "seconds": 2.779,
+    "raw_components": 3968
+  },
+  {
+    "tile": 10,
+    "bbox": [
+      3889,
+      3008,
+      5937,
+      5056
+    ],
+    "strings_local": 24,
+    "glyphs_collected": 67,
+    "seconds": 2.991,
+    "raw_components": 3241
+  },
+  {
+    "tile": 11,
+    "bbox": [
+      5122,
+      3008,
+      7170,
+      5056
+    ],
+    "strings_local": 20,
+    "glyphs_collected": 62,
+    "seconds": 2.554,
+    "raw_components": 3023
+  },
+  {
+    "tile": 12,
+    "bbox": [
+      6356,
+      3008,
+      8404,
+      5056
+    ],
+    "strings_local": 17,
+    "glyphs_collected": 54,
+    "seconds": 2.345,
+    "raw_components": 3218
+  }
+]
